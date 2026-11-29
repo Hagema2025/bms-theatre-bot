@@ -1044,9 +1044,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-11-26T11:40:53+05:30",
+     "history": [
+      [
+       "2026-11-29T16:10:58+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 202.49,
+     "sold_out_at": "2026-11-29T16:10:58+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-11-29T16:10:58+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1435,14 +1445,20 @@
        "s",
        "0",
        "2"
+      ],
+      [
+       "2026-11-29T16:10:58+05:30",
+       "s",
+       "2",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-11-29T16:01:15+05:30",
-     "sold_out_at": "2026-11-29T15:50:53+05:30",
+     "sold_out_at": "2026-11-29T16:10:58+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-11-29T16:01:15+05:30"
+     "status": "0",
+     "status_changed_at": "2026-11-29T16:10:58+05:30"
     }
    },
    "cutoff": "2026-11-29T17:25:00+05:30",
@@ -2536,14 +2552,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-11-29T16:10:58+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
      "reopened_at": "2026-11-29T15:50:53+05:30",
-     "sold_out_at": "2026-11-29T15:40:50+05:30",
+     "sold_out_at": "2026-11-29T16:10:58+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-11-29T15:50:53+05:30"
+     "status": "0",
+     "status_changed_at": "2026-11-29T16:10:58+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -3710,6 +3732,52 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=LDMhbZWJzso",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522599/CBMC/17029/20261129"
+  },
+  "17030": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-11-29T16:10:58+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-11-29T16:10:58+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-11-29T19:05:00+05:30",
+   "dimension": "2D",
+   "duration": 152,
+   "end": "2026-11-30T00:30:00+05:30",
+   "event_code": "ET00526356",
+   "first_seen": "2026-11-29T16:10:58+05:30",
+   "genre": "Crime,Drama,Mystery",
+   "language": "Malayalam",
+   "movie": "Hail Mary",
+   "poster": "hail-mary-et00526356-1795003073",
+   "screen": "AUDI03",
+   "start": "2026-11-29T18:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-11-29T16:10:58+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-11-29T16:10:58+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=MeYJ38OCXjs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526356/CBMC/17030/20261129"
   }
  },
  "20261130": {
@@ -9578,5 +9646,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-11-29T16:01:15+05:30"
+ "_updated": "2026-11-29T16:10:58+05:30"
 }

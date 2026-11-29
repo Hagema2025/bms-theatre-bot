@@ -204,7 +204,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-11-29T12:10:53+05:30"
     },
@@ -1065,9 +1065,18 @@
     "CLUB": {
      "first_seen_status": "3",
      "first_seen_time": "2026-11-25T03:50:49+05:30",
+     "history": [
+      [
+       "2026-11-29T16:31:22+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-11-29T16:31:22+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -3546,9 +3555,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-11-28T21:31:21+05:30",
+     "history": [
+      [
+       "2026-11-29T16:31:22+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-11-29T16:31:22+05:30"
     }
    },
    "cutoff": "2026-11-30T23:45:00+05:30",
@@ -10081,5 +10099,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93323/20261220"
   }
  },
- "_updated": "2026-11-29T16:10:58+05:30"
+ "_updated": "2026-11-29T16:31:22+05:30"
 }

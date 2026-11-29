@@ -382,7 +382,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-11-26T11:40:53+05:30",
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -1716,14 +1716,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-11-29T20:40:52+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 104.35,
      "reopened_at": "2026-11-29T19:40:52+05:30",
-     "sold_out_at": "2026-11-29T19:31:21+05:30",
+     "sold_out_at": "2026-11-29T20:40:52+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-11-29T19:40:52+05:30"
+     "status": "0",
+     "status_changed_at": "2026-11-29T20:40:52+05:30"
     }
    },
    "cutoff": "2026-11-29T22:35:00+05:30",
@@ -2865,12 +2871,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-11-29T20:40:52+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-11-29T20:40:52+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-11-29T16:50:53+05:30"
+     "status": "0",
+     "status_changed_at": "2026-11-29T20:40:52+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -4823,7 +4836,7 @@
    "genre": "Action,Romantic,Thriller",
    "language": "Hindi",
    "movie": "Gunmaaster G9",
-   "poster": "gunmaaster-g9-et00452908-1795941507",
+   "poster": "gunmaaster-g9-et00452908-1795964568",
    "screen": "AUDI07",
    "start": "2026-11-30T15:30:00+05:30",
    "subs": "",
@@ -6429,7 +6442,7 @@
    "genre": "Action,Romantic,Thriller",
    "language": "Hindi",
    "movie": "Gunmaaster G9",
-   "poster": "gunmaaster-g9-et00452908-1795941507",
+   "poster": "gunmaaster-g9-et00452908-1795964568",
    "screen": "AUDI07",
    "start": "2026-12-01T15:30:00+05:30",
    "subs": "",
@@ -7737,7 +7750,7 @@
    "genre": "Action,Romantic,Thriller",
    "language": "Hindi",
    "movie": "Gunmaaster G9",
-   "poster": "gunmaaster-g9-et00452908-1795941507",
+   "poster": "gunmaaster-g9-et00452908-1795964568",
    "screen": "AUDI07",
    "start": "2026-12-02T15:30:00+05:30",
    "subs": "",
@@ -10101,5 +10114,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-11-29T20:31:20+05:30"
+ "_updated": "2026-11-29T20:40:52+05:30"
 }

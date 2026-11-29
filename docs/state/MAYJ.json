@@ -1412,12 +1412,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-11-29T17:20:52+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 219.2,
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-11-29T17:10:52+05:30"
+     "status": "2",
+     "status_changed_at": "2026-11-29T17:20:52+05:30"
     }
    },
    "cutoff": "2026-11-29T19:10:00+05:30",
@@ -1611,7 +1617,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-11-29T22:40:00+05:30",
+   "cutoff": "2026-11-29T23:50:00+05:30",
    "dimension": "2D",
    "duration": 105,
    "end": "2026-11-30T00:30:00+05:30",
@@ -1622,12 +1628,12 @@
    "movie": "Focker-In-Law",
    "poster": "focker-in-law-et00504811-1782391478",
    "screen": "SCREEN 10",
-   "start": "2026-11-29T22:30:00+05:30",
+   "start": "2026-11-29T23:40:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY 7.1"
    ],
-   "time": "10:30 PM",
+   "time": "11:40 PM",
    "trailer": "https://www.youtube.com/watch?v=bKvUYajnOdE",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00504811/MAYJ/243296/20261129"
   },
@@ -2022,7 +2028,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-11-25T16:20:55+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -2441,12 +2447,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-11-29T17:20:52+05:30",
+       "s",
+       "2",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-11-29T17:20:52+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-11-29T17:01:09+05:30"
+     "status": "0",
+     "status_changed_at": "2026-11-29T17:20:52+05:30"
     }
    },
    "cutoff": "2026-11-29T17:10:00+05:30",
@@ -2738,6 +2751,68 @@
    "time": "04:00 PM",
    "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523997/MAYJ/243515/20261129"
+  },
+  "243516": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-11-29T17:20:52+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-11-29T20:10:00+05:30",
+   "dimension": "2D",
+   "duration": 178,
+   "end": "2026-11-30T00:30:00+05:30",
+   "event_code": "ET00504901",
+   "first_seen": "2026-11-29T17:20:52+05:30",
+   "genre": "Action,Thriller",
+   "language": "Tamil",
+   "movie": "O.M Operation Mole",
+   "poster": "om-operation-mole-et00504901-1794917895",
+   "screen": "SCREEN 10",
+   "start": "2026-11-29T20:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "08:00 PM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00504901/MAYJ/243516/20261129"
+  },
+  "243517": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-11-29T17:20:52+05:30",
+     "price": 183.8,
+     "soon_alerted": true,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-11-29T19:10:00+05:30",
+   "dimension": "2D",
+   "duration": 149,
+   "end": "2026-11-30T00:30:00+05:30",
+   "event_code": "ET00516631",
+   "first_seen": "2026-11-29T17:20:52+05:30",
+   "genre": "Action,Comedy,Drama",
+   "language": "Tamil",
+   "movie": "Scene",
+   "poster": "scene-et00516631-1793771165",
+   "screen": "SCREEN 15",
+   "start": "2026-11-29T19:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "07:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=_nuRAflabx8",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00516631/MAYJ/243517/20261129"
   }
  },
  "20261130": {
@@ -6880,5 +6955,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00506990/MAYJ/243509/20261203"
   }
  },
- "_updated": "2026-11-29T17:10:52+05:30"
+ "_updated": "2026-11-29T17:20:52+05:30"
 }

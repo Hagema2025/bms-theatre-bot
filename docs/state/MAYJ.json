@@ -1119,9 +1119,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-11-25T16:10:53+05:30",
+     "history": [
+      [
+       "2026-11-29T13:01:07+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-11-29T13:01:07+05:30"
     }
    },
    "cutoff": "2026-11-29T13:50:00+05:30",
@@ -1252,7 +1261,7 @@
       ]
      ],
      "price": 219.2,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-11-28T21:20:51+05:30"
     }
@@ -1576,7 +1585,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-11-29T12:50:53+05:30"
     }
@@ -1685,12 +1694,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-11-29T13:01:07+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 202.5,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-11-29T09:40:51+05:30"
+     "status": "1",
+     "status_changed_at": "2026-11-29T13:01:07+05:30"
     }
    },
    "cutoff": "2026-11-29T15:30:00+05:30",
@@ -2058,7 +2073,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-11-28T21:20:51+05:30"
     }
@@ -6615,5 +6630,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00506990/MAYJ/243509/20261203"
   }
  },
- "_updated": "2026-11-29T12:50:53+05:30"
+ "_updated": "2026-11-29T13:01:07+05:30"
 }

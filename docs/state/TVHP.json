@@ -181,9 +181,19 @@
     "ELITE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-11-27T14:31:30+05:30",
+     "history": [
+      [
+       "2026-12-01T15:31:21+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 202.84,
+     "sold_out_at": "2026-12-01T15:31:21+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-01T15:31:21+05:30"
     }
    },
    "cutoff": "2026-12-01T19:50:00+05:30",
@@ -463,6 +473,37 @@
    "time": "11:25 AM",
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/TVHP/27003/20261201"
+  },
+  "27012": {
+   "censor": "UA13+",
+   "classes": {
+    "ELITE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-01T15:31:21+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-01T22:45:00+05:30",
+   "dimension": "2D",
+   "duration": 159,
+   "end": "2026-12-02T00:30:00+05:30",
+   "event_code": "ET00526277",
+   "first_seen": "2026-12-01T15:31:21+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "AOT - Aakasamlo Oka Tara",
+   "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "screen": "SCREEN 3",
+   "start": "2026-12-01T22:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "10:00 PM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/TVHP/27012/20261201"
   }
  },
  "20261202": {
@@ -1397,5 +1438,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/TVHP/27001/20261203"
   }
  },
- "_updated": "2026-12-01T15:20:48+05:30"
+ "_updated": "2026-12-01T15:31:21+05:30"
 }

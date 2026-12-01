@@ -687,9 +687,19 @@
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-11-28T19:10:51+05:30",
+     "history": [
+      [
+       "2026-12-01T18:50:52+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 250.98,
+     "sold_out_at": "2026-12-01T18:50:52+05:30",
      "soon_alerted": true,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-01T18:50:52+05:30"
     }
    },
    "cutoff": "2026-12-01T20:30:00+05:30",
@@ -3996,6 +4006,42 @@
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00504901/PVHR/47043/20261203"
   },
+  "47044": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-01T18:50:52+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-01T18:50:52+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-03T19:30:00+05:30",
+   "dimension": "2D",
+   "duration": 178,
+   "end": "2026-12-04T00:30:00+05:30",
+   "event_code": "ET00504901",
+   "first_seen": "2026-12-01T18:50:52+05:30",
+   "genre": "Action,Thriller",
+   "language": "Tamil",
+   "movie": "O.M Operation Mole",
+   "poster": "om-operation-mole-et00504901-1794917895",
+   "screen": "AUDI 01",
+   "start": "2026-12-03T18:45:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "06:45 PM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00504901/PVHR/47044/20261203"
+  },
   "47045": {
    "censor": "UA16+",
    "classes": {
@@ -5329,5 +5375,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526232/PVHR/47081/20261203"
   }
  },
- "_updated": "2026-12-01T18:31:36+05:30"
+ "_updated": "2026-12-01T18:50:52+05:30"
 }

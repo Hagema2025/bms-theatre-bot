@@ -587,14 +587,14 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-11-28T21:40:50+05:30",
      "price": 242.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-11-28T21:40:50+05:30",
      "price": 99.43,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -1482,14 +1482,14 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-11-28T21:40:50+05:30",
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-11-28T21:40:50+05:30",
      "price": 59.43,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -1502,7 +1502,7 @@
    "genre": "Drama,Family,Musical,Romantic",
    "language": "Hindi",
    "movie": "Yeh Prem Mol Liya",
-   "poster": "yeh-prem-mol-liya-et00496261-1790239554",
+   "poster": "yeh-prem-mol-liya-et00496261-1796139012",
    "screen": "SCREEN 7",
    "start": "2026-12-01T23:05:00+05:30",
    "subs": "ENG subs",
@@ -2860,7 +2860,7 @@
    "genre": "Drama,Family,Musical,Romantic",
    "language": "Hindi",
    "movie": "Yeh Prem Mol Liya",
-   "poster": "yeh-prem-mol-liya-et00496261-1790239554",
+   "poster": "yeh-prem-mol-liya-et00496261-1796139012",
    "screen": "SCREEN 7",
    "start": "2026-12-02T16:25:00+05:30",
    "subs": "ENG subs",
@@ -2932,7 +2932,7 @@
    "genre": "Drama,Family,Musical,Romantic",
    "language": "Hindi",
    "movie": "Yeh Prem Mol Liya",
-   "poster": "yeh-prem-mol-liya-et00496261-1790239554",
+   "poster": "yeh-prem-mol-liya-et00496261-1796139012",
    "screen": "SCREEN 7",
    "start": "2026-12-02T23:05:00+05:30",
    "subs": "ENG subs",
@@ -4045,7 +4045,7 @@
    "genre": "Drama,Family,Musical,Romantic",
    "language": "Hindi",
    "movie": "Yeh Prem Mol Liya",
-   "poster": "yeh-prem-mol-liya-et00496261-1790239554",
+   "poster": "yeh-prem-mol-liya-et00496261-1796139012",
    "screen": "SCREEN 7",
    "start": "2026-12-03T14:45:00+05:30",
    "subs": "ENG subs",
@@ -4079,14 +4079,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-01T21:10:52+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-01T21:01:10+05:30",
-     "sold_out_at": "2026-12-01T20:40:50+05:30",
+     "sold_out_at": "2026-12-01T21:10:52+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-01T21:01:10+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-01T21:10:52+05:30"
     }
    },
    "cutoff": "2026-12-03T19:15:00+05:30",
@@ -4138,14 +4144,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-01T21:10:52+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-01T21:01:10+05:30",
-     "sold_out_at": "2026-12-01T20:51:01+05:30",
+     "sold_out_at": "2026-12-01T21:10:52+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-01T21:01:10+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-01T21:10:52+05:30"
     }
    },
    "cutoff": "2026-12-03T22:25:00+05:30",
@@ -8061,5 +8073,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93323/20261220"
   }
  },
- "_updated": "2026-12-01T21:01:10+05:30"
+ "_updated": "2026-12-01T21:10:52+05:30"
 }

@@ -296,7 +296,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-11-28T18:31:27+05:30",
      "price": 237.9,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -1184,9 +1184,19 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-11-28T18:20:50+05:30",
+     "history": [
+      [
+       "2026-12-02T14:01:08+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 183.8,
+     "sold_out_at": "2026-12-02T14:01:08+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-02T14:01:08+05:30"
     }
    },
    "cutoff": "2026-12-03T22:10:00+05:30",
@@ -2124,9 +2134,19 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T12:20:46+05:30",
+     "history": [
+      [
+       "2026-12-02T14:01:08+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 202.5,
+     "sold_out_at": "2026-12-02T14:01:08+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-02T14:01:08+05:30"
     }
    },
    "cutoff": "2026-12-03T17:40:00+05:30",
@@ -2148,6 +2168,37 @@
    "time": "05:30 PM",
    "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/MAYJ/243690/20261203"
+  },
+  "243700": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-02T14:01:08+05:30",
+     "price": 202.5,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-03T17:40:00+05:30",
+   "dimension": "2D",
+   "duration": 138,
+   "end": "2026-12-04T00:30:00+05:30",
+   "event_code": "ET00526481",
+   "first_seen": "2026-12-02T14:01:08+05:30",
+   "genre": "Action,Fantasy,Thriller",
+   "language": "Malayalam",
+   "movie": "Mayan - Beyond The Shadows",
+   "poster": "mayan--beyond-the-shadows-et00526481-1796107377",
+   "screen": "SCREEN 15",
+   "start": "2026-12-03T17:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "05:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/MAYJ/243700/20261203"
   }
  },
  "20261204": {
@@ -7733,5 +7784,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00502500/MAYJ/243699/20261206"
   }
  },
- "_updated": "2026-12-02T13:40:51+05:30"
+ "_updated": "2026-12-02T14:01:08+05:30"
 }

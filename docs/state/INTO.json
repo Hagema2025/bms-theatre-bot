@@ -569,7 +569,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-11-28T21:50:52+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -2734,12 +2734,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-02T10:40:50+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-02T10:31:23+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-02T10:40:50+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -2810,6 +2816,52 @@
   }
  },
  "20261204": {
+  "93756": {
+   "censor": "UA",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-02T10:40:50+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "1",
+     "first_seen_time": "2026-12-02T10:40:50+05:30",
+     "price": 61.74,
+     "soon_alerted": false,
+     "status": "1"
+    }
+   },
+   "cutoff": "2026-12-04T23:25:00+05:30",
+   "dimension": "2D",
+   "duration": 166,
+   "end": "2026-12-05T00:30:00+05:30",
+   "event_code": "ET00331567",
+   "first_seen": "2026-12-02T10:40:50+05:30",
+   "genre": "Action,Adventure,Drama,Sci-Fi",
+   "language": "English",
+   "movie": "Dune: Part Two",
+   "poster": "dune-part-two-et00331567-1795413161",
+   "screen": "SCREEN 7",
+   "start": "2026-12-04T22:40:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "10:40 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-02T10:40:50+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-02T10:40:50+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=Z9eu-Axcq3Y",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00331567/INTO/93756/20261204"
+  },
   "93757": {
    "censor": "UA13+",
    "classes": {
@@ -3040,6 +3092,88 @@
    "time": "11:50 AM",
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00504901/INTO/93761/20261204"
+  },
+  "93762": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-02T10:40:50+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-02T10:40:50+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-04T13:35:00+05:30",
+   "dimension": "2D",
+   "duration": 159,
+   "end": "2026-12-05T00:30:00+05:30",
+   "event_code": "ET00526277",
+   "first_seen": "2026-12-02T10:40:50+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "AOT - Aakasamlo Oka Tara",
+   "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "screen": "SCREEN 7",
+   "start": "2026-12-04T12:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:50 PM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/INTO/93762/20261204"
+  },
+  "93763": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-02T10:40:50+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-02T10:40:50+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-04T20:10:00+05:30",
+   "dimension": "2D",
+   "duration": 159,
+   "end": "2026-12-05T00:30:00+05:30",
+   "event_code": "ET00526277",
+   "first_seen": "2026-12-02T10:40:50+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "AOT - Aakasamlo Oka Tara",
+   "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "screen": "SCREEN 7",
+   "start": "2026-12-04T19:25:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:25 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-02T10:40:50+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-02T10:40:50+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/INTO/93763/20261204"
   },
   "93764": {
    "censor": "UA16+",
@@ -10676,5 +10810,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93323/20261220"
   }
  },
- "_updated": "2026-12-02T10:31:23+05:30"
+ "_updated": "2026-12-02T10:40:50+05:30"
 }

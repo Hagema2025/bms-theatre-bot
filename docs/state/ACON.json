@@ -2164,9 +2164,19 @@
     "DIAMOND": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T15:50:55+05:30",
+     "history": [
+      [
+       "2026-12-02T18:21:01+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 183.0,
+     "sold_out_at": "2026-12-02T18:21:01+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-02T18:21:01+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -2205,6 +2215,54 @@
    ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/ACON/49144/20261204"
+  },
+  "49145": {
+   "censor": "UA16+",
+   "classes": {
+    "DIAMOND": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-02T18:21:01+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PEARL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-02T18:21:01+05:30",
+     "price": 54.0,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-04T22:40:00+05:30",
+   "dimension": "2D",
+   "duration": 128,
+   "end": "2026-12-05T00:30:00+05:30",
+   "event_code": "ET00522212",
+   "first_seen": "2026-12-02T18:21:01+05:30",
+   "genre": "Comedy,Romantic",
+   "language": "Tamil",
+   "movie": "Hello Kadhal",
+   "poster": "hello-kadhal-et00522212-1791875912",
+   "screen": "SCREEN 2",
+   "start": "2026-12-04T22:25:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:25 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "PEARL": "2026-12-02T18:21:01+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-02T18:21:01+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=w_xelqOAdRk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522212/ACON/49145/20261204"
   }
  },
  "20261205": {
@@ -6181,5 +6239,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/ACON/49084/20261220"
   }
  },
- "_updated": "2026-12-02T18:11:03+05:30"
+ "_updated": "2026-12-02T18:21:01+05:30"
 }

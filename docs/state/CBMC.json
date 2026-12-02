@@ -1184,9 +1184,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-11-29T10:20:49+05:30",
+     "history": [
+      [
+       "2026-12-02T19:20:50+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 233.8,
+     "sold_out_at": "2026-12-02T19:20:50+05:30",
      "soon_alerted": true,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-02T19:20:50+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1197,13 +1207,20 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-02T19:20:50+05:30",
+       "s",
+       "3",
+       "0"
       ]
      ],
      "price": 104.35,
      "reopened_at": "2026-12-02T18:11:03+05:30",
+     "sold_out_at": "2026-12-02T19:20:50+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-02T18:11:03+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-02T19:20:50+05:30"
     }
    },
    "cutoff": "2026-12-02T19:15:00+05:30",
@@ -3143,6 +3160,114 @@
    "time": "03:45 PM",
    "trailer": "https://www.youtube.com/watch?v=B-cZQN06bCM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524518/CBMC/17065/20261203"
+  },
+  "17070": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-02T19:20:50+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-02T19:20:50+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-03T23:00:00+05:30",
+   "dimension": "2D",
+   "duration": 140,
+   "end": "2026-12-04T00:30:00+05:30",
+   "event_code": "ET00521603",
+   "first_seen": "2026-12-02T19:20:50+05:30",
+   "genre": "Comedy,Drama,Romantic",
+   "language": "Telugu",
+   "movie": "Alias Rukmini",
+   "poster": "alias-rukmini-et00521603-1792393208",
+   "screen": "AUDI02",
+   "start": "2026-12-03T22:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=cRLn0QiWoxY",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00521603/CBMC/17070/20261203"
+  },
+  "17075": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-02T19:20:50+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-02T19:20:50+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-03T21:50:00+05:30",
+   "dimension": "2D",
+   "duration": 140,
+   "end": "2026-12-04T00:30:00+05:30",
+   "event_code": "ET00521603",
+   "first_seen": "2026-12-02T19:20:50+05:30",
+   "genre": "Comedy,Drama,Romantic",
+   "language": "Telugu",
+   "movie": "Alias Rukmini",
+   "poster": "alias-rukmini-et00521603-1792393208",
+   "screen": "AUDI08",
+   "start": "2026-12-03T21:35:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:35 PM",
+   "trailer": "https://www.youtube.com/watch?v=cRLn0QiWoxY",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00521603/CBMC/17075/20261203"
+  },
+  "17076": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-02T19:20:50+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-02T19:20:50+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-03T22:15:00+05:30",
+   "dimension": "2D",
+   "duration": 138,
+   "end": "2026-12-04T00:30:00+05:30",
+   "event_code": "ET00526481",
+   "first_seen": "2026-12-02T19:20:50+05:30",
+   "genre": "Action,Fantasy,Thriller",
+   "language": "Malayalam",
+   "movie": "Mayan - Beyond The Shadows",
+   "poster": "mayan--beyond-the-shadows-et00526481-1796107377",
+   "screen": "AUDI05",
+   "start": "2026-12-03T22:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/CBMC/17076/20261203"
   }
  },
  "20261217": {
@@ -5322,5 +5447,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-02T19:10:52+05:30"
+ "_updated": "2026-12-02T19:20:50+05:30"
 }

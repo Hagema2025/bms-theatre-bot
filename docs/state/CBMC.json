@@ -310,9 +310,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-01T18:20:51+05:30",
+     "history": [
+      [
+       "2026-12-03T15:31:25+05:30",
+       "s",
+       "0",
+       "1"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-03T15:31:25+05:30",
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-03T15:31:25+05:30"
     }
    },
    "cutoff": "2026-12-03T16:40:00+05:30",
@@ -1384,13 +1394,20 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-03T15:31:25+05:30",
+       "s",
+       "3",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-03T15:20:54+05:30",
+     "sold_out_at": "2026-12-03T15:31:25+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-03T15:20:54+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-03T15:31:25+05:30"
     }
    },
    "cutoff": "2026-12-03T18:35:00+05:30",
@@ -1682,13 +1699,20 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-03T15:31:25+05:30",
+       "s",
+       "3",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-03T15:20:54+05:30",
+     "sold_out_at": "2026-12-03T15:31:25+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-03T15:20:54+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-03T15:31:25+05:30"
     }
    },
    "cutoff": "2026-12-03T16:35:00+05:30",
@@ -2041,7 +2065,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-04T16:25:00+05:30",
+   "cutoff": "2026-12-04T16:20:00+05:30",
    "dimension": "2D",
    "duration": 163,
    "end": "2026-12-05T00:30:00+05:30",
@@ -2052,10 +2076,10 @@
    "movie": "ENE Repeat",
    "poster": "ene-repeat-et00506990-1794570849",
    "screen": "AUDI03",
-   "start": "2026-12-04T16:10:00+05:30",
+   "start": "2026-12-04T16:05:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "04:10 PM",
+   "time": "04:05 PM",
    "trailer": "https://www.youtube.com/watch?v=TXJrO0Lt2Q0",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00506990/CBMC/17184/20261204"
   },
@@ -2077,7 +2101,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-04T22:35:00+05:30",
+   "cutoff": "2026-12-04T22:30:00+05:30",
    "dimension": "2D",
    "duration": 138,
    "end": "2026-12-05T00:30:00+05:30",
@@ -2088,10 +2112,10 @@
    "movie": "Mayan - Beyond The Shadows",
    "poster": "mayan--beyond-the-shadows-et00526481-1796107377",
    "screen": "AUDI03",
-   "start": "2026-12-04T22:20:00+05:30",
+   "start": "2026-12-04T22:15:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:20 PM",
+   "time": "10:15 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -2997,7 +3021,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-05T22:35:00+05:30",
+   "cutoff": "2026-12-05T22:30:00+05:30",
    "dimension": "2D",
    "duration": 138,
    "end": "2026-12-06T00:30:00+05:30",
@@ -3008,10 +3032,10 @@
    "movie": "Mayan - Beyond The Shadows",
    "poster": "mayan--beyond-the-shadows-et00526481-1796107377",
    "screen": "AUDI03",
-   "start": "2026-12-05T22:20:00+05:30",
+   "start": "2026-12-05T22:15:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:20 PM",
+   "time": "10:15 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -3043,7 +3067,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-05T10:40:00+05:30",
+   "cutoff": "2026-12-05T10:35:00+05:30",
    "dimension": "2D",
    "duration": 152,
    "end": "2026-12-06T00:30:00+05:30",
@@ -3054,10 +3078,10 @@
    "movie": "Hail Mary",
    "poster": "hail-mary-et00526356-1795003073",
    "screen": "AUDI03",
-   "start": "2026-12-05T10:25:00+05:30",
+   "start": "2026-12-05T10:20:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:25 AM",
+   "time": "10:20 AM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -3089,7 +3113,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-05T16:25:00+05:30",
+   "cutoff": "2026-12-05T16:20:00+05:30",
    "dimension": "2D",
    "duration": 163,
    "end": "2026-12-06T00:30:00+05:30",
@@ -3100,10 +3124,10 @@
    "movie": "ENE Repeat",
    "poster": "ene-repeat-et00506990-1794570849",
    "screen": "AUDI03",
-   "start": "2026-12-05T16:10:00+05:30",
+   "start": "2026-12-05T16:05:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "04:10 PM",
+   "time": "04:05 PM",
    "trailer": "https://www.youtube.com/watch?v=TXJrO0Lt2Q0",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00506990/CBMC/17124/20261205"
   },
@@ -4223,7 +4247,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-06T10:40:00+05:30",
+   "cutoff": "2026-12-06T10:35:00+05:30",
    "dimension": "2D",
    "duration": 152,
    "end": "2026-12-07T00:30:00+05:30",
@@ -4234,10 +4258,10 @@
    "movie": "Hail Mary",
    "poster": "hail-mary-et00526356-1795003073",
    "screen": "AUDI03",
-   "start": "2026-12-06T10:25:00+05:30",
+   "start": "2026-12-06T10:20:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:25 AM",
+   "time": "10:20 AM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -4269,7 +4293,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-06T16:25:00+05:30",
+   "cutoff": "2026-12-06T16:20:00+05:30",
    "dimension": "2D",
    "duration": 163,
    "end": "2026-12-07T00:30:00+05:30",
@@ -4280,10 +4304,10 @@
    "movie": "ENE Repeat",
    "poster": "ene-repeat-et00506990-1794570849",
    "screen": "AUDI03",
-   "start": "2026-12-06T16:10:00+05:30",
+   "start": "2026-12-06T16:05:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "04:10 PM",
+   "time": "04:05 PM",
    "trailer": "https://www.youtube.com/watch?v=TXJrO0Lt2Q0",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00506990/CBMC/17158/20261206"
   },
@@ -4305,7 +4329,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-06T22:35:00+05:30",
+   "cutoff": "2026-12-06T22:30:00+05:30",
    "dimension": "2D",
    "duration": 138,
    "end": "2026-12-07T00:30:00+05:30",
@@ -4316,10 +4340,10 @@
    "movie": "Mayan - Beyond The Shadows",
    "poster": "mayan--beyond-the-shadows-et00526481-1796107377",
    "screen": "AUDI03",
-   "start": "2026-12-06T22:20:00+05:30",
+   "start": "2026-12-06T22:15:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:20 PM",
+   "time": "10:15 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -7331,5 +7355,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-03T15:20:54+05:30"
+ "_updated": "2026-12-03T15:31:25+05:30"
 }

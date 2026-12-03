@@ -81,9 +81,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-01T18:20:51+05:30",
+     "history": [
+      [
+       "2026-12-03T15:10:52+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 233.8,
+     "sold_out_at": "2026-12-03T15:10:52+05:30",
      "soon_alerted": true,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-03T15:10:52+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1274,9 +1284,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-01T18:20:51+05:30",
+     "history": [
+      [
+       "2026-12-03T15:10:52+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 183.8,
+     "sold_out_at": "2026-12-03T15:10:52+05:30",
      "soon_alerted": true,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-03T15:10:52+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1311,14 +1331,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-03T15:10:52+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-03T14:40:52+05:30",
-     "sold_out_at": "2026-12-03T14:31:37+05:30",
+     "sold_out_at": "2026-12-03T15:10:52+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-03T14:40:52+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-03T15:10:52+05:30"
     }
    },
    "cutoff": "2026-12-03T15:00:00+05:30",
@@ -1841,7 +1867,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-04T12:10:00+05:30",
+   "cutoff": "2026-12-04T12:05:00+05:30",
    "dimension": "2D",
    "duration": 152,
    "end": "2026-12-05T00:30:00+05:30",
@@ -1852,10 +1878,10 @@
    "movie": "Hail Mary",
    "poster": "hail-mary-et00526356-1795003073",
    "screen": "AUDI02",
-   "start": "2026-12-04T11:55:00+05:30",
+   "start": "2026-12-04T11:50:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "11:55 AM",
+   "time": "11:50 AM",
    "trailer": "https://www.youtube.com/watch?v=MeYJ38OCXjs",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526356/CBMC/17180/20261204"
   },
@@ -1877,7 +1903,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-04T15:15:00+05:30",
+   "cutoff": "2026-12-04T15:10:00+05:30",
    "dimension": "2D",
    "duration": 195,
    "end": "2026-12-05T00:30:00+05:30",
@@ -1888,10 +1914,10 @@
    "movie": "Ramayana",
    "poster": "namit-malhotra-s-ramayana-et00518313-1792999979",
    "screen": "AUDI02",
-   "start": "2026-12-04T15:00:00+05:30",
+   "start": "2026-12-04T14:55:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "03:00 PM",
+   "time": "02:55 PM",
    "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518313/CBMC/17181/20261204"
   },
@@ -1913,7 +1939,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-04T19:05:00+05:30",
+   "cutoff": "2026-12-04T19:00:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2026-12-05T00:30:00+05:30",
@@ -1924,10 +1950,10 @@
    "movie": "Many Many Happy Returns",
    "poster": "many-many-happy-returns-et00525283-1793718077",
    "screen": "AUDI02",
-   "start": "2026-12-04T18:50:00+05:30",
+   "start": "2026-12-04T18:45:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "06:50 PM",
+   "time": "06:45 PM",
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00525283/CBMC/17182/20261204"
   },
@@ -1949,7 +1975,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-04T22:20:00+05:30",
+   "cutoff": "2026-12-04T22:15:00+05:30",
    "dimension": "2D",
    "duration": 112,
    "end": "2026-12-05T00:30:00+05:30",
@@ -1960,10 +1986,10 @@
    "movie": "Violent Night 2",
    "poster": "violent-night-2-et00506950-1786427045",
    "screen": "AUDI02",
-   "start": "2026-12-04T22:05:00+05:30",
+   "start": "2026-12-04T22:00:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:05 PM",
+   "time": "10:00 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -2563,9 +2589,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T15:01:12+05:30",
+     "history": [
+      [
+       "2026-12-03T15:10:52+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 183.8,
+     "sold_out_at": "2026-12-03T15:10:52+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-03T15:10:52+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -2803,7 +2839,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-05T12:10:00+05:30",
+   "cutoff": "2026-12-05T12:05:00+05:30",
    "dimension": "2D",
    "duration": 152,
    "end": "2026-12-06T00:30:00+05:30",
@@ -2814,10 +2850,10 @@
    "movie": "Hail Mary",
    "poster": "hail-mary-et00526356-1795003073",
    "screen": "AUDI02",
-   "start": "2026-12-05T11:55:00+05:30",
+   "start": "2026-12-05T11:50:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "11:55 AM",
+   "time": "11:50 AM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -2849,7 +2885,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-05T15:15:00+05:30",
+   "cutoff": "2026-12-05T15:10:00+05:30",
    "dimension": "2D",
    "duration": 195,
    "end": "2026-12-06T00:30:00+05:30",
@@ -2860,10 +2896,10 @@
    "movie": "Ramayana",
    "poster": "namit-malhotra-s-ramayana-et00518313-1792999979",
    "screen": "AUDI02",
-   "start": "2026-12-05T15:00:00+05:30",
+   "start": "2026-12-05T14:55:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "03:00 PM",
+   "time": "02:55 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -2895,7 +2931,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-05T19:05:00+05:30",
+   "cutoff": "2026-12-05T19:00:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2026-12-06T00:30:00+05:30",
@@ -2906,10 +2942,10 @@
    "movie": "Many Many Happy Returns",
    "poster": "many-many-happy-returns-et00525283-1793718077",
    "screen": "AUDI02",
-   "start": "2026-12-05T18:50:00+05:30",
+   "start": "2026-12-05T18:45:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "06:50 PM",
+   "time": "06:45 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -3243,7 +3279,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-05T22:20:00+05:30",
+   "cutoff": "2026-12-05T22:15:00+05:30",
    "dimension": "2D",
    "duration": 112,
    "end": "2026-12-06T00:30:00+05:30",
@@ -3254,10 +3290,10 @@
    "movie": "Violent Night 2",
    "poster": "violent-night-2-et00506950-1786427045",
    "screen": "AUDI02",
-   "start": "2026-12-05T22:05:00+05:30",
+   "start": "2026-12-05T22:00:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:05 PM",
+   "time": "10:00 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -3983,7 +4019,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-06T12:10:00+05:30",
+   "cutoff": "2026-12-06T12:05:00+05:30",
    "dimension": "2D",
    "duration": 152,
    "end": "2026-12-07T00:30:00+05:30",
@@ -3994,10 +4030,10 @@
    "movie": "Hail Mary",
    "poster": "hail-mary-et00526356-1795003073",
    "screen": "AUDI02",
-   "start": "2026-12-06T11:55:00+05:30",
+   "start": "2026-12-06T11:50:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "11:55 AM",
+   "time": "11:50 AM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -4029,7 +4065,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-06T15:15:00+05:30",
+   "cutoff": "2026-12-06T15:10:00+05:30",
    "dimension": "2D",
    "duration": 195,
    "end": "2026-12-07T00:30:00+05:30",
@@ -4040,10 +4076,10 @@
    "movie": "Ramayana",
    "poster": "namit-malhotra-s-ramayana-et00518313-1792999979",
    "screen": "AUDI02",
-   "start": "2026-12-06T15:00:00+05:30",
+   "start": "2026-12-06T14:55:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "03:00 PM",
+   "time": "02:55 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -4075,7 +4111,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-06T19:05:00+05:30",
+   "cutoff": "2026-12-06T19:00:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2026-12-07T00:30:00+05:30",
@@ -4086,10 +4122,10 @@
    "movie": "Many Many Happy Returns",
    "poster": "many-many-happy-returns-et00525283-1793718077",
    "screen": "AUDI02",
-   "start": "2026-12-06T18:50:00+05:30",
+   "start": "2026-12-06T18:45:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "06:50 PM",
+   "time": "06:45 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -4121,7 +4157,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-06T22:20:00+05:30",
+   "cutoff": "2026-12-06T22:15:00+05:30",
    "dimension": "2D",
    "duration": 112,
    "end": "2026-12-07T00:30:00+05:30",
@@ -4132,10 +4168,10 @@
    "movie": "Violent Night 2",
    "poster": "violent-night-2-et00506950-1786427045",
    "screen": "AUDI02",
-   "start": "2026-12-06T22:05:00+05:30",
+   "start": "2026-12-06T22:00:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:05 PM",
+   "time": "10:00 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -7275,5 +7311,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-03T15:01:12+05:30"
+ "_updated": "2026-12-03T15:10:52+05:30"
 }

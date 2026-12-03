@@ -43,12 +43,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-03T16:20:52+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.35,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-03T15:40:53+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-03T16:20:52+05:30"
     }
    },
    "cutoff": "2026-12-03T16:40:00+05:30",
@@ -5352,6 +5358,52 @@
    "time": "08:45 AM",
    "trailer": "https://www.youtube.com/watch?v=nCa4BGy3MJ8",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00502500/INTO/93865/20261205"
+  },
+  "93866": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-03T16:20:52+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-03T16:20:52+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-05T10:10:00+05:30",
+   "dimension": "2D",
+   "duration": 159,
+   "end": "2026-12-06T00:30:00+05:30",
+   "event_code": "ET00526277",
+   "first_seen": "2026-12-03T16:20:52+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "AOT - Aakasamlo Oka Tara",
+   "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "screen": "SCREEN 7",
+   "start": "2026-12-05T09:25:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:25 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-03T16:20:52+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-03T16:20:52+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/INTO/93866/20261205"
   }
  },
  "20261206": {
@@ -6212,14 +6264,20 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-03T16:20:52+05:30",
+       "s",
+       "3",
+       "0"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-03T16:10:48+05:30",
-     "sold_out_at": "2026-12-03T16:01:11+05:30",
+     "sold_out_at": "2026-12-03T16:20:52+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-03T16:10:48+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-03T16:20:52+05:30"
     }
    },
    "cutoff": "2026-12-06T09:45:00+05:30",
@@ -11103,5 +11161,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93323/20261220"
   }
  },
- "_updated": "2026-12-03T16:10:48+05:30"
+ "_updated": "2026-12-03T16:20:52+05:30"
 }

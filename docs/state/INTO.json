@@ -734,7 +734,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-01T20:31:31+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -1271,12 +1271,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-03T17:41:02+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.35,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-03T15:31:25+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-03T17:41:02+05:30"
     }
    },
    "cutoff": "2026-12-03T19:35:00+05:30",
@@ -1590,7 +1596,7 @@
       ]
      ],
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-03T16:31:42+05:30"
     },
@@ -3787,6 +3793,88 @@
    "time": "03:45 PM",
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00525283/INTO/93788/20261204"
+  },
+  "93789": {
+   "censor": "",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-03T17:41:02+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-03T17:41:02+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-04T15:55:00+05:30",
+   "dimension": "2D",
+   "duration": 0,
+   "end": "2026-12-05T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-03T17:41:02+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "SCREEN 2",
+   "start": "2026-12-04T15:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/INTO/93789/20261204"
+  },
+  "93790": {
+   "censor": "",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-03T17:41:02+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-03T17:41:02+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-04T22:35:00+05:30",
+   "dimension": "2D",
+   "duration": 0,
+   "end": "2026-12-05T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-03T17:41:02+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "SCREEN 2",
+   "start": "2026-12-04T21:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-03T17:41:02+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-03T17:41:02+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/INTO/93790/20261204"
   }
  },
  "20261205": {
@@ -4114,9 +4202,19 @@
     "CLUB": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
+     "history": [
+      [
+       "2026-12-03T17:41:02+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 202.49,
+     "sold_out_at": "2026-12-03T17:41:02+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-03T17:41:02+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "0",
@@ -11541,5 +11639,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93323/20261220"
   }
  },
- "_updated": "2026-12-03T17:31:31+05:30"
+ "_updated": "2026-12-03T17:41:02+05:30"
 }

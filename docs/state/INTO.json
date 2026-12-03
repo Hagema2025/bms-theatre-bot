@@ -1005,7 +1005,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-01T20:31:31+05:30",
      "price": 210.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -1026,7 +1026,7 @@
       ]
      ],
      "price": 61.74,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3",
      "status_changed_at": "2026-12-03T16:40:56+05:30"
     }
@@ -2031,13 +2031,20 @@
        "s",
        "3",
        "0"
+      ],
+      [
+       "2026-12-03T17:10:54+05:30",
+       "s",
+       "0",
+       "3"
       ]
      ],
      "price": 210.98,
+     "reopened_at": "2026-12-03T17:10:54+05:30",
      "sold_out_at": "2026-12-03T13:51:04+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-03T13:51:04+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-03T17:10:54+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "1",
@@ -3539,13 +3546,20 @@
        "s",
        "3",
        "0"
+      ],
+      [
+       "2026-12-03T17:10:54+05:30",
+       "s",
+       "0",
+       "3"
       ]
      ],
      "price": 210.98,
+     "reopened_at": "2026-12-03T17:10:54+05:30",
      "sold_out_at": "2026-12-03T13:51:04+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-03T13:51:04+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-03T17:10:54+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "2",
@@ -5105,13 +5119,20 @@
        "s",
        "3",
        "0"
+      ],
+      [
+       "2026-12-03T17:10:54+05:30",
+       "s",
+       "0",
+       "3"
       ]
      ],
      "price": 210.98,
+     "reopened_at": "2026-12-03T17:10:54+05:30",
      "sold_out_at": "2026-12-03T13:51:04+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-03T13:51:04+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-03T17:10:54+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -5282,13 +5303,20 @@
        "s",
        "3",
        "0"
+      ],
+      [
+       "2026-12-03T17:10:54+05:30",
+       "s",
+       "0",
+       "3"
       ]
      ],
      "price": 210.98,
+     "reopened_at": "2026-12-03T17:10:54+05:30",
      "sold_out_at": "2026-12-03T13:51:04+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-03T13:51:04+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-03T17:10:54+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "1",
@@ -5431,9 +5459,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T16:20:52+05:30",
+     "history": [
+      [
+       "2026-12-03T17:10:54+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2026-12-03T17:10:54+05:30"
     }
    },
    "cutoff": "2026-12-05T10:10:00+05:30",
@@ -5477,9 +5514,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T16:31:42+05:30",
+     "history": [
+      [
+       "2026-12-03T17:10:54+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2026-12-03T17:10:54+05:30"
     }
    },
    "cutoff": "2026-12-05T09:15:00+05:30",
@@ -6371,14 +6417,20 @@
        "s",
        "0",
        "2"
+      ],
+      [
+       "2026-12-03T17:10:54+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-03T16:51:08+05:30",
      "sold_out_at": "2026-12-03T16:20:52+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-03T16:51:08+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-03T17:10:54+05:30"
     }
    },
    "cutoff": "2026-12-06T09:45:00+05:30",
@@ -7132,13 +7184,20 @@
        "s",
        "3",
        "0"
+      ],
+      [
+       "2026-12-03T17:10:54+05:30",
+       "s",
+       "0",
+       "3"
       ]
      ],
      "price": 210.98,
+     "reopened_at": "2026-12-03T17:10:54+05:30",
      "sold_out_at": "2026-12-03T13:51:04+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-03T13:51:04+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-03T17:10:54+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -7263,13 +7322,20 @@
        "s",
        "3",
        "0"
+      ],
+      [
+       "2026-12-03T17:10:54+05:30",
+       "s",
+       "0",
+       "3"
       ]
      ],
      "price": 210.98,
+     "reopened_at": "2026-12-03T17:10:54+05:30",
      "sold_out_at": "2026-12-03T13:51:04+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-03T13:51:04+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-03T17:10:54+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -7349,9 +7415,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T16:31:42+05:30",
+     "history": [
+      [
+       "2026-12-03T17:10:54+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2026-12-03T17:10:54+05:30"
     }
    },
    "cutoff": "2026-12-06T09:15:00+05:30",
@@ -7477,9 +7552,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T17:01:09+05:30",
+     "history": [
+      [
+       "2026-12-03T17:10:54+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2026-12-03T17:10:54+05:30"
     }
    },
    "cutoff": "2026-12-06T10:25:00+05:30",
@@ -11436,5 +11520,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93323/20261220"
   }
  },
- "_updated": "2026-12-03T17:01:09+05:30"
+ "_updated": "2026-12-03T17:10:54+05:30"
 }

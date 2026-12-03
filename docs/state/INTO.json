@@ -1005,9 +1005,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-01T20:31:31+05:30",
+     "history": [
+      [
+       "2026-12-03T16:31:42+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 61.74,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-03T16:31:42+05:30"
     }
    },
    "cutoff": "2026-12-03T19:50:00+05:30",
@@ -1545,9 +1554,18 @@
     "CLUB": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-01T20:31:31+05:30",
+     "history": [
+      [
+       "2026-12-03T16:31:42+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-03T16:31:42+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -1824,7 +1842,7 @@
       ]
      ],
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-02T12:10:47+05:30"
     },
@@ -2513,12 +2531,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-03T16:31:42+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-03T12:10:50+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-03T16:31:42+05:30"
     }
    },
    "cutoff": "2026-12-04T20:10:00+05:30",
@@ -5404,6 +5428,42 @@
    ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/INTO/93866/20261205"
+  },
+  "93867": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-03T16:31:42+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-03T16:31:42+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-05T09:15:00+05:30",
+   "dimension": "2D",
+   "duration": 159,
+   "end": "2026-12-06T00:30:00+05:30",
+   "event_code": "ET00482388",
+   "first_seen": "2026-12-03T16:31:42+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Telugu",
+   "movie": "AOT - Aakasamlo Oka Tara",
+   "poster": "aot--aakasamlo-oka-tara-et00482388-1795410463",
+   "screen": "SCREEN 8",
+   "start": "2026-12-05T08:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "08:30 AM",
+   "trailer": "https://www.youtube.com/watch?v=hXPXHfgHvzU",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482388/INTO/93867/20261205"
   }
  },
  "20261206": {
@@ -7234,6 +7294,88 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=Z9eu-Axcq3Y",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00331567/INTO/93863/20261206"
+  },
+  "93868": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-03T16:31:42+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-03T16:31:42+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-06T09:15:00+05:30",
+   "dimension": "2D",
+   "duration": 159,
+   "end": "2026-12-07T00:30:00+05:30",
+   "event_code": "ET00482388",
+   "first_seen": "2026-12-03T16:31:42+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Telugu",
+   "movie": "AOT - Aakasamlo Oka Tara",
+   "poster": "aot--aakasamlo-oka-tara-et00482388-1795410463",
+   "screen": "SCREEN 8",
+   "start": "2026-12-06T08:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "08:30 AM",
+   "trailer": "https://www.youtube.com/watch?v=hXPXHfgHvzU",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482388/INTO/93868/20261206"
+  },
+  "93869": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-03T16:31:42+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-03T16:31:42+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-06T10:10:00+05:30",
+   "dimension": "2D",
+   "duration": 159,
+   "end": "2026-12-07T00:30:00+05:30",
+   "event_code": "ET00526277",
+   "first_seen": "2026-12-03T16:31:42+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "AOT - Aakasamlo Oka Tara",
+   "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "screen": "SCREEN 7",
+   "start": "2026-12-06T09:25:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:25 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-03T16:31:42+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-03T16:31:42+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/INTO/93869/20261206"
   }
  },
  "20261216": {
@@ -11161,5 +11303,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93323/20261220"
   }
  },
- "_updated": "2026-12-03T16:20:52+05:30"
+ "_updated": "2026-12-03T16:31:42+05:30"
 }

@@ -19,13 +19,20 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-03T10:50:52+05:30",
+       "s",
+       "3",
+       "0"
       ]
      ],
      "price": 104.35,
      "reopened_at": "2026-12-03T10:10:56+05:30",
+     "sold_out_at": "2026-12-03T10:50:52+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-03T10:10:56+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-03T10:50:52+05:30"
     }
    },
    "cutoff": "2026-12-03T11:15:00+05:30",
@@ -167,9 +174,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-01T18:20:51+05:30",
+     "history": [
+      [
+       "2026-12-03T10:50:52+05:30",
+       "s",
+       "0",
+       "1"
+      ]
+     ],
      "price": 54.35,
+     "reopened_at": "2026-12-03T10:50:52+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "1",
+     "status_changed_at": "2026-12-03T10:50:52+05:30"
     }
    },
    "cutoff": "2026-12-03T13:35:00+05:30",
@@ -389,16 +406,22 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-03T10:50:52+05:30",
+       "s",
+       "3",
+       "1"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-03T10:10:56+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-03T10:10:56+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-03T10:50:52+05:30"
     }
    },
-   "cutoff": "2026-12-03T11:20:00+05:30",
+   "cutoff": "2026-12-03T11:10:00+05:30",
    "dimension": "2D",
    "duration": 116,
    "end": "2026-12-04T00:30:00+05:30",
@@ -409,10 +432,10 @@
    "movie": "Signal at 11:30",
    "poster": "signal-at-11-30-et00526424-1795595184",
    "screen": "AUDI04",
-   "start": "2026-12-03T11:05:00+05:30",
+   "start": "2026-12-03T10:55:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "11:05 AM",
+   "time": "10:55 AM",
    "trailer": "https://www.youtube.com/watch?v=ff7TIzi0p3Q",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526424/CBMC/17045/20261203"
   },
@@ -422,9 +445,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-01T18:20:51+05:30",
+     "history": [
+      [
+       "2026-12-03T10:50:52+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 260.98,
+     "sold_out_at": "2026-12-03T10:50:52+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-03T10:50:52+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -566,9 +599,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-01T18:20:51+05:30",
+     "history": [
+      [
+       "2026-12-03T10:50:52+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 202.49,
+     "sold_out_at": "2026-12-03T10:50:52+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-03T10:50:52+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -602,9 +645,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-01T18:20:51+05:30",
+     "history": [
+      [
+       "2026-12-03T10:50:52+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 210.98,
+     "sold_out_at": "2026-12-03T10:50:52+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-03T10:50:52+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -681,9 +734,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-01T18:20:51+05:30",
+     "history": [
+      [
+       "2026-12-03T10:50:52+05:30",
+       "s",
+       "0",
+       "1"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-03T10:50:52+05:30",
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-03T10:50:52+05:30"
     }
    },
    "cutoff": "2026-12-03T12:45:00+05:30",
@@ -825,9 +888,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-01T18:20:51+05:30",
+     "history": [
+      [
+       "2026-12-03T10:50:52+05:30",
+       "s",
+       "0",
+       "2"
+      ]
+     ],
      "price": 59.43,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-03T10:50:52+05:30",
+     "soon_alerted": true,
+     "status": "2",
+     "status_changed_at": "2026-12-03T10:50:52+05:30"
     }
    },
    "cutoff": "2026-12-03T12:20:00+05:30",
@@ -854,9 +927,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-01T18:20:51+05:30",
+     "history": [
+      [
+       "2026-12-03T10:50:52+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 202.49,
+     "sold_out_at": "2026-12-03T10:50:52+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-03T10:50:52+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -975,13 +1058,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-03T10:50:52+05:30",
+       "s",
+       "3",
+       "1"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-03T10:20:54+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-03T10:20:54+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-03T10:50:52+05:30"
     }
    },
    "cutoff": "2026-12-03T11:25:00+05:30",
@@ -1263,6 +1352,150 @@
    "time": "10:00 PM",
    "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/CBMC/17076/20261203"
+  },
+  "17146": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-03T10:50:52+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-03T10:50:52+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-03T16:35:00+05:30",
+   "dimension": "2D",
+   "duration": 136,
+   "end": "2026-12-04T00:30:00+05:30",
+   "event_code": "ET00522599",
+   "first_seen": "2026-12-03T10:50:52+05:30",
+   "genre": "Crime,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Sathyavan Savithiri",
+   "poster": "sathyavan-savithiri-et00522599-1792070672",
+   "screen": "AUDI05",
+   "start": "2026-12-03T16:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "04:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=LDMhbZWJzso",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522599/CBMC/17146/20261203"
+  },
+  "17147": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-03T10:50:52+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-03T10:50:52+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-03T13:45:00+05:30",
+   "dimension": "2D",
+   "duration": 136,
+   "end": "2026-12-04T00:30:00+05:30",
+   "event_code": "ET00522599",
+   "first_seen": "2026-12-03T10:50:52+05:30",
+   "genre": "Crime,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Sathyavan Savithiri",
+   "poster": "sathyavan-savithiri-et00522599-1792070672",
+   "screen": "AUDI05",
+   "start": "2026-12-03T13:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "01:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=LDMhbZWJzso",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522599/CBMC/17147/20261203"
+  },
+  "17148": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-03T10:50:52+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-03T10:50:52+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-03T15:35:00+05:30",
+   "dimension": "2D",
+   "duration": 159,
+   "end": "2026-12-04T00:30:00+05:30",
+   "event_code": "ET00482388",
+   "first_seen": "2026-12-03T10:50:52+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Telugu",
+   "movie": "AOT - Aakasamlo Oka Tara",
+   "poster": "aot--aakasamlo-oka-tara-et00482388-1795410463",
+   "screen": "AUDI07",
+   "start": "2026-12-03T15:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=hXPXHfgHvzU",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482388/CBMC/17148/20261203"
+  },
+  "17149": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-03T10:50:52+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-03T10:50:52+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-03T13:40:00+05:30",
+   "dimension": "2D",
+   "duration": 116,
+   "end": "2026-12-04T00:30:00+05:30",
+   "event_code": "ET00526424",
+   "first_seen": "2026-12-03T10:50:52+05:30",
+   "genre": "Drama,Psychological,Thriller",
+   "language": "Tamil",
+   "movie": "Signal at 11:30",
+   "poster": "signal-at-11-30-et00526424-1795595184",
+   "screen": "AUDI04",
+   "start": "2026-12-03T13:25:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "01:25 PM",
+   "trailer": "https://www.youtube.com/watch?v=ff7TIzi0p3Q",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526424/CBMC/17149/20261203"
   }
  },
  "20261217": {
@@ -3442,5 +3675,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-03T10:31:30+05:30"
+ "_updated": "2026-12-03T10:50:52+05:30"
 }

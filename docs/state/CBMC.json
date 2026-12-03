@@ -202,9 +202,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-01T18:20:51+05:30",
+     "history": [
+      [
+       "2026-12-03T18:40:56+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 202.49,
+     "sold_out_at": "2026-12-03T18:40:56+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-03T18:40:56+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -383,9 +393,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-01T18:20:51+05:30",
+     "history": [
+      [
+       "2026-12-03T18:40:56+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-03T18:40:56+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-03T18:40:56+05:30"
     }
    },
    "cutoff": "2026-12-03T19:45:00+05:30",
@@ -924,13 +944,20 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-03T18:40:56+05:30",
+       "s",
+       "2",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-03T18:11:01+05:30",
+     "sold_out_at": "2026-12-03T18:40:56+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-03T18:20:56+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-03T18:40:56+05:30"
     }
    },
    "cutoff": "2026-12-03T19:25:00+05:30",
@@ -1506,12 +1533,19 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-03T18:40:56+05:30",
+       "s",
+       "3",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-03T18:40:56+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-03T18:01:19+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-03T18:40:56+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -2060,6 +2094,42 @@
    "time": "01:30 PM",
    "trailer": "https://www.youtube.com/watch?v=ff7TIzi0p3Q",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526424/CBMC/17149/20261203"
+  },
+  "17230": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-03T18:40:56+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-03T18:40:56+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-03T22:45:00+05:30",
+   "dimension": "2D",
+   "duration": 138,
+   "end": "2026-12-04T00:30:00+05:30",
+   "event_code": "ET00526481",
+   "first_seen": "2026-12-03T18:40:56+05:30",
+   "genre": "Action,Fantasy,Thriller",
+   "language": "Malayalam",
+   "movie": "Mayan - Beyond The Shadows",
+   "poster": "mayan--beyond-the-shadows-et00526481-1796107377",
+   "screen": "AUDI01",
+   "start": "2026-12-03T22:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/CBMC/17230/20261203"
   }
  },
  "20261204": {
@@ -8579,5 +8649,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-03T18:31:34+05:30"
+ "_updated": "2026-12-03T18:40:56+05:30"
 }

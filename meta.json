@@ -1,54 +1,57 @@
 {
- "fail_streaks": {},
+ "fail_streaks": {
+  "ACON": 1,
+  "INTO": 1
+ },
  "outage_alerted": [],
  "scan_health": {
   "ACON": {
-   "failed_dates": 0,
-   "last_checked_at": "2026-12-05T03:40:50+05:30",
-   "last_result": "success",
+   "failed_dates": 1,
+   "last_checked_at": "2026-12-05T03:50:46+05:30",
+   "last_result": "failed",
    "last_success_at": "2026-12-05T03:40:50+05:30",
-   "successful_dates": 6
+   "successful_dates": 0
   },
   "CBMC": {
    "failed_dates": 0,
-   "last_checked_at": "2026-12-05T03:40:50+05:30",
+   "last_checked_at": "2026-12-05T03:50:46+05:30",
    "last_result": "success",
-   "last_success_at": "2026-12-05T03:40:50+05:30",
+   "last_success_at": "2026-12-05T03:50:46+05:30",
    "successful_dates": 6
   },
   "INTO": {
-   "failed_dates": 0,
-   "last_checked_at": "2026-12-05T03:40:50+05:30",
-   "last_result": "success",
+   "failed_dates": 1,
+   "last_checked_at": "2026-12-05T03:50:46+05:30",
+   "last_result": "failed",
    "last_success_at": "2026-12-05T03:40:50+05:30",
-   "successful_dates": 7
+   "successful_dates": 0
   },
   "MAYJ": {
    "failed_dates": 0,
-   "last_checked_at": "2026-12-05T03:40:50+05:30",
+   "last_checked_at": "2026-12-05T03:50:46+05:30",
    "last_result": "success",
-   "last_success_at": "2026-12-05T03:40:50+05:30",
+   "last_success_at": "2026-12-05T03:50:46+05:30",
    "successful_dates": 2
   },
   "MCSK": {
    "failed_dates": 0,
-   "last_checked_at": "2026-12-05T03:40:50+05:30",
+   "last_checked_at": "2026-12-05T03:50:46+05:30",
    "last_result": "success",
-   "last_success_at": "2026-12-05T03:40:50+05:30",
+   "last_success_at": "2026-12-05T03:50:46+05:30",
    "successful_dates": 2
   },
   "PVHR": {
    "failed_dates": 0,
-   "last_checked_at": "2026-12-05T03:40:50+05:30",
+   "last_checked_at": "2026-12-05T03:50:46+05:30",
    "last_result": "success",
-   "last_success_at": "2026-12-05T03:40:50+05:30",
+   "last_success_at": "2026-12-05T03:50:46+05:30",
    "successful_dates": 2
   },
   "TVHP": {
    "failed_dates": 0,
-   "last_checked_at": "2026-12-05T03:40:50+05:30",
+   "last_checked_at": "2026-12-05T03:50:46+05:30",
    "last_result": "success",
-   "last_success_at": "2026-12-05T03:40:50+05:30",
+   "last_success_at": "2026-12-05T03:50:46+05:30",
    "successful_dates": 5
   }
  },

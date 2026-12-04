@@ -165,6 +165,10 @@ header:after{content:"";position:absolute;left:18px;right:18px;bottom:0;height:3
 details.wk{border-color:rgba(119,169,231,.34)}
 .toast{background:#391922;border-color:rgba(230,73,85,.55);color:#ffd9dc}
 :focus-visible{outline-color:#ff858c}
+.page-nav{display:flex;align-items:center;justify-content:flex-end;gap:6px;flex-wrap:wrap}
+.page-nav a{padding:7px 10px;border:1px solid var(--line);border-radius:999px;color:#dbe8fb;background:rgba(19,41,74,.72);font-size:11px;font-weight:800;text-decoration:none;white-space:nowrap}
+.page-nav a.active{border-color:rgba(230,73,85,.5);background:rgba(203,49,63,.2);color:#ffb5b9}
+@media(max-width:560px){header{flex-wrap:wrap}.page-nav{width:100%;justify-content:flex-start;padding-left:58px}}
 </style>
 </head>
 <body>
@@ -176,7 +180,7 @@ details.wk{border-color:rgba(119,169,231,.34)}
       <div class="sub">Any new show that matches a rule is tracked automatically</div>
     </div>
   </div>
-  <div style="display:flex;align-items:center;gap:8px"><span class="dirty" id="dirty" hidden>Unsaved</span><a href="index.html" class="btn ghost sm" style="text-decoration:none">← Shows</a></div>
+  <div class="page-nav" aria-label="Main navigation"><span class="dirty" id="dirty" hidden>Unsaved</span><a href="index.html">🎟 Shows</a><a href="dashboard.html">📊 Dashboard</a><a class="active" href="rules.html">⚡ Rules</a><a href="dashboard.html#tracked">💺 Tracked</a></div>
 </header>
 
 <main>

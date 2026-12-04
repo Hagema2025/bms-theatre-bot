@@ -111,6 +111,10 @@ header:after{content:"";position:absolute;left:18px;right:18px;bottom:0;height:3
 .tag{color:#ffb5b9;background:rgba(203,49,63,.13);border-color:rgba(230,73,85,.28)}
 .tl-row:before{border-color:#102744}
 :focus-visible{outline-color:#ff858c}
+.page-nav{display:flex;align-items:center;justify-content:flex-end;gap:6px;flex-wrap:wrap}
+.page-nav a{padding:7px 10px;border:1px solid var(--line);border-radius:999px;color:#dbe8fb;background:rgba(19,41,74,.72);font-size:11px;font-weight:800;text-decoration:none;white-space:nowrap}
+.page-nav a.active{border-color:rgba(230,73,85,.5);background:rgba(203,49,63,.2);color:#ffb5b9}
+@media(max-width:560px){header{flex-wrap:wrap}.page-nav{width:100%;justify-content:flex-start;padding-left:58px}}
 .tl-note{font-size:11px;color:var(--accent-2);margin:2px 0 6px 2px}
 </style>
 </head>
@@ -124,6 +128,7 @@ header:after{content:"";position:absolute;left:18px;right:18px;bottom:0;height:3
       <div class="subhead" id="h-sub"></div>
     </div>
   </div>
+  <nav class="page-nav" aria-label="Main navigation"><a href="dashboard.html">📊 Dashboard</a><a href="index.html">🎟 Shows</a><a href="rules.html">⚡ Rules</a><a class="active" href="dashboard.html#tracked">💺 Tracked</a></nav>
 </header>
 
 <main id="list">

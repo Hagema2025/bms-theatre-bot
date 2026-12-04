@@ -864,9 +864,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T15:01:12+05:30",
+     "history": [
+      [
+       "2026-12-04T19:01:09+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-04T19:01:09+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1457,13 +1466,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-04T19:01:09+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-04T18:40:53+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-04T18:40:53+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-04T19:01:09+05:30"
     }
    },
    "cutoff": "2026-12-04T19:50:00+05:30",
@@ -1750,14 +1765,20 @@
        "s",
        "3",
        "0"
+      ],
+      [
+       "2026-12-04T19:01:09+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
-     "reopened_at": "2026-12-04T18:40:53+05:30",
+     "reopened_at": "2026-12-04T19:01:09+05:30",
      "sold_out_at": "2026-12-04T18:50:53+05:30",
      "soon_alerted": true,
-     "status": "0",
-     "status_changed_at": "2026-12-04T18:50:53+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-04T19:01:09+05:30"
     }
    },
    "cutoff": "2026-12-04T20:10:00+05:30",
@@ -2251,13 +2272,19 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-04T19:01:09+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-04T18:40:53+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-04T18:50:53+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-04T19:01:09+05:30"
     }
    },
    "cutoff": "2026-12-04T20:00:00+05:30",
@@ -6750,7 +6777,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-17T12:45:00+05:30",
+   "cutoff": "2026-12-17T12:50:00+05:30",
    "dimension": "3D",
    "duration": 155,
    "end": "2026-12-18T00:30:00+05:30",
@@ -6761,10 +6788,10 @@
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
    "screen": "AUDI01",
-   "start": "2026-12-17T12:30:00+05:30",
+   "start": "2026-12-17T12:35:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "12:30 PM",
+   "time": "12:35 PM",
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/17259/20261217"
   },
@@ -6780,12 +6807,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-04T19:01:09+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 260.98,
+     "sold_out_at": "2026-12-04T19:01:09+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-04T18:40:53+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-04T19:01:09+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -6840,7 +6874,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-17T22:30:00+05:30",
+   "cutoff": "2026-12-17T22:35:00+05:30",
    "dimension": "3D",
    "duration": 155,
    "end": "2026-12-18T00:30:00+05:30",
@@ -6851,10 +6885,10 @@
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
    "screen": "AUDI01",
-   "start": "2026-12-17T22:15:00+05:30",
+   "start": "2026-12-17T22:20:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:15 PM",
+   "time": "10:20 PM",
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/17261/20261217"
   }
@@ -7349,9 +7383,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-04T18:20:54+05:30",
+     "history": [
+      [
+       "2026-12-04T19:01:09+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 260.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-04T19:01:09+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -7361,7 +7404,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-18T12:45:00+05:30",
+   "cutoff": "2026-12-18T12:50:00+05:30",
    "dimension": "3D",
    "duration": 155,
    "end": "2026-12-19T00:30:00+05:30",
@@ -7372,10 +7415,10 @@
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
    "screen": "AUDI01",
-   "start": "2026-12-18T12:30:00+05:30",
+   "start": "2026-12-18T12:35:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "12:30 PM",
+   "time": "12:35 PM",
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/17265/20261218"
   },
@@ -7406,7 +7449,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-18T19:15:00+05:30",
+   "cutoff": "2026-12-18T19:20:00+05:30",
    "dimension": "3D",
    "duration": 155,
    "end": "2026-12-19T00:30:00+05:30",
@@ -7417,10 +7460,10 @@
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
    "screen": "AUDI01",
-   "start": "2026-12-18T19:00:00+05:30",
+   "start": "2026-12-18T19:05:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "07:00 PM",
+   "time": "07:05 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -7461,7 +7504,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-18T22:30:00+05:30",
+   "cutoff": "2026-12-18T22:35:00+05:30",
    "dimension": "3D",
    "duration": 155,
    "end": "2026-12-19T00:30:00+05:30",
@@ -7472,10 +7515,10 @@
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
    "screen": "AUDI01",
-   "start": "2026-12-18T22:15:00+05:30",
+   "start": "2026-12-18T22:20:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:15 PM",
+   "time": "10:20 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -8175,7 +8218,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-19T06:15:00+05:30",
+   "cutoff": "2026-12-19T06:20:00+05:30",
    "dimension": "3D",
    "duration": 155,
    "end": "2026-12-20T00:30:00+05:30",
@@ -8186,10 +8229,10 @@
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
    "screen": "AUDI01",
-   "start": "2026-12-19T06:00:00+05:30",
+   "start": "2026-12-19T06:05:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "06:00 AM",
+   "time": "06:05 AM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -8230,7 +8273,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-19T12:45:00+05:30",
+   "cutoff": "2026-12-19T12:50:00+05:30",
    "dimension": "3D",
    "duration": 155,
    "end": "2026-12-20T00:30:00+05:30",
@@ -8241,10 +8284,10 @@
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
    "screen": "AUDI01",
-   "start": "2026-12-19T12:30:00+05:30",
+   "start": "2026-12-19T12:35:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "12:30 PM",
+   "time": "12:35 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -8276,7 +8319,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-19T19:15:00+05:30",
+   "cutoff": "2026-12-19T19:20:00+05:30",
    "dimension": "3D",
    "duration": 155,
    "end": "2026-12-20T00:30:00+05:30",
@@ -8287,10 +8330,10 @@
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
    "screen": "AUDI01",
-   "start": "2026-12-19T19:00:00+05:30",
+   "start": "2026-12-19T19:05:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "07:00 PM",
+   "time": "07:05 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -8891,7 +8934,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-20T06:15:00+05:30",
+   "cutoff": "2026-12-20T06:20:00+05:30",
    "dimension": "3D",
    "duration": 155,
    "end": "2026-12-21T00:30:00+05:30",
@@ -8902,10 +8945,10 @@
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
    "screen": "AUDI01",
-   "start": "2026-12-20T06:00:00+05:30",
+   "start": "2026-12-20T06:05:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "06:00 AM",
+   "time": "06:05 AM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -8925,9 +8968,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-04T18:20:54+05:30",
+     "history": [
+      [
+       "2026-12-04T19:01:09+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 260.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-04T19:01:09+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -8937,7 +8989,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-20T12:45:00+05:30",
+   "cutoff": "2026-12-20T12:50:00+05:30",
    "dimension": "3D",
    "duration": 155,
    "end": "2026-12-21T00:30:00+05:30",
@@ -8948,10 +9000,10 @@
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
    "screen": "AUDI01",
-   "start": "2026-12-20T12:30:00+05:30",
+   "start": "2026-12-20T12:35:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "12:30 PM",
+   "time": "12:35 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -8983,7 +9035,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-20T19:15:00+05:30",
+   "cutoff": "2026-12-20T19:20:00+05:30",
    "dimension": "3D",
    "duration": 155,
    "end": "2026-12-21T00:30:00+05:30",
@@ -8994,10 +9046,10 @@
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
    "screen": "AUDI01",
-   "start": "2026-12-20T19:00:00+05:30",
+   "start": "2026-12-20T19:05:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "07:00 PM",
+   "time": "07:05 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -9167,5 +9219,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-04T18:50:53+05:30"
+ "_updated": "2026-12-04T19:01:09+05:30"
 }

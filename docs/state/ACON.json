@@ -198,9 +198,18 @@
     "DIAMOND": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-01T20:20:52+05:30",
+     "history": [
+      [
+       "2026-12-04T21:40:52+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.0,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-04T21:40:52+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -1148,6 +1157,92 @@
    "time": "06:50 PM",
    "trailer": "https://www.youtube.com/watch?v=R3AzRsIqxb0",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00472260/ACON/49148/20261204"
+  },
+  "49149": {
+   "censor": "UA16+",
+   "classes": {
+    "DIAMOND": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T21:40:52+05:30",
+     "price": 183.0,
+     "soon_alerted": true,
+     "status": "3"
+    },
+    "PEARL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-04T21:40:52+05:30",
+     "price": 54.0,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-04T23:15:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-05T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-04T21:40:52+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "SCREEN 1",
+   "start": "2026-12-04T23:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "11:00 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "PEARL": "2026-12-04T21:40:52+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-04T21:40:52+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/ACON/49149/20261204"
+  },
+  "49150": {
+   "censor": "UA16+",
+   "classes": {
+    "DIAMOND": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T21:40:52+05:30",
+     "price": 200.0,
+     "soon_alerted": true,
+     "status": "3"
+    },
+    "PEARL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-04T21:40:52+05:30",
+     "price": 59.0,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-04T23:30:00+05:30",
+   "dimension": "2D",
+   "duration": 170,
+   "end": "2026-12-05T00:30:00+05:30",
+   "event_code": "ET00472260",
+   "first_seen": "2026-12-04T21:40:52+05:30",
+   "genre": "Adventure,Fantasy,Supernatural,Thriller",
+   "language": "Telugu",
+   "movie": "Vrushakarma",
+   "poster": "vrushakarma-et00472260-1792574134",
+   "screen": "SCREEN 2",
+   "start": "2026-12-04T23:15:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "11:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=R3AzRsIqxb0",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00472260/ACON/49150/20261204"
   }
  },
  "20261205": {
@@ -5587,5 +5682,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/ACON/49084/20261220"
   }
  },
- "_updated": "2026-12-04T21:31:28+05:30"
+ "_updated": "2026-12-04T21:40:52+05:30"
 }

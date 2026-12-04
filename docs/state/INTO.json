@@ -615,13 +615,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-04T12:01:06+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
+     "reopened_at": "2026-12-04T12:01:06+05:30",
      "sold_out_at": "2026-12-04T11:40:55+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-04T11:40:55+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-04T12:01:06+05:30"
     }
    },
    "cutoff": "2026-12-04T20:10:00+05:30",
@@ -1156,9 +1163,18 @@
     "CLUB": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T02:50:52+05:30",
+     "history": [
+      [
+       "2026-12-04T12:01:06+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-04T12:01:06+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "0",
@@ -1318,9 +1334,19 @@
     "EXECUTIVE": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-02T02:50:52+05:30",
+     "history": [
+      [
+       "2026-12-04T12:01:06+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-04T12:01:06+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-04T12:01:06+05:30"
     }
    },
    "cutoff": "2026-12-04T12:55:00+05:30",
@@ -1676,7 +1702,7 @@
    "genre": "Action,Adventure,Drama,Sci-Fi",
    "language": "English",
    "movie": "Dune",
-   "poster": "dune-et00122526-1795413102",
+   "poster": "dune-et00122526-1796365155",
    "screen": "SCREEN 7",
    "start": "2026-12-04T16:05:00+05:30",
    "subs": "ENG subs",
@@ -4036,7 +4062,7 @@
    "genre": "Action,Adventure,Drama,Sci-Fi",
    "language": "English",
    "movie": "Dune",
-   "poster": "dune-et00122526-1795413102",
+   "poster": "dune-et00122526-1796365155",
    "screen": "SCREEN 7",
    "start": "2026-12-05T16:05:00+05:30",
    "subs": "ENG subs",
@@ -6432,7 +6458,7 @@
    "genre": "Action,Adventure,Drama,Sci-Fi",
    "language": "English",
    "movie": "Dune",
-   "poster": "dune-et00122526-1795413102",
+   "poster": "dune-et00122526-1796365155",
    "screen": "SCREEN 7",
    "start": "2026-12-06T16:05:00+05:30",
    "subs": "ENG subs",
@@ -10791,5 +10817,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93323/20261220"
   }
  },
- "_updated": "2026-12-04T11:50:51+05:30"
+ "_updated": "2026-12-04T12:01:06+05:30"
 }

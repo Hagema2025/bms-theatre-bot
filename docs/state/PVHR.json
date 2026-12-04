@@ -347,9 +347,18 @@
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T03:20:53+05:30",
+     "history": [
+      [
+       "2026-12-04T21:01:07+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 223.8,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-04T21:01:07+05:30"
     }
    },
    "cutoff": "2026-12-04T22:55:00+05:30",
@@ -1720,7 +1729,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-04T19:50:56+05:30"
     }
@@ -3890,16 +3899,36 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
+     "history": [
+      [
+       "2026-12-04T21:01:07+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-04T21:01:07+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T21:01:07+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
+     "history": [
+      [
+       "2026-12-04T21:01:07+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 183.8,
+     "sold_out_at": "2026-12-04T21:01:07+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T21:01:07+05:30"
     }
    },
    "cutoff": "2026-12-05T20:10:00+05:30",
@@ -4413,9 +4442,18 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T20:10:54+05:30",
+     "history": [
+      [
+       "2026-12-04T21:01:07+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-04T21:01:07+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -5811,6 +5849,98 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00506950/PVHR/47212/20261205"
+  },
+  "47217": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T21:01:07+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T21:01:07+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-05T09:45:00+05:30",
+   "dimension": "2D",
+   "duration": 138,
+   "end": "2026-12-06T00:30:00+05:30",
+   "event_code": "ET00526481",
+   "first_seen": "2026-12-04T21:01:07+05:30",
+   "genre": "Action,Fantasy,Thriller",
+   "language": "Malayalam",
+   "movie": "Mayan - Beyond The Shadows",
+   "poster": "mayan--beyond-the-shadows-et00526481-1796107377",
+   "screen": "AUDI 10",
+   "start": "2026-12-05T09:00:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "09:00 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-04T21:01:07+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-04T21:01:07+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/PVHR/47217/20261205"
+  },
+  "47218": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T21:01:07+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T21:01:07+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-05T08:55:00+05:30",
+   "dimension": "2D",
+   "duration": 159,
+   "end": "2026-12-06T00:30:00+05:30",
+   "event_code": "ET00526277",
+   "first_seen": "2026-12-04T21:01:07+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "AOT - Aakasamlo Oka Tara",
+   "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "screen": "AUDI 09",
+   "start": "2026-12-05T08:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "08:10 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-04T21:01:07+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-04T21:01:07+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/PVHR/47218/20261205"
   }
  },
  "20261206": {
@@ -6249,16 +6379,36 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
+     "history": [
+      [
+       "2026-12-04T21:01:07+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-04T21:01:07+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T21:01:07+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
+     "history": [
+      [
+       "2026-12-04T21:01:07+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 183.8,
+     "sold_out_at": "2026-12-04T21:01:07+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T21:01:07+05:30"
     }
    },
    "cutoff": "2026-12-06T20:10:00+05:30",
@@ -7979,7 +8129,99 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00506950/PVHR/47216/20261206"
+  },
+  "47219": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T21:01:07+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T21:01:07+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-06T08:55:00+05:30",
+   "dimension": "2D",
+   "duration": 159,
+   "end": "2026-12-07T00:30:00+05:30",
+   "event_code": "ET00526277",
+   "first_seen": "2026-12-04T21:01:07+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "AOT - Aakasamlo Oka Tara",
+   "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "screen": "AUDI 09",
+   "start": "2026-12-06T08:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "08:10 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-04T21:01:07+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-04T21:01:07+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/PVHR/47219/20261206"
+  },
+  "47220": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T21:01:07+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T21:01:07+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-06T09:45:00+05:30",
+   "dimension": "2D",
+   "duration": 138,
+   "end": "2026-12-07T00:30:00+05:30",
+   "event_code": "ET00526481",
+   "first_seen": "2026-12-04T21:01:07+05:30",
+   "genre": "Action,Fantasy,Thriller",
+   "language": "Malayalam",
+   "movie": "Mayan - Beyond The Shadows",
+   "poster": "mayan--beyond-the-shadows-et00526481-1796107377",
+   "screen": "AUDI 10",
+   "start": "2026-12-06T09:00:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "09:00 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-04T21:01:07+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-04T21:01:07+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/PVHR/47220/20261206"
   }
  },
- "_updated": "2026-12-04T20:50:54+05:30"
+ "_updated": "2026-12-04T21:01:07+05:30"
 }

@@ -200,6 +200,28 @@ main{max-width:760px;margin:0 auto;padding:2px 18px 36px}
 .closed-toggle{flex:none;padding:13px 14px;border:1px solid var(--line);border-radius:15px;background:rgba(23,34,53,.96);color:var(--muted);font:inherit;font-size:13px;font-weight:800;cursor:pointer;white-space:nowrap}
 .closed-toggle[aria-pressed="true"]{border-color:rgba(245,189,89,.5);background:rgba(245,189,89,.14);color:var(--accent-2)}
 .tb.cl{color:var(--muted);background:rgba(255,255,255,.06);border:1px solid var(--line)}
+
+/* Captain America inspired shield palette */
+:root{--bg:#071326;--panel:#0d1d35;--panel-2:#13294a;--line:rgba(190,211,239,.17);--fg:#f5f8ff;--muted:#a7b8d1;--accent:#e84752;--accent-2:#ff9ca1;--ok:#50d6ad;--mid:#f2c15c;--low:#ff777d;--rule:#8ebaff;color-scheme:dark}
+html,body{background-color:var(--bg)}
+body{background:radial-gradient(ellipse at 50% -15%,rgba(29,86,151,.42),transparent 48%),radial-gradient(ellipse at 100% 24%,rgba(205,47,62,.15),transparent 33%),repeating-linear-gradient(135deg,rgba(255,255,255,.012) 0 1px,transparent 1px 12px),var(--bg)}
+header{position:relative}
+header:after{content:"";position:absolute;left:18px;right:18px;bottom:0;height:3px;border-radius:3px;background:linear-gradient(90deg,#d83c49 0 32%,#f5f7fc 32% 68%,#244f91 68%)}
+.brand-mark,.mark{border-radius:50%;color:#fff;background:radial-gradient(circle,#1c4d8c 0 34%,#f5f7fc 35% 49%,#d83c49 50% 65%,#f5f7fc 66% 79%,#d83c49 80%);box-shadow:0 0 0 2px rgba(255,255,255,.16),0 7px 24px rgba(216,60,73,.24)}
+.chip[aria-pressed="true"],.btn,.btn-go{background:linear-gradient(135deg,#f0646c,#c92e3e);color:#fff;box-shadow:0 5px 16px rgba(201,46,62,.2)}
+.btn.alt,.tile.tracked,.tb.man{color:#8be8ca}
+.filter-trigger,.closed-toggle[aria-pressed="true"],.rules-link,.combo-sel,.sel-chip{border-color:rgba(230,73,85,.42);background:rgba(203,49,63,.12);color:#ffb5b9}
+.movie,.panel,.batch-bar{background:linear-gradient(145deg,rgba(17,39,68,.98),rgba(9,24,45,.98));border-color:var(--line)}
+.tile.sel{border-color:#ef5964;background:rgba(211,51,66,.16)}
+.rule-banner,.rule-box,.rule-pill{color:#c5dcff;background:rgba(50,105,173,.16);border-color:rgba(119,169,231,.34)}
+.rule-title,.rule-mark{color:#a9ccff}
+.tag,.sel-date{color:#ffb5b9}
+.tag{background:rgba(203,49,63,.13);border-color:rgba(230,73,85,.28)}
+.detail-time b,.lang-head,.tile-fmt,.combo-trailer,.rules-link{color:#ffb5b9}
+.btn.book{color:#ffb5b9;box-shadow:inset 0 0 0 1px rgba(230,73,85,.48)}
+.tl-row:before{border-color:#102744}
+.toast{background:#391922;border-color:rgba(230,73,85,.55);color:#ffd9dc}
+:focus-visible{outline-color:#ff858c}
 </style>
 </head>
 <body>

@@ -1161,7 +1161,9 @@ function movieHtml(m) {
   const withGenre = sorted.find(s => s.genre) || sorted[0];
   const withCensor = sorted.find(s => s.censor) || sorted[0];
   const movieDur = Number(mostCommon(shows.map(s => s.duration).filter(Boolean))) || 0;
-  const movieTrailer = mostCommon(shows.map(s => s.trailer).filter(Boolean));
+  const trailersByLang = new Map(m.list.map(l => [l.lang, [...new Set(l.items.map(i => String(i.s.trailer || "").trim()).filter(Boolean))]]));
+  const hasLanguageTrailer = [...trailersByLang.values()].some(urls => urls.length);
+  const movieTrailer = hasLanguageTrailer ? "" : mostCommon(shows.map(s => String(s.trailer || "").trim()).filter(Boolean));
 
   const poster = withPoster.poster
     ? `<img src="https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/${esc(withPoster.poster)}.jpg" class="poster" loading="lazy" onerror="this.style.display='none'">` : "";
@@ -1171,8 +1173,8 @@ function movieHtml(m) {
   const trailer = movieTrailer ? `<a class="combo-trailer" href="${esc(movieTrailer)}" target="_blank" rel="noopener">▶ Trailer</a>` : "";
 
   const langs = m.list.map(l => {
-    const lt = mostCommon(l.items.map(i => i.s.trailer).filter(Boolean));
-    const ltHtml = lt && lt !== movieTrailer ? `<a class="combo-trailer" href="${esc(lt)}" target="_blank" rel="noopener">▶ Trailer</a>` : "";
+    const urls = trailersByLang.get(l.lang) || [];
+    const ltHtml = urls.map((url, i) => `<a class="combo-trailer" href="${esc(url)}" target="_blank" rel="noopener" aria-label="${esc(l.lang)} trailer">▶ ${urls.length > 1 ? `Trailer ${i + 1}` : "Trailer"}</a>`).join("");
     const rows = l.list.map(d => {
       const rowDur = Number(mostCommon(d.items.map(i => i.s.duration).filter(Boolean))) || 0;
       const durNote = rowDur && rowDur !== movieDur ? `<small>${esc(fmtDur(rowDur))}</small>` : "";

@@ -54,6 +54,8 @@ main{max-width:760px;margin:0 auto;padding:24px 18px 36px}
 .censor-badge{font-size:9px;font-weight:800;padding:2px 5px;border:1px solid rgba(186,204,232,.2);border-radius:5px;color:#a5b2c4;line-height:1.2}
 .lang-block{margin-top:12px}
 .lang-head{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:800;color:var(--accent-2);margin:0 2px 6px}
+.combo-trailer{display:inline-block;margin-top:7px;color:var(--accent-2);font-size:11px;font-weight:800;text-decoration:none}
+.lang-head .combo-trailer{margin:0;font-size:10px}
 .fmt-row{margin-bottom:8px}
 .fmt-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 2px 6px;font-size:12px;font-weight:700;color:#d4dce8}
 .fmt-head small{color:var(--muted);font-size:10px;font-weight:600;margin-left:6px}
@@ -348,12 +350,18 @@ function movieHtml(m) {
   const withPoster = sorted.find(s => s.poster) || sorted[0];
   const withCensor = sorted.find(s => s.censor) || sorted[0];
   const movieDur = Number(mostCommon(shows.map(s => s.duration).filter(Boolean))) || 0;
+  const trailersByLang = new Map(m.list.map(l => [l.lang, [...new Set(l.items.map(i => String(i.s.trailer || "").trim()).filter(Boolean))]]));
+  const hasLanguageTrailer = [...trailersByLang.values()].some(urls => urls.length);
+  const movieTrailer = hasLanguageTrailer ? "" : mostCommon(shows.map(s => String(s.trailer || "").trim()).filter(Boolean));
   
   const poster = withPoster.poster ? `<img src="https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/${esc(withPoster.poster)}.jpg" class="poster" loading="lazy" onerror="this.style.display='none'">` : "";
   const censor = withCensor.censor ? `<span class="censor-badge">${esc(withCensor.censor)}</span>` : "";
   const dur = movieDur ? `<span>${esc(fmtDur(movieDur))}</span>` : "";
+  const trailer = movieTrailer ? `<a class="combo-trailer" href="${esc(movieTrailer)}" target="_blank" rel="noopener">▶ Trailer</a>` : "";
   
   const langs = m.list.map(l => {
+    const urls = trailersByLang.get(l.lang) || [];
+    const ltHtml = urls.map((url, i) => `<a class="combo-trailer" href="${esc(url)}" target="_blank" rel="noopener" aria-label="${esc(l.lang)} trailer">▶ ${urls.length > 1 ? `Trailer ${i + 1}` : "Trailer"}</a>`).join("");
     const rows = l.list.map(d => {
       const rowDur = Number(mostCommon(d.items.map(i => i.s.duration).filter(Boolean))) || 0;
       const durNote = rowDur && rowDur !== movieDur ? `<small>${esc(fmtDur(rowDur))}</small>` : "";
@@ -362,7 +370,7 @@ function movieHtml(m) {
         <div class="tiles">${d.items.map(tileHtml).join("")}</div>
       </div>`;
     }).join("");
-    return `<div class="lang-block"><div class="lang-head"><span>${esc(l.lang)}</span></div>${rows}</div>`;
+    return `<div class="lang-block"><div class="lang-head"><span>${esc(l.lang)}</span>${ltHtml}</div>${rows}</div>`;
   }).join("");
 
   return `<div class="movie">
@@ -371,6 +379,7 @@ function movieHtml(m) {
       <div>
         <h2 class="movie-name">${esc(m.name)}</h2>
         <div class="movie-meta">${censor}${dur}</div>
+        ${trailer}
       </div>
     </div>
     ${langs}

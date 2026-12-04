@@ -178,9 +178,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T15:01:12+05:30",
+     "history": [
+      [
+       "2026-12-04T20:01:10+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 210.98,
+     "sold_out_at": "2026-12-04T20:01:10+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T20:01:10+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1518,9 +1528,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T16:01:11+05:30",
+     "history": [
+      [
+       "2026-12-04T20:01:10+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 183.8,
+     "sold_out_at": "2026-12-04T20:01:10+05:30",
      "soon_alerted": true,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T20:01:10+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -2609,6 +2629,52 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/CBMC/17255/20261204"
+  },
+  "17292": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T20:01:10+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-04T20:01:10+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-04T23:05:00+05:30",
+   "dimension": "2D",
+   "duration": 138,
+   "end": "2026-12-05T00:30:00+05:30",
+   "event_code": "ET00526481",
+   "first_seen": "2026-12-04T20:01:10+05:30",
+   "genre": "Action,Fantasy,Thriller",
+   "language": "Malayalam",
+   "movie": "Mayan - Beyond The Shadows",
+   "poster": "mayan--beyond-the-shadows-et00526481-1796107377",
+   "screen": "AUDI02",
+   "start": "2026-12-04T22:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-04T20:01:10+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-04T20:01:10+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/CBMC/17292/20261204"
   }
  },
  "20261205": {
@@ -7035,9 +7101,18 @@
     "EXECUTIVE": {
      "first_seen_status": "2",
      "first_seen_time": "2026-12-04T19:50:56+05:30",
+     "history": [
+      [
+       "2026-12-04T20:01:10+05:30",
+       "s",
+       "2",
+       "1"
+      ]
+     ],
      "price": 233.8,
      "soon_alerted": false,
-     "status": "2"
+     "status": "1",
+     "status_changed_at": "2026-12-04T20:01:10+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -7643,12 +7718,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-04T20:01:10+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 260.98,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-04T18:50:53+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-04T20:01:10+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -7747,9 +7828,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-04T19:50:56+05:30",
+     "history": [
+      [
+       "2026-12-04T20:01:10+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 233.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-04T20:01:10+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -7783,9 +7873,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-04T19:50:56+05:30",
+     "history": [
+      [
+       "2026-12-04T20:01:10+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 233.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-04T20:01:10+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -9570,9 +9669,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-04T19:50:56+05:30",
+     "history": [
+      [
+       "2026-12-04T20:01:10+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 233.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-04T20:01:10+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -9812,5 +9920,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-04T19:50:56+05:30"
+ "_updated": "2026-12-04T20:01:10+05:30"
 }

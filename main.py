@@ -333,6 +333,7 @@ def load_meta():
     meta.setdefault("threads", {})
     meta.setdefault("fail_streaks", {})
     meta.setdefault("outage_alerted", [])
+    meta.setdefault("scan_health", {})
     THREAD_MAP = meta.setdefault("thread_map", {})
     return meta
 
@@ -787,32 +788,54 @@ def scan(session, state, now):
                     keys.add(hit["key"])
                     hits.append(hit)
 
-    # A missing show is removed/cancelled; only a missing category on a present show is sold out.
+        logging.info(f"📍 {venue} done: {stats[venue]['ok']} ok / {stats[venue]['failed']} failed of {len(done)} dates")
+
+    reconcile_scanned_state(state, scanned, present_shows, seen, now)
+
+
+    return hits, stats, changes
+
+
+def reconcile_scanned_state(state, scanned, present_shows, seen, now):
+    """Mark removed shows and vanished categories only for successfully scanned dates."""
     for venue, dates in state.items():
         for date_code, shows in dates.items():
             if (venue, date_code) not in scanned:
                 continue
-            for sid, s in shows.items():
+            for sid, show in shows.items():
                 if (venue, date_code, sid) not in present_shows:
-                    if not alerts_over(s, now) and not s.get("removed"):
-                        s["removed"] = True
-                        s["removed_at"] = now.isoformat(timespec="seconds")
-                        logging.info(f"🚫 Show removed from BMS: {venue} {date_code}/{sid} {s.get('movie')} {s.get('time')}")
+                    if not alerts_over(show, now) and not show.get("removed"):
+                        show["removed"] = True
+                        show["removed_at"] = now.isoformat(timespec="seconds")
+                        logging.info(f"🚫 Show removed from BMS: {venue} {date_code}/{sid} {show.get('movie')} {show.get('time')}")
                     continue
-                if s.get("removed"):
-                    s["removed"] = False
-                    s["restored_at"] = now.isoformat(timespec="seconds")
-                    logging.info(f"✅ Show returned to BMS: {venue} {date_code}/{sid} {s.get('movie')} {s.get('time')}")
-                if alerts_over(s, now):
+                if show.get("removed"):
+                    show["removed"] = False
+                    show["restored_at"] = now.isoformat(timespec="seconds")
+                    logging.info(f"✅ Show returned to BMS: {venue} {date_code}/{sid} {show.get('movie')} {show.get('time')}")
+                if alerts_over(show, now):
                     continue          # started: keep the last real category status
-                for desc, c in s.get("classes", {}).items():
-                    if (venue, date_code, sid, desc) not in seen and c.get("status") != "0":
-                        touch_class(c, "0", c.get("price"), now, f"{venue} {date_code}/{sid} {desc} (vanished)")
+                for desc, category in show.get("classes", {}).items():
+                    if (venue, date_code, sid, desc) not in seen and category.get("status") != "0":
+                        touch_class(category, "0", category.get("price"), now,
+                                    f"{venue} {date_code}/{sid} {desc} (vanished)")
 
-    logging.info(f"📍 {venue} done: {stats[venue]['ok']} ok / {stats[venue]['failed']} failed of {len(done)} dates")
 
-
-    return hits, stats, changes
+def record_scan_health(meta, stats, now):
+    """Persist the latest per-theatre scan outcome for the dashboard."""
+    scan_health = meta.setdefault("scan_health", {})
+    checked_at = now.isoformat(timespec="seconds")
+    for venue, result in stats.items():
+        record = scan_health.setdefault(venue, {})
+        ok, failed = result.get("ok", 0), result.get("failed", 0)
+        record.update(
+            last_checked_at=checked_at,
+            last_result="failed" if ok == 0 else "partial" if failed else "success",
+            successful_dates=ok,
+            failed_dates=failed,
+        )
+        if ok:
+            record["last_success_at"] = checked_at
 
 
 def cleanup_ended(state, tracking, now):
@@ -1412,6 +1435,7 @@ def main():
             session.close()
         ok     = sum(s["ok"] for s in stats.values())
         failed = sum(s["failed"] for s in stats.values())
+        record_scan_health(meta, stats, now)
         prune_deleted_rules(state, rule_threads, all_rule_ids())
         newly = apply_rules(state, list(rules_by_id.values()), rule_threads, now)
         if newly:

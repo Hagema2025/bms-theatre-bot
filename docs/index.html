@@ -221,10 +221,13 @@ header:after{content:"";position:absolute;left:18px;right:18px;bottom:0;height:3
 .btn.book{color:#ffb5b9;box-shadow:inset 0 0 0 1px rgba(230,73,85,.48)}
 .tl-row:before{border-color:#102744}
 .toast{background:#391922;border-color:rgba(230,73,85,.55);color:#ffd9dc}
+.removed-banner{margin:0 0 12px;padding:10px 12px;border:1px solid rgba(230,73,85,.4);border-radius:12px;background:rgba(203,49,63,.14);color:#ffb5b9;font-size:12px;font-weight:750}
+.tb.rm{color:#ffb5b9;background:rgba(203,49,63,.16);border:1px solid rgba(230,73,85,.42)}
 :focus-visible{outline-color:#ff858c}
 .page-nav{display:flex;align-items:center;justify-content:flex-end;gap:6px;flex-wrap:wrap}
 .page-nav a{padding:7px 10px;border:1px solid var(--line);border-radius:999px;color:#dbe8fb;background:rgba(19,41,74,.72);font-size:11px;font-weight:800;text-decoration:none;white-space:nowrap}
 .page-nav a.active{border-color:rgba(230,73,85,.5);background:rgba(203,49,63,.2);color:#ffb5b9}
+.filter-bar{flex-wrap:wrap}
 @media(max-width:560px){header{flex-wrap:wrap}.page-nav{width:100%;justify-content:flex-start;padding-left:58px}}
 </style>
 </head>
@@ -256,6 +259,7 @@ header:after{content:"";position:absolute;left:18px;right:18px;bottom:0;height:3
   <button type="button" class="filter-trigger" id="filter-open">⚙ Filters</button>
   <button type="button" class="filter-trigger sort-trigger" id="sort-open">Time ↑</button>
   <button type="button" class="closed-toggle" id="closed-toggle" aria-pressed="false">🕘 Closed</button>
+  <button type="button" class="closed-toggle" id="removed-toggle" aria-pressed="false">🚫 Removed</button>
   <button type="button" class="filter-clear-quick" id="filter-clear-quick" hidden>✕ Clear</button>
 </div>
 
@@ -398,7 +402,8 @@ S.sort = (() => {
 })();
 
 S.showClosed = store.get("showClosed", false);
-const visible = s => !s.removed && live(s) && (S.showClosed || !closed(s));
+S.showRemoved = store.get("showRemoved", false);
+const visible = s => live(s) && (s.removed ? S.showRemoved : (S.showClosed || !closed(s)));
 
 const venuesOf = v => [v];
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -840,6 +845,8 @@ function button(v, d, id, show) {
   const key = `${v}_${d}_${id}`;
   const action = pending(v, d, id);
 
+  if (show.removed) return `<button class="btn off" disabled>🚫 Removed from BMS</button>`;
+
   if (action) {
     const intent = store.get("pend", {})[key]?.intent;
     let label = action === "unt" ? "Stopping…" : "Syncing…";
@@ -1090,8 +1097,9 @@ function groupShows(items) {
 
   items.forEach(it => {
     const name = String(it.s.movie || "");
-    const m = movies[name] = movies[name] || { name, first: Infinity, items: [], langs: {} };
+    const m = movies[name] = movies[name] || { name, first: Infinity, last: -Infinity, items: [], langs: {} };
     m.first = Math.min(m.first, st(it));
+    m.last = Math.max(m.last, st(it));
     m.items.push(it);
     const lang = String(it.s.language || "—"), dim = String(it.s.dimension || "—");
     const l = m.langs[lang] = m.langs[lang] || { lang, first: Infinity, items: [], dims: {} };
@@ -1104,7 +1112,7 @@ function groupShows(items) {
 
   return Object.values(movies)
     .sort(by === "time"
-      ? (a, b) => (a.first - b.first) * sign || a.name.localeCompare(b.name)
+      ? (a, b) => (dir === "desc" ? b.last - a.last : a.first - b.first) || a.name.localeCompare(b.name)
       : (a, b) => a.name.localeCompare(b.name))
     .map(m => {
       const langs = Object.values(m.langs).sort((a, b) =>
@@ -1144,6 +1152,7 @@ function tileHtml(it) {
   const badges = (ruled ? `<span class="tb auto" title="${esc(rn)}">⚡ Auto</span>` : "")
   + (tracked ? `<span class="tb man">✓ Tracking</span>` : "")
   + (pend ? `<span class="tb syn">… Syncing</span>` : "")
+  + (s.removed ? `<span class="tb rm">Removed from BMS</span>` : "")
   + (closed(s) ? `<span class="tb cl">Closed</span>` : "");
   return `<div class="${cls}" data-open="${key}" role="button" tabindex="0">
     <div class="t1">${box}<span class="tile-time">${esc(s.time)}</span>${subBadge(s)}</div>
@@ -1206,6 +1215,9 @@ function movieHtml(m) {
 
 function renderList() {
 $("closed-toggle").setAttribute("aria-pressed", S.showClosed);
+  const removedCount = showsInView().filter(({ s }) => s.removed && live(s)).length;
+  $("removed-toggle").setAttribute("aria-pressed", S.showRemoved);
+  $("removed-toggle").textContent = `🚫 Removed${removedCount ? ` (${removedCount})` : ""}`;
   pruneSelection();
   updateBatchUI();
   updateSortUI();
@@ -1216,7 +1228,8 @@ $("closed-toggle").setAttribute("aria-pressed", S.showClosed);
     return;
   }
 
-const items = showsInView().filter(it => visible(it.s) && matchesFilters(it.s));  if (!items.length) {
+const items = showsInView().filter(it => visible(it.s) && matchesFilters(it.s));
+  if (!items.length) {
     setHtml(el, `<div class="msg">No shows match these filters.<br><span style="display:block;margin-top:7px;color:var(--muted)">Try changing or clearing your filters.</span></div>`);
     updateFilterUI();
     return;
@@ -1271,7 +1284,7 @@ function renderDetail() {
   if (!detailKey) return;
   const [v, d, id] = detailKey.split("_");
   const s = ((S.state[v] || {})[d] || {})[id];
-  if (!s || s.removed || !live(s)) { closeDetail(); return; }
+  if (!s || (s.removed && !S.showRemoved) || !live(s)) { closeDetail(); return; }
 
   const dur = fmtDur(s.duration);
   const meta = [THEATRES[v], s.language, s.dimension, s.screen].filter(Boolean).map(esc).join(" · ");
@@ -1289,6 +1302,7 @@ function renderDetail() {
 
   $("detail-title").textContent = s.movie || "Show";
   setHtml($("detail-body"), `
+    ${s.removed ? `<div class="removed-banner">🚫 This show was removed from BookMyShow${s.removed_at ? ` · ${esc(fmtWhen(s.removed_at))}` : ""}. Seat status below is from before it was removed.</div>` : ""}
     <div class="panel-sub">${meta}</div>
     <div class="detail-time"><b>${esc(s.time)}</b><span>${dur}</span></div>
     ${tags ? `<div class="tags">${tags}</div>` : ""}
@@ -1296,7 +1310,7 @@ function renderDetail() {
     ${ruleBox}
     <div class="actions" style="margin-top:14px">
       ${button(v, d, id, s)}
-      <a class="btn book" href="${esc(s.url)}" target="_blank" rel="noopener">Book</a>
+      ${s.removed ? "" : `<a class="btn book" href="${esc(s.url)}" target="_blank" rel="noopener">Book</a>`}
     </div>`);
   $("detail-overlay").hidden = false;
 }
@@ -1383,6 +1397,12 @@ document.addEventListener("click", async e => {
   renderList();
   return;
 }
+  if (t.id === "removed-toggle") {
+    S.showRemoved = !S.showRemoved;
+    store.set("showRemoved", S.showRemoved);
+    renderList();
+    return;
+  }
   if (t.id === "filter-open") { $("filter-overlay").hidden = false; return; }
   if (t.id === "sort-open") { updateSortUI(); $("sort-overlay").hidden = false; return; }
   if (t.id === "sort-close" || t.id === "sort-done") { $("sort-overlay").hidden = true; return; }

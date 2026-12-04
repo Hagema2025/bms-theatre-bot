@@ -391,7 +391,7 @@ S.sort = (() => {
 })();
 
 S.showClosed = store.get("showClosed", false);
-const visible = s => live(s) && (S.showClosed || !closed(s));
+const visible = s => !s.removed && live(s) && (S.showClosed || !closed(s));
 
 const venuesOf = v => [v];
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -673,7 +673,7 @@ function openBatchCategoryPicker() {
   for (const key of S.selected) {
     const [v, d, id] = key.split("_");
     const show = ((S.state[v] || {})[d] || {})[id];
-    if (!show || isTracked(v, d, id) || closed(show) || pending(v, d, id)) continue;
+    if (!show || show.removed || isTracked(v, d, id) || closed(show) || pending(v, d, id)) continue;
     const classes = pricedClasses(show);
     if (classes.length) shows.push({ v, d, id, show, classes });
   }
@@ -798,7 +798,7 @@ function showsInView() {
   return out;
 }
 
-const canSelectShow = ({ v, id, s }) => !isTracked(v, S.date, id) && !closed(s) && !pending(v, S.date, id);
+const canSelectShow = ({ v, id, s }) => !s.removed && !isTracked(v, S.date, id) && !closed(s) && !pending(v, S.date, id);
 
 function selectableKeys() {
   return showsInView().filter(({ s }) => live(s) && matchesFilters(s)).filter(canSelectShow).map(x => x.key);
@@ -945,7 +945,7 @@ function pruneSelection() {
     const [v, d, id] = key.split("_");
     if (!S.state[v]) continue;
     const show = ((S.state[v] || {})[d] || {})[id];
-    const unavailable = !show || closed(show) || !live(show);
+    const unavailable = !show || show.removed || closed(show) || !live(show);
     if (unavailable || isTracked(v, d, id) || pending(v, d, id)) {
       S.selected.delete(key);
       changed = true;
@@ -1262,7 +1262,7 @@ function renderDetail() {
   if (!detailKey) return;
   const [v, d, id] = detailKey.split("_");
   const s = ((S.state[v] || {})[d] || {})[id];
-  if (!s || !live(s)) { closeDetail(); return; }
+  if (!s || s.removed || !live(s)) { closeDetail(); return; }
 
   const dur = fmtDur(s.duration);
   const meta = [THEATRES[v], s.language, s.dimension, s.screen].filter(Boolean).map(esc).join(" · ");

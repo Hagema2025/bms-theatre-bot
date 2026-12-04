@@ -312,7 +312,7 @@ async function loadShows() {
       }
     } catch {}
   }));
-  live = out.filter(x => Date.parse(x.s.end) > Date.now());
+  live = out.filter(x => !x.s.removed && Date.parse(x.s.end) > Date.now());
   shows = live.filter(x => Date.now() <= Date.parse(x.s.start) + CUTOFF_MIN * 60000);
   renderList();
 }

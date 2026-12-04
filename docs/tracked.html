@@ -480,7 +480,7 @@ function applyData(data, rule) {
   if (viewType === "tracked") {
     const dayTracking = data.tracking || {};
     for (const [id, s] of Object.entries(stateData[targetDate] || {})) {
-      if (!(dayTracking[id] && dayTracking[id].tracked && live(s))) continue;
+      if (!(dayTracking[id] && dayTracking[id].tracked && live(s) && !s.removed)) continue;
       if (targetMovie && s.movie !== targetMovie) continue;
       if (targetLang && s.language !== targetLang) continue;
       if (targetDim && s.dimension !== targetDim) continue;
@@ -489,7 +489,7 @@ function applyData(data, rule) {
   } else {
     for (const [d, day] of Object.entries(stateData)) {
       for (const [id, s] of Object.entries(day)) {
-        if (live(s) && ruleMatches(rule, d, s) && trackedCats(rule, s).length > 0) showsToRender.push({ d, id, s });
+        if (live(s) && !s.removed && ruleMatches(rule, d, s) && trackedCats(rule, s).length > 0) showsToRender.push({ d, id, s });
       }
     }
   }

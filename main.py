@@ -587,6 +587,18 @@ def iter_categories(data):
                         yield day, child, show, cat, duration, clean_title, ev
 
 
+def iter_show_sessions(data):
+    """Yields (date, session) pairs even when a show has no seat categories."""
+    for day in data.get("ShowDetails") or []:
+        for ev in day.get("Event") or []:
+            for child in ev.get("ChildEvents") or []:
+                for show in child.get("ShowTimes") or []:
+                    session_id = show.get("SessionId")
+                    date_code = show.get("ShowDateCode") or day.get("Date")
+                    if session_id and date_code:
+                        yield str(date_code), str(session_id)
+
+
 def register_shows(vstate, venue, data, now):
     """Keep one entry per show under vstate[date][session]. Returns showtime changes found."""
     changes = []
@@ -725,7 +737,7 @@ def scan(session, state, now):
     Returns (hits, stats, changes). stats is {venue: {"ok": n, "failed": n}}."""
     hits, keys, changes = [], set(), []
     stats = {venue: {"ok": 0, "failed": 0} for venue in TARGET_THEATRES}
-    seen, scanned = set(), set()
+    seen, present_shows, scanned = set(), set(), set()
 
     for venue in TARGET_THEATRES:
         vstate = state[venue]
@@ -742,6 +754,10 @@ def scan(session, state, now):
             if data is None:
                 stats[venue]["failed"] += 1
                 continue
+            if not isinstance(data, dict) or not isinstance(data.get("ShowDetails"), list):
+                stats[venue]["failed"] += 1
+                logging.warning(f"{venue} {date_code}: unexpected showtimes response; skipping state reconciliation")
+                continue
 
             stats[venue]["ok"] += 1
             n_shows = sum(len(day.get("Event") or []) for day in data.get("ShowDetails") or [])
@@ -753,6 +769,7 @@ def scan(session, state, now):
                 logging.warning(f"{venue} {date_code}: register_shows failed ({type(e).__name__}: {e})")
             scanned.add((venue, date_code))
             scanned.update((venue, d.get("Date")) for d in data.get("ShowDetails") or [])
+            present_shows.update((venue, d, sid) for d, sid in iter_show_sessions(data))
             collect_prices(venue, data)
 
             if len(done) == 1:
@@ -770,14 +787,24 @@ def scan(session, state, now):
                     keys.add(hit["key"])
                     hits.append(hit)
 
-    # A class that vanished from a date we did scan is treated as sold out
+    # A missing show is removed/cancelled; only a missing category on a present show is sold out.
     for venue, dates in state.items():
         for date_code, shows in dates.items():
             if (venue, date_code) not in scanned:
                 continue
             for sid, s in shows.items():
+                if (venue, date_code, sid) not in present_shows:
+                    if not alerts_over(s, now) and not s.get("removed"):
+                        s["removed"] = True
+                        s["removed_at"] = now.isoformat(timespec="seconds")
+                        logging.info(f"🚫 Show removed from BMS: {venue} {date_code}/{sid} {s.get('movie')} {s.get('time')}")
+                    continue
+                if s.get("removed"):
+                    s["removed"] = False
+                    s["restored_at"] = now.isoformat(timespec="seconds")
+                    logging.info(f"✅ Show returned to BMS: {venue} {date_code}/{sid} {s.get('movie')} {s.get('time')}")
                 if alerts_over(s, now):
-                    continue          # started: keep the last real statu
+                    continue          # started: keep the last real category status
                 for desc, c in s.get("classes", {}).items():
                     if (venue, date_code, sid, desc) not in seen and c.get("status") != "0":
                         touch_class(c, "0", c.get("price"), now, f"{venue} {date_code}/{sid} {desc} (vanished)")
@@ -1100,6 +1127,8 @@ def apply_rules(state, rules, rule_threads, now):
             continue
         for date_code, shows in dates.items():
             for sid, show in shows.items():
+                if show.get("removed"):
+                    continue
                 for t in show.get("tracked_by_rules") or []:          # keep names in sync after a rename
                     r = by_id.get(t.get("rule_id"))
                     if r and t.get("rule") != r["name"]:

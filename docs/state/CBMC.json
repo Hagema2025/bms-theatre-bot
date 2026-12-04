@@ -1255,9 +1255,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T16:10:48+05:30",
+     "history": [
+      [
+       "2026-12-04T11:31:29+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-04T11:31:29+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1594,7 +1603,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T23:20:52+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -2855,9 +2864,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T15:01:12+05:30",
+     "history": [
+      [
+       "2026-12-04T11:31:29+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 183.8,
+     "sold_out_at": "2026-12-04T11:31:29+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T11:31:29+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -3177,9 +3196,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T16:10:48+05:30",
+     "history": [
+      [
+       "2026-12-04T11:31:29+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 183.8,
+     "sold_out_at": "2026-12-04T11:31:29+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T11:31:29+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -3419,7 +3448,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-05T23:25:00+05:30",
+   "cutoff": "2026-12-05T23:20:00+05:30",
    "dimension": "2D",
    "duration": 146,
    "end": "2026-12-06T00:30:00+05:30",
@@ -3430,10 +3459,10 @@
    "movie": "Makkal Kaavalan",
    "poster": "makkal-kaavalan-et00519986-1796282982",
    "screen": "AUDI05",
-   "start": "2026-12-05T23:10:00+05:30",
+   "start": "2026-12-05T23:05:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "11:10 PM",
+   "time": "11:05 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -3446,6 +3475,88 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/17241/20261205"
+  },
+  "17246": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T11:31:29+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-04T11:31:29+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-05T08:55:00+05:30",
+   "dimension": "2D",
+   "duration": 170,
+   "end": "2026-12-06T00:30:00+05:30",
+   "event_code": "ET00472260",
+   "first_seen": "2026-12-04T11:31:29+05:30",
+   "genre": "Adventure,Fantasy,Supernatural,Thriller",
+   "language": "Telugu",
+   "movie": "Vrushakarma",
+   "poster": "vrushakarma-et00472260-1792574134",
+   "screen": "AUDI08",
+   "start": "2026-12-05T08:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "08:40 AM",
+   "trailer": "https://www.youtube.com/watch?v=R3AzRsIqxb0",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00472260/CBMC/17246/20261205"
+  },
+  "17248": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T11:31:29+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-04T11:31:29+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-05T09:10:00+05:30",
+   "dimension": "2D",
+   "duration": 138,
+   "end": "2026-12-06T00:30:00+05:30",
+   "event_code": "ET00526481",
+   "first_seen": "2026-12-04T11:31:29+05:30",
+   "genre": "Action,Fantasy,Thriller",
+   "language": "Malayalam",
+   "movie": "Mayan - Beyond The Shadows",
+   "poster": "mayan--beyond-the-shadows-et00526481-1796107377",
+   "screen": "AUDI02",
+   "start": "2026-12-05T08:55:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "08:55 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-04T11:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-04T11:31:29+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/CBMC/17248/20261205"
   }
  },
  "20261206": {
@@ -4189,7 +4300,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-06T16:30:00+05:30",
+   "cutoff": "2026-12-06T16:20:00+05:30",
    "dimension": "2D",
    "duration": 159,
    "end": "2026-12-07T00:30:00+05:30",
@@ -4200,10 +4311,10 @@
    "movie": "AOT - Aakasamlo Oka Tara",
    "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
    "screen": "AUDI06",
-   "start": "2026-12-06T16:15:00+05:30",
+   "start": "2026-12-06T16:05:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "04:15 PM",
+   "time": "04:05 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -4235,7 +4346,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-06T23:05:00+05:30",
+   "cutoff": "2026-12-06T22:35:00+05:30",
    "dimension": "2D",
    "duration": 159,
    "end": "2026-12-07T00:30:00+05:30",
@@ -4246,10 +4357,10 @@
    "movie": "AOT - Aakasamlo Oka Tara",
    "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
    "screen": "AUDI06",
-   "start": "2026-12-06T22:50:00+05:30",
+   "start": "2026-12-06T22:20:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:50 PM",
+   "time": "10:20 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -4281,7 +4392,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-06T12:40:00+05:30",
+   "cutoff": "2026-12-06T12:35:00+05:30",
    "dimension": "2D",
    "duration": 178,
    "end": "2026-12-07T00:30:00+05:30",
@@ -4292,10 +4403,10 @@
    "movie": "O.M Operation Mole",
    "poster": "om-operation-mole-et00504901-1794917895",
    "screen": "AUDI07",
-   "start": "2026-12-06T12:25:00+05:30",
+   "start": "2026-12-06T12:20:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "12:25 PM",
+   "time": "12:20 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -4327,7 +4438,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-06T16:15:00+05:30",
+   "cutoff": "2026-12-06T16:10:00+05:30",
    "dimension": "2D",
    "duration": 155,
    "end": "2026-12-07T00:30:00+05:30",
@@ -4338,10 +4449,10 @@
    "movie": "Dune",
    "poster": "dune-et00122526-1795413102",
    "screen": "AUDI07",
-   "start": "2026-12-06T16:00:00+05:30",
+   "start": "2026-12-06T15:55:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "04:00 PM",
+   "time": "03:55 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -4443,9 +4554,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T15:01:12+05:30",
+     "history": [
+      [
+       "2026-12-04T11:31:29+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 183.8,
+     "sold_out_at": "2026-12-04T11:31:29+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T11:31:29+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -4725,9 +4846,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T16:10:48+05:30",
+     "history": [
+      [
+       "2026-12-04T11:31:29+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 183.8,
+     "sold_out_at": "2026-12-04T11:31:29+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T11:31:29+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -4994,6 +5125,272 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=RpjvbsqyUUQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522201/CBMC/17228/20261206"
+  },
+  "17242": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T11:31:29+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-04T11:31:29+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-06T23:20:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-07T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-04T11:31:29+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "AUDI05",
+   "start": "2026-12-06T23:05:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "11:05 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-04T11:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-04T11:31:29+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/17242/20261206"
+  },
+  "17243": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T11:31:29+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-04T11:31:29+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-06T13:15:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-07T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-04T11:31:29+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "AUDI06",
+   "start": "2026-12-06T13:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "01:00 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-04T11:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-04T11:31:29+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/17243/20261206"
+  },
+  "17244": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T11:31:29+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-04T11:31:29+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-06T19:35:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-07T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-04T11:31:29+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "AUDI06",
+   "start": "2026-12-06T19:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:20 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-04T11:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-04T11:31:29+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/17244/20261206"
+  },
+  "17245": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T11:31:29+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-04T11:31:29+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-06T09:35:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-07T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-04T11:31:29+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "AUDI07",
+   "start": "2026-12-06T09:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:20 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-04T11:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-04T11:31:29+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/17245/20261206"
+  },
+  "17247": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T11:31:29+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-04T11:31:29+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-06T08:55:00+05:30",
+   "dimension": "2D",
+   "duration": 170,
+   "end": "2026-12-07T00:30:00+05:30",
+   "event_code": "ET00472260",
+   "first_seen": "2026-12-04T11:31:29+05:30",
+   "genre": "Adventure,Fantasy,Supernatural,Thriller",
+   "language": "Telugu",
+   "movie": "Vrushakarma",
+   "poster": "vrushakarma-et00472260-1792574134",
+   "screen": "AUDI08",
+   "start": "2026-12-06T08:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "08:40 AM",
+   "trailer": "https://www.youtube.com/watch?v=R3AzRsIqxb0",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00472260/CBMC/17247/20261206"
+  },
+  "17249": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T11:31:29+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-04T11:31:29+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-06T09:10:00+05:30",
+   "dimension": "2D",
+   "duration": 138,
+   "end": "2026-12-07T00:30:00+05:30",
+   "event_code": "ET00526481",
+   "first_seen": "2026-12-04T11:31:29+05:30",
+   "genre": "Action,Fantasy,Thriller",
+   "language": "Malayalam",
+   "movie": "Mayan - Beyond The Shadows",
+   "poster": "mayan--beyond-the-shadows-et00526481-1796107377",
+   "screen": "AUDI02",
+   "start": "2026-12-06T08:55:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "08:55 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-04T11:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-04T11:31:29+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/CBMC/17249/20261206"
   }
  },
  "20261217": {
@@ -7173,5 +7570,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-04T11:20:55+05:30"
+ "_updated": "2026-12-04T11:31:29+05:30"
 }

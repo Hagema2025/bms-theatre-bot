@@ -1129,15 +1129,35 @@ def apply_rules(state, rules, rule_threads, now):
             for sid, show in shows.items():
                 if show.get("removed"):
                     continue
-                for t in show.get("tracked_by_rules") or []:          # keep names in sync after a rename
+                done = show.get("tracked_by_rules") or []
+                kept = []
+                for t in done:
                     r = by_id.get(t.get("rule_id"))
-                    if r and t.get("rule") != r["name"]:
-                        t["rule"] = r["name"]
+                    if r:
+                        still_matches = rule_matches(r, venue, date_code, show)
+                        if still_matches and r.get("mode") == "budget":
+                            low = _min_price(venue, date_code, sid, show)
+                            try:
+                                still_matches = low is not None and low <= float(r.get("max_price"))
+                            except (TypeError, ValueError):
+                                still_matches = False
+                        if not still_matches:
+                            logging.info(f"➖ Rule '{r['name']}' no longer matches {venue} {date_code}/{sid} {show.get('movie')} {show.get('time')}")
+                            continue
+                        if t.get("rule") != r["name"]:
+                            t["rule"] = r["name"]
+                    # Disabled rules are absent from by_id and keep their marks, so re-enabling
+                    # them can recheck against the latest criteria.
+                    kept.append(t)
+                done = kept
+                if done:
+                    show["tracked_by_rules"] = done
+                else:
+                    show.pop("tracked_by_rules", None)
 
                 start = parse_iso(show.get("start"))
                 if not start or now > start + RULE_CUTOFF:
                     continue
-                done = show.get("tracked_by_rules") or []
                 have = {t.get("rule_id") for t in done}
 
                 for rule in rules:

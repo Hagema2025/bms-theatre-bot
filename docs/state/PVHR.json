@@ -2567,12 +2567,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-04T21:31:28+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 202.49,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-04T06:30:57+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-04T21:31:28+05:30"
     }
    },
    "cutoff": "2026-12-04T23:05:00+05:30",
@@ -3325,14 +3331,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-04T21:31:28+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 183.8,
      "reopened_at": "2026-12-03T20:10:54+05:30",
      "sold_out_at": "2026-12-02T04:01:07+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-04T21:20:51+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-04T21:31:28+05:30"
     }
    },
    "cutoff": "2026-12-04T23:35:00+05:30",
@@ -4461,12 +4473,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-04T21:31:28+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-04T21:01:07+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-04T21:31:28+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -5954,6 +5972,52 @@
    ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/PVHR/47218/20261205"
+  },
+  "47221": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T21:31:28+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T21:31:28+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-05T20:10:00+05:30",
+   "dimension": "2D",
+   "duration": 134,
+   "end": "2026-12-06T00:30:00+05:30",
+   "event_code": "ET00518647",
+   "first_seen": "2026-12-04T21:31:28+05:30",
+   "genre": "Drama,Family",
+   "language": "Tamil",
+   "movie": "Appakutty",
+   "poster": "appakutty-et00518647-1790152840",
+   "screen": "AUDI 02",
+   "start": "2026-12-05T19:25:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:25 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-04T21:31:28+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-04T21:31:28+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=mm55UVZ0AxM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518647/PVHR/47221/20261205"
   }
  },
  "20261206": {
@@ -8234,7 +8298,53 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/PVHR/47220/20261206"
+  },
+  "47222": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T21:31:28+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T21:31:28+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-06T20:10:00+05:30",
+   "dimension": "2D",
+   "duration": 134,
+   "end": "2026-12-07T00:30:00+05:30",
+   "event_code": "ET00518647",
+   "first_seen": "2026-12-04T21:31:28+05:30",
+   "genre": "Drama,Family",
+   "language": "Tamil",
+   "movie": "Appakutty",
+   "poster": "appakutty-et00518647-1790152840",
+   "screen": "AUDI 02",
+   "start": "2026-12-06T19:25:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:25 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-04T21:31:28+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-04T21:31:28+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=mm55UVZ0AxM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518647/PVHR/47222/20261206"
   }
  },
- "_updated": "2026-12-04T21:20:51+05:30"
+ "_updated": "2026-12-04T21:31:28+05:30"
 }

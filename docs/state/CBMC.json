@@ -6,9 +6,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T15:01:12+05:30",
+     "history": [
+      [
+       "2026-12-04T11:40:55+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 202.49,
+     "sold_out_at": "2026-12-04T11:40:55+05:30",
      "soon_alerted": true,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T11:40:55+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -19,13 +29,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-04T11:40:55+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-04T10:50:53+05:30",
+     "sold_out_at": "2026-12-04T11:40:55+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-04T10:50:53+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-04T11:40:55+05:30"
     }
    },
    "cutoff": "2026-12-04T12:05:00+05:30",
@@ -170,9 +187,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T15:01:12+05:30",
+     "history": [
+      [
+       "2026-12-04T11:40:55+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 202.49,
+     "sold_out_at": "2026-12-04T11:40:55+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T11:40:55+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -451,7 +478,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T15:01:12+05:30",
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -1102,7 +1129,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T16:01:11+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -1113,7 +1140,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-04T13:50:00+05:30",
+   "cutoff": "2026-12-04T13:45:00+05:30",
    "dimension": "2D",
    "duration": 128,
    "end": "2026-12-05T00:30:00+05:30",
@@ -1124,10 +1151,10 @@
    "movie": "Hello Kadhal",
    "poster": "hello-kadhal-et00522212-1791875912",
    "screen": "AUDI03",
-   "start": "2026-12-04T13:35:00+05:30",
+   "start": "2026-12-04T13:30:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "01:35 PM",
+   "time": "01:30 PM",
    "trailer": "https://www.youtube.com/watch?v=w_xelqOAdRk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522212/CBMC/17206/20261204"
   },
@@ -1209,9 +1236,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T16:10:48+05:30",
+     "history": [
+      [
+       "2026-12-04T11:40:55+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-04T11:40:55+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1723,6 +1759,42 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/17237/20261204"
+  },
+  "17250": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T11:40:55+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-04T11:40:55+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-04T16:25:00+05:30",
+   "dimension": "2D",
+   "duration": 170,
+   "end": "2026-12-05T00:30:00+05:30",
+   "event_code": "ET00472260",
+   "first_seen": "2026-12-04T11:40:55+05:30",
+   "genre": "Adventure,Fantasy,Supernatural,Thriller",
+   "language": "Telugu",
+   "movie": "Vrushakarma",
+   "poster": "vrushakarma-et00472260-1792574134",
+   "screen": "AUDI03",
+   "start": "2026-12-04T16:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "04:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=R3AzRsIqxb0",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00472260/CBMC/17250/20261204"
   }
  },
  "20261205": {
@@ -1974,7 +2046,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-05T10:45:00+05:30",
+   "cutoff": "2026-12-05T10:40:00+05:30",
    "dimension": "2D",
    "duration": 152,
    "end": "2026-12-06T00:30:00+05:30",
@@ -1985,10 +2057,10 @@
    "movie": "Hail Mary",
    "poster": "hail-mary-et00526356-1795003073",
    "screen": "AUDI03",
-   "start": "2026-12-05T10:30:00+05:30",
+   "start": "2026-12-05T10:25:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:30 AM",
+   "time": "10:25 AM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -2008,9 +2080,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T15:01:12+05:30",
+     "history": [
+      [
+       "2026-12-04T11:40:55+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 202.49,
+     "sold_out_at": "2026-12-04T11:40:55+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T11:40:55+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -2978,7 +3060,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-05T13:50:00+05:30",
+   "cutoff": "2026-12-05T13:45:00+05:30",
    "dimension": "2D",
    "duration": 128,
    "end": "2026-12-06T00:30:00+05:30",
@@ -2989,10 +3071,10 @@
    "movie": "Hello Kadhal",
    "poster": "hello-kadhal-et00522212-1791875912",
    "screen": "AUDI03",
-   "start": "2026-12-05T13:35:00+05:30",
+   "start": "2026-12-05T13:30:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "01:35 PM",
+   "time": "01:30 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -3557,6 +3639,42 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/CBMC/17248/20261205"
+  },
+  "17251": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T11:40:55+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-04T11:40:55+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-05T16:25:00+05:30",
+   "dimension": "2D",
+   "duration": 170,
+   "end": "2026-12-06T00:30:00+05:30",
+   "event_code": "ET00472260",
+   "first_seen": "2026-12-04T11:40:55+05:30",
+   "genre": "Adventure,Fantasy,Supernatural,Thriller",
+   "language": "Telugu",
+   "movie": "Vrushakarma",
+   "poster": "vrushakarma-et00472260-1792574134",
+   "screen": "AUDI03",
+   "start": "2026-12-05T16:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "04:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=R3AzRsIqxb0",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00472260/CBMC/17251/20261205"
   }
  },
  "20261206": {
@@ -3808,7 +3926,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-06T10:45:00+05:30",
+   "cutoff": "2026-12-06T10:40:00+05:30",
    "dimension": "2D",
    "duration": 152,
    "end": "2026-12-07T00:30:00+05:30",
@@ -3819,10 +3937,10 @@
    "movie": "Hail Mary",
    "poster": "hail-mary-et00526356-1795003073",
    "screen": "AUDI03",
-   "start": "2026-12-06T10:30:00+05:30",
+   "start": "2026-12-06T10:25:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:30 AM",
+   "time": "10:25 AM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -3842,9 +3960,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T15:01:12+05:30",
+     "history": [
+      [
+       "2026-12-04T11:40:55+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 202.49,
+     "sold_out_at": "2026-12-04T11:40:55+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T11:40:55+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -4812,7 +4940,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-06T13:50:00+05:30",
+   "cutoff": "2026-12-06T13:45:00+05:30",
    "dimension": "2D",
    "duration": 128,
    "end": "2026-12-07T00:30:00+05:30",
@@ -4823,10 +4951,10 @@
    "movie": "Hello Kadhal",
    "poster": "hello-kadhal-et00522212-1791875912",
    "screen": "AUDI03",
-   "start": "2026-12-06T13:35:00+05:30",
+   "start": "2026-12-06T13:30:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "01:35 PM",
+   "time": "01:30 PM",
    "tracked_by_rules": [
     {
      "cats": {
@@ -5391,6 +5519,42 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/CBMC/17249/20261206"
+  },
+  "17252": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T11:40:55+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-04T11:40:55+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-06T16:25:00+05:30",
+   "dimension": "2D",
+   "duration": 170,
+   "end": "2026-12-07T00:30:00+05:30",
+   "event_code": "ET00472260",
+   "first_seen": "2026-12-04T11:40:55+05:30",
+   "genre": "Adventure,Fantasy,Supernatural,Thriller",
+   "language": "Telugu",
+   "movie": "Vrushakarma",
+   "poster": "vrushakarma-et00472260-1792574134",
+   "screen": "AUDI03",
+   "start": "2026-12-06T16:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "04:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=R3AzRsIqxb0",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00472260/CBMC/17252/20261206"
   }
  },
  "20261217": {
@@ -7570,5 +7734,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-04T11:31:29+05:30"
+ "_updated": "2026-12-04T11:40:55+05:30"
 }

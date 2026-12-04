@@ -3343,14 +3343,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-04T22:01:11+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 183.8,
      "reopened_at": "2026-12-03T20:10:54+05:30",
      "sold_out_at": "2026-12-02T04:01:07+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-04T21:50:52+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-04T22:01:11+05:30"
     }
    },
    "cutoff": "2026-12-04T23:35:00+05:30",
@@ -4693,12 +4699,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-04T22:01:11+05:30",
+       "s",
+       "2",
+       "0"
       ]
      ],
      "price": 54.35,
+     "sold_out_at": "2026-12-04T22:01:11+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-04T18:31:30+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-04T22:01:11+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -4981,16 +4994,36 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
+     "history": [
+      [
+       "2026-12-04T22:01:11+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 59.43,
+     "sold_out_at": "2026-12-04T22:01:11+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T22:01:11+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
+     "history": [
+      [
+       "2026-12-04T22:01:11+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 202.49,
+     "sold_out_at": "2026-12-04T22:01:11+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T22:01:11+05:30"
     }
    },
    "cutoff": "2026-12-05T16:30:00+05:30",
@@ -6025,16 +6058,36 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-04T21:31:28+05:30",
+     "history": [
+      [
+       "2026-12-04T22:01:11+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-04T22:01:11+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T22:01:11+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-04T21:31:28+05:30",
+     "history": [
+      [
+       "2026-12-04T22:01:11+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 183.8,
+     "sold_out_at": "2026-12-04T22:01:11+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T22:01:11+05:30"
     }
    },
    "cutoff": "2026-12-05T20:10:00+05:30",
@@ -6064,6 +6117,98 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=mm55UVZ0AxM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518647/PVHR/47221/20261205"
+  },
+  "47224": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T22:01:11+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T22:01:11+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-05T16:30:00+05:30",
+   "dimension": "2D",
+   "duration": 134,
+   "end": "2026-12-06T00:30:00+05:30",
+   "event_code": "ET00518647",
+   "first_seen": "2026-12-04T22:01:11+05:30",
+   "genre": "Drama,Family",
+   "language": "Tamil",
+   "movie": "Appakutty",
+   "poster": "appakutty-et00518647-1790152840",
+   "screen": "AUDI 07",
+   "start": "2026-12-05T15:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:45 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-04T22:01:11+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-04T22:01:11+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=mm55UVZ0AxM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518647/PVHR/47224/20261205"
+  },
+  "47225": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T22:01:11+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T22:01:11+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-05T20:10:00+05:30",
+   "dimension": "2D",
+   "duration": 128,
+   "end": "2026-12-06T00:30:00+05:30",
+   "event_code": "ET00522212",
+   "first_seen": "2026-12-04T22:01:11+05:30",
+   "genre": "Comedy,Romantic",
+   "language": "Tamil",
+   "movie": "Hello Kadhal",
+   "poster": "hello-kadhal-et00522212-1791875912",
+   "screen": "AUDI 02",
+   "start": "2026-12-05T19:25:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "07:25 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-04T22:01:11+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-04T22:01:11+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=w_xelqOAdRk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522212/PVHR/47225/20261205"
   }
  },
  "20261206": {
@@ -7432,16 +7577,36 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
+     "history": [
+      [
+       "2026-12-04T22:01:11+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 59.43,
+     "sold_out_at": "2026-12-04T22:01:11+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T22:01:11+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
+     "history": [
+      [
+       "2026-12-04T22:01:11+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 202.49,
+     "sold_out_at": "2026-12-04T22:01:11+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T22:01:11+05:30"
     }
    },
    "cutoff": "2026-12-06T16:30:00+05:30",
@@ -8351,16 +8516,36 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-04T21:31:28+05:30",
+     "history": [
+      [
+       "2026-12-04T22:01:11+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-04T22:01:11+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T22:01:11+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-04T21:31:28+05:30",
+     "history": [
+      [
+       "2026-12-04T22:01:11+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 183.8,
+     "sold_out_at": "2026-12-04T22:01:11+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-04T22:01:11+05:30"
     }
    },
    "cutoff": "2026-12-06T20:10:00+05:30",
@@ -8390,7 +8575,99 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=mm55UVZ0AxM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518647/PVHR/47222/20261206"
+  },
+  "47223": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T22:01:11+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T22:01:11+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-06T16:30:00+05:30",
+   "dimension": "2D",
+   "duration": 134,
+   "end": "2026-12-07T00:30:00+05:30",
+   "event_code": "ET00518647",
+   "first_seen": "2026-12-04T22:01:11+05:30",
+   "genre": "Drama,Family",
+   "language": "Tamil",
+   "movie": "Appakutty",
+   "poster": "appakutty-et00518647-1790152840",
+   "screen": "AUDI 07",
+   "start": "2026-12-06T15:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:45 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-04T22:01:11+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-04T22:01:11+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=mm55UVZ0AxM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518647/PVHR/47223/20261206"
+  },
+  "47226": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T22:01:11+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-04T22:01:11+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-06T20:10:00+05:30",
+   "dimension": "2D",
+   "duration": 128,
+   "end": "2026-12-07T00:30:00+05:30",
+   "event_code": "ET00522212",
+   "first_seen": "2026-12-04T22:01:11+05:30",
+   "genre": "Comedy,Romantic",
+   "language": "Tamil",
+   "movie": "Hello Kadhal",
+   "poster": "hello-kadhal-et00522212-1791875912",
+   "screen": "AUDI 02",
+   "start": "2026-12-06T19:25:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "07:25 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-04T22:01:11+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-04T22:01:11+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=w_xelqOAdRk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522212/PVHR/47226/20261206"
   }
  },
- "_updated": "2026-12-04T21:50:52+05:30"
+ "_updated": "2026-12-04T22:01:11+05:30"
 }

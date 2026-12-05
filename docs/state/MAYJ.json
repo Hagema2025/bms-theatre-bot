@@ -2325,12 +2325,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-05T23:31:20+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-05T21:50:56+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-05T23:31:20+05:30"
     }
    },
    "cutoff": "2026-12-06T00:00:00+05:30",
@@ -2616,12 +2622,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-05T23:31:20+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-05T22:31:25+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-05T23:31:20+05:30"
     }
    },
    "cutoff": "2026-12-06T00:09:00+05:30",
@@ -3966,6 +3978,8 @@
    "language": "Tamil",
    "movie": "Scene",
    "poster": "scene-et00516631-1793771165",
+   "removed": true,
+   "removed_at": "2026-12-05T23:31:20+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-06T23:55:00+05:30",
    "subs": "",
@@ -4371,6 +4385,8 @@
    "language": "Hindi",
    "movie": "MaatruBhumi: May War Rest in Peace",
    "poster": "maatrubhumi-may-war-rest-in-peace-et00452351-1796383322",
+   "removed": true,
+   "removed_at": "2026-12-05T23:31:20+05:30",
    "screen": "SCREEN 9",
    "start": "2026-12-06T14:20:00+05:30",
    "subs": "",
@@ -4557,6 +4573,8 @@
    "language": "Hindi",
    "movie": "Eetha",
    "poster": "eetha-et00502500-1796366075",
+   "removed": true,
+   "removed_at": "2026-12-05T23:31:20+05:30",
    "screen": "SCREEN 12",
    "start": "2026-12-06T14:30:00+05:30",
    "subs": "",
@@ -5470,6 +5488,37 @@
    "time": "08:50 PM",
    "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/MAYJ/243743/20261206"
+  },
+  "243879": {
+   "censor": "U",
+   "classes": {
+    "FIRST CLASS 3D": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T23:31:20+05:30",
+     "price": 219.2,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-06T13:10:00+05:30",
+   "dimension": "3D",
+   "duration": 195,
+   "end": "2026-12-07T00:30:00+05:30",
+   "event_code": "ET00523997",
+   "first_seen": "2026-12-05T23:31:20+05:30",
+   "genre": "Action,Adventure,Drama",
+   "language": "Tamil",
+   "movie": "Ramayana",
+   "poster": "namit-malhotra-s-ramayana-et00523997-1793000094",
+   "screen": "SCREEN 12",
+   "start": "2026-12-06T13:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "01:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523997/MAYJ/243879/20261206"
   }
  },
  "20261207": {
@@ -9448,5 +9497,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518313/MAYJ/243878/20261210"
   }
  },
- "_updated": "2026-12-05T23:20:49+05:30"
+ "_updated": "2026-12-05T23:31:20+05:30"
 }

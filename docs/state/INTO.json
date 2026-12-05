@@ -1015,9 +1015,19 @@
     "EXECUTIVE": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
+     "history": [
+      [
+       "2026-12-05T19:31:21+05:30",
+       "s",
+       "0",
+       "2"
+      ]
+     ],
      "price": 59.43,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-05T19:31:21+05:30",
+     "soon_alerted": true,
+     "status": "2",
+     "status_changed_at": "2026-12-05T19:31:21+05:30"
     }
    },
    "cutoff": "2026-12-05T20:25:00+05:30",
@@ -1482,12 +1492,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-05T19:31:21+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-05T13:31:29+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-05T19:31:21+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "0",
@@ -1498,13 +1514,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-05T19:31:21+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-05T19:10:46+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-05T19:10:46+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-05T19:31:21+05:30"
     }
    },
    "cutoff": "2026-12-05T20:05:00+05:30",
@@ -4790,12 +4812,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-05T19:31:21+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-05T19:20:46+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-05T19:31:21+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "0",
@@ -5296,14 +5324,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-05T19:31:21+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 61.74,
-     "reopened_at": "2026-12-05T14:10:51+05:30",
+     "reopened_at": "2026-12-05T19:31:21+05:30",
      "sold_out_at": "2026-12-05T14:31:25+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-05T14:31:25+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-05T19:31:21+05:30"
     }
    },
    "cutoff": "2026-12-06T23:25:00+05:30",
@@ -8002,6 +8036,8 @@
    "language": "Hindi",
    "movie": "Eetha",
    "poster": "eetha-et00502500-1796366075",
+   "removed": true,
+   "removed_at": "2026-12-05T19:31:21+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-08T12:20:00+05:30",
    "subs": "ENG subs",
@@ -8059,6 +8095,8 @@
    "language": "Telugu",
    "movie": "Alias Rukmini",
    "poster": "alias-rukmini-et00521603-1792393208",
+   "removed": true,
+   "removed_at": "2026-12-05T19:31:21+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-08T15:50:00+05:30",
    "subs": "ENG subs",
@@ -8095,6 +8133,8 @@
    "language": "Hindi",
    "movie": "Eetha",
    "poster": "eetha-et00502500-1796366075",
+   "removed": true,
+   "removed_at": "2026-12-05T19:31:21+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-08T19:00:00+05:30",
    "subs": "ENG subs",
@@ -8131,6 +8171,8 @@
    "language": "Hindi",
    "movie": "Eetha",
    "poster": "eetha-et00502500-1796366075",
+   "removed": true,
+   "removed_at": "2026-12-05T19:31:21+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-08T22:30:00+05:30",
    "subs": "ENG subs",
@@ -13696,14 +13738,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-05T19:31:21+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 121.74,
      "reopened_at": "2026-12-05T16:50:57+05:30",
-     "sold_out_at": "2026-12-05T14:40:54+05:30",
+     "sold_out_at": "2026-12-05T19:31:21+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-05T16:50:57+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-05T19:31:21+05:30"
     }
    },
    "cutoff": "2026-12-20T10:50:00+05:30",
@@ -13737,5 +13785,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93323/20261220"
   }
  },
- "_updated": "2026-12-05T19:20:46+05:30"
+ "_updated": "2026-12-05T19:31:21+05:30"
 }

@@ -315,7 +315,7 @@
       ]
      ],
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-04T22:40:50+05:30"
     },
@@ -2474,21 +2474,13 @@
    "language": "Tamil",
    "movie": "Train",
    "poster": "train-et00522201-1791948883",
+   "removed": true,
+   "removed_at": "2026-12-05T20:20:57+05:30",
    "screen": "AUDI01",
    "start": "2026-12-05T19:55:00+05:30",
    "subs": "",
    "tags": [],
    "time": "07:55 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-03T16:01:11+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-03T16:01:11+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=RpjvbsqyUUQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522201/CBMC/17213/20261205"
   },
@@ -14638,5 +14630,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-05T20:10:49+05:30"
+ "_updated": "2026-12-05T20:20:57+05:30"
 }

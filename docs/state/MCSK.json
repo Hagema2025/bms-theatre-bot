@@ -258,7 +258,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-05T18:40:51+05:30"
     },
@@ -275,7 +275,7 @@
      ],
      "price": 54.35,
      "reopened_at": "2026-12-05T20:20:57+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3",
      "status_changed_at": "2026-12-05T20:20:57+05:30"
     }
@@ -954,21 +954,13 @@
    "language": "Tamil",
    "movie": "Hello Kadhal",
    "poster": "hello-kadhal-et00522212-1791875912",
+   "removed": true,
+   "removed_at": "2026-12-05T20:40:58+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-05T22:40:00+05:30",
    "subs": "",
    "tags": [],
    "time": "10:40 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "SPECIAL": "2026-12-03T21:20:54+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-03T21:20:54+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=w_xelqOAdRk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522212/MCSK/17501/20261205"
   },
@@ -1213,6 +1205,52 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/MCSK/17511/20261205"
+  },
+  "17562": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T20:40:58+05:30",
+     "price": 183.8,
+     "soon_alerted": true,
+     "status": "3"
+    },
+    "SPECIAL": {
+     "first_seen_status": "2",
+     "first_seen_time": "2026-12-05T20:40:58+05:30",
+     "price": 54.35,
+     "soon_alerted": true,
+     "status": "2"
+    }
+   },
+   "cutoff": "2026-12-05T23:25:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-06T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-05T20:40:58+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "SCREEN 4",
+   "start": "2026-12-05T22:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:40 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SPECIAL": "2026-12-05T20:40:58+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-05T20:40:58+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/MCSK/17562/20261205"
   }
  },
  "20261206": {
@@ -4032,5 +4070,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522212/MCSK/17561/20261209"
   }
  },
- "_updated": "2026-12-05T20:31:25+05:30"
+ "_updated": "2026-12-05T20:40:58+05:30"
 }

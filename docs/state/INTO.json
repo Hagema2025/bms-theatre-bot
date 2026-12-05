@@ -98,9 +98,18 @@
     "CLUB": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
+     "history": [
+      [
+       "2026-12-05T10:20:59+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T10:20:59+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "0",
@@ -181,7 +190,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -423,14 +432,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-05T10:20:59+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-05T09:31:21+05:30",
-     "sold_out_at": "2026-12-05T09:10:53+05:30",
+     "sold_out_at": "2026-12-05T10:20:59+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-05T09:31:21+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-05T10:20:59+05:30"
     }
    },
    "cutoff": "2026-12-05T13:25:00+05:30",
@@ -1043,13 +1058,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-05T10:20:59+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-05T10:01:10+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-05T10:10:52+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-05T10:20:59+05:30"
     }
    },
    "cutoff": "2026-12-05T10:50:00+05:30",
@@ -3174,12 +3195,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-05T10:20:59+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-05T10:10:52+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-05T10:20:59+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -6843,16 +6870,6 @@
     "BIGPIX"
    ],
    "time": "08:20 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-11-19T21:20:53+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-11-19T21:20:53+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93296/20261218"
   },
@@ -6948,16 +6965,6 @@
     "BIGPIX"
    ],
    "time": "11:45 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-11-19T21:20:53+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-11-19T21:20:53+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93297/20261218"
   },
@@ -7089,6 +7096,16 @@
     "BIGPIX"
    ],
    "time": "06:35 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-05T10:20:59+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-05T10:20:59+05:30"
+    }
+   ],
    "trailer": "https://m.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526312/INTO/93621/20261218"
   },
@@ -7220,6 +7237,16 @@
     "BIGPIX"
    ],
    "time": "10:00 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-05T10:20:59+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-05T10:20:59+05:30"
+    }
+   ],
    "trailer": "https://m.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526312/INTO/93622/20261218"
   }
@@ -7655,16 +7682,6 @@
     "BIGPIX"
    ],
    "time": "01:30 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-11-19T21:20:53+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-11-19T21:20:53+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93298/20261219"
   },
@@ -7772,16 +7789,6 @@
     "BIGPIX"
    ],
    "time": "04:55 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-11-19T21:20:53+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-11-19T21:20:53+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93300/20261219"
   },
@@ -7895,16 +7902,6 @@
     "BIGPIX"
    ],
    "time": "08:20 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-11-19T21:20:53+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-11-19T21:20:53+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93302/20261219"
   },
@@ -8109,16 +8106,6 @@
     "BIGPIX"
    ],
    "time": "11:45 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-11-19T21:31:22+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-11-19T21:31:22+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93303/20261219"
   },
@@ -8183,16 +8170,6 @@
     "BIGPIX"
    ],
    "time": "10:05 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-11-20T23:10:54+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-11-20T23:10:54+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93325/20261219"
   }
@@ -8420,16 +8397,6 @@
     "BIGPIX"
    ],
    "time": "01:30 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-11-20T12:01:04+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-11-20T12:01:04+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93319/20261220"
   },
@@ -8525,16 +8492,6 @@
     "BIGPIX"
    ],
    "time": "04:55 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-11-20T12:01:04+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-11-20T12:01:04+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93320/20261220"
   },
@@ -8690,16 +8647,6 @@
     "BIGPIX"
    ],
    "time": "08:20 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-11-20T12:01:04+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-11-20T12:01:04+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93321/20261220"
   },
@@ -8831,16 +8778,6 @@
     "BIGPIX"
    ],
    "time": "11:45 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-11-20T12:01:04+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-11-20T12:01:04+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93322/20261220"
   },
@@ -9069,19 +9006,9 @@
     "BIGPIX"
    ],
    "time": "10:05 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-11-20T12:01:04+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-11-20T12:01:04+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93323/20261220"
   }
  },
- "_updated": "2026-12-05T10:10:52+05:30"
+ "_updated": "2026-12-05T10:20:59+05:30"
 }

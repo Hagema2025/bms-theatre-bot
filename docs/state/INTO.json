@@ -5583,14 +5583,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-05T23:40:53+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 61.74,
      "reopened_at": "2026-12-05T22:01:05+05:30",
-     "sold_out_at": "2026-12-05T21:50:56+05:30",
+     "sold_out_at": "2026-12-05T23:40:53+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-05T22:01:05+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-05T23:40:53+05:30"
     }
    },
    "cutoff": "2026-12-06T23:25:00+05:30",
@@ -6677,13 +6683,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-05T23:40:53+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 59.43,
+     "reopened_at": "2026-12-05T23:40:53+05:30",
      "sold_out_at": "2026-12-05T23:31:20+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-05T23:31:20+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-05T23:40:53+05:30"
     }
    },
    "cutoff": "2026-12-07T13:30:00+05:30",
@@ -6774,12 +6787,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-05T23:40:53+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 59.43,
+     "sold_out_at": "2026-12-05T23:40:53+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-05T18:40:51+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-05T23:40:53+05:30"
     }
    },
    "cutoff": "2026-12-07T20:25:00+05:30",
@@ -9253,9 +9273,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T16:10:49+05:30",
+     "history": [
+      [
+       "2026-12-05T23:40:53+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2026-12-05T23:40:53+05:30"
     }
    },
    "cutoff": "2026-12-09T10:50:00+05:30",
@@ -9481,9 +9510,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T16:10:49+05:30",
+     "history": [
+      [
+       "2026-12-05T23:40:53+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2026-12-05T23:40:53+05:30"
     }
    },
    "cutoff": "2026-12-09T12:55:00+05:30",
@@ -9553,9 +9591,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T16:10:49+05:30",
+     "history": [
+      [
+       "2026-12-05T23:40:53+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2026-12-05T23:40:53+05:30"
     }
    },
    "cutoff": "2026-12-09T19:15:00+05:30",
@@ -9661,9 +9708,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T16:20:48+05:30",
+     "history": [
+      [
+       "2026-12-05T23:40:53+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2026-12-05T23:40:53+05:30"
     }
    },
    "cutoff": "2026-12-09T16:45:00+05:30",
@@ -9733,9 +9789,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T16:20:48+05:30",
+     "history": [
+      [
+       "2026-12-05T23:40:53+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2026-12-05T23:40:53+05:30"
     }
    },
    "cutoff": "2026-12-09T23:25:00+05:30",
@@ -9949,9 +10014,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T16:20:48+05:30",
+     "history": [
+      [
+       "2026-12-05T23:40:53+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T23:40:53+05:30"
     }
    },
    "cutoff": "2026-12-09T16:30:00+05:30",
@@ -10021,9 +10095,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T16:20:48+05:30",
+     "history": [
+      [
+       "2026-12-05T23:40:53+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T23:40:53+05:30"
     }
    },
    "cutoff": "2026-12-09T23:00:00+05:30",
@@ -10057,9 +10140,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T16:20:48+05:30",
+     "history": [
+      [
+       "2026-12-05T23:40:53+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T23:40:53+05:30"
     }
    },
    "cutoff": "2026-12-09T13:05:00+05:30",
@@ -10093,9 +10185,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T16:20:48+05:30",
+     "history": [
+      [
+       "2026-12-05T23:40:53+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T23:40:53+05:30"
     }
    },
    "cutoff": "2026-12-09T16:35:00+05:30",
@@ -10129,9 +10230,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T16:20:48+05:30",
+     "history": [
+      [
+       "2026-12-05T23:40:53+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T23:40:53+05:30"
     }
    },
    "cutoff": "2026-12-09T19:45:00+05:30",
@@ -10165,9 +10275,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T16:20:48+05:30",
+     "history": [
+      [
+       "2026-12-05T23:40:53+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T23:40:53+05:30"
     }
    },
    "cutoff": "2026-12-09T23:15:00+05:30",
@@ -10493,9 +10612,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T16:20:48+05:30",
+     "history": [
+      [
+       "2026-12-05T23:40:53+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T23:40:53+05:30"
     }
    },
    "cutoff": "2026-12-09T19:15:00+05:30",
@@ -10610,9 +10738,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T21:11:00+05:30",
+     "history": [
+      [
+       "2026-12-05T23:40:53+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T23:40:53+05:30"
     }
    },
    "cutoff": "2026-12-09T10:35:00+05:30",
@@ -14761,5 +14898,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93323/20261220"
   }
  },
- "_updated": "2026-12-05T23:31:20+05:30"
+ "_updated": "2026-12-05T23:40:53+05:30"
 }

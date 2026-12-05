@@ -871,6 +871,10 @@ def reconcile_scanned_state(state, scanned, present_shows, seen, now,
                 continue
             for sid, show in shows.items():
                 if (venue, date_code, sid) not in present_shows:
+                    if show.get("removed") or not alerts_over(show, now):
+                        removed_rule_marks = show.pop("tracked_by_rules", [])
+                        if removed_rule_marks:
+                            logging.info(f"🧹 Removed {len(removed_rule_marks)} rule tracking mark(s) from removed show {venue} {date_code}/{sid}")
                     if not alerts_over(show, now) and not show.get("removed"):
                         show["removed"] = True
                         show["removed_at"] = now.isoformat(timespec="seconds")

@@ -170,7 +170,7 @@ def console_print(message):
 
 console_print("🤖 BookMyShow alert scanner module loaded.")
 console_print(f"⚙️ Reminder: {REMINDER_MINUTES} minutes before show")
-console_print(f"⚙️ Maximum dates to scan: {MAX_DATES}")
+console_print(f"⚙️ Near-term dates per theatre: {MAX_DATES} (available rule dates are added)")
 console_print(f"⚙️ Theatres configured: {len(TARGET_THEATRES)}")
 console_print(f"⚙️ History cap per seat class: {HISTORY_MAX or 'none'}")
 
@@ -756,9 +756,30 @@ def check_category(venue, day, child, show, cat, duration, clean_title, vstate, 
     }
 
 
-def scan(session, state, now):
-    """Check every bookable date at every theatre.
+def rule_date_matches(rule, venue, date_code):
+    """Check only the venue/day/date parts of a rule before fetching its showtimes."""
+    venues = [str(v).upper() for v in (rule.get("venues") or [])]
+    if venues and venue not in venues:
+        return False
+    try:
+        dow = (datetime.strptime(date_code, "%Y%m%d").weekday() + 1) % 7
+    except (TypeError, ValueError):
+        return False
+    days = rule.get("days") or []
+    try:
+        if days and dow not in {int(day) for day in days}:
+            return False
+    except (TypeError, ValueError):
+        return False
+    d_from = str(rule.get("from") or "").replace("-", "")
+    d_to = str(rule.get("to") or "").replace("-", "")
+    return not ((d_from and date_code < d_from) or (d_to and date_code > d_to))
+
+
+def scan(session, state, now, rules=None):
+    """Check near-term dates plus available dates needed by enabled rules.
     Returns (hits, stats, changes). stats is {venue: {"ok": n, "failed": n}}."""
+    rules = rules or []
     hits, keys, changes = [], set(), []
     stats = {venue: {"ok": 0, "failed": 0} for venue in TARGET_THEATRES}
     seen, present_shows, scanned = set(), set(), set()
@@ -770,8 +791,10 @@ def scan(session, state, now):
 
     for venue in TARGET_THEATRES:
         vstate = state[venue]
-        dates, done = [now.strftime("%Y%m%d")], set()
-        while dates and len(done) < MAX_DATES:
+        today = now.strftime("%Y%m%d")
+        dates, done = [today], set()
+        expanded_dates = False
+        while dates:
             date_code = dates.pop(0)
             if date_code in done:
                 continue
@@ -802,9 +825,18 @@ def scan(session, state, now):
             observed_shows.update({(venue, d, sid): meta for d, sid, meta in iter_schedule_records(data)})
             collect_prices(venue, data)
 
-            if len(done) == 1:
-                dates += [d.get("DateCode") for d in data.get("ShowDatesArray") or []
-                          if d.get("DateCode") and not d.get("isDisabled")]
+            if not expanded_dates:
+                expanded_dates = True
+                available = sorted({str(d.get("DateCode")) for d in data.get("ShowDatesArray") or []
+                                    if d.get("DateCode") and not d.get("isDisabled")
+                                    and str(d.get("DateCode")) > today})
+                near_term = set(available[:max(0, MAX_DATES - 1)])
+                rule_dates = {d for d in available
+                              if any(rule_date_matches(rule, venue, d) for rule in rules)}
+                dates.extend(d for d in available if d in near_term or d in rule_dates)
+                extra_dates = len(rule_dates - near_term)
+                if extra_dates:
+                    logging.info(f"📅 {venue}: adding {extra_dates} later date(s) for enabled rules")
 
             for day, child, show, cat, duration, clean_title, _ev in iter_categories(data):
                 try:
@@ -1493,7 +1525,7 @@ def main():
     try:
         session = bms_req.Session(impersonate="chrome")
         try:
-            hits, stats, changes = scan(session, state, now)
+            hits, stats, changes = scan(session, state, now, list(rules_by_id.values()))
         finally:
             session.close()
         ok     = sum(s["ok"] for s in stats.values())

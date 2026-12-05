@@ -1473,6 +1473,13 @@
    "language": "Tamil",
    "movie": "Train",
    "poster": "train-et00522201-1791948883",
+   "removed": true,
+   "removed_at": "2026-12-05T14:50:53+05:30",
+   "rescheduled_to": {
+    "date": "20261206",
+    "session": "27183",
+    "time": "07:20 PM"
+   },
    "screen": "SCREEN 5",
    "start": "2026-12-06T19:20:00+05:30",
    "subs": "",
@@ -1494,7 +1501,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-06T23:15:00+05:30",
+   "cutoff": "2026-12-06T23:30:00+05:30",
    "dimension": "2D",
    "duration": 147,
    "end": "2026-12-07T00:30:00+05:30",
@@ -1504,17 +1511,123 @@
    "language": "Tamil",
    "movie": "Train",
    "poster": "train-et00522201-1791948883",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-05T14:40:54+05:30",
-   "screen": "SCREEN 5",
-   "start": "2026-12-06T22:30:00+05:30",
+   "restored_at": "2026-12-05T14:50:53+05:30",
+   "screen": "SCREEN 1",
+   "start": "2026-12-06T22:45:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY ATMOS"
    ],
-   "time": "10:30 PM",
+   "time": "10:45 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-05T14:50:53+05:30",
+     "new": "10:45 PM",
+     "old": "10:30 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=RpjvbsqyUUQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522201/TVHP/27074/20261206"
+  },
+  "27182": {
+   "censor": "U",
+   "classes": {
+    "ELITE+3D": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T14:50:53+05:30",
+     "price": 218.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-06T22:55:00+05:30",
+   "dimension": "3D",
+   "duration": 195,
+   "end": "2026-12-07T00:30:00+05:30",
+   "event_code": "ET00523997",
+   "first_seen": "2026-12-05T14:50:53+05:30",
+   "genre": "Action,Adventure,Drama",
+   "language": "Tamil",
+   "movie": "Ramayana",
+   "poster": "namit-malhotra-s-ramayana-et00523997-1793000094",
+   "screen": "SCREEN 2",
+   "start": "2026-12-06T22:10:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "10:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523997/TVHP/27182/20261206"
+  },
+  "27183": {
+   "censor": "UA16+",
+   "classes": {
+    "ELITE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T14:50:53+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-06T20:05:00+05:30",
+   "dimension": "2D",
+   "duration": 147,
+   "end": "2026-12-07T00:30:00+05:30",
+   "event_code": "ET00522201",
+   "first_seen": "2026-12-05T14:50:53+05:30",
+   "genre": "Action,Thriller",
+   "language": "Tamil",
+   "movie": "Train",
+   "poster": "train-et00522201-1791948883",
+   "rescheduled_from": {
+    "date": "20261206",
+    "session": "27073",
+    "time": "07:20 PM"
+   },
+   "screen": "SCREEN 1",
+   "start": "2026-12-06T19:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "07:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=RpjvbsqyUUQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522201/TVHP/27183/20261206"
+  },
+  "27184": {
+   "censor": "U",
+   "classes": {
+    "ELITE+3D": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T14:50:53+05:30",
+     "price": 218.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-06T20:15:00+05:30",
+   "dimension": "3D",
+   "duration": 195,
+   "end": "2026-12-07T00:30:00+05:30",
+   "event_code": "ET00523997",
+   "first_seen": "2026-12-05T14:50:53+05:30",
+   "genre": "Action,Adventure,Drama",
+   "language": "Tamil",
+   "movie": "Ramayana",
+   "poster": "namit-malhotra-s-ramayana-et00523997-1793000094",
+   "screen": "SCREEN 5",
+   "start": "2026-12-06T19:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "07:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523997/TVHP/27184/20261206"
   }
  },
  "20261207": {
@@ -1663,6 +1776,8 @@
    "language": "Tamil",
    "movie": "Ramayana",
    "poster": "namit-malhotra-s-ramayana-et00518313-1792999979",
+   "removed": true,
+   "removed_at": "2026-12-05T14:50:53+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-07T18:15:00+05:30",
    "subs": "",
@@ -2106,6 +2221,35 @@
    "time": "10:30 PM",
    "trailer": "https://www.youtube.com/watch?v=RpjvbsqyUUQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522201/TVHP/27093/20261207"
+  },
+  "27186": {
+   "censor": "U",
+   "classes": {
+    "ELITE+3D": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T14:50:53+05:30",
+     "price": 218.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-07T19:00:00+05:30",
+   "dimension": "3D",
+   "duration": 195,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00523997",
+   "first_seen": "2026-12-05T14:50:53+05:30",
+   "genre": "Action,Adventure,Drama",
+   "language": "Tamil",
+   "movie": "Ramayana",
+   "poster": "namit-malhotra-s-ramayana-et00523997-1793000094",
+   "screen": "SCREEN 2",
+   "start": "2026-12-07T18:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523997/TVHP/27186/20261207"
   }
  },
  "20261208": {
@@ -2254,6 +2398,8 @@
    "language": "Tamil",
    "movie": "Ramayana",
    "poster": "namit-malhotra-s-ramayana-et00518313-1792999979",
+   "removed": true,
+   "removed_at": "2026-12-05T14:50:53+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-08T18:05:00+05:30",
    "subs": "",
@@ -2697,6 +2843,35 @@
    "time": "10:20 PM",
    "trailer": "https://www.youtube.com/watch?v=RpjvbsqyUUQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522201/TVHP/27112/20261208"
+  },
+  "27187": {
+   "censor": "U",
+   "classes": {
+    "ELITE+3D": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T14:50:53+05:30",
+     "price": 218.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-08T18:50:00+05:30",
+   "dimension": "3D",
+   "duration": 195,
+   "end": "2026-12-09T00:30:00+05:30",
+   "event_code": "ET00523997",
+   "first_seen": "2026-12-05T14:50:53+05:30",
+   "genre": "Action,Adventure,Drama",
+   "language": "Tamil",
+   "movie": "Ramayana",
+   "poster": "namit-malhotra-s-ramayana-et00523997-1793000094",
+   "screen": "SCREEN 2",
+   "start": "2026-12-08T18:05:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:05 PM",
+   "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523997/TVHP/27187/20261208"
   }
  },
  "20261209": {
@@ -2845,6 +3020,8 @@
    "language": "Tamil",
    "movie": "Ramayana",
    "poster": "namit-malhotra-s-ramayana-et00518313-1792999979",
+   "removed": true,
+   "removed_at": "2026-12-05T14:50:53+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-09T18:10:00+05:30",
    "subs": "",
@@ -3288,7 +3465,36 @@
    "time": "10:25 PM",
    "trailer": "https://www.youtube.com/watch?v=RpjvbsqyUUQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522201/TVHP/27131/20261209"
+  },
+  "27188": {
+   "censor": "U",
+   "classes": {
+    "ELITE+3D": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T14:50:53+05:30",
+     "price": 218.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-09T19:05:00+05:30",
+   "dimension": "3D",
+   "duration": 195,
+   "end": "2026-12-10T00:30:00+05:30",
+   "event_code": "ET00523997",
+   "first_seen": "2026-12-05T14:50:53+05:30",
+   "genre": "Action,Adventure,Drama",
+   "language": "Tamil",
+   "movie": "Ramayana",
+   "poster": "namit-malhotra-s-ramayana-et00523997-1793000094",
+   "screen": "SCREEN 2",
+   "start": "2026-12-09T18:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523997/TVHP/27188/20261209"
   }
  },
- "_updated": "2026-12-05T14:40:54+05:30"
+ "_updated": "2026-12-05T14:50:53+05:30"
 }

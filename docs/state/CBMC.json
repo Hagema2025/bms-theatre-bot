@@ -959,9 +959,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T15:01:12+05:30",
+     "history": [
+      [
+       "2026-12-05T12:50:48+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T12:50:48+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1265,21 +1274,13 @@
    "language": "Tamil",
    "movie": "O.M Operation Mole",
    "poster": "om-operation-mole-et00504901-1794917895",
+   "removed": true,
+   "removed_at": "2026-12-05T12:50:48+05:30",
    "screen": "AUDI07",
    "start": "2026-12-05T12:25:00+05:30",
    "subs": "",
    "tags": [],
    "time": "12:25 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-03T15:01:12+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-03T15:01:12+05:30"
-    }
-   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00504901/CBMC/17138/20261205"
   },
@@ -1736,13 +1737,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-05T12:50:48+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-05T12:40:57+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-05T12:40:57+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-05T12:50:48+05:30"
     }
    },
    "cutoff": "2026-12-05T13:45:00+05:30",
@@ -1797,12 +1804,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-05T12:50:48+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-04T23:31:28+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-05T12:50:48+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -8334,12 +8347,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-05T12:50:48+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 233.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-05T10:31:28+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-05T12:50:48+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -8579,5 +8598,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-05T12:40:57+05:30"
+ "_updated": "2026-12-05T12:50:48+05:30"
 }

@@ -12,7 +12,7 @@ html,body{margin:0;min-height:100%;background:var(--bg);color:var(--fg)}
 body{font:15px/1.45 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);background:radial-gradient(ellipse at 50% -18%,rgba(245,189,89,.16),transparent 43%),radial-gradient(ellipse at 100% 28%,rgba(76,119,190,.10),transparent 34%),var(--bg)}
 header{padding:28px 18px 22px;max-width:760px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:14px}
 .brand{display:flex;align-items:center;gap:12px;min-width:0}
-.hero-mascot{width:88px;height:66px;flex:none;object-fit:contain;filter:drop-shadow(0 5px 12px rgba(55,119,198,.3))}
+
 .brand-mark{width:46px;height:46px;flex:none;display:grid;place-items:center;border-radius:15px;color:#17120a;font-size:20px;background:linear-gradient(145deg,var(--accent-2),#e99a25);box-shadow:0 8px 28px rgba(245,189,89,.2)}
 h1{font-size:23px;line-height:1.1;margin:0;font-weight:800;letter-spacing:-.045em}
 .subhead{color:var(--muted);font-size:12px;margin-top:5px}
@@ -198,6 +198,7 @@ main{max-width:760px;margin:0 auto;padding:2px 18px 36px}
 .tl-row.p:before{background:var(--rule)}
 .tl-row small{display:block;color:var(--muted);font-size:10px}
 .tl-note{font-size:11px;color:var(--accent-2);margin:2px 0 6px 2px}
+.tl-first-seen{margin:3px 0 7px;padding:7px 9px;border:1px solid rgba(80,214,173,.22);border-radius:9px;background:rgba(80,214,173,.06);color:#a8efd5;font-size:11px;font-weight:750}.tl-first-seen:first-child{margin-top:0}
 .closed-toggle{flex:none;padding:13px 14px;border:1px solid var(--line);border-radius:15px;background:rgba(23,34,53,.96);color:var(--muted);font:inherit;font-size:13px;font-weight:800;cursor:pointer;white-space:nowrap}
 .closed-toggle[aria-pressed="true"]{border-color:rgba(245,189,89,.5);background:rgba(245,189,89,.14);color:var(--accent-2)}
 .tb.cl{color:var(--muted);background:rgba(255,255,255,.06);border:1px solid var(--line)}
@@ -229,19 +230,21 @@ header:after{content:"";position:absolute;left:18px;right:18px;bottom:0;height:3
 .page-nav a{padding:7px 10px;border:1px solid var(--line);border-radius:999px;color:#dbe8fb;background:rgba(19,41,74,.72);font-size:11px;font-weight:800;text-decoration:none;white-space:nowrap}
 .page-nav a.active{border-color:rgba(230,73,85,.5);background:rgba(203,49,63,.2);color:#ffb5b9}
 .filter-bar{flex-wrap:wrap}
-@media(max-width:560px){header{flex-wrap:wrap}.page-nav{width:100%;justify-content:flex-start;padding-left:58px}}
+.mobile-picker{display:none}
+@media(max-width:600px){header{flex-wrap:wrap}.page-nav{order:4;width:100%;justify-content:space-between;padding-left:0}.mobile-page-nav{order:3}.nav-wrap{padding:8px 14px 0}.nav-label{padding:0 0 5px}.row{display:none}.mobile-picker{display:block;width:100%;margin:0 0 12px;padding:12px;border:1px solid rgba(142,186,255,.28);border-radius:12px;background:#102543;color:#f5f8ff;font:inherit;font-size:14px}.filter-bar{padding-left:14px;padding-right:14px}.tile{padding:12px}.tbadges{flex-wrap:wrap}}
 </style>
+<link rel="stylesheet" href="mobile-nav.css">
 </head>
 <body>
 <header>
   <div class="brand">
-    <img class="hero-mascot" src="hero-mascot.svg" alt="" aria-hidden="true">
     <div class="brand-mark" aria-hidden="true">🎫</div>
     <div>
       <h1>Ticket Alerts</h1>
       <div class="subhead">Track any seat category and get notified instantly</div>
     </div>
   </div>
+<select class="mobile-page-nav" aria-label="Navigate to page"><option value="">Navigate to…</option><option value="index.html" selected>Shows</option><option value="dashboard.html">Dashboard</option><option value="rules.html">Rules</option><option value="tracked.html">Tracked</option></select>
 <div class="page-nav" aria-label="Main navigation">
   <a class="active" href="index.html">🎟 Shows</a>
   <a href="dashboard.html">📊 Dashboard</a>
@@ -250,11 +253,14 @@ header:after{content:"";position:absolute;left:18px;right:18px;bottom:0;height:3
   <div id="upd"></div>
 </div></header>
 
+
 <div class="nav-wrap">
   <div class="nav-label">Choose a theatre</div>
   <nav class="row" id="venues" aria-label="Theatres"></nav>
+  <select class="mobile-picker" id="venue-select" aria-label="Choose a theatre"></select>
   <div class="nav-label">Select a date</div>
   <nav class="row" id="dates" aria-label="Dates"></nav>
+  <select class="mobile-picker" id="date-select" aria-label="Choose a date"></select>
 </div>
 
 <div class="filter-bar">
@@ -822,6 +828,8 @@ function selectableKeys() {
 function renderVenues() {
   setHtml($("venues"), Object.entries(THEATRES).map(([code, name]) =>
     `<button class="chip" data-v="${code}" aria-pressed="${code === S.venue}">${esc(name)}</button>`).join(""));
+  setHtml($("venue-select"), Object.entries(THEATRES).map(([code,name])=>`<option value="${esc(code)}">${esc(name)}</option>`).join(""));
+  $("venue-select").value=S.venue;
 }
 
 function datesFor(v) {
@@ -840,6 +848,8 @@ function renderDates() {
     const l = dateLabel(d);
     return `<button class="chip" data-d="${d}" aria-pressed="${d === S.date}">${l.day}<small>${l.base}</small></button>`;
   }).join(""));
+  setHtml($("date-select"), dates.map(d=>{const l=dateLabel(d);return `<option value="${d}">${esc(l.day)}, ${esc(l.base)}</option>`}).join("") || '<option value="">No dates available</option>');
+  $("date-select").value=S.date||""; $("date-select").disabled=!dates.length;
 }
 
 // ── Track / stop button (used inside the show sheet) ──────
@@ -1155,6 +1165,8 @@ function tileHtml(it) {
   + (tracked ? `<span class="tb man">✓ Tracking</span>` : "")
   + (pend ? `<span class="tb syn">… Syncing</span>` : "")
   + (s.removed ? `<span class="tb rm">Removed from BMS</span>` : "")
+  + (s.rescheduled_from ? `<span class="tb auto">Possible moved from ${esc(dateLabel(s.rescheduled_from.date).day)} ${esc(dateLabel(s.rescheduled_from.date).base)} · ${esc(s.rescheduled_from.time)}</span>` : "")
+  + (s.time_changes && s.time_changes.length ? `<span class="tb syn">Time changed</span>` : "")
   + (closed(s) ? `<span class="tb cl">Closed</span>` : "");
   return `<div class="${cls}" data-open="${key}" role="button" tabindex="0">
     <div class="t1">${box}<span class="tile-time">${esc(s.time)}</span>${subBadge(s)}</div>
@@ -1262,13 +1274,13 @@ const spanText = ms => {
 };
 // hk (optional): key used to remember whether this history is open between refreshes
 function historyHtml(c, hk) {
+  const firstSeen = c.first_seen_time ? `<div class="tl-first-seen">First seen · ${esc(fmtWhen(c.first_seen_time))}</div>` : "";
   const ev = [];
-  if (c.first_seen_time) ev.push({ t: c.first_seen_time, cls: "s" + (c.first_seen_status || ""), txt: `First seen · ${STATUS[c.first_seen_status] || ""}` });
   for (const h of (c.history || [])) {
     if (h[1] === "s") ev.push({ t: h[0], cls: "s" + h[3], txt: `${STATUS[h[2]] || h[2]} → ${STATUS[h[3]] || h[3]}` });
     else if (h[1] === "p") ev.push({ t: h[0], cls: "p", txt: `Price ₹${h[2]} → ₹${h[3]}` });
   }
-  if (ev.length < 2 && !c.sold_out_at) return "";
+  if (!ev.length && !c.sold_out_at) return firstSeen;
   ev.sort((a, b) => Date.parse(a.t) - Date.parse(b.t));
   let note = "";
 const firstSold = (c.history || []).find(h => h[1] === "s" && h[3] === "0");
@@ -1279,7 +1291,7 @@ if (firstSold && c.first_seen_time && c.first_seen_status !== "0") {
 }
   const rows = ev.map(e => `<div class="tl-row ${esc(e.cls)}">${esc(e.txt)}<small>${esc(fmtWhen(e.t))}</small></div>`).join("");
   const keep = hk ? ` data-hk="${esc(hk)}" ${typeof showOpen !== "undefined" && showOpen[hk] ? "open" : ""}` : "";
-  return `<details class="hist"${keep}><summary>History (${ev.length})</summary>${note}<div class="tl">${rows}</div></details>`;
+  return `${firstSeen}<details class="hist"${keep}><summary>History (${ev.length})</summary>${note}<div class="tl">${rows}</div></details>`;
 }
 
 function renderDetail() {
@@ -1304,7 +1316,9 @@ function renderDetail() {
 
   $("detail-title").textContent = s.movie || "Show";
   setHtml($("detail-body"), `
-    ${s.removed ? `<div class="removed-banner">🚫 This show was removed from BookMyShow${s.removed_at ? ` · ${esc(fmtWhen(s.removed_at))}` : ""}. Seat status below is from before it was removed.</div>` : ""}
+    ${s.removed ? `<div class="removed-banner">🚫 This show was removed from BookMyShow${s.removed_at ? ` · ${esc(fmtWhen(s.removed_at))}` : ""}.${s.rescheduled_to ? ` Possible schedule change: now listed ${esc(dateLabel(s.rescheduled_to.date).day)} ${esc(dateLabel(s.rescheduled_to.date).base)} at ${esc(s.rescheduled_to.time || "a different time")}.` : " A replacement show could not be confirmed."} Seat status below is from before it was removed.</div>` : ""}
+    ${s.rescheduled_from ? `<div class="removed-banner">↪ Possibly moved from ${esc(dateLabel(s.rescheduled_from.date).day)} ${esc(dateLabel(s.rescheduled_from.date).base)} at ${esc(s.rescheduled_from.time || "an earlier time")}.</div>` : ""}
+    ${(s.time_changes||[]).length ? `<div class="removed-banner">⏰ Showtime updated: ${(s.time_changes||[]).slice(-3).map(c=>`${esc(c.old)} → ${esc(c.new)}${c.at?` · ${esc(fmtWhen(c.at))}`:""}`).join(" · ")}</div>` : ""}
     <div class="panel-sub">${meta}</div>
     <div class="detail-time"><b>${esc(s.time)}</b><span>${dur}</span></div>
     ${tags ? `<div class="tags">${tags}</div>` : ""}
@@ -1454,6 +1468,10 @@ document.addEventListener("click", async e => {
 });
 
 document.addEventListener("change", e => {
+  if (e.target.id === "venue-select") {
+    S.venue=e.target.value;store.set("venue",S.venue);S.date=null;renderAll();load(S.venue).then(()=>{prunePending();renderAll()});return;
+  }
+  if (e.target.id === "date-select") { S.date=e.target.value||null;renderDates();renderFilters();renderList();return; }
   if (e.target.name === "track-mode") return updateCategoryMode();
   if (e.target.name === "sort-mode") {
     const [by, dir] = e.target.value.split("-");
@@ -1534,5 +1552,6 @@ setInterval(() => { if (!document.hidden && pruneSelection()) renderList(); }, 1
 renderAll();
 refreshAll();
 </script>
+<script defer src="mobile-nav.js"></script>
 </body>
 </html>

@@ -600,6 +600,26 @@ def iter_show_sessions(data):
                         yield str(date_code), str(session_id)
 
 
+def iter_schedule_records(data):
+    """Yield schedule metadata for shows, including sessions without seat classes."""
+    for day in data.get("ShowDetails") or []:
+        for ev in day.get("Event") or []:
+            for child in ev.get("ChildEvents") or []:
+                for show in child.get("ShowTimes") or []:
+                    sid = show.get("SessionId")
+                    date_code = show.get("ShowDateCode") or day.get("Date")
+                    start = parse_bms_time(show.get("ShowDateTime"))
+                    if sid and date_code:
+                        yield (str(date_code), str(sid), {
+                            "event_code": str(child.get("EventCode") or ""),
+                            "movie": str(ev.get("EventTitle") or ""),
+                            "language": str(child.get("EventLanguage") or ""),
+                            "dimension": str(child.get("EventDimension") or ""),
+                            "time": str(show.get("ShowTime") or ""),
+                            "start": start.isoformat(timespec="seconds") if start else "",
+                        })
+
+
 def register_shows(vstate, venue, data, now):
     """Keep one entry per show under vstate[date][session]. Returns showtime changes found."""
     changes = []
@@ -626,6 +646,9 @@ def register_shows(vstate, venue, data, now):
         new_time = show.get("ShowTime") or ""
         if entry.get("time") and new_time and new_time != entry["time"]:
             logging.info(f"⏰ Time change: {venue} {date_code}/{sid} {entry['time']} → {new_time}")
+            change = {"at": now.isoformat(timespec="seconds"), "old": entry["time"], "new": new_time}
+            entry.setdefault("time_changes", []).append(change)
+            entry["time_changes"] = entry["time_changes"][-20:]
             changes.append({"venue": venue, "date": date_code, "session": sid,
                             "old": entry["time"], "new": new_time})
         cutoff = parse_bms_time(show.get("CutOffDateTime"))
@@ -739,6 +762,11 @@ def scan(session, state, now):
     hits, keys, changes = [], set(), []
     stats = {venue: {"ok": 0, "failed": 0} for venue in TARGET_THEATRES}
     seen, present_shows, scanned = set(), set(), set()
+    existing_show_keys = {(venue, date_code, sid)
+                          for venue, dates in state.items()
+                          for date_code, shows in dates.items()
+                          for sid in shows}
+    observed_shows = {}
 
     for venue in TARGET_THEATRES:
         vstate = state[venue]
@@ -771,6 +799,7 @@ def scan(session, state, now):
             scanned.add((venue, date_code))
             scanned.update((venue, d.get("Date")) for d in data.get("ShowDetails") or [])
             present_shows.update((venue, d, sid) for d, sid in iter_show_sessions(data))
+            observed_shows.update({(venue, d, sid): meta for d, sid, meta in iter_schedule_records(data)})
             collect_prices(venue, data)
 
             if len(done) == 1:
@@ -790,14 +819,20 @@ def scan(session, state, now):
 
         logging.info(f"📍 {venue} done: {stats[venue]['ok']} ok / {stats[venue]['failed']} failed of {len(done)} dates")
 
-    reconcile_scanned_state(state, scanned, present_shows, seen, now)
+    reconcile_scanned_state(state, scanned, present_shows, seen, now,
+                            observed_shows=observed_shows, existing_show_keys=existing_show_keys)
 
 
     return hits, stats, changes
 
 
-def reconcile_scanned_state(state, scanned, present_shows, seen, now):
-    """Mark removed shows and vanished categories only for successfully scanned dates."""
+def reconcile_scanned_state(state, scanned, present_shows, seen, now,
+                            observed_shows=None, existing_show_keys=None):
+    """Mark removals, possible schedule moves, and vanished categories after successful scans."""
+    observed_shows = observed_shows or {}
+    existing_show_keys = existing_show_keys or set()
+    fresh_keys = set(observed_shows) - existing_show_keys
+    linked_new_keys = set()
     for venue, dates in state.items():
         for date_code, shows in dates.items():
             if (venue, date_code) not in scanned:
@@ -807,6 +842,34 @@ def reconcile_scanned_state(state, scanned, present_shows, seen, now):
                     if not alerts_over(show, now) and not show.get("removed"):
                         show["removed"] = True
                         show["removed_at"] = now.isoformat(timespec="seconds")
+                        title = " ".join(str(show.get("movie") or "").casefold().split())
+                        language = " ".join(str(show.get("language") or "").casefold().split())
+                        dimension = " ".join(str(show.get("dimension") or "").casefold().split())
+                        candidates = []
+                        for new_key in fresh_keys - linked_new_keys:
+                            new_venue, new_date, new_sid = new_key
+                            meta = observed_shows[new_key]
+                            new_title = " ".join(str(meta.get("movie") or "").casefold().split())
+                            if new_venue != venue or not title or new_title != title:
+                                continue
+                            if language and " ".join(str(meta.get("language") or "").casefold().split()) != language:
+                                continue
+                            if dimension and " ".join(str(meta.get("dimension") or "").casefold().split()) != dimension:
+                                continue
+                            candidates.append((new_key, meta))
+                        exact_event_matches = [candidate for candidate in candidates
+                                               if show.get("event_code") and candidate[1].get("event_code") == str(show.get("event_code"))]
+                        if len(exact_event_matches) == 1:
+                            candidates = exact_event_matches
+                        if len(candidates) == 1:
+                            (new_venue, new_date, new_sid), meta = candidates[0]
+                            new_show = ((state.get(new_venue) or {}).get(new_date) or {}).get(new_sid)
+                            if new_show:
+                                old_ref = {"date": date_code, "session": sid, "time": show.get("time") or ""}
+                                new_ref = {"date": new_date, "session": new_sid, "time": meta.get("time") or ""}
+                                show["rescheduled_to"] = new_ref
+                                new_show["rescheduled_from"] = old_ref
+                                linked_new_keys.add((new_venue, new_date, new_sid))
                         logging.info(f"🚫 Show removed from BMS: {venue} {date_code}/{sid} {show.get('movie')} {show.get('time')}")
                     continue
                 if show.get("removed"):

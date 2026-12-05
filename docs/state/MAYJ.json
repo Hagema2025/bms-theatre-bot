@@ -306,9 +306,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-01T20:31:31+05:30",
+     "history": [
+      [
+       "2026-12-05T21:20:47+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T21:20:47+05:30"
     }
    },
    "cutoff": "2026-12-05T23:50:00+05:30",
@@ -2423,7 +2432,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-04T16:01:20+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -2904,9 +2913,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T18:31:25+05:30",
+     "history": [
+      [
+       "2026-12-05T21:20:47+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T21:20:47+05:30"
     }
    },
    "cutoff": "2026-12-05T21:10:00+05:30",
@@ -9329,5 +9347,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518313/MAYJ/243878/20261210"
   }
  },
- "_updated": "2026-12-05T21:11:00+05:30"
+ "_updated": "2026-12-05T21:20:47+05:30"
 }

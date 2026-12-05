@@ -637,7 +637,7 @@
      "price": 202.49,
      "reopened_at": "2026-12-04T19:31:27+05:30",
      "sold_out_at": "2026-12-04T15:20:54+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3",
      "status_changed_at": "2026-12-04T19:31:27+05:30"
     },
@@ -1767,9 +1767,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T16:01:11+05:30",
+     "history": [
+      [
+       "2026-12-05T13:40:49+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T13:40:49+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1996,13 +2005,20 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-05T13:40:49+05:30",
+       "s",
+       "3",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-05T13:31:29+05:30",
+     "sold_out_at": "2026-12-05T13:40:49+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-05T13:31:29+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-05T13:40:49+05:30"
     }
    },
    "cutoff": "2026-12-05T17:05:00+05:30",
@@ -2178,13 +2194,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-05T13:40:49+05:30",
+       "s",
+       "3",
+       "1"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-05T13:31:29+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-05T13:31:29+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-05T13:40:49+05:30"
     }
    },
    "cutoff": "2026-12-05T23:15:00+05:30",
@@ -2445,21 +2467,13 @@
    "language": "Tamil",
    "movie": "Makkal Kaavalan",
    "poster": "makkal-kaavalan-et00519986-1796282982",
+   "removed": true,
+   "removed_at": "2026-12-05T13:40:49+05:30",
    "screen": "AUDI06",
    "start": "2026-12-05T13:15:00+05:30",
    "subs": "",
    "tags": [],
    "time": "01:15 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-03T23:20:52+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-03T23:20:52+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/17239/20261205"
   },
@@ -2575,13 +2589,20 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-05T13:40:49+05:30",
+       "s",
+       "3",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-05T13:31:29+05:30",
+     "sold_out_at": "2026-12-05T13:40:49+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-05T13:31:29+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-05T13:40:49+05:30"
     }
    },
    "cutoff": "2026-12-05T23:20:00+05:30",
@@ -3048,9 +3069,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-03T15:01:12+05:30",
+     "history": [
+      [
+       "2026-12-05T13:40:49+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
+     "reopened_at": "2026-12-05T13:40:49+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2026-12-05T13:40:49+05:30"
     }
    },
    "cutoff": "2026-12-06T15:10:00+05:30",
@@ -3341,9 +3372,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-03T15:01:12+05:30",
+     "history": [
+      [
+       "2026-12-05T13:40:49+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 104.35,
+     "reopened_at": "2026-12-05T13:40:49+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2026-12-05T13:40:49+05:30"
     }
    },
    "cutoff": "2026-12-06T12:05:00+05:30",
@@ -4858,9 +4899,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-04T11:40:55+05:30",
+     "history": [
+      [
+       "2026-12-05T13:40:49+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 59.43,
+     "reopened_at": "2026-12-05T13:40:49+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2026-12-05T13:40:49+05:30"
     }
    },
    "cutoff": "2026-12-06T16:25:00+05:30",
@@ -5528,14 +5579,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-05T13:40:49+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 233.8,
      "reopened_at": "2026-12-05T13:20:50+05:30",
-     "sold_out_at": "2026-12-04T20:41:10+05:30",
+     "sold_out_at": "2026-12-05T13:40:49+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-05T13:20:50+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-05T13:40:49+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -8483,12 +8540,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-05T13:40:49+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 233.8,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-05T13:20:50+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-05T13:40:49+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -8749,5 +8812,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-05T13:31:29+05:30"
+ "_updated": "2026-12-05T13:40:49+05:30"
 }

@@ -2770,13 +2770,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-05T13:40:49+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
+     "reopened_at": "2026-12-05T13:40:49+05:30",
      "sold_out_at": "2026-12-05T13:31:29+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-05T13:31:29+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-05T13:40:49+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -4539,12 +4546,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-05T13:40:49+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-05T13:20:50+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-05T13:40:49+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -4996,9 +5009,18 @@
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
+     "history": [
+      [
+       "2026-12-05T13:40:49+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T13:40:49+05:30"
     }
    },
    "cutoff": "2026-12-06T13:40:00+05:30",
@@ -8896,9 +8918,19 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T12:20:52+05:30",
+     "history": [
+      [
+       "2026-12-05T13:40:49+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-05T13:40:49+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-05T13:40:49+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -8932,9 +8964,19 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T12:20:52+05:30",
+     "history": [
+      [
+       "2026-12-05T13:40:49+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-05T13:40:49+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-05T13:40:49+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -8968,9 +9010,19 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T12:20:52+05:30",
+     "history": [
+      [
+       "2026-12-05T13:40:49+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-05T13:40:49+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-05T13:40:49+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -9004,9 +9056,19 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T12:20:52+05:30",
+     "history": [
+      [
+       "2026-12-05T13:40:49+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-05T13:40:49+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-05T13:40:49+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -9040,9 +9102,19 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T12:20:52+05:30",
+     "history": [
+      [
+       "2026-12-05T13:40:49+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-05T13:40:49+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-05T13:40:49+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -11247,5 +11319,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523997/PVHR/47359/20261209"
   }
  },
- "_updated": "2026-12-05T13:31:29+05:30"
+ "_updated": "2026-12-05T13:40:49+05:30"
 }

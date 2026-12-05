@@ -1355,9 +1355,19 @@
     "EXECUTIVE": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
+     "history": [
+      [
+       "2026-12-05T16:01:06+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-05T16:01:06+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-05T16:01:06+05:30"
     }
    },
    "cutoff": "2026-12-05T17:00:00+05:30",
@@ -5377,9 +5387,18 @@
     "CLUB": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T17:01:09+05:30",
+     "history": [
+      [
+       "2026-12-05T16:01:06+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T16:01:06+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -5463,6 +5482,8 @@
    "language": "Tamil",
    "movie": "Train",
    "poster": "train-et00522201-1791948883",
+   "removed": true,
+   "removed_at": "2026-12-05T16:01:06+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-07T07:00:00+05:30",
    "subs": "ENG subs",
@@ -5784,9 +5805,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T15:50:54+05:30",
+     "history": [
+      [
+       "2026-12-05T16:01:06+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2026-12-05T16:01:06+05:30"
     }
    },
    "cutoff": "2026-12-07T19:15:00+05:30",
@@ -5964,9 +5994,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T15:50:54+05:30",
+     "history": [
+      [
+       "2026-12-05T16:01:06+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2026-12-05T16:01:06+05:30"
     }
    },
    "cutoff": "2026-12-07T23:25:00+05:30",
@@ -6130,6 +6169,800 @@
    "time": "11:25 PM",
    "trailer": "https://www.youtube.com/watch?v=fA8-gXDoAk8",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00452351/INTO/93921/20261207"
+  },
+  "93933": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-07T13:25:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "SCREEN 5",
+   "start": "2026-12-07T12:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/INTO/93933/20261207"
+  },
+  "93934": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-07T16:30:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00525283",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Comedy,Drama,Romantic",
+   "language": "Malayalam",
+   "movie": "Many Many Happy Returns",
+   "poster": "many-many-happy-returns-et00525283-1793718077",
+   "screen": "SCREEN 5",
+   "start": "2026-12-07T15:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:45 PM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00525283/INTO/93934/20261207"
+  },
+  "93935": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-07T19:45:00+05:30",
+   "dimension": "2D",
+   "duration": 154,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00452351",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Action,Drama,War",
+   "language": "Hindi",
+   "movie": "MaatruBhumi: May War Rest in Peace",
+   "poster": "maatrubhumi-may-war-rest-in-peace-et00452351-1796383322",
+   "screen": "SCREEN 5",
+   "start": "2026-12-07T19:00:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "07:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=fA8-gXDoAk8",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00452351/INTO/93935/20261207"
+  },
+  "93936": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-07T23:00:00+05:30",
+   "dimension": "2D",
+   "duration": 138,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00526481",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Action,Fantasy,Thriller",
+   "language": "Malayalam",
+   "movie": "Mayan - Beyond The Shadows",
+   "poster": "mayan--beyond-the-shadows-et00526481-1796107377",
+   "screen": "SCREEN 5",
+   "start": "2026-12-07T22:15:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "10:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/INTO/93936/20261207"
+  },
+  "93948": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-07T13:05:00+05:30",
+   "dimension": "2D",
+   "duration": 172,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00502500",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Drama,Musical",
+   "language": "Hindi",
+   "movie": "Eetha",
+   "poster": "eetha-et00502500-1796366075",
+   "screen": "SCREEN 6",
+   "start": "2026-12-07T12:20:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "12:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=nCa4BGy3MJ8",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00502500/INTO/93948/20261207"
+  },
+  "93949": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-07T16:35:00+05:30",
+   "dimension": "2D",
+   "duration": 140,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00521603",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Comedy,Drama,Romantic",
+   "language": "Telugu",
+   "movie": "Alias Rukmini",
+   "poster": "alias-rukmini-et00521603-1792393208",
+   "screen": "SCREEN 6",
+   "start": "2026-12-07T15:50:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "03:50 PM",
+   "trailer": "https://www.youtube.com/watch?v=cRLn0QiWoxY",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00521603/INTO/93949/20261207"
+  },
+  "93950": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-07T19:45:00+05:30",
+   "dimension": "2D",
+   "duration": 172,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00502500",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Drama,Musical",
+   "language": "Hindi",
+   "movie": "Eetha",
+   "poster": "eetha-et00502500-1796366075",
+   "screen": "SCREEN 6",
+   "start": "2026-12-07T19:00:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "07:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=nCa4BGy3MJ8",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00502500/INTO/93950/20261207"
+  },
+  "93951": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-07T23:15:00+05:30",
+   "dimension": "2D",
+   "duration": 172,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00502500",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Drama,Musical",
+   "language": "Hindi",
+   "movie": "Eetha",
+   "poster": "eetha-et00502500-1796366075",
+   "screen": "SCREEN 6",
+   "start": "2026-12-07T22:30:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "10:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=nCa4BGy3MJ8",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00502500/INTO/93951/20261207"
+  },
+  "93962": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-07T10:10:00+05:30",
+   "dimension": "2D",
+   "duration": 159,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00526277",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "AOT - Aakasamlo Oka Tara",
+   "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "screen": "SCREEN 7",
+   "start": "2026-12-07T09:25:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:25 AM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/INTO/93962/20261207"
+  },
+  "93963": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-07T13:35:00+05:30",
+   "dimension": "2D",
+   "duration": 159,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00526277",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "AOT - Aakasamlo Oka Tara",
+   "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "screen": "SCREEN 7",
+   "start": "2026-12-07T12:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:50 PM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/INTO/93963/20261207"
+  },
+  "93964": {
+   "censor": "UA",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 61.74,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-07T16:50:00+05:30",
+   "dimension": "2D",
+   "duration": 155,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00122526",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Action,Adventure,Drama,Sci-Fi",
+   "language": "English",
+   "movie": "Dune",
+   "poster": "dune-et00122526-1796365155",
+   "screen": "SCREEN 7",
+   "start": "2026-12-07T16:05:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "04:05 PM",
+   "trailer": "https://www.youtube.com/watch?v=tXposBWKeTg",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00122526/INTO/93964/20261207"
+  },
+  "93965": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-07T20:10:00+05:30",
+   "dimension": "2D",
+   "duration": 159,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00526277",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "AOT - Aakasamlo Oka Tara",
+   "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "screen": "SCREEN 7",
+   "start": "2026-12-07T19:25:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:25 PM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/INTO/93965/20261207"
+  },
+  "93966": {
+   "censor": "UA",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 61.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-07T23:25:00+05:30",
+   "dimension": "2D",
+   "duration": 166,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00331567",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Action,Adventure,Drama,Sci-Fi",
+   "language": "English",
+   "movie": "Dune: Part Two",
+   "poster": "dune-part-two-et00331567-1795413161",
+   "screen": "SCREEN 7",
+   "start": "2026-12-07T22:40:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "10:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=Z9eu-Axcq3Y",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00331567/INTO/93966/20261207"
+  },
+  "93978": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-07T12:35:00+05:30",
+   "dimension": "2D",
+   "duration": 178,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00504901",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Action,Thriller",
+   "language": "Tamil",
+   "movie": "O.M Operation Mole",
+   "poster": "om-operation-mole-et00504901-1794917895",
+   "screen": "SCREEN 8",
+   "start": "2026-12-07T11:50:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "11:50 AM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00504901/INTO/93978/20261207"
+  },
+  "93979": {
+   "censor": "A",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 61.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-07T16:10:00+05:30",
+   "dimension": "2D",
+   "duration": 112,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00506950",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Action,Comedy",
+   "language": "English",
+   "movie": "Violent Night 2",
+   "poster": "violent-night-2-et00506950-1786427045",
+   "screen": "SCREEN 8",
+   "start": "2026-12-07T15:25:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "03:25 PM",
+   "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00506950/INTO/93979/20261207"
+  },
+  "93980": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-07T19:15:00+05:30",
+   "dimension": "2D",
+   "duration": 149,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00516631",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Action,Comedy,Drama",
+   "language": "Tamil",
+   "movie": "Scene",
+   "poster": "scene-et00516631-1793771165",
+   "screen": "SCREEN 8",
+   "start": "2026-12-07T18:30:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "06:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=_nuRAflabx8",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00516631/INTO/93980/20261207"
+  },
+  "93981": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-07T22:30:00+05:30",
+   "dimension": "2D",
+   "duration": 159,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00482388",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Telugu",
+   "movie": "AOT - Aakasamlo Oka Tara",
+   "poster": "aot--aakasamlo-oka-tara-et00482388-1795410463",
+   "screen": "SCREEN 8",
+   "start": "2026-12-07T21:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=hXPXHfgHvzU",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482388/INTO/93981/20261207"
+  }
+ },
+ "20261209": {
+  "93972": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-09T10:10:00+05:30",
+   "dimension": "2D",
+   "duration": 159,
+   "end": "2026-12-10T00:30:00+05:30",
+   "event_code": "ET00526277",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "AOT - Aakasamlo Oka Tara",
+   "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "screen": "SCREEN 7",
+   "start": "2026-12-09T09:25:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:25 AM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/INTO/93972/20261209"
+  },
+  "93973": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-09T13:35:00+05:30",
+   "dimension": "2D",
+   "duration": 159,
+   "end": "2026-12-10T00:30:00+05:30",
+   "event_code": "ET00526277",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "AOT - Aakasamlo Oka Tara",
+   "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "screen": "SCREEN 7",
+   "start": "2026-12-09T12:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:50 PM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/INTO/93973/20261209"
+  },
+  "93974": {
+   "censor": "UA",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 61.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-09T16:50:00+05:30",
+   "dimension": "2D",
+   "duration": 155,
+   "end": "2026-12-10T00:30:00+05:30",
+   "event_code": "ET00122526",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Action,Adventure,Drama,Sci-Fi",
+   "language": "English",
+   "movie": "Dune",
+   "poster": "dune-et00122526-1796365155",
+   "screen": "SCREEN 7",
+   "start": "2026-12-09T16:05:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "04:05 PM",
+   "trailer": "https://www.youtube.com/watch?v=tXposBWKeTg",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00122526/INTO/93974/20261209"
+  },
+  "93975": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-09T20:10:00+05:30",
+   "dimension": "2D",
+   "duration": 159,
+   "end": "2026-12-10T00:30:00+05:30",
+   "event_code": "ET00526277",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "AOT - Aakasamlo Oka Tara",
+   "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "screen": "SCREEN 7",
+   "start": "2026-12-09T19:25:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:25 PM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/INTO/93975/20261209"
+  },
+  "93976": {
+   "censor": "UA",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "price": 61.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-09T23:25:00+05:30",
+   "dimension": "2D",
+   "duration": 166,
+   "end": "2026-12-10T00:30:00+05:30",
+   "event_code": "ET00331567",
+   "first_seen": "2026-12-05T16:01:06+05:30",
+   "genre": "Action,Adventure,Drama,Sci-Fi",
+   "language": "English",
+   "movie": "Dune: Part Two",
+   "poster": "dune-part-two-et00331567-1795413161",
+   "screen": "SCREEN 7",
+   "start": "2026-12-09T22:40:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "10:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=Z9eu-Axcq3Y",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00331567/INTO/93976/20261209"
   }
  },
  "20261216": {
@@ -10157,5 +10990,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93323/20261220"
   }
  },
- "_updated": "2026-12-05T15:50:54+05:30"
+ "_updated": "2026-12-05T16:01:06+05:30"
 }

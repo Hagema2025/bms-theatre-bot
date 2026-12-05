@@ -55,7 +55,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-01T20:20:52+05:30",
      "price": 183.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "PEARL": {
@@ -290,6 +290,8 @@
    "language": "Hindi",
    "movie": "MaatruBhumi: May War Rest in Peace",
    "poster": "maatrubhumi-may-war-rest-in-peace-et00452351-1796383322",
+   "removed": true,
+   "removed_at": "2026-12-05T11:20:46+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-05T15:20:00+05:30",
    "subs": "",
@@ -724,7 +726,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-01T20:20:52+05:30",
      "price": 183.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "PEARL": {
@@ -1042,6 +1044,54 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523997/ACON/49153/20261205"
+  },
+  "49155": {
+   "censor": "UA16+",
+   "classes": {
+    "DIAMOND": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-05T11:20:46+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PEARL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-05T11:20:46+05:30",
+     "price": 54.0,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-05T15:35:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-06T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-05T11:20:46+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "SCREEN 2",
+   "start": "2026-12-05T15:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "03:20 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "PEARL": "2026-12-05T11:20:46+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-05T11:20:46+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/ACON/49155/20261205"
   }
  },
  "20261206": {
@@ -1535,9 +1585,18 @@
     "DIAMOND": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T11:50:49+05:30",
+     "history": [
+      [
+       "2026-12-05T11:20:46+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 200.0,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T11:20:46+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -4694,5 +4753,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/ACON/49084/20261220"
   }
  },
- "_updated": "2026-12-05T10:50:49+05:30"
+ "_updated": "2026-12-05T11:20:46+05:30"
 }

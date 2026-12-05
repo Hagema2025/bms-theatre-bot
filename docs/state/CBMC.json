@@ -758,7 +758,7 @@
       ]
      ],
      "price": 252.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-05T09:31:21+05:30"
     },
@@ -777,13 +777,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-05T16:40:47+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 109.43,
      "reopened_at": "2026-12-05T09:31:21+05:30",
-     "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-05T16:20:48+05:30"
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-05T16:40:47+05:30"
     }
    },
    "cutoff": "2026-12-05T18:55:00+05:30",
@@ -1220,21 +1226,13 @@
    "language": "Tamil",
    "movie": "AOT - Aakasamlo Oka Tara",
    "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "removed": true,
+   "removed_at": "2026-12-05T16:40:47+05:30",
    "screen": "AUDI06",
    "start": "2026-12-05T16:15:00+05:30",
    "subs": "",
    "tags": [],
    "time": "04:15 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-03T15:01:12+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-03T15:01:12+05:30"
-    }
-   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/CBMC/17136/20261205"
   },
@@ -9117,5 +9115,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-05T16:20:48+05:30"
+ "_updated": "2026-12-05T16:40:47+05:30"
 }

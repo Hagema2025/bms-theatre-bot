@@ -151,9 +151,19 @@
     "SPECIAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-03T00:42:40+05:30",
+     "history": [
+      [
+       "2026-12-05T12:01:04+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
+     "reopened_at": "2026-12-05T12:01:04+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2026-12-05T12:01:04+05:30"
     }
    },
    "cutoff": "2026-12-05T20:15:00+05:30",
@@ -295,13 +305,20 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-05T12:01:04+05:30",
+       "s",
+       "3",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-05T11:40:48+05:30",
+     "sold_out_at": "2026-12-05T12:01:04+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-05T11:40:48+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-05T12:01:04+05:30"
     }
    },
    "cutoff": "2026-12-05T13:45:00+05:30",
@@ -436,9 +453,19 @@
     "3D SPECIAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-03T00:42:40+05:30",
+     "history": [
+      [
+       "2026-12-05T12:01:04+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 94.35,
+     "reopened_at": "2026-12-05T12:01:04+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2026-12-05T12:01:04+05:30"
     }
    },
    "cutoff": "2026-12-05T19:15:00+05:30",
@@ -518,9 +545,19 @@
     "SPECIAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-03T21:20:54+05:30",
+     "history": [
+      [
+       "2026-12-05T12:01:04+05:30",
+       "s",
+       "0",
+       "2"
+      ]
+     ],
      "price": 54.35,
+     "reopened_at": "2026-12-05T12:01:04+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "2",
+     "status_changed_at": "2026-12-05T12:01:04+05:30"
     }
    },
    "cutoff": "2026-12-05T16:40:00+05:30",
@@ -1810,5 +1847,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/MCSK/17510/20261206"
   }
  },
- "_updated": "2026-12-05T11:40:48+05:30"
+ "_updated": "2026-12-05T12:01:04+05:30"
 }

@@ -442,20 +442,37 @@
        "s",
        "3",
        "0"
+      ],
+      [
+       "2026-12-05T15:40:49+05:30",
+       "s",
+       "0",
+       "3"
       ]
      ],
      "price": 202.49,
+     "reopened_at": "2026-12-05T15:40:49+05:30",
      "sold_out_at": "2026-12-04T11:40:55+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-04T11:40:55+05:30"
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-05T15:40:49+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-03T15:01:12+05:30",
+     "history": [
+      [
+       "2026-12-05T15:40:49+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 59.43,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-05T15:40:49+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-05T15:40:49+05:30"
     }
    },
    "cutoff": "2026-12-05T16:35:00+05:30",
@@ -468,8 +485,9 @@
    "language": "Telugu",
    "movie": "ENE Repeat",
    "poster": "ene-repeat-et00506990-1794570849",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-05T01:40:50+05:30",
+   "restored_at": "2026-12-05T15:40:49+05:30",
    "screen": "AUDI03",
    "start": "2026-12-05T16:20:00+05:30",
    "subs": "",
@@ -484,9 +502,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T15:01:12+05:30",
+     "history": [
+      [
+       "2026-12-05T15:40:49+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T15:40:49+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1368,13 +1395,19 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-05T15:40:49+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 61.74,
      "reopened_at": "2026-12-05T15:10:59+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-05T15:20:53+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-05T15:40:49+05:30"
     }
    },
    "cutoff": "2026-12-05T16:15:00+05:30",
@@ -1656,6 +1689,8 @@
    "language": "Hindi",
    "movie": "Eetha",
    "poster": "eetha-et00502500-1796366075",
+   "removed": true,
+   "removed_at": "2026-12-05T15:40:49+05:30",
    "screen": "AUDI08",
    "start": "2026-12-05T15:20:00+05:30",
    "subs": "",
@@ -9020,5 +9055,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-05T15:20:53+05:30"
+ "_updated": "2026-12-05T15:40:49+05:30"
 }

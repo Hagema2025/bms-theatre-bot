@@ -1789,6 +1789,8 @@
    "language": "Telugu",
    "movie": "Vrushakarma",
    "poster": "vrushakarma-et00472260-1792574134",
+   "removed": true,
+   "removed_at": "2026-12-05T22:40:52+05:30",
    "screen": "SCREEN 14",
    "start": "2026-12-05T22:20:00+05:30",
    "subs": "",
@@ -2351,9 +2353,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-04T16:01:20+05:30",
+     "history": [
+      [
+       "2026-12-05T22:40:52+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T22:40:52+05:30"
     }
    },
    "cutoff": "2026-12-05T22:40:00+05:30",
@@ -2980,9 +2991,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T18:31:25+05:30",
+     "history": [
+      [
+       "2026-12-05T22:40:52+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T22:40:52+05:30"
     }
    },
    "cutoff": "2026-12-06T00:08:00+05:30",
@@ -3533,9 +3553,18 @@
     "FIRST CLASS 3D": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-01T20:31:31+05:30",
+     "history": [
+      [
+       "2026-12-05T22:40:52+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 219.2,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T22:40:52+05:30"
     }
    },
    "cutoff": "2026-12-06T14:40:00+05:30",
@@ -9383,5 +9412,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518313/MAYJ/243878/20261210"
   }
  },
- "_updated": "2026-12-05T22:31:25+05:30"
+ "_updated": "2026-12-05T22:40:52+05:30"
 }

@@ -3357,12 +3357,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-05T22:01:05+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 202.49,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-05T21:31:21+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-05T22:01:05+05:30"
     }
    },
    "cutoff": "2026-12-05T23:05:00+05:30",
@@ -9743,6 +9749,8 @@
    "language": "Hindi",
    "movie": "Eetha",
    "poster": "eetha-et00502500-1796366075",
+   "removed": true,
+   "removed_at": "2026-12-05T22:01:05+05:30",
    "screen": "AUDI 04",
    "start": "2026-12-08T14:50:00+05:30",
    "subs": "ENG subs",
@@ -9789,6 +9797,8 @@
    "language": "Hindi",
    "movie": "Eetha",
    "poster": "eetha-et00502500-1796366075",
+   "removed": true,
+   "removed_at": "2026-12-05T22:01:05+05:30",
    "screen": "AUDI 04",
    "start": "2026-12-08T18:35:00+05:30",
    "subs": "ENG subs",
@@ -9835,6 +9845,8 @@
    "language": "Hindi",
    "movie": "Eetha",
    "poster": "eetha-et00502500-1796366075",
+   "removed": true,
+   "removed_at": "2026-12-05T22:01:05+05:30",
    "screen": "AUDI 04",
    "start": "2026-12-08T22:15:00+05:30",
    "subs": "ENG subs",
@@ -13811,9 +13823,18 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T19:50:48+05:30",
+     "history": [
+      [
+       "2026-12-05T22:01:05+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 94.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T22:01:05+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -14026,5 +14047,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/47419/20261220"
   }
  },
- "_updated": "2026-12-05T21:50:56+05:30"
+ "_updated": "2026-12-05T22:01:05+05:30"
 }

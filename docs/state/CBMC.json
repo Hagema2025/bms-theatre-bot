@@ -3529,13 +3529,24 @@
    "language": "Malayalam",
    "movie": "Mayan - Beyond The Shadows",
    "poster": "mayan--beyond-the-shadows-et00526481-1796107377",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-05T21:50:56+05:30",
+   "restored_at": "2026-12-05T22:01:05+05:30",
    "screen": "AUDI02",
    "start": "2026-12-05T22:00:00+05:30",
    "subs": "",
    "tags": [],
    "time": "10:00 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-05T22:01:05+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-05T22:01:05+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/CBMC/17436/20261205"
   }
@@ -12454,12 +12465,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-05T22:01:05+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 233.8,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-05T21:50:56+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-05T22:01:05+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -14241,12 +14258,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-05T22:01:05+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 260.98,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-05T21:31:21+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-05T22:01:05+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -14829,5 +14852,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-05T21:50:56+05:30"
+ "_updated": "2026-12-05T22:01:05+05:30"
 }

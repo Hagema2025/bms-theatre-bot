@@ -370,6 +370,8 @@
    "language": "Tamil",
    "movie": "Hello Kadhal",
    "poster": "hello-kadhal-et00522212-1791875912",
+   "removed": true,
+   "removed_at": "2026-12-05T14:10:51+05:30",
    "screen": "SCREEN 10",
    "start": "2026-12-05T13:50:00+05:30",
    "subs": "",
@@ -1636,9 +1638,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T12:01:10+05:30",
+     "history": [
+      [
+       "2026-12-05T14:10:51+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 202.5,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-05T14:10:51+05:30"
     }
    },
    "cutoff": "2026-12-05T14:50:00+05:30",
@@ -4995,5 +5006,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/MAYJ/243743/20261206"
   }
  },
- "_updated": "2026-12-05T14:01:06+05:30"
+ "_updated": "2026-12-05T14:10:51+05:30"
 }

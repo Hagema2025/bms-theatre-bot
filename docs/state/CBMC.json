@@ -275,13 +275,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-05T10:50:49+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-05T09:31:21+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-05T09:31:21+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-05T10:50:49+05:30"
     }
    },
    "cutoff": "2026-12-05T22:35:00+05:30",
@@ -350,21 +356,13 @@
    "language": "Malayalam",
    "movie": "Hail Mary",
    "poster": "hail-mary-et00526356-1795003073",
+   "removed": true,
+   "removed_at": "2026-12-05T10:50:49+05:30",
    "screen": "AUDI03",
    "start": "2026-12-05T10:25:00+05:30",
    "subs": "",
    "tags": [],
    "time": "10:25 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-03T15:01:12+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-03T15:01:12+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=MeYJ38OCXjs",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526356/CBMC/17123/20261205"
   },
@@ -996,13 +994,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-05T10:50:49+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-05T09:31:21+05:30",
+     "sold_out_at": "2026-12-05T10:50:49+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-05T10:10:52+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-05T10:50:49+05:30"
     }
    },
    "cutoff": "2026-12-05T16:30:00+05:30",
@@ -1263,14 +1268,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-05T10:50:49+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-05T10:40:49+05:30",
-     "sold_out_at": "2026-12-05T10:20:59+05:30",
+     "sold_out_at": "2026-12-05T10:50:49+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-05T10:40:49+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-05T10:50:49+05:30"
     }
    },
    "cutoff": "2026-12-05T22:45:00+05:30",
@@ -1492,16 +1503,6 @@
    "subs": "",
    "tags": [],
    "time": "09:10 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-03T15:01:12+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-03T15:01:12+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=CKhJfs7Bj78",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526491/CBMC/17151/20261205"
   },
@@ -1959,16 +1960,6 @@
    "subs": "",
    "tags": [],
    "time": "09:05 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-03T16:10:48+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-03T16:10:48+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=w_xelqOAdRk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522212/CBMC/17221/20261205"
   },
@@ -2036,16 +2027,6 @@
    "subs": "",
    "tags": [],
    "time": "08:45 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-03T16:10:48+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-03T16:10:48+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=RpjvbsqyUUQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522201/CBMC/17222/20261205"
   },
@@ -2101,16 +2082,6 @@
    "subs": "",
    "tags": [],
    "time": "09:25 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-03T23:20:52+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-03T23:20:52+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/17238/20261205"
   },
@@ -2451,16 +2422,6 @@
    "subs": "",
    "tags": [],
    "time": "08:55 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-04T11:31:29+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-04T11:31:29+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/CBMC/17248/20261205"
   },
@@ -3712,16 +3673,6 @@
    "subs": "",
    "tags": [],
    "time": "09:10 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-03T15:01:12+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-03T15:01:12+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=CKhJfs7Bj78",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526491/CBMC/17175/20261206"
   },
@@ -4018,16 +3969,6 @@
    "subs": "",
    "tags": [],
    "time": "09:05 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-03T16:10:48+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-03T16:10:48+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=w_xelqOAdRk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522212/CBMC/17223/20261206"
   },
@@ -7129,12 +7070,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-05T10:50:49+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 233.8,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-05T10:31:28+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-05T10:50:49+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -8345,5 +8292,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-05T10:40:49+05:30"
+ "_updated": "2026-12-05T10:50:49+05:30"
 }

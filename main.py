@@ -639,8 +639,25 @@ def register_shows(vstate, venue, data, now):
         day_shows = vstate.setdefault(date_code, {})
         is_new = sid not in day_shows
         entry = day_shows.setdefault(sid, {"classes": {}, "time": ""})
+        new_identity = {
+            "movie": str(title or "").strip().casefold(),
+            "language": str(child.get("EventLanguage") or "").strip().casefold(),
+            "dimension": str(child.get("EventDimension") or "").strip().casefold(),
+        }
+        identity_changed = not is_new and any(
+            entry.get(field) and value and str(entry[field]).strip().casefold() != value
+            for field, value in new_identity.items()
+        )
+        if identity_changed:
+            previous = {field: entry.get(field, "") for field in ("movie", "language", "dimension", "time")}
+            entry.clear()
+            entry.update(classes={}, time="", first_seen=now.isoformat(timespec="seconds"),
+                         identity_replaced_at=now.isoformat(timespec="seconds"), replaced_show=previous)
+            is_new = True
+            logging.warning(f"♻️ Session ID reused for a different show: {venue} {date_code}/{sid}; "
+                            "resetting old class history and rule tracking")
         if is_new:
-            entry["first_seen"] = now.isoformat(timespec="seconds")   # set once
+            entry.setdefault("first_seen", now.isoformat(timespec="seconds"))
             logging.info(f"🆕 Show added: {venue} {date_code} {sid} · {title} · "
                  f"{child.get('EventLanguage')} {child.get('EventDimension')} · {show.get('ShowTime')}")
         new_time = show.get("ShowTime") or ""

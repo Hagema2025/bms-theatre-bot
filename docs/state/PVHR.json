@@ -433,14 +433,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-06T13:10:46+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
-     "reopened_at": "2026-12-06T09:31:40+05:30",
+     "reopened_at": "2026-12-06T13:10:46+05:30",
      "sold_out_at": "2026-12-06T13:01:03+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-06T13:01:03+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-06T13:10:46+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -719,12 +725,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-06T13:10:46+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-06T12:20:49+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-06T13:10:46+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -1010,12 +1022,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-06T13:10:46+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-06T11:50:52+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-06T13:10:46+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -2189,12 +2207,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-06T13:10:46+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 61.74,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-04T17:10:49+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-06T13:10:46+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -5402,9 +5426,18 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T16:10:49+05:30",
+     "history": [
+      [
+       "2026-12-06T13:10:46+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2026-12-06T13:10:46+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -11585,6 +11618,190 @@
   }
  },
  "20261220": {
+  "47404": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T13:10:46+05:30",
+     "price": 101.74,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T13:10:46+05:30",
+     "price": 250.98,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-20T13:50:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-06T13:10:46+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "AUDI 01",
+   "start": "2026-12-20T13:05:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "01:05 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-06T13:10:46+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T13:10:46+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47404/20261220"
+  },
+  "47405": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T13:10:46+05:30",
+     "price": 101.74,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T13:10:46+05:30",
+     "price": 250.98,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-20T17:15:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-06T13:10:46+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "AUDI 01",
+   "start": "2026-12-20T16:30:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "04:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-06T13:10:46+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T13:10:46+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47405/20261220"
+  },
+  "47406": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T13:10:46+05:30",
+     "price": 101.74,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T13:10:46+05:30",
+     "price": 250.98,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-20T20:40:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-06T13:10:46+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "AUDI 01",
+   "start": "2026-12-20T19:55:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "07:55 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-06T13:10:46+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T13:10:46+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47406/20261220"
+  },
+  "47407": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T13:10:46+05:30",
+     "price": 101.74,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T13:10:46+05:30",
+     "price": 250.98,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-21T00:05:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-06T13:10:46+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "AUDI 01",
+   "start": "2026-12-20T23:20:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "11:20 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-06T13:10:46+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T13:10:46+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47407/20261220"
+  },
   "47414": {
    "censor": "UA16+",
    "classes": {
@@ -11932,7 +12149,99 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/47419/20261220"
+  },
+  "47422": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T13:10:46+05:30",
+     "price": 101.74,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T13:10:46+05:30",
+     "price": 250.98,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-20T07:00:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-06T13:10:46+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "AUDI 01",
+   "start": "2026-12-20T06:15:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "06:15 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-06T13:10:46+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T13:10:46+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47422/20261220"
+  },
+  "47423": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T13:10:46+05:30",
+     "price": 101.74,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T13:10:46+05:30",
+     "price": 250.98,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-20T10:25:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-06T13:10:46+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "AUDI 01",
+   "start": "2026-12-20T09:40:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "09:40 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-06T13:10:46+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T13:10:46+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47423/20261220"
   }
  },
- "_updated": "2026-12-06T13:01:03+05:30"
+ "_updated": "2026-12-06T13:10:46+05:30"
 }

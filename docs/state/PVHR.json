@@ -977,9 +977,18 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
+     "history": [
+      [
+       "2026-12-06T21:20:56+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": true,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2026-12-06T21:20:56+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -3532,21 +3541,13 @@
    "language": "English",
    "movie": "Violent Night 2",
    "poster": "violent-night-2-et00506950-1786427045",
+   "removed": true,
+   "removed_at": "2026-12-06T21:20:56+05:30",
    "screen": "AUDI 10",
    "start": "2026-12-06T21:55:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "09:55 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "CLASSIC": "2026-12-02T03:40:52+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-02T03:40:52+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00506950/PVHR/47216/20261206"
   },
@@ -11498,12 +11499,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-06T21:20:56+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 101.74,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-06T19:10:53+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-06T21:20:56+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -13108,12 +13115,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-06T21:20:56+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 250.98,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-06T21:01:06+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-06T21:20:56+05:30"
     }
    },
    "cutoff": "2026-12-20T20:40:00+05:30",
@@ -13697,5 +13710,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47423/20261220"
   }
  },
- "_updated": "2026-12-06T21:10:56+05:30"
+ "_updated": "2026-12-06T21:20:56+05:30"
 }

@@ -745,6 +745,8 @@
    "language": "Tamil",
    "movie": "O.M Operation Mole",
    "poster": "om-operation-mole-et00504901-1794917895",
+   "removed": true,
+   "removed_at": "2026-12-06T15:01:04+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-06T14:40:00+05:30",
    "subs": "",
@@ -1382,6 +1384,8 @@
    "language": "Telugu",
    "movie": "Ramayana",
    "poster": "namit-malhotra-s-ramayana-et00523155-1792999994",
+   "removed": true,
+   "removed_at": "2026-12-06T15:01:04+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-06T14:45:00+05:30",
    "subs": "",
@@ -1733,6 +1737,8 @@
    "language": "Telugu",
    "movie": "Vrushakarma",
    "poster": "vrushakarma-et00472260-1792574134",
+   "removed": true,
+   "removed_at": "2026-12-06T15:01:04+05:30",
    "screen": "SCREEN 14",
    "start": "2026-12-06T14:40:00+05:30",
    "subs": "",
@@ -1854,9 +1860,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T12:01:10+05:30",
+     "history": [
+      [
+       "2026-12-06T15:01:04+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 202.5,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-06T15:01:04+05:30"
     }
    },
    "cutoff": "2026-12-06T17:45:00+05:30",
@@ -2073,6 +2088,8 @@
    "language": "Telugu",
    "movie": "Alias Rukmini",
    "poster": "alias-rukmini-et00521603-1792393208",
+   "removed": true,
+   "removed_at": "2026-12-06T15:01:04+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-06T14:35:00+05:30",
    "subs": "",
@@ -2699,7 +2716,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T23:40:53+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -6964,5 +6981,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00504901/MAYJ/243890/20261210"
   }
  },
- "_updated": "2026-12-06T14:51:00+05:30"
+ "_updated": "2026-12-06T15:01:04+05:30"
 }

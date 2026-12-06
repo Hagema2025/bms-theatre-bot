@@ -333,7 +333,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-01T20:40:50+05:30",
      "price": 183.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -798,9 +798,18 @@
     "ELITE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T14:50:53+05:30",
+     "history": [
+      [
+       "2026-12-06T18:31:22+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.0,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-06T18:31:22+05:30"
     }
    },
    "cutoff": "2026-12-06T20:05:00+05:30",
@@ -834,9 +843,18 @@
     "ELITE+3D": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T14:50:53+05:30",
+     "history": [
+      [
+       "2026-12-06T18:31:22+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 218.0,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-06T18:31:22+05:30"
     }
    },
    "cutoff": "2026-12-06T20:15:00+05:30",
@@ -4609,5 +4627,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523997/TVHP/27221/20261213"
   }
  },
- "_updated": "2026-12-06T18:10:45+05:30"
+ "_updated": "2026-12-06T18:31:22+05:30"
 }

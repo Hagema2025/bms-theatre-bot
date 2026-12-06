@@ -427,14 +427,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-06T13:01:03+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-06T09:31:40+05:30",
-     "sold_out_at": "2026-12-06T09:10:54+05:30",
+     "sold_out_at": "2026-12-06T13:01:03+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-06T09:31:40+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-06T13:01:03+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -2388,7 +2394,7 @@
       ]
      ],
      "price": 94.35,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3",
      "status_changed_at": "2026-12-04T23:10:52+05:30"
     },
@@ -2434,7 +2440,7 @@
       ]
      ],
      "price": 223.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-06T10:20:47+05:30"
     }
@@ -2747,7 +2753,7 @@
       ]
      ],
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-06T12:10:49+05:30"
     }
@@ -9749,12 +9755,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-06T13:01:03+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 94.35,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-06T01:10:49+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-06T13:01:03+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -10125,12 +10137,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-06T13:01:03+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-06T12:10:49+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-06T13:01:03+05:30"
     }
    },
    "cutoff": "2026-12-18T00:05:00+05:30",
@@ -10665,9 +10683,18 @@
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-06T12:40:53+05:30",
+     "history": [
+      [
+       "2026-12-06T13:01:03+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 250.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-06T13:01:03+05:30"
     }
    },
    "cutoff": "2026-12-17T17:00:00+05:30",
@@ -10701,9 +10728,18 @@
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-06T12:40:53+05:30",
+     "history": [
+      [
+       "2026-12-06T13:01:03+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 250.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-06T13:01:03+05:30"
     }
    },
    "cutoff": "2026-12-17T20:25:00+05:30",
@@ -10737,9 +10773,18 @@
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-06T12:40:53+05:30",
+     "history": [
+      [
+       "2026-12-06T13:01:03+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 250.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-06T13:01:03+05:30"
     }
    },
    "cutoff": "2026-12-17T23:50:00+05:30",
@@ -10837,6 +10882,98 @@
    "time": "04:30 PM",
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47391/20261218"
+  },
+  "47392": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T13:01:03+05:30",
+     "price": 101.74,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T13:01:03+05:30",
+     "price": 250.98,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-18T20:40:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-19T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-06T13:01:03+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "AUDI 01",
+   "start": "2026-12-18T19:55:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "07:55 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-06T13:01:03+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T13:01:03+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47392/20261218"
+  },
+  "47393": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T13:01:03+05:30",
+     "price": 101.74,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T13:01:03+05:30",
+     "price": 250.98,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-19T00:05:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-19T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-06T13:01:03+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "AUDI 01",
+   "start": "2026-12-18T23:20:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "11:20 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-06T13:01:03+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T13:01:03+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47393/20261218"
   },
   "47394": {
    "censor": "UA16+",
@@ -11797,5 +11934,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/47419/20261220"
   }
  },
- "_updated": "2026-12-06T12:51:00+05:30"
+ "_updated": "2026-12-06T13:01:03+05:30"
 }

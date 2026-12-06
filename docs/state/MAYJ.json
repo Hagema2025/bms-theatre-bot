@@ -1087,6 +1087,8 @@
    "language": "Telugu",
    "movie": "Ramayana",
    "poster": "namit-malhotra-s-ramayana-et00518312-1792999972",
+   "removed": true,
+   "removed_at": "2026-12-06T15:10:49+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-06T14:50:00+05:30",
    "subs": "",
@@ -1338,9 +1340,18 @@
     "FIRST CLASS 3D": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T11:50:49+05:30",
+     "history": [
+      [
+       "2026-12-06T15:10:49+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 237.9,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-06T15:10:49+05:30"
     }
    },
    "cutoff": "2026-12-06T18:55:00+05:30",
@@ -1944,7 +1955,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T12:01:10+05:30",
      "price": 202.5,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -6981,5 +6992,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00504901/MAYJ/243890/20261210"
   }
  },
- "_updated": "2026-12-06T15:01:04+05:30"
+ "_updated": "2026-12-06T15:10:49+05:30"
 }

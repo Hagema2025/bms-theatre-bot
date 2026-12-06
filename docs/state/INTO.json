@@ -1424,9 +1424,18 @@
     "CLUB": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
+     "history": [
+      [
+       "2026-12-06T12:51:00+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-06T12:51:00+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -3594,9 +3603,19 @@
     "EXECUTIVE": {
      "first_seen_status": "1",
      "first_seen_time": "2026-12-05T15:50:54+05:30",
+     "history": [
+      [
+       "2026-12-06T12:51:00+05:30",
+       "s",
+       "1",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-06T12:51:00+05:30",
      "soon_alerted": false,
-     "status": "1"
+     "status": "0",
+     "status_changed_at": "2026-12-06T12:51:00+05:30"
     }
    },
    "cutoff": "2026-12-07T12:55:00+05:30",
@@ -3804,13 +3823,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-06T12:51:00+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 94.35,
+     "reopened_at": "2026-12-06T12:51:00+05:30",
      "sold_out_at": "2026-12-06T12:31:36+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-06T12:31:36+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-06T12:51:00+05:30"
     }
    },
    "cutoff": "2026-12-07T12:45:00+05:30",
@@ -4053,14 +4079,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-06T12:51:00+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-05T23:40:53+05:30",
-     "sold_out_at": "2026-12-05T23:31:20+05:30",
+     "sold_out_at": "2026-12-06T12:51:00+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-05T23:40:53+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-06T12:51:00+05:30"
     }
    },
    "cutoff": "2026-12-07T13:30:00+05:30",
@@ -4994,13 +5026,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-06T12:51:00+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
+     "reopened_at": "2026-12-06T12:51:00+05:30",
      "sold_out_at": "2026-12-06T12:31:36+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-06T12:31:36+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-06T12:51:00+05:30"
     }
    },
    "cutoff": "2026-12-07T10:25:00+05:30",
@@ -7427,12 +7466,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-06T12:51:00+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-06T11:31:25+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-06T12:51:00+05:30"
     }
    },
    "cutoff": "2026-12-09T20:25:00+05:30",
@@ -9815,6 +9860,222 @@
    "time": "10:00 AM",
    "trailer": "https://m.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526312/INTO/93620/20261217"
+  },
+  "94008": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "2",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "2"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-17T06:55:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-18T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-06T12:51:00+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "SCREEN 2",
+   "start": "2026-12-17T06:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:10 AM",
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94008/20261217"
+  },
+  "94009": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "2",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "2"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-17T10:25:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-18T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-06T12:51:00+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "SCREEN 2",
+   "start": "2026-12-17T09:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:40 AM",
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94009/20261217"
+  },
+  "94010": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-17T14:00:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-18T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-06T12:51:00+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "SCREEN 2",
+   "start": "2026-12-17T13:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "01:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94010/20261217"
+  },
+  "94011": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-17T17:30:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-18T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-06T12:51:00+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "SCREEN 2",
+   "start": "2026-12-17T16:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "04:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94011/20261217"
+  },
+  "94012": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-17T20:55:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-18T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-06T12:51:00+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "SCREEN 2",
+   "start": "2026-12-17T20:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "08:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94012/20261217"
+  },
+  "94013": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-18T00:20:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-18T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-06T12:51:00+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "SCREEN 2",
+   "start": "2026-12-17T23:35:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "11:35 PM",
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94013/20261217"
   }
  },
  "20261218": {
@@ -10597,6 +10858,282 @@
    ],
    "trailer": "https://m.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526312/INTO/93622/20261218"
+  },
+  "94014": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-18T06:55:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-19T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-06T12:51:00+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "SCREEN 2",
+   "start": "2026-12-18T06:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:10 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-06T12:51:00+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T12:51:00+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94014/20261218"
+  },
+  "94015": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-18T10:25:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-19T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-06T12:51:00+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "SCREEN 2",
+   "start": "2026-12-18T09:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:40 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-06T12:51:00+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T12:51:00+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94015/20261218"
+  },
+  "94016": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-18T14:00:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-19T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-06T12:51:00+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "SCREEN 2",
+   "start": "2026-12-18T13:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "01:15 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-06T12:51:00+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T12:51:00+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94016/20261218"
+  },
+  "94017": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-18T17:30:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-19T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-06T12:51:00+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "SCREEN 2",
+   "start": "2026-12-18T16:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "04:45 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-06T12:51:00+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T12:51:00+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94017/20261218"
+  },
+  "94018": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-18T20:55:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-19T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-06T12:51:00+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "SCREEN 2",
+   "start": "2026-12-18T20:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "08:10 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-06T12:51:00+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T12:51:00+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94018/20261218"
+  },
+  "94019": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-19T00:20:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-19T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-06T12:51:00+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "SCREEN 2",
+   "start": "2026-12-18T23:35:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "11:35 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-06T12:51:00+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T12:51:00+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94019/20261218"
   }
  },
  "20261219": {
@@ -11550,6 +12087,282 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93325/20261219"
+  },
+  "94020": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-19T06:55:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-20T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-06T12:51:00+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "SCREEN 2",
+   "start": "2026-12-19T06:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:10 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-06T12:51:00+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T12:51:00+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94020/20261219"
+  },
+  "94021": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-19T10:25:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-20T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-06T12:51:00+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "SCREEN 2",
+   "start": "2026-12-19T09:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:40 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-06T12:51:00+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T12:51:00+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94021/20261219"
+  },
+  "94022": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-19T14:00:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-20T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-06T12:51:00+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "SCREEN 2",
+   "start": "2026-12-19T13:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "01:15 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-06T12:51:00+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T12:51:00+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94022/20261219"
+  },
+  "94023": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-19T17:30:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-20T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-06T12:51:00+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "SCREEN 2",
+   "start": "2026-12-19T16:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "04:45 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-06T12:51:00+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T12:51:00+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94023/20261219"
+  },
+  "94024": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-19T20:55:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-20T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-06T12:51:00+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "SCREEN 2",
+   "start": "2026-12-19T20:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "08:10 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-06T12:51:00+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T12:51:00+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94024/20261219"
+  },
+  "94025": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-06T12:51:00+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-20T00:20:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-20T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-06T12:51:00+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "SCREEN 2",
+   "start": "2026-12-19T23:35:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "11:35 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-06T12:51:00+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-06T12:51:00+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94025/20261219"
   }
  },
  "20261220": {
@@ -12484,5 +13297,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/93323/20261220"
   }
  },
- "_updated": "2026-12-06T12:40:53+05:30"
+ "_updated": "2026-12-06T12:51:00+05:30"
 }

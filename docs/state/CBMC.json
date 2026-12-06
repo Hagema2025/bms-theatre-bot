@@ -1409,21 +1409,13 @@
    "language": "Tamil",
    "movie": "AOT - Aakasamlo Oka Tara",
    "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "removed": true,
+   "removed_at": "2026-12-06T16:31:22+05:30",
    "screen": "AUDI06",
    "start": "2026-12-06T16:05:00+05:30",
    "subs": "",
    "tags": [],
    "time": "04:05 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-03T15:01:12+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-03T15:01:12+05:30"
-    }
-   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/CBMC/17169/20261206"
   },
@@ -1893,9 +1885,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T15:01:12+05:30",
+     "history": [
+      [
+       "2026-12-06T16:31:22+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-06T16:31:22+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -3102,8 +3103,8 @@
    "language": "Telugu",
    "movie": "Vrushakarma",
    "poster": "vrushakarma-et00472260-1792574134",
-   "removed": false,
-   "removed_at": "2026-12-06T13:10:46+05:30",
+   "removed": true,
+   "removed_at": "2026-12-06T16:31:22+05:30",
    "restored_at": "2026-12-06T13:20:47+05:30",
    "screen": "AUDI03",
    "start": "2026-12-06T16:10:00+05:30",
@@ -12415,5 +12416,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-06T16:20:48+05:30"
+ "_updated": "2026-12-06T16:31:22+05:30"
 }

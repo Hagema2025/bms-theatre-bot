@@ -852,6 +852,8 @@
    "language": "Tamil",
    "movie": "Scene",
    "poster": "scene-et00516631-1793771165",
+   "removed": true,
+   "removed_at": "2026-12-06T14:31:23+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-06T14:10:00+05:30",
    "subs": "",
@@ -1553,6 +1555,8 @@
    "language": "Tamil",
    "movie": "Sathyavan Savithiri",
    "poster": "sathyavan-savithiri-et00522599-1792070672",
+   "removed": true,
+   "removed_at": "2026-12-06T14:31:23+05:30",
    "screen": "SCREEN 11",
    "start": "2026-12-06T14:15:00+05:30",
    "subs": "",
@@ -1986,6 +1990,8 @@
    "language": "Tamil",
    "movie": "Madura Mosadi",
    "poster": "madura-mosadi-et00526525-1796300013",
+   "removed": true,
+   "removed_at": "2026-12-06T14:31:23+05:30",
    "screen": "SCREEN 16",
    "start": "2026-12-06T14:05:00+05:30",
    "subs": "",
@@ -2140,9 +2146,18 @@
     "FIRST CLASS 3D": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-04T15:50:53+05:30",
+     "history": [
+      [
+       "2026-12-06T14:31:23+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 219.2,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-06T14:31:23+05:30"
     }
    },
    "cutoff": "2026-12-06T18:10:00+05:30",
@@ -6928,5 +6943,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00504901/MAYJ/243890/20261210"
   }
  },
- "_updated": "2026-12-06T14:20:49+05:30"
+ "_updated": "2026-12-06T14:31:23+05:30"
 }

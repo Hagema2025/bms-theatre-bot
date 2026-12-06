@@ -1635,7 +1635,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -5500,12 +5500,19 @@
        "s",
        "3",
        "1"
+      ],
+      [
+       "2026-12-06T17:21:01+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
+     "sold_out_at": "2026-12-06T17:21:01+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-05T23:10:50+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-06T17:21:01+05:30"
     }
    },
    "cutoff": "2026-12-08T20:05:00+05:30",
@@ -6320,9 +6327,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T16:20:48+05:30",
+     "history": [
+      [
+       "2026-12-06T17:21:01+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2026-12-06T17:21:01+05:30"
     }
    },
    "cutoff": "2026-12-08T13:05:00+05:30",
@@ -6335,8 +6351,9 @@
    "language": "Hindi",
    "movie": "Eetha",
    "poster": "eetha-et00502500-1796366075",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-05T19:31:21+05:30",
+   "restored_at": "2026-12-06T17:21:01+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-08T12:20:00+05:30",
    "subs": "ENG subs",
@@ -6394,8 +6411,9 @@
    "language": "Telugu",
    "movie": "Alias Rukmini",
    "poster": "alias-rukmini-et00521603-1792393208",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-05T19:31:21+05:30",
+   "restored_at": "2026-12-06T17:21:01+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-08T15:50:00+05:30",
    "subs": "ENG subs",
@@ -6417,9 +6435,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T16:20:48+05:30",
+     "history": [
+      [
+       "2026-12-06T17:21:01+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2026-12-06T17:21:01+05:30"
     }
    },
    "cutoff": "2026-12-08T19:45:00+05:30",
@@ -6432,8 +6459,9 @@
    "language": "Hindi",
    "movie": "Eetha",
    "poster": "eetha-et00502500-1796366075",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-05T19:31:21+05:30",
+   "restored_at": "2026-12-06T17:21:01+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-08T19:00:00+05:30",
    "subs": "ENG subs",
@@ -6455,9 +6483,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T16:20:48+05:30",
+     "history": [
+      [
+       "2026-12-06T17:21:01+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-06T17:21:01+05:30"
     }
    },
    "cutoff": "2026-12-08T23:15:00+05:30",
@@ -6470,8 +6507,9 @@
    "language": "Hindi",
    "movie": "Eetha",
    "poster": "eetha-et00502500-1796366075",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-05T19:31:21+05:30",
+   "restored_at": "2026-12-06T17:21:01+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-08T22:30:00+05:30",
    "subs": "ENG subs",
@@ -10168,12 +10206,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-06T17:21:01+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 94.35,
+     "sold_out_at": "2026-12-06T17:21:01+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-06T15:50:47+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-06T17:21:01+05:30"
     }
    },
    "cutoff": "2026-12-17T06:55:00+05:30",
@@ -14344,5 +14389,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94031/20261220"
   }
  },
- "_updated": "2026-12-06T17:10:53+05:30"
+ "_updated": "2026-12-06T17:21:01+05:30"
 }

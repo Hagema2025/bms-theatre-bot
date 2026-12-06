@@ -596,7 +596,7 @@
       ]
      ],
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-06T06:40:50+05:30"
     },
@@ -1505,7 +1505,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T15:01:12+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -2658,21 +2658,13 @@
    "language": "Tamil",
    "movie": "Train",
    "poster": "train-et00522201-1791948883",
+   "removed": true,
+   "removed_at": "2026-12-06T20:20:51+05:30",
    "screen": "AUDI01",
    "start": "2026-12-06T19:55:00+05:30",
    "subs": "",
    "tags": [],
    "time": "07:55 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-03T16:10:48+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-03T16:10:48+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=RpjvbsqyUUQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522201/CBMC/17227/20261206"
   },
@@ -2746,12 +2738,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-06T20:20:51+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-06T20:10:49+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-06T20:20:51+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -12791,5 +12789,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-06T20:10:49+05:30"
+ "_updated": "2026-12-06T20:20:51+05:30"
 }

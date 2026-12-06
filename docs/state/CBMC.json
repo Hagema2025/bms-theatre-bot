@@ -13,9 +13,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-03T15:01:12+05:30",
+     "history": [
+      [
+       "2026-12-06T09:20:50+05:30",
+       "s",
+       "0",
+       "2"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-06T09:20:50+05:30",
+     "soon_alerted": true,
+     "status": "2",
+     "status_changed_at": "2026-12-06T09:20:50+05:30"
     }
    },
    "cutoff": "2026-12-06T10:25:00+05:30",
@@ -231,14 +241,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-06T09:20:50+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-06T09:10:54+05:30",
-     "sold_out_at": "2026-12-06T09:01:01+05:30",
+     "sold_out_at": "2026-12-06T09:20:50+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-06T09:10:54+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-06T09:20:50+05:30"
     }
    },
    "cutoff": "2026-12-06T15:10:00+05:30",
@@ -1018,9 +1034,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-03T15:01:12+05:30",
+     "history": [
+      [
+       "2026-12-06T09:20:50+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-06T09:20:50+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -2362,21 +2387,13 @@
    "language": "Malayalam",
    "movie": "Mayan - Beyond The Shadows",
    "poster": "mayan--beyond-the-shadows-et00526481-1796107377",
+   "removed": true,
+   "removed_at": "2026-12-06T09:20:50+05:30",
    "screen": "AUDI02",
    "start": "2026-12-06T08:55:00+05:30",
    "subs": "",
    "tags": [],
    "time": "08:55 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-04T11:31:29+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-04T11:31:29+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/CBMC/17249/20261206"
   },
@@ -11725,5 +11742,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-06T09:10:54+05:30"
+ "_updated": "2026-12-06T09:20:50+05:30"
 }

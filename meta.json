@@ -1,66 +1,59 @@
 {
- "fail_streaks": {
-  "ACON": 1,
-  "CBMC": 1,
-  "INTO": 3,
-  "PVHR": 1
- },
- "outage_alerted": [
-  "INTO"
- ],
+ "fail_streaks": {},
+ "outage_alerted": [],
  "scan_health": {
   "ACON": {
-   "failed_dates": 1,
-   "last_checked_at": "2026-12-06T15:40:52+05:30",
-   "last_result": "failed",
-   "last_success_at": "2026-12-06T15:31:31+05:30",
-   "successful_dates": 0
+   "failed_dates": 0,
+   "last_checked_at": "2026-12-06T15:50:47+05:30",
+   "last_result": "success",
+   "last_success_at": "2026-12-06T15:50:47+05:30",
+   "successful_dates": 9
   },
   "CBMC": {
-   "failed_dates": 1,
-   "last_checked_at": "2026-12-06T15:40:52+05:30",
-   "last_result": "failed",
-   "last_success_at": "2026-12-06T15:31:31+05:30",
-   "successful_dates": 0
+   "failed_dates": 0,
+   "last_checked_at": "2026-12-06T15:50:47+05:30",
+   "last_result": "success",
+   "last_success_at": "2026-12-06T15:50:47+05:30",
+   "successful_dates": 8
   },
   "INTO": {
-   "failed_dates": 1,
-   "last_checked_at": "2026-12-06T15:40:52+05:30",
-   "last_result": "failed",
-   "last_success_at": "2026-12-06T15:10:49+05:30",
-   "successful_dates": 0
+   "failed_dates": 0,
+   "last_checked_at": "2026-12-06T15:50:47+05:30",
+   "last_result": "success",
+   "last_success_at": "2026-12-06T15:50:47+05:30",
+   "successful_dates": 9
   },
   "MAYJ": {
-   "failed_dates": 1,
-   "last_checked_at": "2026-12-06T15:40:52+05:30",
-   "last_result": "partial",
-   "last_success_at": "2026-12-06T15:40:52+05:30",
-   "successful_dates": 4
+   "failed_dates": 0,
+   "last_checked_at": "2026-12-06T15:50:47+05:30",
+   "last_result": "success",
+   "last_success_at": "2026-12-06T15:50:47+05:30",
+   "successful_dates": 5
   },
   "MCSK": {
-   "failed_dates": 1,
-   "last_checked_at": "2026-12-06T15:40:52+05:30",
-   "last_result": "partial",
-   "last_success_at": "2026-12-06T15:40:52+05:30",
-   "successful_dates": 3
+   "failed_dates": 0,
+   "last_checked_at": "2026-12-06T15:50:47+05:30",
+   "last_result": "success",
+   "last_success_at": "2026-12-06T15:50:47+05:30",
+   "successful_dates": 4
   },
   "PVHR": {
-   "failed_dates": 1,
-   "last_checked_at": "2026-12-06T15:40:52+05:30",
-   "last_result": "failed",
-   "last_success_at": "2026-12-06T15:31:31+05:30",
-   "successful_dates": 0
+   "failed_dates": 0,
+   "last_checked_at": "2026-12-06T15:50:47+05:30",
+   "last_result": "success",
+   "last_success_at": "2026-12-06T15:50:47+05:30",
+   "successful_dates": 8
   },
   "TVHP": {
-   "failed_dates": 3,
-   "last_checked_at": "2026-12-06T15:40:52+05:30",
-   "last_result": "partial",
-   "last_success_at": "2026-12-06T15:40:52+05:30",
-   "successful_dates": 5
+   "failed_dates": 0,
+   "last_checked_at": "2026-12-06T15:50:47+05:30",
+   "last_result": "success",
+   "last_success_at": "2026-12-06T15:50:47+05:30",
+   "successful_dates": 8
   }
  },
  "thread_map": {},
  "threads": {
-  "INTO_errors": 1726
+  "INTO_errors": 1731
  }
 }

@@ -241,9 +241,18 @@
     "CLUB": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
+     "history": [
+      [
+       "2026-12-06T20:31:23+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 202.49,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-06T20:31:23+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "0",
@@ -470,7 +479,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -1757,7 +1766,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-02T03:40:52+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -10698,12 +10707,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-06T20:31:23+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 94.35,
+     "sold_out_at": "2026-12-06T20:31:23+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-06T17:10:53+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-06T20:31:23+05:30"
     }
    },
    "cutoff": "2026-12-17T20:55:00+05:30",
@@ -10748,12 +10764,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-06T20:31:23+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-06T19:01:14+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-06T20:31:23+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -11746,12 +11768,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-06T20:31:23+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 94.35,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-06T13:40:50+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-06T20:31:23+05:30"
     }
    },
    "cutoff": "2026-12-18T14:00:00+05:30",
@@ -14740,5 +14768,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94031/20261220"
   }
  },
- "_updated": "2026-12-06T20:20:51+05:30"
+ "_updated": "2026-12-06T20:31:23+05:30"
 }

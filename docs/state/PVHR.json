@@ -210,7 +210,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T12:10:52+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -1282,6 +1282,8 @@
    "language": "Tamil",
    "movie": "Ramayana",
    "poster": "namit-malhotra-s-ramayana-et00523997-1793000094",
+   "removed": true,
+   "removed_at": "2026-12-07T21:01:13+05:30",
    "screen": "AUDI 06",
    "start": "2026-12-07T22:10:00+05:30",
    "subs": "",
@@ -1865,6 +1867,8 @@
    "language": "English",
    "movie": "Violent Night 2",
    "poster": "violent-night-2-et00506950-1786427045",
+   "removed": true,
+   "removed_at": "2026-12-07T21:01:13+05:30",
    "screen": "AUDI 10",
    "start": "2026-12-07T21:55:00+05:30",
    "subs": "ENG subs",
@@ -7630,12 +7634,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-07T21:01:13+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 101.74,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-06T23:40:50+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-07T21:01:13+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -9613,13 +9623,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-07T21:01:13+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 250.98,
+     "reopened_at": "2026-12-07T21:01:13+05:30",
      "sold_out_at": "2026-12-07T20:51:09+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-07T20:51:09+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-07T21:01:13+05:30"
     }
    },
    "cutoff": "2026-12-20T17:15:00+05:30",
@@ -10300,5 +10317,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47423/20261220"
   }
  },
- "_updated": "2026-12-07T20:51:09+05:30"
+ "_updated": "2026-12-07T21:01:13+05:30"
 }

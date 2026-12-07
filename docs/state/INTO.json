@@ -422,7 +422,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T15:50:54+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -1339,6 +1339,8 @@
    "language": "Malayalam",
    "movie": "Many Many Happy Returns",
    "poster": "many-many-happy-returns-et00525283-1793718077",
+   "removed": true,
+   "removed_at": "2026-12-07T13:10:49+05:30",
    "screen": "SCREEN 5",
    "start": "2026-12-07T15:45:00+05:30",
    "subs": "",
@@ -1657,9 +1659,18 @@
     "CLUB": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T16:01:06+05:30",
+     "history": [
+      [
+       "2026-12-07T13:10:49+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-07T13:10:49+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -4916,12 +4927,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-07T13:10:49+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-07T12:50:47+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-07T13:10:49+05:30"
     }
    },
    "cutoff": "2026-12-09T13:25:00+05:30",
@@ -12117,5 +12134,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94031/20261220"
   }
  },
- "_updated": "2026-12-07T13:01:08+05:30"
+ "_updated": "2026-12-07T13:10:49+05:30"
 }

@@ -1349,13 +1349,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-07T10:20:59+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-07T10:10:58+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-07T10:10:58+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-07T10:20:59+05:30"
     }
    },
    "cutoff": "2026-12-07T11:15:00+05:30",
@@ -1677,9 +1683,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-05T18:50:49+05:30",
+     "history": [
+      [
+       "2026-12-07T10:20:59+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-07T10:20:59+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-07T10:20:59+05:30"
     }
    },
    "cutoff": "2026-12-07T11:25:00+05:30",
@@ -1811,7 +1827,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-07T20:10:00+05:30",
+   "cutoff": "2026-12-07T20:05:00+05:30",
    "dimension": "2D",
    "duration": 128,
    "end": "2026-12-08T00:30:00+05:30",
@@ -1822,10 +1838,17 @@
    "movie": "Hello Kadhal",
    "poster": "hello-kadhal-et00522212-1791875912",
    "screen": "AUDI03",
-   "start": "2026-12-07T19:55:00+05:30",
+   "start": "2026-12-07T19:50:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "07:55 PM",
+   "time": "07:50 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-07T10:20:59+05:30",
+     "new": "07:50 PM",
+     "old": "07:55 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=w_xelqOAdRk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522212/CBMC/17378/20261207"
   },
@@ -2172,13 +2195,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-07T10:20:59+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-07T10:10:58+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-07T10:10:58+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-07T10:20:59+05:30"
     }
    },
    "cutoff": "2026-12-07T11:15:00+05:30",
@@ -4394,7 +4423,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-09T20:10:00+05:30",
+   "cutoff": "2026-12-09T20:05:00+05:30",
    "dimension": "2D",
    "duration": 128,
    "end": "2026-12-10T00:30:00+05:30",
@@ -4405,10 +4434,17 @@
    "movie": "Hello Kadhal",
    "poster": "hello-kadhal-et00522212-1791875912",
    "screen": "AUDI03",
-   "start": "2026-12-09T19:55:00+05:30",
+   "start": "2026-12-09T19:50:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "07:55 PM",
+   "time": "07:50 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-07T10:20:59+05:30",
+     "new": "07:50 PM",
+     "old": "07:55 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=w_xelqOAdRk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522212/CBMC/17413/20261209"
   },
@@ -9308,5 +9344,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-07T10:10:58+05:30"
+ "_updated": "2026-12-07T10:20:59+05:30"
 }

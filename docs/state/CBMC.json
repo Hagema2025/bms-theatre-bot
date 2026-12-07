@@ -1476,7 +1476,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T18:50:49+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -2127,6 +2127,8 @@
    "language": "English",
    "movie": "Violent Night 2",
    "poster": "violent-night-2-et00506950-1786427045",
+   "removed": true,
+   "removed_at": "2026-12-07T18:01:12+05:30",
    "screen": "AUDI04",
    "start": "2026-12-07T22:30:00+05:30",
    "subs": "",
@@ -2454,7 +2456,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-07T17:40:54+05:30"
     },
@@ -2831,6 +2833,8 @@
    "language": "Hindi",
    "movie": "MaatruBhumi: May War Rest in Peace",
    "poster": "maatrubhumi-may-war-rest-in-peace-et00452351-1796383322",
+   "removed": true,
+   "removed_at": "2026-12-07T18:01:12+05:30",
    "screen": "AUDI08",
    "start": "2026-12-07T22:10:00+05:30",
    "subs": "",
@@ -2838,6 +2842,78 @@
    "time": "10:10 PM",
    "trailer": "https://www.youtube.com/watch?v=fA8-gXDoAk8",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00452351/CBMC/17400/20261207"
+  },
+  "17453": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-07T18:01:12+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-07T18:01:12+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-07T22:25:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-07T18:01:12+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "AUDI08",
+   "start": "2026-12-07T22:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/17453/20261207"
+  },
+  "17454": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-07T18:01:12+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-07T18:01:12+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-07T22:45:00+05:30",
+   "dimension": "2D",
+   "duration": 152,
+   "end": "2026-12-08T00:30:00+05:30",
+   "event_code": "ET00526356",
+   "first_seen": "2026-12-07T18:01:12+05:30",
+   "genre": "Crime,Drama,Mystery",
+   "language": "Malayalam",
+   "movie": "Hail Mary",
+   "poster": "hail-mary-et00526356-1795003073",
+   "screen": "AUDI04",
+   "start": "2026-12-07T22:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=MeYJ38OCXjs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526356/CBMC/17454/20261207"
   }
  },
  "20261208": {
@@ -5997,13 +6073,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-07T18:01:12+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 111.74,
      "reopened_at": "2026-12-07T17:20:52+05:30",
+     "sold_out_at": "2026-12-07T18:01:12+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-07T17:20:52+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-07T18:01:12+05:30"
     }
    },
    "cutoff": "2026-12-17T19:20:00+05:30",
@@ -9651,5 +9734,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-07T17:50:52+05:30"
+ "_updated": "2026-12-07T18:01:12+05:30"
 }

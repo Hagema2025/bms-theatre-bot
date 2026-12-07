@@ -118,7 +118,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T12:10:52+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -1162,6 +1162,8 @@
    "language": "Tamil",
    "movie": "Ramayana",
    "poster": "namit-malhotra-s-ramayana-et00523997-1793000094",
+   "removed": true,
+   "removed_at": "2026-12-07T14:40:49+05:30",
    "screen": "AUDI 06",
    "start": "2026-12-07T14:20:00+05:30",
    "subs": "",
@@ -1741,6 +1743,8 @@
    "language": "Telugu",
    "movie": "Alias Rukmini",
    "poster": "alias-rukmini-et00521603-1792393208",
+   "removed": true,
+   "removed_at": "2026-12-07T14:40:49+05:30",
    "screen": "AUDI 10",
    "start": "2026-12-07T15:45:00+05:30",
    "subs": "ENG subs",
@@ -8229,12 +8233,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-07T14:40:49+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-07T07:20:50+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-07T14:40:49+05:30"
     }
    },
    "cutoff": "2026-12-18T10:10:00+05:30",
@@ -10140,5 +10150,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47423/20261220"
   }
  },
- "_updated": "2026-12-07T14:31:29+05:30"
+ "_updated": "2026-12-07T14:40:49+05:30"
 }

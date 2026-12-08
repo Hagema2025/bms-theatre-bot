@@ -23,8 +23,18 @@
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T12:10:52+05:30",
-     "price": 183.8,
-     "soon_alerted": false,
+     "history": [
+      [
+       "2026-12-08T10:50:51+05:30",
+       "p",
+       183.8,
+       122.44
+      ]
+     ],
+     "prev_price": 183.8,
+     "price": 122.44,
+     "price_changed_at": "2026-12-08T10:50:51+05:30",
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -38,8 +48,9 @@
    "language": "Tamil",
    "movie": "O.M Operation Mole",
    "poster": "om-operation-mole-et00504901-1794917895",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-05T15:50:54+05:30",
+   "restored_at": "2026-12-08T10:50:51+05:30",
    "screen": "AUDI 10",
    "start": "2026-12-08T12:05:00+05:30",
    "subs": "ENG subs",
@@ -2175,14 +2186,20 @@
        "s",
        "3",
        "0"
+      ],
+      [
+       "2026-12-08T10:50:51+05:30",
+       "s",
+       "0",
+       "3"
       ]
      ],
      "price": 54.35,
-     "reopened_at": "2026-12-06T02:31:19+05:30",
+     "reopened_at": "2026-12-08T10:50:51+05:30",
      "sold_out_at": "2026-12-06T02:50:52+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-06T02:50:52+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-08T10:50:51+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -8420,5 +8437,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47423/20261220"
   }
  },
- "_updated": "2026-12-08T10:40:55+05:30"
+ "_updated": "2026-12-08T10:50:51+05:30"
 }

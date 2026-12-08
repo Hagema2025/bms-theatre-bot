@@ -1109,13 +1109,20 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-08T21:31:25+05:30",
+       "s",
+       "3",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-08T21:21:02+05:30",
+     "sold_out_at": "2026-12-08T21:31:25+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-08T21:21:02+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-08T21:31:25+05:30"
     }
    },
    "cutoff": "2026-12-08T22:35:00+05:30",
@@ -2000,9 +2007,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-08T18:10:51+05:30",
+     "history": [
+      [
+       "2026-12-08T21:31:25+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-08T21:31:25+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -2013,13 +2029,20 @@
        "s",
        "0",
        "2"
+      ],
+      [
+       "2026-12-08T21:31:25+05:30",
+       "s",
+       "2",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-08T21:21:02+05:30",
+     "sold_out_at": "2026-12-08T21:31:25+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-08T21:21:02+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-08T21:31:25+05:30"
     }
    },
    "cutoff": "2026-12-08T22:25:00+05:30",
@@ -2068,6 +2091,8 @@
    "language": "Malayalam",
    "movie": "Hail Mary",
    "poster": "hail-mary-et00526356-1795003073",
+   "removed": true,
+   "removed_at": "2026-12-08T21:31:25+05:30",
    "screen": "AUDI04",
    "start": "2026-12-08T22:30:00+05:30",
    "subs": "",
@@ -10534,5 +10559,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-08T21:21:02+05:30"
+ "_updated": "2026-12-08T21:31:25+05:30"
 }

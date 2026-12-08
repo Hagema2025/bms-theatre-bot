@@ -2743,12 +2743,19 @@
        "s",
        "3",
        "1"
+      ],
+      [
+       "2026-12-08T21:01:11+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
+     "sold_out_at": "2026-12-08T21:01:11+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-05T23:40:53+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-08T21:01:11+05:30"
     }
    },
    "cutoff": "2026-12-09T10:50:00+05:30",
@@ -4717,9 +4724,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-08T20:11:01+05:30",
+     "history": [
+      [
+       "2026-12-08T21:01:11+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-08T21:01:11+05:30"
     }
    },
    "cutoff": "2026-12-10T10:50:00+05:30",
@@ -7730,14 +7746,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-08T21:01:11+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 243.8,
      "reopened_at": "2026-12-08T20:31:30+05:30",
-     "sold_out_at": "2026-12-06T10:40:53+05:30",
+     "sold_out_at": "2026-12-08T21:01:11+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-08T20:31:30+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-08T21:01:11+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -9572,12 +9594,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-08T21:01:11+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-08T20:31:30+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-08T21:01:11+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -11687,14 +11715,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-08T21:01:11+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 270.98,
      "reopened_at": "2026-12-08T19:41:04+05:30",
-     "sold_out_at": "2026-12-08T01:20:26+05:30",
+     "sold_out_at": "2026-12-08T21:01:11+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-08T19:41:04+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-08T21:01:11+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -13077,5 +13111,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94031/20261220"
   }
  },
- "_updated": "2026-12-08T20:50:50+05:30"
+ "_updated": "2026-12-08T21:01:11+05:30"
 }

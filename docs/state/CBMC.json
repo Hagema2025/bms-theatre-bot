@@ -120,9 +120,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-05T18:50:49+05:30",
+     "history": [
+      [
+       "2026-12-09T16:10:52+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-09T16:10:52+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-09T16:10:52+05:30"
     }
    },
    "cutoff": "2026-12-09T17:15:00+05:30",
@@ -534,9 +544,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-05T18:50:49+05:30",
+     "history": [
+      [
+       "2026-12-09T16:10:52+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 59.43,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-09T16:10:52+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-09T16:10:52+05:30"
     }
    },
    "cutoff": "2026-12-09T17:20:00+05:30",
@@ -942,6 +962,8 @@
    "language": "Tamil",
    "movie": "AOT - Aakasamlo Oka Tara",
    "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "removed": true,
+   "removed_at": "2026-12-09T16:10:52+05:30",
    "screen": "AUDI05",
    "start": "2026-12-09T15:50:00+05:30",
    "subs": "",
@@ -1136,9 +1158,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-05T18:50:49+05:30",
+     "history": [
+      [
+       "2026-12-09T16:10:52+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-09T16:10:52+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-09T16:10:52+05:30"
     }
    },
    "cutoff": "2026-12-09T17:15:00+05:30",
@@ -4117,13 +4149,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-09T16:10:52+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 210.98,
      "reopened_at": "2026-12-09T15:50:49+05:30",
+     "sold_out_at": "2026-12-09T16:10:52+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-09T15:50:49+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-09T16:10:52+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -9133,12 +9172,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-09T16:10:52+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 260.98,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-08T22:10:55+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-09T16:10:52+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -9332,5 +9377,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-09T16:01:12+05:30"
+ "_updated": "2026-12-09T16:10:52+05:30"
 }

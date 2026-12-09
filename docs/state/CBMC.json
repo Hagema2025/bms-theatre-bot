@@ -1048,13 +1048,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-09T13:31:23+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-09T13:10:47+05:30",
+     "sold_out_at": "2026-12-09T13:31:23+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-09T13:20:52+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-09T13:31:23+05:30"
     }
    },
    "cutoff": "2026-12-09T14:15:00+05:30",
@@ -1252,7 +1259,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-09T17:15:00+05:30",
+   "cutoff": "2026-12-09T16:30:00+05:30",
    "dimension": "2D",
    "duration": 166,
    "end": "2026-12-10T00:30:00+05:30",
@@ -1262,19 +1269,24 @@
    "language": "English",
    "movie": "Dune: Part Two",
    "poster": "dune-part-two-et00331567-1795413161",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-09T12:31:34+05:30",
-   "restored_at": "2026-12-09T12:20:49+05:30",
+   "restored_at": "2026-12-09T13:31:23+05:30",
    "screen": "AUDI07",
-   "start": "2026-12-09T17:00:00+05:30",
+   "start": "2026-12-09T16:15:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "05:00 PM",
+   "time": "04:15 PM",
    "time_changes": [
     {
      "at": "2026-12-09T12:20:49+05:30",
      "new": "05:00 PM",
      "old": "04:15 PM"
+    },
+    {
+     "at": "2026-12-09T13:31:23+05:30",
+     "new": "04:15 PM",
+     "old": "05:00 PM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=Z9eu-Axcq3Y",
@@ -6789,12 +6801,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-09T13:31:23+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 260.98,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-09T13:01:09+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-09T13:31:23+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -8279,12 +8297,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-09T13:31:23+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 260.98,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-09T13:20:52+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-09T13:31:23+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -8533,5 +8557,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-09T13:20:52+05:30"
+ "_updated": "2026-12-09T13:31:23+05:30"
 }

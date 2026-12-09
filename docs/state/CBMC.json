@@ -295,14 +295,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-09T12:10:54+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 59.43,
-     "reopened_at": "2026-12-09T11:40:50+05:30",
+     "reopened_at": "2026-12-09T12:10:54+05:30",
      "sold_out_at": "2026-12-09T12:01:08+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-09T12:01:08+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-09T12:10:54+05:30"
     }
    },
    "cutoff": "2026-12-09T15:20:00+05:30",
@@ -693,6 +699,8 @@
    "language": "Tamil",
    "movie": "Ramayana",
    "poster": "namit-malhotra-s-ramayana-et00523997-1793000094",
+   "removed": true,
+   "removed_at": "2026-12-09T12:10:54+05:30",
    "screen": "AUDI04",
    "start": "2026-12-09T11:45:00+05:30",
    "subs": "",
@@ -1014,7 +1022,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-05T18:50:49+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -1035,9 +1043,9 @@
    "language": "Tamil",
    "movie": "Makkal Kaavalan",
    "poster": "makkal-kaavalan-et00519986-1796282982",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-09T12:01:08+05:30",
-   "restored_at": "2026-12-09T11:50:59+05:30",
+   "restored_at": "2026-12-09T12:10:54+05:30",
    "screen": "AUDI07",
    "start": "2026-12-09T14:00:00+05:30",
    "subs": "",
@@ -1680,6 +1688,42 @@
    "time": "02:15 PM",
    "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/CBMC/17549/20261209"
+  },
+  "17550": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-09T12:10:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-09T12:10:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-09T22:25:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-10T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-09T12:10:54+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "AUDI08",
+   "start": "2026-12-09T22:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/17550/20261209"
   }
  },
  "20261210": {
@@ -2503,8 +2547,9 @@
    "language": "Tamil",
    "movie": "Makkal Kaavalan",
    "poster": "makkal-kaavalan-et00519986-1796282982",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-09T10:10:55+05:30",
+   "restored_at": "2026-12-09T12:10:54+05:30",
    "screen": "AUDI06",
    "start": "2026-12-10T11:00:00+05:30",
    "subs": "",
@@ -2579,8 +2624,9 @@
    "language": "Tamil",
    "movie": "Makkal Kaavalan",
    "poster": "makkal-kaavalan-et00519986-1796282982",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-09T10:10:55+05:30",
+   "restored_at": "2026-12-09T12:10:54+05:30",
    "screen": "AUDI06",
    "start": "2026-12-10T17:00:00+05:30",
    "subs": "",
@@ -2617,8 +2663,9 @@
    "language": "Tamil",
    "movie": "Makkal Kaavalan",
    "poster": "makkal-kaavalan-et00519986-1796282982",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-09T10:10:55+05:30",
+   "restored_at": "2026-12-09T12:10:54+05:30",
    "screen": "AUDI06",
    "start": "2026-12-10T20:00:00+05:30",
    "subs": "",
@@ -2960,6 +3007,222 @@
    "time": "10:10 PM",
    "trailer": "https://www.youtube.com/watch?v=fA8-gXDoAk8",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00452351/CBMC/17498/20261210"
+  },
+  "17552": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-09T12:10:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-09T12:10:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-10T14:15:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-11T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-09T12:10:54+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "AUDI06",
+   "start": "2026-12-10T14:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "02:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/17552/20261210"
+  },
+  "17553": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-09T12:10:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-09T12:10:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-10T23:15:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-11T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-09T12:10:54+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "AUDI06",
+   "start": "2026-12-10T23:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "11:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/17553/20261210"
+  },
+  "17554": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-09T12:10:54+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-09T12:10:54+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-10T13:00:00+05:30",
+   "dimension": "2D",
+   "duration": 170,
+   "end": "2026-12-11T00:30:00+05:30",
+   "event_code": "ET00472260",
+   "first_seen": "2026-12-09T12:10:54+05:30",
+   "genre": "Adventure,Fantasy,Supernatural,Thriller",
+   "language": "Telugu",
+   "movie": "Vrushakarma",
+   "poster": "vrushakarma-et00472260-1792574134",
+   "screen": "AUDI07",
+   "start": "2026-12-10T12:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=R3AzRsIqxb0",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00472260/CBMC/17554/20261210"
+  },
+  "17555": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-09T12:10:54+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-09T12:10:54+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-10T19:20:00+05:30",
+   "dimension": "2D",
+   "duration": 170,
+   "end": "2026-12-11T00:30:00+05:30",
+   "event_code": "ET00472260",
+   "first_seen": "2026-12-09T12:10:54+05:30",
+   "genre": "Adventure,Fantasy,Supernatural,Thriller",
+   "language": "Telugu",
+   "movie": "Vrushakarma",
+   "poster": "vrushakarma-et00472260-1792574134",
+   "screen": "AUDI07",
+   "start": "2026-12-10T19:05:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:05 PM",
+   "trailer": "https://www.youtube.com/watch?v=R3AzRsIqxb0",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00472260/CBMC/17555/20261210"
+  },
+  "17556": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-09T12:10:54+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-09T12:10:54+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-10T22:45:00+05:30",
+   "dimension": "2D",
+   "duration": 170,
+   "end": "2026-12-11T00:30:00+05:30",
+   "event_code": "ET00472260",
+   "first_seen": "2026-12-09T12:10:54+05:30",
+   "genre": "Adventure,Fantasy,Supernatural,Thriller",
+   "language": "Telugu",
+   "movie": "Vrushakarma",
+   "poster": "vrushakarma-et00472260-1792574134",
+   "screen": "AUDI07",
+   "start": "2026-12-10T22:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=R3AzRsIqxb0",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00472260/CBMC/17556/20261210"
+  },
+  "17557": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-09T12:10:54+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-09T12:10:54+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-10T16:25:00+05:30",
+   "dimension": "2D",
+   "duration": 140,
+   "end": "2026-12-11T00:30:00+05:30",
+   "event_code": "ET00521603",
+   "first_seen": "2026-12-09T12:10:54+05:30",
+   "genre": "Comedy,Drama,Romantic",
+   "language": "Telugu",
+   "movie": "Alias Rukmini",
+   "poster": "alias-rukmini-et00521603-1792393208",
+   "screen": "AUDI07",
+   "start": "2026-12-10T16:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "04:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=cRLn0QiWoxY",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00521603/CBMC/17557/20261210"
   }
  },
  "20261217": {
@@ -6475,12 +6738,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-09T12:10:54+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 260.98,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-08T21:01:11+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-09T12:10:54+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -8113,5 +8382,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-09T12:01:08+05:30"
+ "_updated": "2026-12-09T12:10:54+05:30"
 }

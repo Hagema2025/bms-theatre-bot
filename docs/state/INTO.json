@@ -1313,13 +1313,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-09T12:31:34+05:30",
+       "s",
+       "0",
+       "3"
       ]
      ],
      "price": 59.43,
+     "reopened_at": "2026-12-09T12:31:34+05:30",
      "sold_out_at": "2026-12-09T09:50:52+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-09T09:50:52+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-09T12:31:34+05:30"
     }
    },
    "cutoff": "2026-12-09T13:05:00+05:30",
@@ -4730,9 +4737,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-09T11:20:51+05:30",
+     "history": [
+      [
+       "2026-12-09T12:31:34+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-09T12:31:34+05:30"
     }
    },
    "cutoff": "2026-12-11T13:10:00+05:30",
@@ -4741,7 +4757,7 @@
    "end": "2026-12-12T00:30:00+05:30",
    "event_code": "ET00526589",
    "first_seen": "2026-12-09T11:20:51+05:30",
-   "genre": "Drama",
+   "genre": "Comedy,Horror",
    "language": "Tamil",
    "movie": "America Aavi",
    "poster": "america-aavi-et00526589-1796790120",
@@ -4760,7 +4776,7 @@
      "tracked_at": "2026-12-09T11:20:51+05:30"
     }
    ],
-   "trailer": "",
+   "trailer": "https://www.youtube.com/watch?v=8d6crXSbbI0",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526589/INTO/94101/20261211"
   },
   "94103": {
@@ -4776,9 +4792,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-09T11:40:50+05:30",
+     "history": [
+      [
+       "2026-12-09T12:31:34+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-09T12:31:34+05:30"
     }
    },
    "cutoff": "2026-12-11T23:00:00+05:30",
@@ -5677,7 +5702,7 @@
    "end": "2026-12-13T00:30:00+05:30",
    "event_code": "ET00526589",
    "first_seen": "2026-12-09T11:20:51+05:30",
-   "genre": "Drama",
+   "genre": "Comedy,Horror",
    "language": "Tamil",
    "movie": "America Aavi",
    "poster": "america-aavi-et00526589-1796790120",
@@ -5696,7 +5721,7 @@
      "tracked_at": "2026-12-09T11:20:51+05:30"
     }
    ],
-   "trailer": "",
+   "trailer": "https://www.youtube.com/watch?v=8d6crXSbbI0",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526589/INTO/94141/20261212"
   },
   "94142": {
@@ -6677,7 +6702,7 @@
    "end": "2026-12-14T00:30:00+05:30",
    "event_code": "ET00526589",
    "first_seen": "2026-12-09T11:20:51+05:30",
-   "genre": "Drama",
+   "genre": "Comedy,Horror",
    "language": "Tamil",
    "movie": "America Aavi",
    "poster": "america-aavi-et00526589-1796790120",
@@ -6696,7 +6721,7 @@
      "tracked_at": "2026-12-09T11:20:51+05:30"
     }
    ],
-   "trailer": "",
+   "trailer": "https://www.youtube.com/watch?v=8d6crXSbbI0",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526589/INTO/94145/20261213"
   },
   "94146": {
@@ -13880,5 +13905,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94031/20261220"
   }
  },
- "_updated": "2026-12-09T12:10:54+05:30"
+ "_updated": "2026-12-09T12:31:34+05:30"
 }

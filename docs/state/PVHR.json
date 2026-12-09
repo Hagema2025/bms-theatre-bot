@@ -832,8 +832,9 @@
    "language": "Hindi",
    "movie": "MaatruBhumi: May War Rest in Peace",
    "poster": "maatrubhumi-may-war-rest-in-peace-et00452351-1796383322",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-09T21:40:57+05:30",
+   "restored_at": "2026-12-09T23:01:09+05:30",
    "screen": "AUDI 03",
    "start": "2026-12-09T22:15:00+05:30",
    "subs": "ENG subs",
@@ -1453,8 +1454,9 @@
    "language": "Tamil",
    "movie": "Ramayana",
    "poster": "namit-malhotra-s-ramayana-et00523997-1793000094",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-09T21:40:57+05:30",
+   "restored_at": "2026-12-09T23:01:09+05:30",
    "screen": "AUDI 06",
    "start": "2026-12-09T22:10:00+05:30",
    "subs": "",
@@ -6625,9 +6627,18 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-09T04:10:50+05:30",
+     "history": [
+      [
+       "2026-12-09T23:01:09+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 94.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-09T23:01:09+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -13042,12 +13053,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-09T23:01:09+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 94.35,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-09T22:50:53+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-09T23:01:09+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -13791,5 +13808,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47609/20261220"
   }
  },
- "_updated": "2026-12-09T22:50:53+05:30"
+ "_updated": "2026-12-09T23:01:09+05:30"
 }

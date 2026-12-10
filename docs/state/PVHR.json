@@ -1736,12 +1736,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-10T14:20:55+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
+     "sold_out_at": "2026-12-10T14:20:55+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-09T22:10:55+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-10T14:20:55+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -3809,9 +3816,18 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T10:01:05+05:30",
+     "history": [
+      [
+       "2026-12-10T14:20:55+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-10T14:20:55+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -15163,5 +15179,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47609/20261220"
   }
  },
- "_updated": "2026-12-10T14:10:55+05:30"
+ "_updated": "2026-12-10T14:20:55+05:30"
 }

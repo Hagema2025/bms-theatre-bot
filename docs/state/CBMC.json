@@ -196,9 +196,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-08T16:31:28+05:30",
+     "history": [
+      [
+       "2026-12-10T19:11:04+05:30",
+       "s",
+       "0",
+       "2"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-10T19:11:04+05:30",
+     "soon_alerted": true,
+     "status": "2",
+     "status_changed_at": "2026-12-10T19:11:04+05:30"
     }
    },
    "cutoff": "2026-12-10T20:15:00+05:30",
@@ -1248,9 +1258,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-08T16:31:28+05:30",
+     "history": [
+      [
+       "2026-12-10T19:11:04+05:30",
+       "s",
+       "0",
+       "2"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-10T19:11:04+05:30",
+     "soon_alerted": true,
+     "status": "2",
+     "status_changed_at": "2026-12-10T19:11:04+05:30"
     }
    },
    "cutoff": "2026-12-10T20:15:00+05:30",
@@ -1636,6 +1656,8 @@
    "language": "Hindi",
    "movie": "Eetha",
    "poster": "eetha-et00502500-1796366075",
+   "removed": true,
+   "removed_at": "2026-12-10T19:11:04+05:30",
    "screen": "AUDI08",
    "start": "2026-12-10T18:45:00+05:30",
    "subs": "",
@@ -2003,6 +2025,78 @@
    "time": "04:10 PM",
    "trailer": "https://www.youtube.com/watch?v=cRLn0QiWoxY",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00521603/CBMC/17557/20261210"
+  },
+  "17774": {
+   "censor": "U",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T19:11:04+05:30",
+     "price": 233.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T19:11:04+05:30",
+     "price": 104.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-10T22:45:00+05:30",
+   "dimension": "3D",
+   "duration": 195,
+   "end": "2026-12-11T00:30:00+05:30",
+   "event_code": "ET00523997",
+   "first_seen": "2026-12-10T19:11:04+05:30",
+   "genre": "Action,Adventure,Drama",
+   "language": "Tamil",
+   "movie": "Ramayana",
+   "poster": "namit-malhotra-s-ramayana-et00523997-1793000094",
+   "screen": "AUDI04",
+   "start": "2026-12-10T22:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523997/CBMC/17774/20261210"
+  },
+  "17775": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T19:11:04+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T19:11:04+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-10T22:25:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-11T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-10T19:11:04+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "AUDI08",
+   "start": "2026-12-10T22:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/17775/20261210"
   }
  },
  "20261211": {
@@ -13176,5 +13270,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-10T19:01:18+05:30"
+ "_updated": "2026-12-10T19:11:04+05:30"
 }

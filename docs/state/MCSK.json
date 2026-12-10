@@ -549,7 +549,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-08T20:20:54+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "SPECIAL": {
@@ -4054,9 +4054,19 @@
     "SPECIAL": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T20:01:27+05:30",
+     "history": [
+      [
+       "2026-12-10T20:40:58+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-10T20:40:58+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-10T20:40:58+05:30"
     }
    },
    "cutoff": "2026-12-15T22:55:00+05:30",
@@ -4228,9 +4238,19 @@
     "SPECIAL": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T20:01:27+05:30",
+     "history": [
+      [
+       "2026-12-10T20:40:58+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-10T20:40:58+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-10T20:40:58+05:30"
     }
    },
    "cutoff": "2026-12-15T22:45:00+05:30",
@@ -4356,9 +4376,19 @@
     "3D SPECIAL": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T20:01:27+05:30",
+     "history": [
+      [
+       "2026-12-10T20:40:58+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 94.35,
+     "sold_out_at": "2026-12-10T20:40:58+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-10T20:40:58+05:30"
     }
    },
    "cutoff": "2026-12-15T19:15:00+05:30",
@@ -4392,9 +4422,19 @@
     "SPECIAL": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T20:01:27+05:30",
+     "history": [
+      [
+       "2026-12-10T20:40:58+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-10T20:40:58+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-10T20:40:58+05:30"
     }
    },
    "cutoff": "2026-12-15T23:15:00+05:30",
@@ -4520,9 +4560,19 @@
     "SPECIAL": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T20:01:27+05:30",
+     "history": [
+      [
+       "2026-12-10T20:40:58+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.12,
+     "sold_out_at": "2026-12-10T20:40:58+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-10T20:40:58+05:30"
     }
    },
    "cutoff": "2026-12-15T19:25:00+05:30",
@@ -6941,5 +6991,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/MCSK/17586/20261220"
   }
  },
- "_updated": "2026-12-10T20:31:34+05:30"
+ "_updated": "2026-12-10T20:40:58+05:30"
 }

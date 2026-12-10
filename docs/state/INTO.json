@@ -578,7 +578,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-08T20:11:01+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -2678,6 +2678,53 @@
    "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/INTO/94090/20261211"
   },
+  "94091": {
+   "censor": "U",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T14:01:14+05:30",
+     "price": 121.88,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T14:01:14+05:30",
+     "price": 54.12,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-11T15:55:00+05:30",
+   "dimension": "2D",
+   "duration": 144,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00526575",
+   "first_seen": "2026-12-10T14:01:14+05:30",
+   "genre": "Action,Drama",
+   "language": "Tamil",
+   "movie": "Murattu Kalai",
+   "poster": "murattu-kalai-et00526575-1796724120",
+   "screen": "SCREEN 6",
+   "start": "2026-12-11T15:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:10 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLUB": "2026-12-10T14:01:14+05:30",
+      "EXECUTIVE": "2026-12-10T14:01:14+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T14:01:14+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526575/INTO/94091/20261211"
+  },
   "94093": {
    "censor": "U",
    "classes": {
@@ -3703,6 +3750,54 @@
   }
  },
  "20261212": {
+  "94106": {
+   "censor": "U",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T14:01:14+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T14:01:14+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-12T07:45:00+05:30",
+   "dimension": "2D",
+   "duration": 133,
+   "end": "2026-12-13T00:30:00+05:30",
+   "event_code": "ET00509728",
+   "first_seen": "2026-12-10T14:01:14+05:30",
+   "genre": "Action,Comedy,Romantic",
+   "language": "Tamil",
+   "movie": "Mr Bhaarath",
+   "poster": "mr-bhaarath-et00509728-1785328350",
+   "screen": "SCREEN 1",
+   "start": "2026-12-12T07:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "BIGPIX"
+   ],
+   "time": "07:00 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-10T14:01:14+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T14:01:14+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/INTO/94106/20261212"
+  },
   "94107": {
    "censor": "U",
    "classes": {
@@ -3716,9 +3811,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-09T03:21:07+05:30",
+     "history": [
+      [
+       "2026-12-10T14:01:14+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-10T14:01:14+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-10T14:01:14+05:30"
     }
    },
    "cutoff": "2026-12-12T10:35:00+05:30",
@@ -3731,8 +3836,9 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-09T11:01:17+05:30",
+   "restored_at": "2026-12-10T14:01:14+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-12T09:50:00+05:30",
    "subs": "",
@@ -3740,6 +3846,16 @@
     "BIGPIX"
    ],
    "time": "09:50 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-10T14:01:14+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T14:01:14+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/INTO/94107/20261212"
   },
@@ -3756,9 +3872,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-09T03:21:07+05:30",
+     "history": [
+      [
+       "2026-12-10T14:01:14+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-10T14:01:14+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-10T14:01:14+05:30"
     }
    },
    "cutoff": "2026-12-12T13:25:00+05:30",
@@ -3771,8 +3897,9 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-09T11:01:17+05:30",
+   "restored_at": "2026-12-10T14:01:14+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-12T12:40:00+05:30",
    "subs": "",
@@ -3780,6 +3907,16 @@
     "BIGPIX"
    ],
    "time": "12:40 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-10T14:01:14+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T14:01:14+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/INTO/94108/20261212"
   },
@@ -3796,9 +3933,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-09T03:21:07+05:30",
+     "history": [
+      [
+       "2026-12-10T14:01:14+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-10T14:01:14+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-10T14:01:14+05:30"
     }
    },
    "cutoff": "2026-12-12T16:15:00+05:30",
@@ -3811,8 +3958,9 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-09T11:01:17+05:30",
+   "restored_at": "2026-12-10T14:01:14+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-12T15:30:00+05:30",
    "subs": "",
@@ -3820,6 +3968,16 @@
     "BIGPIX"
    ],
    "time": "03:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-10T14:01:14+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T14:01:14+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/INTO/94109/20261212"
   },
@@ -3836,9 +3994,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-09T03:21:07+05:30",
+     "history": [
+      [
+       "2026-12-10T14:01:14+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-10T14:01:14+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-10T14:01:14+05:30"
     }
    },
    "cutoff": "2026-12-12T19:20:00+05:30",
@@ -3851,8 +4019,9 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-09T11:01:17+05:30",
+   "restored_at": "2026-12-10T14:01:14+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-12T18:35:00+05:30",
    "subs": "",
@@ -3860,6 +4029,16 @@
     "BIGPIX"
    ],
    "time": "06:35 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-10T14:01:14+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T14:01:14+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/INTO/94110/20261212"
   },
@@ -3891,8 +4070,9 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-09T11:01:17+05:30",
+   "restored_at": "2026-12-10T14:01:14+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-12T21:50:00+05:30",
    "subs": "",
@@ -3900,6 +4080,16 @@
     "BIGPIX"
    ],
    "time": "09:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-10T14:01:14+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T14:01:14+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/INTO/94111/20261212"
   },
@@ -5118,9 +5308,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "history": [
+      [
+       "2026-12-10T14:01:14+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 59.43,
+     "sold_out_at": "2026-12-10T14:01:14+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-10T14:01:14+05:30"
     }
    },
    "cutoff": "2026-12-12T23:15:00+05:30",
@@ -5154,9 +5354,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T11:21:03+05:30",
+     "history": [
+      [
+       "2026-12-10T14:01:14+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 94.35,
+     "sold_out_at": "2026-12-10T14:01:14+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-10T14:01:14+05:30"
     }
    },
    "cutoff": "2026-12-12T12:20:00+05:30",
@@ -5200,9 +5410,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T11:21:03+05:30",
+     "history": [
+      [
+       "2026-12-10T14:01:14+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 94.35,
+     "sold_out_at": "2026-12-10T14:01:14+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-10T14:01:14+05:30"
     }
    },
    "cutoff": "2026-12-12T22:45:00+05:30",
@@ -5384,9 +5604,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T13:31:26+05:30",
+     "history": [
+      [
+       "2026-12-10T14:01:14+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-10T14:01:14+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-10T14:01:14+05:30"
     }
    },
    "cutoff": "2026-12-12T20:15:00+05:30",
@@ -5466,9 +5696,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T12:31:31+05:30",
+     "history": [
+      [
+       "2026-12-10T14:01:14+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 59.43,
+     "sold_out_at": "2026-12-10T14:01:14+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-10T14:01:14+05:30"
     }
    },
    "cutoff": "2026-12-12T10:10:00+05:30",
@@ -5519,8 +5759,9 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-09T11:01:17+05:30",
+   "restored_at": "2026-12-10T14:01:14+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-13T09:50:00+05:30",
    "subs": "",
@@ -5528,6 +5769,16 @@
     "BIGPIX"
    ],
    "time": "09:50 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-10T14:01:14+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T14:01:14+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/INTO/94113/20261213"
   },
@@ -5559,8 +5810,9 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-09T11:01:17+05:30",
+   "restored_at": "2026-12-10T14:01:14+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-13T12:40:00+05:30",
    "subs": "",
@@ -5568,6 +5820,16 @@
     "BIGPIX"
    ],
    "time": "12:40 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-10T14:01:14+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T14:01:14+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/INTO/94114/20261213"
   },
@@ -5599,8 +5861,9 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-09T11:01:17+05:30",
+   "restored_at": "2026-12-10T14:01:14+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-13T15:30:00+05:30",
    "subs": "",
@@ -5608,6 +5871,16 @@
     "BIGPIX"
    ],
    "time": "03:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-10T14:01:14+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T14:01:14+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/INTO/94115/20261213"
   },
@@ -5639,8 +5912,9 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-09T11:01:17+05:30",
+   "restored_at": "2026-12-10T14:01:14+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-13T18:35:00+05:30",
    "subs": "",
@@ -5648,6 +5922,16 @@
     "BIGPIX"
    ],
    "time": "06:35 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-10T14:01:14+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T14:01:14+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/INTO/94116/20261213"
   },
@@ -5679,8 +5963,9 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-09T11:01:17+05:30",
+   "restored_at": "2026-12-10T14:01:14+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-13T21:50:00+05:30",
    "subs": "",
@@ -5688,6 +5973,16 @@
     "BIGPIX"
    ],
    "time": "09:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-10T14:01:14+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T14:01:14+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/INTO/94117/20261213"
   },
@@ -14647,5 +14942,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94031/20261220"
   }
  },
- "_updated": "2026-12-10T13:50:50+05:30"
+ "_updated": "2026-12-10T14:01:14+05:30"
 }

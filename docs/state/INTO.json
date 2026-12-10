@@ -1648,8 +1648,8 @@
    "language": "Tamil",
    "movie": "AOT - Aakasamlo Oka Tara",
    "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
-   "removed": false,
-   "removed_at": "2026-12-08T20:20:54+05:30",
+   "removed": true,
+   "removed_at": "2026-12-10T13:31:26+05:30",
    "restored_at": "2026-12-08T20:31:30+05:30",
    "screen": "SCREEN 7",
    "start": "2026-12-10T19:25:00+05:30",
@@ -1764,7 +1764,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-08T20:11:01+05:30",
      "price": 210.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -3566,21 +3566,13 @@
    "language": "Tamil",
    "movie": "Train",
    "poster": "train-et00522201-1791948883",
+   "removed": true,
+   "removed_at": "2026-12-10T13:31:26+05:30",
    "screen": "SCREEN 8",
    "start": "2026-12-11T16:20:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "04:20 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-12-10T12:20:56+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-10T12:20:56+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=RpjvbsqyUUQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522201/INTO/94183/20261211"
   },
@@ -5245,6 +5237,124 @@
    "trailer": "https://www.youtube.com/watch?v=8d6crXSbbI0",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526589/INTO/94179/20261212"
   },
+  "94185": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T13:31:26+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T13:31:26+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-12T13:35:00+05:30",
+   "dimension": "2D",
+   "duration": 151,
+   "end": "2026-12-13T00:30:00+05:30",
+   "event_code": "ET00526528",
+   "first_seen": "2026-12-10T13:31:26+05:30",
+   "genre": "Comedy,Drama,Family,Romantic",
+   "language": "Telugu",
+   "movie": "Idupu Kayitham",
+   "poster": "idupu-kayitham-et00526528-1796300439",
+   "screen": "SCREEN 8",
+   "start": "2026-12-12T12:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:50 PM",
+   "trailer": "https://www.youtube.com/watch?v=3D5ZGFE7LQM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526528/INTO/94185/20261212"
+  },
+  "94187": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T13:31:26+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T13:31:26+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-12T20:15:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-13T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-10T13:31:26+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "SCREEN 8",
+   "start": "2026-12-12T19:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-10T13:31:26+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T13:31:26+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/INTO/94187/20261212"
+  },
+  "94188": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T13:31:26+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T13:31:26+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-12T23:25:00+05:30",
+   "dimension": "2D",
+   "duration": 159,
+   "end": "2026-12-13T00:30:00+05:30",
+   "event_code": "ET00482388",
+   "first_seen": "2026-12-10T13:31:26+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Telugu",
+   "movie": "AOT - Aakasamlo Oka Tara",
+   "poster": "aot--aakasamlo-oka-tara-et00482388-1795410463",
+   "screen": "SCREEN 8",
+   "start": "2026-12-12T22:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=hXPXHfgHvzU",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482388/INTO/94188/20261212"
+  },
   "94189": {
    "censor": "UA16+",
    "classes": {
@@ -6491,6 +6601,89 @@
    "trailer": "https://www.youtube.com/watch?v=nCa4BGy3MJ8",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00502500/INTO/94156/20261213"
   },
+  "94163": {
+   "censor": "U",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T13:31:26+05:30",
+     "price": 121.88,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T13:31:26+05:30",
+     "price": 54.12,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-13T16:30:00+05:30",
+   "dimension": "2D",
+   "duration": 155,
+   "end": "2026-12-14T00:30:00+05:30",
+   "event_code": "ET00118035",
+   "first_seen": "2026-12-10T13:31:26+05:30",
+   "genre": "Action,Crime,Mystery,Thriller",
+   "language": "Tamil",
+   "movie": "Gentleman (Tamil)",
+   "poster": "gentleman-tamil-et00118035-1796035957",
+   "screen": "SCREEN 7",
+   "start": "2026-12-13T15:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:45 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLUB": "2026-12-10T13:31:26+05:30",
+      "EXECUTIVE": "2026-12-10T13:31:26+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T13:31:26+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00118035/INTO/94163/20261213"
+  },
+  "94164": {
+   "censor": "U",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T13:31:26+05:30",
+     "price": 129.09,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T13:31:26+05:30",
+     "price": 57.12,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-13T19:45:00+05:30",
+   "dimension": "2D",
+   "duration": 156,
+   "end": "2026-12-14T00:30:00+05:30",
+   "event_code": "ET00009380",
+   "first_seen": "2026-12-10T13:31:26+05:30",
+   "genre": "Comedy,Drama",
+   "language": "Hindi",
+   "movie": "Munnabhai M.B.B.S.",
+   "poster": "munnabhai-mbbs-et00009380-1795611928",
+   "screen": "SCREEN 7",
+   "start": "2026-12-13T19:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=Yuy54pcrE4w",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00009380/INTO/94164/20261213"
+  },
   "94165": {
    "censor": "UA13+",
    "classes": {
@@ -6884,21 +7077,13 @@
    "language": "Tamil",
    "movie": "Train",
    "poster": "train-et00522201-1791948883",
+   "removed": true,
+   "removed_at": "2026-12-10T13:31:26+05:30",
    "screen": "SCREEN 8",
    "start": "2026-12-13T16:20:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "04:20 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-12-10T02:10:54+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-10T02:10:54+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=RpjvbsqyUUQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522201/INTO/94192/20261213"
   },
@@ -7122,7 +7307,7 @@
    "genre": "Action,Adventure,Drama,Sci-Fi",
    "language": "English",
    "movie": "Dune: Part Three",
-   "poster": "dune-part-three-et00491771-1796455812",
+   "poster": "dune-part-three-et00491771-1796888529",
    "screen": "SCREEN 1",
    "start": "2026-12-16T19:25:00+05:30",
    "subs": "ENG subs",
@@ -7241,7 +7426,7 @@
    "genre": "Action,Adventure,Drama,Sci-Fi",
    "language": "English",
    "movie": "Dune: Part Three",
-   "poster": "dune-part-three-et00491771-1796455812",
+   "poster": "dune-part-three-et00491771-1796888529",
    "screen": "SCREEN 1",
    "start": "2026-12-16T22:45:00+05:30",
    "subs": "ENG subs",
@@ -14357,5 +14542,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94031/20261220"
   }
  },
- "_updated": "2026-12-10T13:20:51+05:30"
+ "_updated": "2026-12-10T13:31:26+05:30"
 }

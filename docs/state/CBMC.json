@@ -1232,13 +1232,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-10T11:01:09+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-10T10:41:05+05:30",
+     "sold_out_at": "2026-12-10T11:01:09+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-10T10:41:05+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-10T11:01:09+05:30"
     }
    },
    "cutoff": "2026-12-10T12:20:00+05:30",
@@ -1452,9 +1459,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-09T12:10:54+05:30",
+     "history": [
+      [
+       "2026-12-10T11:01:09+05:30",
+       "s",
+       "0",
+       "1"
+      ]
+     ],
      "price": 59.43,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-10T11:01:09+05:30",
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-10T11:01:09+05:30"
     }
    },
    "cutoff": "2026-12-10T13:00:00+05:30",
@@ -2473,14 +2490,34 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T10:31:29+05:30",
-     "price": 183.8,
+     "history": [
+      [
+       "2026-12-10T11:01:09+05:30",
+       "p",
+       183.8,
+       108.45
+      ]
+     ],
+     "prev_price": 183.8,
+     "price": 108.45,
+     "price_changed_at": "2026-12-10T11:01:09+05:30",
      "soon_alerted": false,
      "status": "3"
     },
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-10T10:31:29+05:30",
-     "price": 54.35,
+     "history": [
+      [
+       "2026-12-10T11:01:09+05:30",
+       "p",
+       54.35,
+       54.12
+      ]
+     ],
+     "prev_price": 54.35,
+     "price": 54.12,
+     "price_changed_at": "2026-12-10T11:01:09+05:30",
      "soon_alerted": false,
      "status": "0"
     }
@@ -2503,6 +2540,7 @@
    "tracked_by_rules": [
     {
      "cats": {
+      "EXECUTIVE": "2026-12-10T11:01:09+05:30",
       "NORMAL": "2026-12-10T10:31:29+05:30"
      },
      "rule": "Weekend vibes",
@@ -3791,14 +3829,34 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T10:20:51+05:30",
-     "price": 183.8,
+     "history": [
+      [
+       "2026-12-10T11:01:09+05:30",
+       "p",
+       183.8,
+       108.45
+      ]
+     ],
+     "prev_price": 183.8,
+     "price": 108.45,
+     "price_changed_at": "2026-12-10T11:01:09+05:30",
      "soon_alerted": false,
      "status": "3"
     },
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-10T10:20:51+05:30",
-     "price": 54.35,
+     "history": [
+      [
+       "2026-12-10T11:01:09+05:30",
+       "p",
+       54.35,
+       54.12
+      ]
+     ],
+     "prev_price": 54.35,
+     "price": 54.12,
+     "price_changed_at": "2026-12-10T11:01:09+05:30",
      "soon_alerted": false,
      "status": "0"
     }
@@ -3821,6 +3879,7 @@
    "tracked_by_rules": [
     {
      "cats": {
+      "EXECUTIVE": "2026-12-10T11:01:09+05:30",
       "NORMAL": "2026-12-10T10:20:51+05:30"
      },
      "rule": "Weekend vibes",
@@ -5349,14 +5408,34 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T10:20:51+05:30",
-     "price": 183.8,
+     "history": [
+      [
+       "2026-12-10T11:01:09+05:30",
+       "p",
+       183.8,
+       108.45
+      ]
+     ],
+     "prev_price": 183.8,
+     "price": 108.45,
+     "price_changed_at": "2026-12-10T11:01:09+05:30",
      "soon_alerted": false,
      "status": "3"
     },
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-10T10:20:51+05:30",
-     "price": 54.35,
+     "history": [
+      [
+       "2026-12-10T11:01:09+05:30",
+       "p",
+       54.35,
+       54.12
+      ]
+     ],
+     "prev_price": 54.35,
+     "price": 54.12,
+     "price_changed_at": "2026-12-10T11:01:09+05:30",
      "soon_alerted": false,
      "status": "0"
     }
@@ -5379,6 +5458,7 @@
    "tracked_by_rules": [
     {
      "cats": {
+      "EXECUTIVE": "2026-12-10T11:01:09+05:30",
       "NORMAL": "2026-12-10T10:20:51+05:30"
      },
      "rule": "Weekend vibes",
@@ -11559,5 +11639,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-10T10:50:52+05:30"
+ "_updated": "2026-12-10T11:01:09+05:30"
 }

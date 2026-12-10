@@ -131,9 +131,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-08T16:31:28+05:30",
+     "history": [
+      [
+       "2026-12-10T16:10:58+05:30",
+       "s",
+       "0",
+       "1"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-10T16:10:58+05:30",
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-10T16:10:58+05:30"
     }
    },
    "cutoff": "2026-12-10T17:15:00+05:30",
@@ -925,6 +935,8 @@
    "language": "Tamil",
    "movie": "AOT - Aakasamlo Oka Tara",
    "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "removed": true,
+   "removed_at": "2026-12-10T16:10:58+05:30",
    "screen": "AUDI05",
    "start": "2026-12-10T15:50:00+05:30",
    "subs": "",
@@ -1859,14 +1871,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-10T16:10:58+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 59.43,
-     "reopened_at": "2026-12-10T15:10:57+05:30",
+     "reopened_at": "2026-12-10T16:10:58+05:30",
      "sold_out_at": "2026-12-10T15:20:55+05:30",
      "soon_alerted": true,
-     "status": "0",
-     "status_changed_at": "2026-12-10T15:20:55+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-10T16:10:58+05:30"
     }
    },
    "cutoff": "2026-12-10T16:25:00+05:30",
@@ -2523,21 +2541,18 @@
    "language": "Tamil",
    "movie": "Arivu",
    "poster": "arivu-et00526280-1794569873",
+   "removed": true,
+   "removed_at": "2026-12-10T16:10:58+05:30",
+   "rescheduled_to": {
+    "date": "20261211",
+    "session": "17773",
+    "time": "11:20 AM"
+   },
    "screen": "AUDI01",
    "start": "2026-12-11T10:30:00+05:30",
    "subs": "",
    "tags": [],
    "time": "10:30 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-10T10:31:29+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-10T10:31:29+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/CBMC/17740/20261211"
   },
@@ -3237,6 +3252,124 @@
    "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00493076/CBMC/17755/20261211"
   },
+  "17758": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-11T16:30:00+05:30",
+   "dimension": "2D",
+   "duration": 170,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00472260",
+   "first_seen": "2026-12-10T16:10:58+05:30",
+   "genre": "Adventure,Fantasy,Supernatural,Thriller",
+   "language": "Telugu",
+   "movie": "Vrushakarma",
+   "poster": "vrushakarma-et00472260-1792574134",
+   "screen": "AUDI07",
+   "start": "2026-12-11T16:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "04:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=R3AzRsIqxb0",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00472260/CBMC/17758/20261211"
+  },
+  "17760": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-11T13:15:00+05:30",
+   "dimension": "2D",
+   "duration": 151,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00526528",
+   "first_seen": "2026-12-10T16:10:58+05:30",
+   "genre": "Comedy,Drama,Family,Romantic",
+   "language": "Telugu",
+   "movie": "Idupu Kayitham",
+   "poster": "idupu-kayitham-et00526528-1796300439",
+   "screen": "AUDI07",
+   "start": "2026-12-11T13:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "01:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=3D5ZGFE7LQM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526528/CBMC/17760/20261211"
+  },
+  "17761": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-11T16:05:00+05:30",
+   "dimension": "2D",
+   "duration": 127,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00526546",
+   "first_seen": "2026-12-10T16:10:58+05:30",
+   "genre": "Action,Drama",
+   "language": "Tamil",
+   "movie": "Arikomban",
+   "poster": "arikomban-et00526546-1796456837",
+   "screen": "AUDI08",
+   "start": "2026-12-11T15:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-10T16:10:58+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T16:10:58+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=TFHPvIX_f50",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526546/CBMC/17761/20261211"
+  },
   "17762": {
    "censor": "A",
    "classes": {
@@ -3272,6 +3405,57 @@
    "time": "10:45 PM",
    "trailer": "https://www.youtube.com/watch?v=NyrDdC9stsQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00525360/CBMC/17762/20261211"
+  },
+  "17773": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-11T11:35:00+05:30",
+   "dimension": "2D",
+   "duration": 132,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00526280",
+   "first_seen": "2026-12-10T16:10:58+05:30",
+   "genre": "Drama,Social",
+   "language": "Tamil",
+   "movie": "Arivu",
+   "poster": "arivu-et00526280-1794569873",
+   "rescheduled_from": {
+    "date": "20261211",
+    "session": "17740",
+    "time": "10:30 AM"
+   },
+   "screen": "AUDI03",
+   "start": "2026-12-11T11:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "11:20 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-10T16:10:58+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T16:10:58+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/CBMC/17773/20261211"
   }
  },
  "20261212": {
@@ -4013,7 +4197,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-12T10:15:00+05:30",
+   "cutoff": "2026-12-12T09:50:00+05:30",
    "dimension": "2D",
    "duration": 170,
    "end": "2026-12-13T00:30:00+05:30",
@@ -4024,10 +4208,17 @@
    "movie": "Vrushakarma",
    "poster": "vrushakarma-et00472260-1792574134",
    "screen": "AUDI07",
-   "start": "2026-12-12T10:00:00+05:30",
+   "start": "2026-12-12T09:35:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:00 AM",
+   "time": "09:35 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-10T16:10:58+05:30",
+     "new": "09:35 AM",
+     "old": "10:00 AM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=R3AzRsIqxb0",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00472260/CBMC/17639/20261212"
   },
@@ -4902,6 +5093,160 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518313/CBMC/17720/20261212"
+  },
+  "17764": {
+   "censor": "A",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-12T23:00:00+05:30",
+   "dimension": "2D",
+   "duration": 111,
+   "end": "2026-12-13T00:30:00+05:30",
+   "event_code": "ET00525360",
+   "first_seen": "2026-12-10T16:10:58+05:30",
+   "genre": "Mystery,Psychological,Romantic,Thriller",
+   "language": "Hindi",
+   "movie": "Mr & Mrs Grey",
+   "poster": "mr-and-mrs-grey-et00525360-1793791677",
+   "screen": "AUDI04",
+   "start": "2026-12-12T22:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=NyrDdC9stsQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00525360/CBMC/17764/20261212"
+  },
+  "17765": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-12T16:30:00+05:30",
+   "dimension": "2D",
+   "duration": 170,
+   "end": "2026-12-13T00:30:00+05:30",
+   "event_code": "ET00472260",
+   "first_seen": "2026-12-10T16:10:58+05:30",
+   "genre": "Adventure,Fantasy,Supernatural,Thriller",
+   "language": "Telugu",
+   "movie": "Vrushakarma",
+   "poster": "vrushakarma-et00472260-1792574134",
+   "screen": "AUDI07",
+   "start": "2026-12-12T16:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "04:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=R3AzRsIqxb0",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00472260/CBMC/17765/20261212"
+  },
+  "17766": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-12T13:15:00+05:30",
+   "dimension": "2D",
+   "duration": 151,
+   "end": "2026-12-13T00:30:00+05:30",
+   "event_code": "ET00526528",
+   "first_seen": "2026-12-10T16:10:58+05:30",
+   "genre": "Comedy,Drama,Family,Romantic",
+   "language": "Telugu",
+   "movie": "Idupu Kayitham",
+   "poster": "idupu-kayitham-et00526528-1796300439",
+   "screen": "AUDI07",
+   "start": "2026-12-12T13:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "01:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=3D5ZGFE7LQM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526528/CBMC/17766/20261212"
+  },
+  "17767": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-12T16:05:00+05:30",
+   "dimension": "2D",
+   "duration": 127,
+   "end": "2026-12-13T00:30:00+05:30",
+   "event_code": "ET00526546",
+   "first_seen": "2026-12-10T16:10:58+05:30",
+   "genre": "Action,Drama",
+   "language": "Tamil",
+   "movie": "Arikomban",
+   "poster": "arikomban-et00526546-1796456837",
+   "screen": "AUDI08",
+   "start": "2026-12-12T15:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-10T16:10:58+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T16:10:58+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=TFHPvIX_f50",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526546/CBMC/17767/20261212"
   }
  },
  "20261213": {
@@ -6472,7 +6817,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-13T19:05:00+05:30",
+   "cutoff": "2026-12-13T19:10:00+05:30",
    "dimension": "3D",
    "duration": 195,
    "end": "2026-12-14T00:30:00+05:30",
@@ -6483,10 +6828,17 @@
    "movie": "Ramayana",
    "poster": "namit-malhotra-s-ramayana-et00493076-1792999955",
    "screen": "AUDI04",
-   "start": "2026-12-13T18:50:00+05:30",
+   "start": "2026-12-13T18:55:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "06:50 PM",
+   "time": "06:55 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-10T16:10:58+05:30",
+     "new": "06:55 PM",
+     "old": "06:50 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00493076/CBMC/17738/20261213"
   },
@@ -6508,7 +6860,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-13T10:15:00+05:30",
+   "cutoff": "2026-12-13T09:50:00+05:30",
    "dimension": "2D",
    "duration": 170,
    "end": "2026-12-14T00:30:00+05:30",
@@ -6519,12 +6871,173 @@
    "movie": "Vrushakarma",
    "poster": "vrushakarma-et00472260-1792574134",
    "screen": "AUDI07",
-   "start": "2026-12-13T10:00:00+05:30",
+   "start": "2026-12-13T09:35:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:00 AM",
+   "time": "09:35 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-10T16:10:58+05:30",
+     "new": "09:35 AM",
+     "old": "10:00 AM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=R3AzRsIqxb0",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00472260/CBMC/17739/20261213"
+  },
+  "17769": {
+   "censor": "A",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-13T23:00:00+05:30",
+   "dimension": "2D",
+   "duration": 111,
+   "end": "2026-12-14T00:30:00+05:30",
+   "event_code": "ET00525360",
+   "first_seen": "2026-12-10T16:10:58+05:30",
+   "genre": "Mystery,Psychological,Romantic,Thriller",
+   "language": "Hindi",
+   "movie": "Mr & Mrs Grey",
+   "poster": "mr-and-mrs-grey-et00525360-1793791677",
+   "screen": "AUDI04",
+   "start": "2026-12-13T22:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=NyrDdC9stsQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00525360/CBMC/17769/20261213"
+  },
+  "17770": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-13T16:30:00+05:30",
+   "dimension": "2D",
+   "duration": 170,
+   "end": "2026-12-14T00:30:00+05:30",
+   "event_code": "ET00472260",
+   "first_seen": "2026-12-10T16:10:58+05:30",
+   "genre": "Adventure,Fantasy,Supernatural,Thriller",
+   "language": "Telugu",
+   "movie": "Vrushakarma",
+   "poster": "vrushakarma-et00472260-1792574134",
+   "screen": "AUDI07",
+   "start": "2026-12-13T16:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "04:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=R3AzRsIqxb0",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00472260/CBMC/17770/20261213"
+  },
+  "17771": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-13T13:15:00+05:30",
+   "dimension": "2D",
+   "duration": 151,
+   "end": "2026-12-14T00:30:00+05:30",
+   "event_code": "ET00526528",
+   "first_seen": "2026-12-10T16:10:58+05:30",
+   "genre": "Comedy,Drama,Family,Romantic",
+   "language": "Telugu",
+   "movie": "Idupu Kayitham",
+   "poster": "idupu-kayitham-et00526528-1796300439",
+   "screen": "AUDI07",
+   "start": "2026-12-13T13:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "01:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=3D5ZGFE7LQM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526528/CBMC/17771/20261213"
+  },
+  "17772": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-13T16:05:00+05:30",
+   "dimension": "2D",
+   "duration": 127,
+   "end": "2026-12-14T00:30:00+05:30",
+   "event_code": "ET00526546",
+   "first_seen": "2026-12-10T16:10:58+05:30",
+   "genre": "Action,Drama",
+   "language": "Tamil",
+   "movie": "Arikomban",
+   "poster": "arikomban-et00526546-1796456837",
+   "screen": "AUDI08",
+   "start": "2026-12-13T15:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-10T16:10:58+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T16:10:58+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=TFHPvIX_f50",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526546/CBMC/17772/20261213"
   }
  },
  "20261217": {
@@ -12382,5 +12895,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-10T16:01:11+05:30"
+ "_updated": "2026-12-10T16:10:58+05:30"
 }

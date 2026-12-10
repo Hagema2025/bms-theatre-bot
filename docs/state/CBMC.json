@@ -1493,6 +1493,8 @@
    "language": "Hindi",
    "movie": "Eetha",
    "poster": "eetha-et00502500-1796366075",
+   "removed": true,
+   "removed_at": "2026-12-10T15:40:53+05:30",
    "screen": "AUDI08",
    "start": "2026-12-10T15:20:00+05:30",
    "subs": "",
@@ -8120,14 +8122,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-10T15:40:53+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-10T14:40:54+05:30",
-     "sold_out_at": "2026-12-10T14:31:33+05:30",
+     "sold_out_at": "2026-12-10T15:40:53+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-10T14:40:54+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-10T15:40:53+05:30"
     }
    },
    "cutoff": "2026-12-18T07:15:00+05:30",
@@ -11578,9 +11586,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-08T18:20:50+05:30",
+     "history": [
+      [
+       "2026-12-10T15:40:53+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 233.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-10T15:40:53+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -12273,5 +12290,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-10T15:31:30+05:30"
+ "_updated": "2026-12-10T15:40:53+05:30"
 }

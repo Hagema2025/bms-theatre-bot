@@ -787,7 +787,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-08T20:11:01+05:30",
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -2711,7 +2711,7 @@
    "genre": "Action,Drama",
    "language": "Tamil",
    "movie": "Murattu Kalai",
-   "poster": "murattu-kalai-et00526575-1796724120",
+   "poster": "murattu-kalai-et00526575-1796892440",
    "screen": "SCREEN 6",
    "start": "2026-12-11T15:10:00+05:30",
    "subs": "",
@@ -5969,12 +5969,19 @@
        "s",
        "3",
        "1"
+      ],
+      [
+       "2026-12-10T14:31:33+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
+     "sold_out_at": "2026-12-10T14:31:33+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-10T14:20:55+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-10T14:31:33+05:30"
     }
    },
    "cutoff": "2026-12-13T19:20:00+05:30",
@@ -6226,12 +6233,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-10T14:31:33+05:30",
+       "s",
+       "2",
+       "0"
       ]
      ],
      "price": 94.35,
+     "sold_out_at": "2026-12-10T14:31:33+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-09T14:31:31+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-10T14:31:33+05:30"
     }
    },
    "cutoff": "2026-12-13T19:40:00+05:30",
@@ -6517,12 +6531,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-10T14:31:33+05:30",
+       "s",
+       "2",
+       "0"
       ]
      ],
      "price": 54.35,
+     "sold_out_at": "2026-12-10T14:31:33+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-09T14:31:31+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-10T14:31:33+05:30"
     }
    },
    "cutoff": "2026-12-13T22:45:00+05:30",
@@ -7146,9 +7167,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T13:31:26+05:30",
+     "history": [
+      [
+       "2026-12-10T14:31:33+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 57.12,
+     "sold_out_at": "2026-12-10T14:31:33+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-10T14:31:33+05:30"
     }
    },
    "cutoff": "2026-12-13T19:45:00+05:30",
@@ -7273,9 +7304,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T12:01:08+05:30",
+     "history": [
+      [
+       "2026-12-10T14:31:33+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 94.35,
+     "sold_out_at": "2026-12-10T14:31:33+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-10T14:31:33+05:30"
     }
    },
    "cutoff": "2026-12-13T12:20:00+05:30",
@@ -7421,9 +7462,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T12:10:49+05:30",
+     "history": [
+      [
+       "2026-12-10T14:31:33+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-10T14:31:33+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-10T14:31:33+05:30"
     }
    },
    "cutoff": "2026-12-13T13:10:00+05:30",
@@ -7657,9 +7708,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T02:10:54+05:30",
+     "history": [
+      [
+       "2026-12-10T14:31:33+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 59.43,
+     "sold_out_at": "2026-12-10T14:31:33+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-10T14:31:33+05:30"
     }
    },
    "cutoff": "2026-12-13T23:25:00+05:30",
@@ -15050,5 +15111,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94031/20261220"
   }
  },
- "_updated": "2026-12-10T14:20:55+05:30"
+ "_updated": "2026-12-10T14:31:33+05:30"
 }

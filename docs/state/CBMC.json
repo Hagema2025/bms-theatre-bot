@@ -19,13 +19,20 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-10T10:31:29+05:30",
+       "s",
+       "3",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-10T10:10:52+05:30",
+     "sold_out_at": "2026-12-10T10:31:29+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-10T10:10:52+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-10T10:31:29+05:30"
     }
    },
    "cutoff": "2026-12-10T11:15:00+05:30",
@@ -347,9 +354,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-08T16:31:28+05:30",
+     "history": [
+      [
+       "2026-12-10T10:31:29+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-10T10:31:29+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-10T10:31:29+05:30"
     }
    },
    "cutoff": "2026-12-10T11:45:00+05:30",
@@ -827,13 +844,20 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-10T10:31:29+05:30",
+       "s",
+       "2",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-10T10:10:52+05:30",
+     "sold_out_at": "2026-12-10T10:31:29+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-10T10:20:51+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-10T10:31:29+05:30"
     }
    },
    "cutoff": "2026-12-10T11:15:00+05:30",
@@ -2130,6 +2154,620 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/CBMC/17673/20261211"
+  },
+  "17740": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-11T10:45:00+05:30",
+   "dimension": "2D",
+   "duration": 132,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00526280",
+   "first_seen": "2026-12-10T10:31:29+05:30",
+   "genre": "Drama,Social",
+   "language": "Tamil",
+   "movie": "Arivu",
+   "poster": "arivu-et00526280-1794569873",
+   "screen": "AUDI01",
+   "start": "2026-12-11T10:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:30 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-10T10:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T10:31:29+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/CBMC/17740/20261211"
+  },
+  "17741": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-11T13:30:00+05:30",
+   "dimension": "2D",
+   "duration": 132,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00526280",
+   "first_seen": "2026-12-10T10:31:29+05:30",
+   "genre": "Drama,Social",
+   "language": "Tamil",
+   "movie": "Arivu",
+   "poster": "arivu-et00526280-1794569873",
+   "screen": "AUDI01",
+   "start": "2026-12-11T13:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "01:15 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-10T10:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T10:31:29+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/CBMC/17741/20261211"
+  },
+  "17743": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-11T19:30:00+05:30",
+   "dimension": "2D",
+   "duration": 132,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00526280",
+   "first_seen": "2026-12-10T10:31:29+05:30",
+   "genre": "Drama,Social",
+   "language": "Tamil",
+   "movie": "Arivu",
+   "poster": "arivu-et00526280-1794569873",
+   "screen": "AUDI01",
+   "start": "2026-12-11T19:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:15 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-10T10:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T10:31:29+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/CBMC/17743/20261211"
+  },
+  "17744": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-11T22:15:00+05:30",
+   "dimension": "2D",
+   "duration": 132,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00526280",
+   "first_seen": "2026-12-10T10:31:29+05:30",
+   "genre": "Drama,Social",
+   "language": "Tamil",
+   "movie": "Arivu",
+   "poster": "arivu-et00526280-1794569873",
+   "screen": "AUDI01",
+   "start": "2026-12-11T22:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:00 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-10T10:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T10:31:29+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/CBMC/17744/20261211"
+  },
+  "17745": {
+   "censor": "U",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-11T11:20:00+05:30",
+   "dimension": "2D",
+   "duration": 133,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00509728",
+   "first_seen": "2026-12-10T10:31:29+05:30",
+   "genre": "Action,Comedy,Romantic",
+   "language": "Tamil",
+   "movie": "Mr Bhaarath",
+   "poster": "mr-bhaarath-et00509728-1785328350",
+   "screen": "AUDI02",
+   "start": "2026-12-11T11:05:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "11:05 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-10T10:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T10:31:29+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/CBMC/17745/20261211"
+  },
+  "17746": {
+   "censor": "U",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-11T14:10:00+05:30",
+   "dimension": "2D",
+   "duration": 133,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00509728",
+   "first_seen": "2026-12-10T10:31:29+05:30",
+   "genre": "Action,Comedy,Romantic",
+   "language": "Tamil",
+   "movie": "Mr Bhaarath",
+   "poster": "mr-bhaarath-et00509728-1785328350",
+   "screen": "AUDI02",
+   "start": "2026-12-11T13:55:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "01:55 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-10T10:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T10:31:29+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/CBMC/17746/20261211"
+  },
+  "17747": {
+   "censor": "U",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-11T17:00:00+05:30",
+   "dimension": "2D",
+   "duration": 155,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00118035",
+   "first_seen": "2026-12-10T10:31:29+05:30",
+   "genre": "Action,Crime,Mystery,Thriller",
+   "language": "Tamil",
+   "movie": "Gentleman (Tamil)",
+   "poster": "gentleman-tamil-et00118035-1796035957",
+   "screen": "AUDI02",
+   "start": "2026-12-11T16:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "04:45 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-10T10:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T10:31:29+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00118035/CBMC/17747/20261211"
+  },
+  "17748": {
+   "censor": "U",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-11T20:10:00+05:30",
+   "dimension": "2D",
+   "duration": 129,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00521927",
+   "first_seen": "2026-12-10T10:31:29+05:30",
+   "genre": "Biography,Drama,Musical",
+   "language": "Hindi",
+   "movie": "Ganesh: Dust to Stardust",
+   "poster": "ganesh-dust-to-stardust-et00521927-1791965043",
+   "screen": "AUDI02",
+   "start": "2026-12-11T19:55:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:55 PM",
+   "trailer": "https://www.youtube.com/watch?v=p9TvG_yBCpw",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00521927/CBMC/17748/20261211"
+  },
+  "17750": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-11T17:30:00+05:30",
+   "dimension": "2D",
+   "duration": 125,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00526492",
+   "first_seen": "2026-12-10T10:31:29+05:30",
+   "genre": "Crime,Suspense,Thriller",
+   "language": "Hindi",
+   "movie": "Pyaade",
+   "poster": "pyaade-et00526492-1796039320",
+   "screen": "AUDI03",
+   "start": "2026-12-11T17:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "05:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=5M9LkuZ7Uhk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526492/CBMC/17750/20261211"
+  },
+  "17751": {
+   "censor": "U",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-11T20:25:00+05:30",
+   "dimension": "2D",
+   "duration": 133,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00509728",
+   "first_seen": "2026-12-10T10:31:29+05:30",
+   "genre": "Action,Comedy,Romantic",
+   "language": "Tamil",
+   "movie": "Mr Bhaarath",
+   "poster": "mr-bhaarath-et00509728-1785328350",
+   "screen": "AUDI03",
+   "start": "2026-12-11T20:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "08:10 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-10T10:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T10:31:29+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/CBMC/17751/20261211"
+  },
+  "17752": {
+   "censor": "U",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-11T23:15:00+05:30",
+   "dimension": "2D",
+   "duration": 133,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00509728",
+   "first_seen": "2026-12-10T10:31:29+05:30",
+   "genre": "Action,Comedy,Romantic",
+   "language": "Tamil",
+   "movie": "Mr Bhaarath",
+   "poster": "mr-bhaarath-et00509728-1785328350",
+   "screen": "AUDI03",
+   "start": "2026-12-11T23:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "11:00 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-10T10:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T10:31:29+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/CBMC/17752/20261211"
+  },
+  "17753": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-11T12:15:00+05:30",
+   "dimension": "2D",
+   "duration": 132,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00515483",
+   "first_seen": "2026-12-10T10:31:29+05:30",
+   "genre": "Fantasy,Horror,Sci-Fi,Thriller",
+   "language": "Tamil",
+   "movie": "Nova",
+   "poster": "nova-et00515483-1788440004",
+   "screen": "AUDI04",
+   "start": "2026-12-11T12:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:00 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-10T10:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T10:31:29+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=VUKqnZCo07A",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00515483/CBMC/17753/20261211"
+  },
+  "17754": {
+   "censor": "U",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 233.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 104.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-11T15:15:00+05:30",
+   "dimension": "3D",
+   "duration": 195,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00523997",
+   "first_seen": "2026-12-10T10:31:29+05:30",
+   "genre": "Action,Adventure,Drama",
+   "language": "Tamil",
+   "movie": "Ramayana",
+   "poster": "namit-malhotra-s-ramayana-et00523997-1793000094",
+   "screen": "AUDI04",
+   "start": "2026-12-11T15:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:00 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-10T10:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T10:31:29+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523997/CBMC/17754/20261211"
+  },
+  "17755": {
+   "censor": "U",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 252.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 109.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-11T19:05:00+05:30",
+   "dimension": "3D",
+   "duration": 195,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00493076",
+   "first_seen": "2026-12-10T10:31:29+05:30",
+   "genre": "Action,Adventure,Drama",
+   "language": "Hindi",
+   "movie": "Ramayana",
+   "poster": "namit-malhotra-s-ramayana-et00493076-1792999955",
+   "screen": "AUDI04",
+   "start": "2026-12-11T18:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:50 PM",
+   "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00493076/CBMC/17755/20261211"
   }
  },
  "20261212": {
@@ -10879,5 +11517,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-10T10:20:51+05:30"
+ "_updated": "2026-12-10T10:31:29+05:30"
 }

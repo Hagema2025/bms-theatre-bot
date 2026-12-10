@@ -459,7 +459,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-08T19:10:57+05:30",
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -6048,6 +6048,52 @@
    ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/PVHR/47618/20261212"
+  },
+  "47623": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-10T10:31:29+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-12T20:15:00+05:30",
+   "dimension": "2D",
+   "duration": 132,
+   "end": "2026-12-13T00:30:00+05:30",
+   "event_code": "ET00526280",
+   "first_seen": "2026-12-10T10:31:29+05:30",
+   "genre": "Drama,Social",
+   "language": "Tamil",
+   "movie": "Arivu",
+   "poster": "arivu-et00526280-1794569873",
+   "screen": "AUDI 08",
+   "start": "2026-12-12T19:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-10T10:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-10T10:31:29+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/PVHR/47623/20261212"
   }
  },
  "20261213": {
@@ -11518,12 +11564,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-10T10:31:29+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-05T22:20:48+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-10T10:31:29+05:30"
     }
    },
    "cutoff": "2026-12-18T23:50:00+05:30",
@@ -14795,5 +14847,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47609/20261220"
   }
  },
- "_updated": "2026-12-10T10:20:51+05:30"
+ "_updated": "2026-12-10T10:31:29+05:30"
 }

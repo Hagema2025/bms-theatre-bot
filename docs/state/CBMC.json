@@ -677,6 +677,8 @@
    "language": "Malayalam",
    "movie": "Mayan - Beyond The Shadows",
    "poster": "mayan--beyond-the-shadows-et00526481-1796107377",
+   "removed": true,
+   "removed_at": "2026-12-10T20:10:59+05:30",
    "screen": "AUDI03",
    "start": "2026-12-10T19:50:00+05:30",
    "subs": "",
@@ -2095,7 +2097,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T19:11:04+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -9626,13 +9628,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-10T20:10:59+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 104.35,
      "reopened_at": "2026-12-09T19:10:49+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-10T20:01:27+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-10T20:10:59+05:30"
     }
    },
    "cutoff": "2026-12-18T06:20:00+05:30",
@@ -13309,5 +13317,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-10T20:01:27+05:30"
+ "_updated": "2026-12-10T20:10:59+05:30"
 }

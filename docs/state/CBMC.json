@@ -772,12 +772,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-11T21:20:52+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 202.49,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-11T20:10:53+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-11T21:20:52+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1936,7 +1942,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T16:01:11+05:30",
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -1957,8 +1963,9 @@
    "language": "Hindi",
    "movie": "Mr & Mrs Grey",
    "poster": "mr-and-mrs-grey-et00525360-1793791677",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-11T18:41:08+05:30",
+   "restored_at": "2026-12-11T21:20:52+05:30",
    "screen": "AUDI04",
    "start": "2026-12-11T22:45:00+05:30",
    "subs": "",
@@ -2397,21 +2404,13 @@
    "language": "Tamil",
    "movie": "Makkal Kaavalan",
    "poster": "makkal-kaavalan-et00519986-1796282982",
+   "removed": true,
+   "removed_at": "2026-12-11T21:20:52+05:30",
    "screen": "AUDI04",
    "start": "2026-12-11T22:45:00+05:30",
    "subs": "",
    "tags": [],
    "time": "10:45 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-11T19:01:18+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-11T19:01:18+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/17782/20261211"
   }
@@ -12385,5 +12384,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-11T21:11:02+05:30"
+ "_updated": "2026-12-11T21:20:52+05:30"
 }

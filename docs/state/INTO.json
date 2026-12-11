@@ -143,7 +143,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-09T03:21:07+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -836,14 +836,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-11T09:40:53+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-11T03:50:53+05:30",
-     "sold_out_at": "2026-12-11T03:40:59+05:30",
+     "sold_out_at": "2026-12-11T09:40:53+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-11T03:50:53+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-11T09:40:53+05:30"
     }
    },
    "cutoff": "2026-12-11T23:35:00+05:30",
@@ -1048,8 +1054,8 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
-   "removed": false,
-   "removed_at": "2026-12-09T11:01:17+05:30",
+   "removed": true,
+   "removed_at": "2026-12-11T09:40:53+05:30",
    "restored_at": "2026-12-10T13:40:51+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-11T09:50:00+05:30",
@@ -1058,16 +1064,6 @@
     "BIGPIX"
    ],
    "time": "09:50 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-12-10T13:40:51+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-10T13:40:51+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/INTO/94095/20261211"
   },
@@ -1794,7 +1790,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T11:21:03+05:30",
      "price": 223.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -1809,7 +1805,7 @@
       ]
      ],
      "price": 94.35,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-10T15:50:56+05:30"
     }
@@ -14051,5 +14047,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94031/20261220"
   }
  },
- "_updated": "2026-12-11T09:10:54+05:30"
+ "_updated": "2026-12-11T09:40:53+05:30"
 }

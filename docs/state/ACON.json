@@ -703,6 +703,8 @@
    "language": "Tamil",
    "movie": "O.M Operation Mole",
    "poster": "om-operation-mole-et00504901-1794917895",
+   "removed": true,
+   "removed_at": "2026-12-11T16:50:57+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-11T16:30:00+05:30",
    "subs": "",
@@ -715,16 +717,6 @@
      "at": "2026-12-09T20:50:52+05:30",
      "new": "04:30 PM",
      "old": "04:10 PM"
-    }
-   ],
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "PEARL": "2026-12-08T21:21:02+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-08T21:21:02+05:30"
     }
    ],
    "trailer": "",
@@ -758,6 +750,8 @@
    "language": "Tamil",
    "movie": "O.M Operation Mole",
    "poster": "om-operation-mole-et00504901-1794917895",
+   "removed": true,
+   "removed_at": "2026-12-11T16:50:57+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-11T23:10:00+05:30",
    "subs": "",
@@ -770,16 +764,6 @@
      "at": "2026-12-09T20:50:52+05:30",
      "new": "11:10 PM",
      "old": "11:00 PM"
-    }
-   ],
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "PEARL": "2026-12-08T21:21:02+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-08T21:21:02+05:30"
     }
    ],
    "trailer": "",
@@ -910,6 +894,55 @@
    "time": "12:50 PM",
    "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523997/ACON/49324/20261211"
+  },
+  "49326": {
+   "censor": "UA",
+   "classes": {
+    "DIAMOND": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-11T16:50:57+05:30",
+     "price": 120.0,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PEARL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-11T16:50:57+05:30",
+     "price": 54.0,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-11T23:25:00+05:30",
+   "dimension": "2D",
+   "duration": 157,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00001742",
+   "first_seen": "2026-12-11T16:50:57+05:30",
+   "genre": "Action,Crime,Drama",
+   "language": "Tamil",
+   "movie": "Thalapathi",
+   "poster": "thalapathi-et00001742-1733908154",
+   "screen": "SCREEN 2",
+   "start": "2026-12-11T23:10:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "11:10 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "DIAMOND": "2026-12-11T16:50:57+05:30",
+      "PEARL": "2026-12-11T16:50:57+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-11T16:50:57+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00001742/ACON/49326/20261211"
   }
  },
  "20261212": {
@@ -7354,5 +7387,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/ACON/49084/20261220"
   }
  },
- "_updated": "2026-12-11T16:41:02+05:30"
+ "_updated": "2026-12-11T16:50:57+05:30"
 }

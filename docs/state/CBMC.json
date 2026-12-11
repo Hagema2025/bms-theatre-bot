@@ -221,14 +221,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-11T13:10:52+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
-     "reopened_at": "2026-12-11T12:40:57+05:30",
+     "reopened_at": "2026-12-11T13:10:52+05:30",
      "sold_out_at": "2026-12-11T13:01:09+05:30",
      "soon_alerted": true,
-     "status": "0",
-     "status_changed_at": "2026-12-11T13:01:09+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-11T13:10:52+05:30"
     }
    },
    "cutoff": "2026-12-11T13:20:00+05:30",
@@ -1201,13 +1207,24 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-11T09:50:53+05:30",
+   "restored_at": "2026-12-11T13:10:52+05:30",
    "screen": "AUDI03",
    "start": "2026-12-11T20:10:00+05:30",
    "subs": "",
    "tags": [],
    "time": "08:10 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-11T13:10:52+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-11T13:10:52+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/CBMC/17751/20261211"
   },
@@ -1239,13 +1256,24 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-11T09:50:53+05:30",
+   "restored_at": "2026-12-11T13:10:52+05:30",
    "screen": "AUDI03",
    "start": "2026-12-11T23:00:00+05:30",
    "subs": "",
    "tags": [],
    "time": "11:00 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-11T13:10:52+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-11T13:10:52+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/CBMC/17752/20261211"
   },
@@ -1318,7 +1346,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T10:31:29+05:30",
      "price": 233.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -1675,6 +1703,52 @@
    "time": "11:20 AM",
    "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/CBMC/17773/20261211"
+  },
+  "17776": {
+   "censor": "U",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-11T13:10:52+05:30",
+     "price": 183.8,
+     "soon_alerted": true,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-11T13:10:52+05:30",
+     "price": 54.35,
+     "soon_alerted": true,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-11T14:15:00+05:30",
+   "dimension": "2D",
+   "duration": 133,
+   "end": "2026-12-12T00:30:00+05:30",
+   "event_code": "ET00509728",
+   "first_seen": "2026-12-11T13:10:52+05:30",
+   "genre": "Action,Comedy,Romantic",
+   "language": "Tamil",
+   "movie": "Mr Bhaarath",
+   "poster": "mr-bhaarath-et00509728-1785328350",
+   "screen": "AUDI02",
+   "start": "2026-12-11T14:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "02:00 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-11T13:10:52+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-11T13:10:52+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/CBMC/17776/20261211"
   }
  },
  "20261212": {
@@ -11475,5 +11549,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-11T13:01:09+05:30"
+ "_updated": "2026-12-11T13:10:52+05:30"
 }

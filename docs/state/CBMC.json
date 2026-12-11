@@ -1077,7 +1077,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-11T17:30:00+05:30",
+   "cutoff": "2026-12-11T17:45:00+05:30",
    "dimension": "2D",
    "duration": 125,
    "end": "2026-12-12T00:30:00+05:30",
@@ -1088,10 +1088,17 @@
    "movie": "Pyaade",
    "poster": "pyaade-et00526492-1796039320",
    "screen": "AUDI03",
-   "start": "2026-12-11T17:15:00+05:30",
+   "start": "2026-12-11T17:30:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "05:15 PM",
+   "time": "05:30 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-11T10:10:54+05:30",
+     "new": "05:30 PM",
+     "old": "05:15 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=5M9LkuZ7Uhk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526492/CBMC/17750/20261211"
   },
@@ -2823,7 +2830,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-12T17:30:00+05:30",
+   "cutoff": "2026-12-12T17:45:00+05:30",
    "dimension": "2D",
    "duration": 125,
    "end": "2026-12-13T00:30:00+05:30",
@@ -2834,10 +2841,17 @@
    "movie": "Pyaade",
    "poster": "pyaade-et00526492-1796039320",
    "screen": "AUDI03",
-   "start": "2026-12-12T17:15:00+05:30",
+   "start": "2026-12-12T17:30:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "05:15 PM",
+   "time": "05:30 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-11T10:10:54+05:30",
+     "new": "05:30 PM",
+     "old": "05:15 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=5M9LkuZ7Uhk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526492/CBMC/17712/20261212"
   },
@@ -4711,7 +4725,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-13T17:30:00+05:30",
+   "cutoff": "2026-12-13T17:45:00+05:30",
    "dimension": "2D",
    "duration": 125,
    "end": "2026-12-14T00:30:00+05:30",
@@ -4722,10 +4736,17 @@
    "movie": "Pyaade",
    "poster": "pyaade-et00526492-1796039320",
    "screen": "AUDI03",
-   "start": "2026-12-13T17:15:00+05:30",
+   "start": "2026-12-13T17:30:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "05:15 PM",
+   "time": "05:30 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-11T10:10:54+05:30",
+     "new": "05:30 PM",
+     "old": "05:15 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=5M9LkuZ7Uhk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526492/CBMC/17732/20261213"
   },
@@ -7523,14 +7544,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-11T10:10:54+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 104.35,
-     "reopened_at": "2026-12-09T19:10:49+05:30",
+     "reopened_at": "2026-12-11T10:10:54+05:30",
      "sold_out_at": "2026-12-11T10:01:11+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-11T10:01:11+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-11T10:10:54+05:30"
     }
    },
    "cutoff": "2026-12-18T06:20:00+05:30",
@@ -11319,5 +11346,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-11T10:01:11+05:30"
+ "_updated": "2026-12-11T10:10:54+05:30"
 }

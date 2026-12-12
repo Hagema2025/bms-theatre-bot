@@ -427,12 +427,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-12T10:31:27+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-12T10:20:52+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-12T10:31:27+05:30"
     }
    },
    "cutoff": "2026-12-12T14:55:00+05:30",
@@ -1419,6 +1425,53 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=CKhJfs7Bj78",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526491/PVHR/47559/20261212"
+  },
+  "47560": {
+   "censor": "U",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T10:31:27+05:30",
+     "price": 54.12,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T10:31:27+05:30",
+     "price": 121.88,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-12T16:50:00+05:30",
+   "dimension": "2D",
+   "duration": 144,
+   "end": "2026-12-13T00:30:00+05:30",
+   "event_code": "ET00526575",
+   "first_seen": "2026-12-12T10:31:27+05:30",
+   "genre": "Action,Drama",
+   "language": "Tamil",
+   "movie": "Murattu Kalai",
+   "poster": "murattu-kalai-et00526575-1796892440",
+   "screen": "AUDI 08",
+   "start": "2026-12-12T16:05:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "04:05 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-12T10:31:27+05:30",
+      "PRIME": "2026-12-12T10:31:27+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-12T10:31:27+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526575/PVHR/47560/20261212"
   },
   "47562": {
    "censor": "UA13+",
@@ -12842,5 +12895,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47609/20261220"
   }
  },
- "_updated": "2026-12-12T10:20:52+05:30"
+ "_updated": "2026-12-12T10:31:27+05:30"
 }

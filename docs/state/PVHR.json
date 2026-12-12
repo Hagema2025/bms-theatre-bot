@@ -1583,21 +1583,13 @@
    "language": "Tamil",
    "movie": "America Aavi",
    "poster": "america-aavi-et00526589-1796811242",
+   "removed": true,
+   "removed_at": "2026-12-12T22:11:00+05:30",
    "screen": "AUDI 09",
    "start": "2026-12-12T22:40:00+05:30",
    "subs": "",
    "tags": [],
    "time": "10:40 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "CLASSIC": "2026-12-09T10:10:55+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-09T10:10:55+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=8d6crXSbbI0",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526589/PVHR/47554/20261212"
   },
@@ -2674,24 +2666,14 @@
    "language": "Tamil",
    "movie": "Cheranaattu Yaanai Thantham",
    "poster": "cheranaattu-yaanai-thantham-et00526556-1796621333",
-   "removed": false,
-   "removed_at": "2026-12-12T21:50:54+05:30",
+   "removed": true,
+   "removed_at": "2026-12-12T22:11:00+05:30",
    "restored_at": "2026-12-12T22:01:10+05:30",
    "screen": "AUDI 10",
    "start": "2026-12-12T21:55:00+05:30",
    "subs": "",
    "tags": [],
    "time": "09:55 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "CLASSIC": "2026-12-12T22:01:10+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-12T22:01:10+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=zX3AOBQsVkY",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526556/PVHR/47626/20261212"
   },
@@ -7011,8 +6993,9 @@
    "language": "Tamil",
    "movie": "AOT - Aakasamlo Oka Tara",
    "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-12T22:01:10+05:30",
+   "restored_at": "2026-12-12T22:11:00+05:30",
    "screen": "AUDI 09",
    "start": "2026-12-14T12:00:00+05:30",
    "subs": "",
@@ -7049,8 +7032,9 @@
    "language": "Tamil",
    "movie": "O.M Operation Mole",
    "poster": "om-operation-mole-et00504901-1794917895",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-12T22:01:10+05:30",
+   "restored_at": "2026-12-12T22:11:00+05:30",
    "screen": "AUDI 09",
    "start": "2026-12-14T15:20:00+05:30",
    "subs": "ENG subs",
@@ -8610,14 +8594,20 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-12T22:11:00+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 94.35,
      "reopened_at": "2026-12-12T01:31:27+05:30",
      "sold_out_at": "2026-12-12T01:20:57+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-12T15:41:01+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-12T22:11:00+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -9312,14 +9302,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-12T22:11:00+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 94.35,
      "reopened_at": "2026-12-12T22:01:10+05:30",
-     "sold_out_at": "2026-12-12T20:31:36+05:30",
+     "sold_out_at": "2026-12-12T22:11:00+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-12T22:01:10+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-12T22:11:00+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -10299,13 +10295,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-12T22:11:00+05:30",
+       "s",
+       "0",
+       "2"
       ]
      ],
      "price": 101.74,
+     "reopened_at": "2026-12-12T22:11:00+05:30",
      "sold_out_at": "2026-12-10T13:31:26+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-10T13:31:26+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-12T22:11:00+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -12218,12 +12221,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-12T22:11:00+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-12T22:01:10+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-12T22:11:00+05:30"
     }
    },
    "cutoff": "2026-12-18T17:35:00+05:30",
@@ -14084,12 +14093,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-12T22:11:00+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-12T22:01:10+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-12T22:11:00+05:30"
     }
    },
    "cutoff": "2026-12-19T21:00:00+05:30",
@@ -15952,12 +15967,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-12T22:11:00+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-12T22:01:10+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-12T22:11:00+05:30"
     }
    },
    "cutoff": "2026-12-20T07:20:00+05:30",
@@ -16013,12 +16034,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-12T22:11:00+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-12T22:01:10+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-12T22:11:00+05:30"
     }
    },
    "cutoff": "2026-12-20T10:45:00+05:30",
@@ -16184,12 +16211,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-12T22:11:00+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-12T22:01:10+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-12T22:11:00+05:30"
     }
    },
    "cutoff": "2026-12-20T21:00:00+05:30",
@@ -16276,5 +16309,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/47665/20261220"
   }
  },
- "_updated": "2026-12-12T22:01:10+05:30"
+ "_updated": "2026-12-12T22:11:00+05:30"
 }

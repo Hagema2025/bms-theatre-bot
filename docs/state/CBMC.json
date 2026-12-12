@@ -82,7 +82,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-12T15:20:50+05:30"
     },
@@ -602,21 +602,13 @@
    "language": "Tamil",
    "movie": "Makkal Kaavalan",
    "poster": "makkal-kaavalan-et00519986-1796282982",
+   "removed": true,
+   "removed_at": "2026-12-12T17:31:24+05:30",
    "screen": "AUDI06",
    "start": "2026-12-12T17:05:00+05:30",
    "subs": "",
    "tags": [],
    "time": "05:05 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-09T15:01:12+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-09T15:01:12+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/17627/20261212"
   },
@@ -632,12 +624,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-12T17:31:24+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-12T13:01:05+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-12T17:31:24+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -722,9 +720,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-09T15:01:12+05:30",
+     "history": [
+      [
+       "2026-12-12T17:31:24+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-12T17:31:24+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -3156,12 +3163,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-12T17:31:24+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-12T15:41:01+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-12T17:31:24+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -11411,5 +11424,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-12T17:20:51+05:30"
+ "_updated": "2026-12-12T17:31:24+05:30"
 }

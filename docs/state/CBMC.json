@@ -748,7 +748,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T10:20:51+05:30",
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -1300,6 +1300,8 @@
    "language": "Hindi",
    "movie": "Pyaade",
    "poster": "pyaade-et00526492-1796039320",
+   "removed": true,
+   "removed_at": "2026-12-12T07:41:01+05:30",
    "screen": "AUDI03",
    "start": "2026-12-12T17:30:00+05:30",
    "subs": "",
@@ -1444,21 +1446,13 @@
    "language": "Tamil",
    "movie": "America Aavi",
    "poster": "america-aavi-et00526589-1796811242",
+   "removed": true,
+   "removed_at": "2026-12-12T07:41:01+05:30",
    "screen": "AUDI03",
    "start": "2026-12-12T14:05:00+05:30",
    "subs": "",
    "tags": [],
    "time": "02:05 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-10T12:10:49+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-10T12:10:49+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=8d6crXSbbI0",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526589/CBMC/17715/20261212"
   },
@@ -10074,5 +10068,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-12T07:01:10+05:30"
+ "_updated": "2026-12-12T07:41:01+05:30"
 }

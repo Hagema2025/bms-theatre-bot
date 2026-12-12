@@ -2177,7 +2177,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-09T04:10:50+05:30",
      "price": 223.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -2959,7 +2959,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-12T18:50:50+05:30"
     }
@@ -6910,6 +6910,42 @@
    "trailer": "https://www.youtube.com/watch?v=zX3AOBQsVkY",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526556/PVHR/47740/20261214"
   },
+  "47753": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T20:10:53+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T20:10:53+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-14T19:45:00+05:30",
+   "dimension": "2D",
+   "duration": 159,
+   "end": "2026-12-15T00:30:00+05:30",
+   "event_code": "ET00526277",
+   "first_seen": "2026-12-12T20:10:53+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "AOT - Aakasamlo Oka Tara",
+   "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "screen": "AUDI 09",
+   "start": "2026-12-14T19:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:00 PM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/PVHR/47753/20261214"
+  },
   "47754": {
    "censor": "UA16+",
    "classes": {
@@ -7140,14 +7176,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-12T20:10:53+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 223.8,
      "reopened_at": "2026-12-12T19:31:22+05:30",
-     "sold_out_at": "2026-12-12T11:40:51+05:30",
+     "sold_out_at": "2026-12-12T20:10:53+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-12T19:31:22+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-12T20:10:53+05:30"
     }
    },
    "cutoff": "2026-12-17T07:00:00+05:30",
@@ -15687,5 +15729,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/47665/20261220"
   }
  },
- "_updated": "2026-12-12T20:01:22+05:30"
+ "_updated": "2026-12-12T20:10:53+05:30"
 }

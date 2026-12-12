@@ -506,12 +506,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-12T14:20:54+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-11T21:50:57+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-12T14:20:54+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1594,21 +1600,13 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
+   "removed": true,
+   "removed_at": "2026-12-12T14:20:54+05:30",
    "screen": "AUDI02",
    "start": "2026-12-12T13:55:00+05:30",
    "subs": "",
    "tags": [],
    "time": "01:55 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-10T10:20:51+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-10T10:20:51+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/CBMC/17711/20261212"
   },
@@ -1669,12 +1667,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-12T14:20:54+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-11T22:01:15+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-12T14:20:54+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -2217,7 +2221,7 @@
       ]
      ],
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-12T12:01:11+05:30"
     },
@@ -10825,5 +10829,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-12T14:10:51+05:30"
+ "_updated": "2026-12-12T14:20:54+05:30"
 }

@@ -120,6 +120,8 @@
    "language": "Tamil",
    "movie": "AOT - Aakasamlo Oka Tara",
    "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "removed": true,
+   "removed_at": "2026-12-12T18:10:53+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-12T17:45:00+05:30",
    "subs": "",
@@ -1262,7 +1264,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-09T16:01:12+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -1998,6 +2000,8 @@
    "language": "Tamil",
    "movie": "Sivaji-The Boss ",
    "poster": "sivaji-the-boss-et00000056-1703755835",
+   "removed": true,
+   "removed_at": "2026-12-12T18:10:53+05:30",
    "screen": "SCREEN 16",
    "start": "2026-12-12T17:50:00+05:30",
    "subs": "",
@@ -2005,16 +2009,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "05:50 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "FIRST CLASS": "2026-12-12T13:10:52+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-12T13:10:52+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=rQkD0QQOJ0Y",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00000056/MAYJ/244305/20261212"
   },
@@ -8196,9 +8190,18 @@
     "FIRST CLASS 3D": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-11T22:50:50+05:30",
+     "history": [
+      [
+       "2026-12-12T18:10:53+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 246.4,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-12T18:10:53+05:30"
     }
    },
    "cutoff": "2026-12-17T20:25:00+05:30",
@@ -14427,5 +14430,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/MAYJ/244302/20261220"
   }
  },
- "_updated": "2026-12-12T17:50:49+05:30"
+ "_updated": "2026-12-12T18:10:53+05:30"
 }

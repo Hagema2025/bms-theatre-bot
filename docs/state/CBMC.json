@@ -19,13 +19,20 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-12T12:20:56+05:30",
+       "s",
+       "3",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-12T12:10:56+05:30",
+     "sold_out_at": "2026-12-12T12:20:56+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-12T12:10:56+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-12T12:20:56+05:30"
     }
    },
    "cutoff": "2026-12-12T13:20:00+05:30",
@@ -972,9 +979,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-10T10:20:51+05:30",
+     "history": [
+      [
+       "2026-12-12T12:20:56+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-12T12:20:56+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-12T12:20:56+05:30"
     }
    },
    "cutoff": "2026-12-12T13:30:00+05:30",
@@ -1287,22 +1304,13 @@
    "language": "Tamil",
    "movie": "Gentleman (Tamil)",
    "poster": "gentleman-tamil-et00118035-1796035957",
+   "removed": true,
+   "removed_at": "2026-12-12T12:20:56+05:30",
    "screen": "AUDI02",
    "start": "2026-12-12T16:45:00+05:30",
    "subs": "",
    "tags": [],
    "time": "04:45 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-12-10T11:01:09+05:30",
-      "NORMAL": "2026-12-10T10:20:51+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-10T10:20:51+05:30"
-    }
-   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00118035/CBMC/17708/20261212"
   },
@@ -1334,6 +1342,8 @@
    "language": "Hindi",
    "movie": "Ganesh: Dust to Stardust",
    "poster": "ganesh-dust-to-stardust-et00521927-1791965043",
+   "removed": true,
+   "removed_at": "2026-12-12T12:20:56+05:30",
    "screen": "AUDI02",
    "start": "2026-12-12T19:55:00+05:30",
    "subs": "",
@@ -2129,13 +2139,20 @@
        "s",
        "0",
        "2"
+      ],
+      [
+       "2026-12-12T12:20:56+05:30",
+       "s",
+       "2",
+       "0"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-12T12:10:56+05:30",
+     "sold_out_at": "2026-12-12T12:20:56+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-12T12:10:56+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-12T12:20:56+05:30"
     }
    },
    "cutoff": "2026-12-12T13:15:00+05:30",
@@ -10553,5 +10570,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-12T12:10:56+05:30"
+ "_updated": "2026-12-12T12:20:56+05:30"
 }

@@ -2590,15 +2590,25 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T12:01:08+05:30",
+     "history": [
+      [
+       "2026-12-12T20:01:22+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-12T20:01:22+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-12T20:01:22+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T12:01:08+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -6899,6 +6909,42 @@
    "time": "09:55 PM",
    "trailer": "https://www.youtube.com/watch?v=zX3AOBQsVkY",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526556/PVHR/47740/20261214"
+  },
+  "47754": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T20:01:22+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T20:01:22+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-14T23:05:00+05:30",
+   "dimension": "2D",
+   "duration": 154,
+   "end": "2026-12-15T00:30:00+05:30",
+   "event_code": "ET00526589",
+   "first_seen": "2026-12-12T20:01:22+05:30",
+   "genre": "Comedy,Horror",
+   "language": "Tamil",
+   "movie": "America Aavi",
+   "poster": "america-aavi-et00526589-1796811242",
+   "screen": "AUDI 09",
+   "start": "2026-12-14T22:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=8d6crXSbbI0",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526589/PVHR/47754/20261214"
   }
  },
  "20261217": {
@@ -9575,13 +9621,20 @@
        "s",
        "3",
        "0"
+      ],
+      [
+       "2026-12-12T20:01:22+05:30",
+       "s",
+       "0",
+       "2"
       ]
      ],
      "price": 223.8,
+     "reopened_at": "2026-12-12T20:01:22+05:30",
      "sold_out_at": "2026-12-10T03:01:08+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-10T03:01:08+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-12T20:01:22+05:30"
     }
    },
    "cutoff": "2026-12-17T07:25:00+05:30",
@@ -9643,13 +9696,20 @@
        "s",
        "3",
        "0"
+      ],
+      [
+       "2026-12-12T20:01:22+05:30",
+       "s",
+       "0",
+       "2"
       ]
      ],
      "price": 223.8,
+     "reopened_at": "2026-12-12T20:01:22+05:30",
      "sold_out_at": "2026-12-10T03:01:08+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-10T03:01:08+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-12T20:01:22+05:30"
     }
    },
    "cutoff": "2026-12-17T10:50:00+05:30",
@@ -11092,14 +11152,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-12T20:01:22+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 250.98,
-     "reopened_at": "2026-12-11T14:31:28+05:30",
+     "reopened_at": "2026-12-12T20:01:22+05:30",
      "sold_out_at": "2026-12-11T15:01:13+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-11T15:01:13+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-12T20:01:22+05:30"
     }
    },
    "cutoff": "2026-12-18T17:15:00+05:30",
@@ -15621,5 +15687,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/47665/20261220"
   }
  },
- "_updated": "2026-12-12T19:40:49+05:30"
+ "_updated": "2026-12-12T20:01:22+05:30"
 }

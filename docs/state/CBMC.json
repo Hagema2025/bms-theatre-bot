@@ -99,7 +99,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-09T19:01:09+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -853,6 +853,8 @@
    "language": "Telugu",
    "movie": "Vrushakarma",
    "poster": "vrushakarma-et00472260-1792574134",
+   "removed": true,
+   "removed_at": "2026-12-12T10:01:14+05:30",
    "screen": "AUDI07",
    "start": "2026-12-12T09:35:00+05:30",
    "subs": "",
@@ -1288,9 +1290,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T10:20:51+05:30",
+     "history": [
+      [
+       "2026-12-12T10:01:14+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-12T10:01:14+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -5968,12 +5979,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-12T10:01:14+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-12T10:01:14+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-10T07:50:54+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-12T10:01:14+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -10337,5 +10355,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-12T09:40:55+05:30"
+ "_updated": "2026-12-12T10:01:14+05:30"
 }

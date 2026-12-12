@@ -373,7 +373,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-12T10:40:53+05:30"
     },
@@ -1422,14 +1422,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-12T10:51:03+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-12T10:40:53+05:30",
-     "sold_out_at": "2026-12-09T22:50:53+05:30",
+     "sold_out_at": "2026-12-12T10:51:03+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-12T10:40:53+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-12T10:51:03+05:30"
     }
    },
    "cutoff": "2026-12-12T12:45:00+05:30",
@@ -2050,9 +2056,18 @@
     "CLUB": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T13:31:26+05:30",
+     "history": [
+      [
+       "2026-12-12T10:51:03+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 202.49,
-     "soon_alerted": false,
-     "status": "3"
+     "soon_alerted": true,
+     "status": "2",
+     "status_changed_at": "2026-12-12T10:51:03+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -12722,5 +12737,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94031/20261220"
   }
  },
- "_updated": "2026-12-12T10:40:53+05:30"
+ "_updated": "2026-12-12T10:51:03+05:30"
 }

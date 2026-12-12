@@ -335,13 +335,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-12T16:10:50+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-12T15:01:09+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-12T15:01:09+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-12T16:10:50+05:30"
     }
    },
    "cutoff": "2026-12-12T16:25:00+05:30",
@@ -1281,13 +1287,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-12T16:10:50+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.12,
      "reopened_at": "2026-12-12T15:10:52+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-12T15:10:52+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-12T16:10:50+05:30"
     }
    },
    "cutoff": "2026-12-12T16:15:00+05:30",
@@ -1956,14 +1968,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-12T16:10:50+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
-     "reopened_at": "2026-12-12T15:01:09+05:30",
+     "reopened_at": "2026-12-12T16:10:50+05:30",
      "sold_out_at": "2026-12-12T16:01:07+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-12T16:01:07+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-12T16:10:50+05:30"
     }
    },
    "cutoff": "2026-12-12T23:15:00+05:30",
@@ -2198,13 +2216,20 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-12T16:10:50+05:30",
+       "s",
+       "2",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-12T15:01:09+05:30",
+     "sold_out_at": "2026-12-12T16:10:50+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-12T16:01:07+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-12T16:10:50+05:30"
     }
    },
    "cutoff": "2026-12-12T22:15:00+05:30",
@@ -2481,7 +2506,7 @@
    "genre": "Mystery,Psychological,Romantic,Thriller",
    "language": "Hindi",
    "movie": "Mr & Mrs Grey",
-   "poster": "mr-and-mrs-grey-et00525360-1793791677",
+   "poster": "mr-and-mrs-grey-et00525360-1797070954",
    "screen": "AUDI04",
    "start": "2026-12-12T22:45:00+05:30",
    "subs": "",
@@ -2663,21 +2688,13 @@
    "language": "Tamil",
    "movie": "Arikomban",
    "poster": "arikomban-et00526546-1796456837",
+   "removed": true,
+   "removed_at": "2026-12-12T16:10:50+05:30",
    "screen": "AUDI08",
    "start": "2026-12-12T15:50:00+05:30",
    "subs": "",
    "tags": [],
    "time": "03:50 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-10T16:10:58+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-10T16:10:58+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=TFHPvIX_f50",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526546/CBMC/17767/20261212"
   },
@@ -4763,7 +4780,7 @@
    "genre": "Mystery,Psychological,Romantic,Thriller",
    "language": "Hindi",
    "movie": "Mr & Mrs Grey",
-   "poster": "mr-and-mrs-grey-et00525360-1793791677",
+   "poster": "mr-and-mrs-grey-et00525360-1797070954",
    "screen": "AUDI04",
    "start": "2026-12-13T22:45:00+05:30",
    "subs": "",
@@ -11232,5 +11249,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-12T16:01:07+05:30"
+ "_updated": "2026-12-12T16:10:50+05:30"
 }

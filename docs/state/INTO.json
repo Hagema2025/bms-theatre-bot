@@ -2350,24 +2350,14 @@
    "language": "Tamil",
    "movie": "Arivu",
    "poster": "arivu-et00526280-1794569873",
-   "removed": false,
-   "removed_at": "2026-12-11T18:21:01+05:30",
+   "removed": true,
+   "removed_at": "2026-12-12T09:20:52+05:30",
    "restored_at": "2026-12-11T18:31:41+05:30",
    "screen": "SCREEN 7",
    "start": "2026-12-12T09:30:00+05:30",
    "subs": "",
    "tags": [],
    "time": "09:30 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-12-11T18:31:41+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-11T18:31:41+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/INTO/94199/20261212"
   },
@@ -5100,14 +5090,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-12T09:20:52+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 210.98,
      "reopened_at": "2026-12-12T08:50:49+05:30",
-     "sold_out_at": "2026-12-10T21:01:19+05:30",
+     "sold_out_at": "2026-12-12T09:20:52+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-12T08:50:49+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-12T09:20:52+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -12630,5 +12626,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94031/20261220"
   }
  },
- "_updated": "2026-12-12T09:11:06+05:30"
+ "_updated": "2026-12-12T09:20:52+05:30"
 }

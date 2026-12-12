@@ -1629,7 +1629,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T15:40:53+05:30",
      "price": 121.88,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -3426,12 +3426,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-12T13:10:52+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
+     "sold_out_at": "2026-12-12T13:10:52+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-10T18:10:53+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-12T13:10:52+05:30"
     }
    },
    "cutoff": "2026-12-13T12:25:00+05:30",
@@ -5770,9 +5777,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-12T13:01:05+05:30",
+     "history": [
+      [
+       "2026-12-12T13:10:52+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-12T13:10:52+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-12T13:10:52+05:30"
     }
    },
    "cutoff": "2026-12-14T19:30:00+05:30",
@@ -6274,9 +6291,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-12T13:01:05+05:30",
+     "history": [
+      [
+       "2026-12-12T13:10:52+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 59.43,
+     "sold_out_at": "2026-12-12T13:10:52+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-12T13:10:52+05:30"
     }
    },
    "cutoff": "2026-12-14T23:25:00+05:30",
@@ -6296,6 +6323,330 @@
    "time": "10:40 PM",
    "trailer": "https://www.youtube.com/watch?v=hXPXHfgHvzU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482388/INTO/94248/20261214"
+  },
+  "94254": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-14T10:15:00+05:30",
+   "dimension": "2D",
+   "duration": 132,
+   "end": "2026-12-15T00:30:00+05:30",
+   "event_code": "ET00526280",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Drama,Social",
+   "language": "Tamil",
+   "movie": "Arivu",
+   "poster": "arivu-et00526280-1794569873",
+   "screen": "SCREEN 7",
+   "start": "2026-12-14T09:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:30 AM",
+   "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/INTO/94254/20261214"
+  },
+  "94255": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-14T13:10:00+05:30",
+   "dimension": "2D",
+   "duration": 154,
+   "end": "2026-12-15T00:30:00+05:30",
+   "event_code": "ET00526589",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Comedy,Horror",
+   "language": "Tamil",
+   "movie": "America Aavi",
+   "poster": "america-aavi-et00526589-1796811242",
+   "screen": "SCREEN 7",
+   "start": "2026-12-14T12:25:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:25 PM",
+   "trailer": "https://www.youtube.com/watch?v=8d6crXSbbI0",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526589/INTO/94255/20261214"
+  },
+  "94256": {
+   "censor": "U",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 121.88,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 54.12,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-14T16:30:00+05:30",
+   "dimension": "2D",
+   "duration": 155,
+   "end": "2026-12-15T00:30:00+05:30",
+   "event_code": "ET00118035",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Action,Crime,Mystery,Thriller",
+   "language": "Tamil",
+   "movie": "Gentleman (Tamil)",
+   "poster": "gentleman-tamil-et00118035-1796035957",
+   "screen": "SCREEN 7",
+   "start": "2026-12-14T15:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:45 PM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00118035/INTO/94256/20261214"
+  },
+  "94257": {
+   "censor": "U",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 129.09,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 57.12,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-14T19:45:00+05:30",
+   "dimension": "2D",
+   "duration": 156,
+   "end": "2026-12-15T00:30:00+05:30",
+   "event_code": "ET00009380",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Comedy,Drama",
+   "language": "Hindi",
+   "movie": "Munnabhai M.B.B.S.",
+   "poster": "munnabhai-mbbs-et00009380-1796910732",
+   "screen": "SCREEN 7",
+   "start": "2026-12-14T19:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=Yuy54pcrE4w",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00009380/INTO/94257/20261214"
+  },
+  "94258": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-14T23:00:00+05:30",
+   "dimension": "2D",
+   "duration": 127,
+   "end": "2026-12-15T00:30:00+05:30",
+   "event_code": "ET00526546",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Action,Drama",
+   "language": "Tamil",
+   "movie": "Arikomban",
+   "poster": "arikomban-et00526546-1796456837",
+   "screen": "SCREEN 7",
+   "start": "2026-12-14T22:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=TFHPvIX_f50",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526546/INTO/94258/20261214"
+  },
+  "94264": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-14T12:45:00+05:30",
+   "dimension": "2D",
+   "duration": 132,
+   "end": "2026-12-15T00:30:00+05:30",
+   "event_code": "ET00526280",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Drama,Social",
+   "language": "Tamil",
+   "movie": "Arivu",
+   "poster": "arivu-et00526280-1794569873",
+   "screen": "SCREEN 6",
+   "start": "2026-12-14T12:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/INTO/94264/20261214"
+  },
+  "94265": {
+   "censor": "U",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 121.88,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 54.12,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-14T15:55:00+05:30",
+   "dimension": "2D",
+   "duration": 144,
+   "end": "2026-12-15T00:30:00+05:30",
+   "event_code": "ET00526575",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Action,Drama",
+   "language": "Tamil",
+   "movie": "Murattu Kalai",
+   "poster": "murattu-kalai-et00526575-1796892440",
+   "screen": "SCREEN 6",
+   "start": "2026-12-14T15:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:10 PM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526575/INTO/94265/20261214"
+  },
+  "94266": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-14T19:20:00+05:30",
+   "dimension": "2D",
+   "duration": 172,
+   "end": "2026-12-15T00:30:00+05:30",
+   "event_code": "ET00502500",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Drama,Musical",
+   "language": "Hindi",
+   "movie": "Eetha",
+   "poster": "eetha-et00502500-1796366075",
+   "screen": "SCREEN 6",
+   "start": "2026-12-14T18:35:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "06:35 PM",
+   "trailer": "https://www.youtube.com/watch?v=nCa4BGy3MJ8",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00502500/INTO/94266/20261214"
+  },
+  "94267": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-14T23:00:00+05:30",
+   "dimension": "2D",
+   "duration": 138,
+   "end": "2026-12-15T00:30:00+05:30",
+   "event_code": "ET00526481",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Action,Fantasy,Thriller",
+   "language": "Malayalam",
+   "movie": "Mayan - Beyond The Shadows",
+   "poster": "mayan--beyond-the-shadows-et00526481-1796107377",
+   "screen": "SCREEN 6",
+   "start": "2026-12-14T22:15:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "10:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/INTO/94267/20261214"
   }
  },
  "20261215": {
@@ -6902,6 +7253,474 @@
    "time": "10:40 PM",
    "trailer": "https://www.youtube.com/watch?v=hXPXHfgHvzU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482388/INTO/94253/20261215"
+  },
+  "94259": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-15T10:15:00+05:30",
+   "dimension": "2D",
+   "duration": 132,
+   "end": "2026-12-16T00:30:00+05:30",
+   "event_code": "ET00526280",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Drama,Social",
+   "language": "Tamil",
+   "movie": "Arivu",
+   "poster": "arivu-et00526280-1794569873",
+   "screen": "SCREEN 7",
+   "start": "2026-12-15T09:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:30 AM",
+   "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/INTO/94259/20261215"
+  },
+  "94260": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-15T13:10:00+05:30",
+   "dimension": "2D",
+   "duration": 154,
+   "end": "2026-12-16T00:30:00+05:30",
+   "event_code": "ET00526589",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Comedy,Horror",
+   "language": "Tamil",
+   "movie": "America Aavi",
+   "poster": "america-aavi-et00526589-1796811242",
+   "screen": "SCREEN 7",
+   "start": "2026-12-15T12:25:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:25 PM",
+   "trailer": "https://www.youtube.com/watch?v=8d6crXSbbI0",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526589/INTO/94260/20261215"
+  },
+  "94261": {
+   "censor": "U",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 121.88,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 54.12,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-15T16:30:00+05:30",
+   "dimension": "2D",
+   "duration": 155,
+   "end": "2026-12-16T00:30:00+05:30",
+   "event_code": "ET00118035",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Action,Crime,Mystery,Thriller",
+   "language": "Tamil",
+   "movie": "Gentleman (Tamil)",
+   "poster": "gentleman-tamil-et00118035-1796035957",
+   "screen": "SCREEN 7",
+   "start": "2026-12-15T15:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:45 PM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00118035/INTO/94261/20261215"
+  },
+  "94262": {
+   "censor": "U",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 129.09,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 57.12,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-15T19:45:00+05:30",
+   "dimension": "2D",
+   "duration": 156,
+   "end": "2026-12-16T00:30:00+05:30",
+   "event_code": "ET00009380",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Comedy,Drama",
+   "language": "Hindi",
+   "movie": "Munnabhai M.B.B.S.",
+   "poster": "munnabhai-mbbs-et00009380-1796910732",
+   "screen": "SCREEN 7",
+   "start": "2026-12-15T19:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=Yuy54pcrE4w",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00009380/INTO/94262/20261215"
+  },
+  "94263": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-15T23:00:00+05:30",
+   "dimension": "2D",
+   "duration": 127,
+   "end": "2026-12-16T00:30:00+05:30",
+   "event_code": "ET00526546",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Action,Drama",
+   "language": "Tamil",
+   "movie": "Arikomban",
+   "poster": "arikomban-et00526546-1796456837",
+   "screen": "SCREEN 7",
+   "start": "2026-12-15T22:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=TFHPvIX_f50",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526546/INTO/94263/20261215"
+  },
+  "94268": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-15T12:45:00+05:30",
+   "dimension": "2D",
+   "duration": 132,
+   "end": "2026-12-16T00:30:00+05:30",
+   "event_code": "ET00526280",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Drama,Social",
+   "language": "Tamil",
+   "movie": "Arivu",
+   "poster": "arivu-et00526280-1794569873",
+   "screen": "SCREEN 6",
+   "start": "2026-12-15T12:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/INTO/94268/20261215"
+  },
+  "94269": {
+   "censor": "U",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 121.88,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 54.12,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-15T15:55:00+05:30",
+   "dimension": "2D",
+   "duration": 144,
+   "end": "2026-12-16T00:30:00+05:30",
+   "event_code": "ET00526575",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Action,Drama",
+   "language": "Tamil",
+   "movie": "Murattu Kalai",
+   "poster": "murattu-kalai-et00526575-1796892440",
+   "screen": "SCREEN 6",
+   "start": "2026-12-15T15:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:10 PM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526575/INTO/94269/20261215"
+  },
+  "94270": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-15T19:20:00+05:30",
+   "dimension": "2D",
+   "duration": 172,
+   "end": "2026-12-16T00:30:00+05:30",
+   "event_code": "ET00502500",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Drama,Musical",
+   "language": "Hindi",
+   "movie": "Eetha",
+   "poster": "eetha-et00502500-1796366075",
+   "screen": "SCREEN 6",
+   "start": "2026-12-15T18:35:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "06:35 PM",
+   "trailer": "https://www.youtube.com/watch?v=nCa4BGy3MJ8",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00502500/INTO/94270/20261215"
+  },
+  "94271": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-15T23:00:00+05:30",
+   "dimension": "2D",
+   "duration": 138,
+   "end": "2026-12-16T00:30:00+05:30",
+   "event_code": "ET00526481",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Action,Fantasy,Thriller",
+   "language": "Malayalam",
+   "movie": "Mayan - Beyond The Shadows",
+   "poster": "mayan--beyond-the-shadows-et00526481-1796107377",
+   "screen": "SCREEN 6",
+   "start": "2026-12-15T22:15:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "10:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/INTO/94271/20261215"
+  },
+  "94272": {
+   "censor": "U",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-15T12:20:00+05:30",
+   "dimension": "3D",
+   "duration": 195,
+   "end": "2026-12-16T00:30:00+05:30",
+   "event_code": "ET00523997",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Action,Adventure,Drama",
+   "language": "Tamil",
+   "movie": "Ramayana",
+   "poster": "namit-malhotra-s-ramayana-et00523997-1793000094",
+   "screen": "SCREEN 5",
+   "start": "2026-12-15T11:35:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "11:35 AM",
+   "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523997/INTO/94272/20261215"
+  },
+  "94273": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-15T16:20:00+05:30",
+   "dimension": "2D",
+   "duration": 140,
+   "end": "2026-12-16T00:30:00+05:30",
+   "event_code": "ET00521603",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Comedy,Drama,Romantic",
+   "language": "Telugu",
+   "movie": "Alias Rukmini",
+   "poster": "alias-rukmini-et00521603-1792393208",
+   "screen": "SCREEN 5",
+   "start": "2026-12-15T15:35:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "03:35 PM",
+   "trailer": "https://www.youtube.com/watch?v=cRLn0QiWoxY",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00521603/INTO/94273/20261215"
+  },
+  "94274": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-15T19:30:00+05:30",
+   "dimension": "2D",
+   "duration": 149,
+   "end": "2026-12-16T00:30:00+05:30",
+   "event_code": "ET00516631",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Action,Comedy,Drama",
+   "language": "Tamil",
+   "movie": "Scene",
+   "poster": "scene-et00516631-1793771165",
+   "screen": "SCREEN 5",
+   "start": "2026-12-15T18:45:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "06:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=_nuRAflabx8",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00516631/INTO/94274/20261215"
+  },
+  "94275": {
+   "censor": "U",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-12T13:10:52+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-15T22:45:00+05:30",
+   "dimension": "3D",
+   "duration": 195,
+   "end": "2026-12-16T00:30:00+05:30",
+   "event_code": "ET00523997",
+   "first_seen": "2026-12-12T13:10:52+05:30",
+   "genre": "Action,Adventure,Drama",
+   "language": "Tamil",
+   "movie": "Ramayana",
+   "poster": "namit-malhotra-s-ramayana-et00523997-1793000094",
+   "screen": "SCREEN 5",
+   "start": "2026-12-15T22:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523997/INTO/94275/20261215"
   }
  },
  "20261216": {
@@ -14537,5 +15356,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/INTO/94031/20261220"
   }
  },
- "_updated": "2026-12-12T13:01:05+05:30"
+ "_updated": "2026-12-12T13:10:52+05:30"
 }

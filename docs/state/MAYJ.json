@@ -667,7 +667,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-09T16:01:12+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -5744,12 +5744,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-13T17:50:51+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 219.2,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-12T10:20:52+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-13T17:50:51+05:30"
     }
    },
    "cutoff": "2026-12-17T06:11:00+05:30",
@@ -6854,9 +6860,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-11T23:01:16+05:30",
+     "history": [
+      [
+       "2026-12-13T17:50:51+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 211.0,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-13T17:50:51+05:30"
     }
    },
    "cutoff": "2026-12-17T17:20:00+05:30",
@@ -8027,9 +8042,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-12T08:50:49+05:30",
+     "history": [
+      [
+       "2026-12-13T17:50:51+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 211.0,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-13T17:50:51+05:30"
     }
    },
    "cutoff": "2026-12-17T16:55:00+05:30",
@@ -12392,9 +12416,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-12T00:01:14+05:30",
+     "history": [
+      [
+       "2026-12-13T17:50:51+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 211.0,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-13T17:50:51+05:30"
     }
    },
    "cutoff": "2026-12-20T14:00:00+05:30",
@@ -13131,5 +13164,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/MAYJ/244414/20261220"
   }
  },
- "_updated": "2026-12-13T17:40:50+05:30"
+ "_updated": "2026-12-13T17:50:51+05:30"
 }

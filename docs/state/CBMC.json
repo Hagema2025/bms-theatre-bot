@@ -37,14 +37,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-13T11:10:48+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
-     "reopened_at": "2026-12-13T10:11:03+05:30",
+     "reopened_at": "2026-12-13T11:10:48+05:30",
      "sold_out_at": "2026-12-13T11:01:08+05:30",
      "soon_alerted": true,
-     "status": "0",
-     "status_changed_at": "2026-12-13T11:01:08+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-13T11:10:48+05:30"
     }
    },
    "cutoff": "2026-12-13T11:20:00+05:30",
@@ -347,7 +353,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-09T19:01:09+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -588,6 +594,8 @@
    "language": "Telugu",
    "movie": "Vrushakarma",
    "poster": "vrushakarma-et00472260-1792574134",
+   "removed": true,
+   "removed_at": "2026-12-13T11:10:48+05:30",
    "screen": "AUDI07",
    "start": "2026-12-13T22:35:00+05:30",
    "subs": "",
@@ -686,9 +694,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-09T19:01:09+05:30",
+     "history": [
+      [
+       "2026-12-13T11:10:48+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-13T11:10:48+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-13T11:10:48+05:30"
     }
    },
    "cutoff": "2026-12-13T12:15:00+05:30",
@@ -1863,9 +1881,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T10:20:51+05:30",
+     "history": [
+      [
+       "2026-12-13T11:10:48+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 252.49,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-13T11:10:48+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -2036,6 +2063,8 @@
    "language": "Hindi",
    "movie": "Mr & Mrs Grey",
    "poster": "mr-and-mrs-grey-et00525360-1797070954",
+   "removed": true,
+   "removed_at": "2026-12-13T11:10:48+05:30",
    "screen": "AUDI04",
    "start": "2026-12-13T22:45:00+05:30",
    "subs": "",
@@ -2098,19 +2127,36 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-13T11:10:48+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 202.49,
+     "sold_out_at": "2026-12-13T11:10:48+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-13T08:01:19+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-13T11:10:48+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-10T16:10:58+05:30",
+     "history": [
+      [
+       "2026-12-13T11:10:48+05:30",
+       "s",
+       "0",
+       "2"
+      ]
+     ],
      "price": 59.43,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-13T11:10:48+05:30",
+     "soon_alerted": true,
+     "status": "2",
+     "status_changed_at": "2026-12-13T11:10:48+05:30"
     }
    },
    "cutoff": "2026-12-13T13:15:00+05:30",
@@ -2232,9 +2278,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-13T08:01:19+05:30",
+     "history": [
+      [
+       "2026-12-13T11:10:48+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-13T11:10:48+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -2409,6 +2464,88 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526481/CBMC/17951/20261213"
+  },
+  "17952": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-13T11:10:48+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-13T11:10:48+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-13T23:00:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-14T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-13T11:10:48+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "AUDI04",
+   "start": "2026-12-13T22:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:45 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-13T11:10:48+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-13T11:10:48+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/17952/20261213"
+  },
+  "17953": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-13T11:10:48+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-13T11:10:48+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-13T22:50:00+05:30",
+   "dimension": "2D",
+   "duration": 161,
+   "end": "2026-12-14T00:30:00+05:30",
+   "event_code": "ET00526528",
+   "first_seen": "2026-12-13T11:10:48+05:30",
+   "genre": "Comedy,Drama,Family,Romantic",
+   "language": "Telugu",
+   "movie": "Idupu Kayitham",
+   "poster": "idupu-kayitham-et00526528-1796300439",
+   "screen": "AUDI07",
+   "start": "2026-12-13T22:35:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:35 PM",
+   "trailer": "https://www.youtube.com/watch?v=3D5ZGFE7LQM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526528/CBMC/17953/20261213"
   }
  },
  "20261214": {
@@ -12267,5 +12404,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-13T11:01:08+05:30"
+ "_updated": "2026-12-13T11:10:48+05:30"
 }

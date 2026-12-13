@@ -1356,9 +1356,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-10T10:20:51+05:30",
+     "history": [
+      [
+       "2026-12-13T15:31:33+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
+     "reopened_at": "2026-12-13T15:31:33+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2026-12-13T15:31:33+05:30"
     }
    },
    "cutoff": "2026-12-13T19:30:00+05:30",
@@ -2207,6 +2217,8 @@
    "language": "Tamil",
    "movie": "Ramayana",
    "poster": "namit-malhotra-s-ramayana-et00523997-1793000094",
+   "removed": true,
+   "removed_at": "2026-12-13T15:31:33+05:30",
    "screen": "AUDI04",
    "start": "2026-12-13T15:05:00+05:30",
    "subs": "",
@@ -2217,16 +2229,6 @@
      "at": "2026-12-10T16:01:11+05:30",
      "new": "03:05 PM",
      "old": "03:00 PM"
-    }
-   ],
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-10T10:20:51+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-10T10:20:51+05:30"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
@@ -2691,9 +2693,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-13T08:01:19+05:30",
+     "history": [
+      [
+       "2026-12-13T15:31:33+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-13T15:31:33+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-13T15:31:33+05:30"
     }
    },
    "cutoff": "2026-12-13T17:15:00+05:30",
@@ -2854,9 +2866,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-13T08:01:19+05:30",
+     "history": [
+      [
+       "2026-12-13T15:31:33+05:30",
+       "s",
+       "0",
+       "1"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-13T15:31:33+05:30",
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-13T15:31:33+05:30"
     }
    },
    "cutoff": "2026-12-13T17:35:00+05:30",
@@ -2909,9 +2931,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-13T08:01:19+05:30",
+     "history": [
+      [
+       "2026-12-13T15:31:33+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
+     "reopened_at": "2026-12-13T15:31:33+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2026-12-13T15:31:33+05:30"
     }
    },
    "cutoff": "2026-12-13T20:05:00+05:30",
@@ -6181,14 +6213,20 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-13T15:31:33+05:30",
+       "s",
+       "3",
+       "1"
       ]
      ],
      "price": 260.98,
      "reopened_at": "2026-12-13T13:31:24+05:30",
      "sold_out_at": "2026-12-04T20:31:34+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-13T13:31:24+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-13T15:31:33+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -6272,14 +6310,20 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-13T15:31:33+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 260.98,
      "reopened_at": "2026-12-13T13:31:24+05:30",
      "sold_out_at": "2026-12-04T20:41:10+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-13T13:31:24+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-13T15:31:33+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -6572,13 +6616,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-13T15:31:33+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 104.35,
      "reopened_at": "2026-12-13T12:01:12+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-13T12:20:52+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-13T15:31:33+05:30"
     }
    },
    "cutoff": "2026-12-17T06:20:00+05:30",
@@ -7226,14 +7276,20 @@
        "s",
        "2",
        "0"
+      ],
+      [
+       "2026-12-13T15:31:33+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 233.8,
-     "reopened_at": "2026-12-12T18:20:54+05:30",
+     "reopened_at": "2026-12-13T15:31:33+05:30",
      "sold_out_at": "2026-12-12T18:31:26+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-12T18:31:26+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-13T15:31:33+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -7253,8 +7309,9 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-13T13:31:24+05:30",
+   "restored_at": "2026-12-13T15:31:33+05:30",
    "screen": "AUDI06",
    "start": "2026-12-17T06:15:00+05:30",
    "subs": "",
@@ -7372,8 +7429,9 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-13T13:31:24+05:30",
+   "restored_at": "2026-12-13T15:31:33+05:30",
    "screen": "AUDI06",
    "start": "2026-12-17T09:30:00+05:30",
    "subs": "",
@@ -7381,6 +7439,150 @@
    "time": "09:30 AM",
    "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/CBMC/17500/20261217"
+  },
+  "17501": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-13T15:31:33+05:30",
+     "price": 260.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-13T15:31:33+05:30",
+     "price": 111.74,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-17T16:15:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-18T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-13T15:31:33+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "AUDI06",
+   "start": "2026-12-17T16:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "04:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/17501/20261217"
+  },
+  "17502": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "2",
+     "first_seen_time": "2026-12-13T15:31:33+05:30",
+     "price": 260.98,
+     "soon_alerted": false,
+     "status": "2"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-13T15:31:33+05:30",
+     "price": 111.74,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-17T19:30:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-18T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-13T15:31:33+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "AUDI06",
+   "start": "2026-12-17T19:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/17502/20261217"
+  },
+  "17503": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "2",
+     "first_seen_time": "2026-12-13T15:31:33+05:30",
+     "price": 260.98,
+     "soon_alerted": false,
+     "status": "2"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-13T15:31:33+05:30",
+     "price": 111.74,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-17T22:45:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-18T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-13T15:31:33+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "AUDI06",
+   "start": "2026-12-17T22:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/17503/20261217"
+  },
+  "17504": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-13T15:31:33+05:30",
+     "price": 260.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-13T15:31:33+05:30",
+     "price": 111.74,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-17T13:00:00+05:30",
+   "dimension": "3D",
+   "duration": 155,
+   "end": "2026-12-18T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-13T15:31:33+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "AUDI06",
+   "start": "2026-12-17T12:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/17504/20261217"
   }
  },
  "20261218": {
@@ -13665,5 +13867,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-13T15:20:51+05:30"
+ "_updated": "2026-12-13T15:31:33+05:30"
 }

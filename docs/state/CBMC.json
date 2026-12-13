@@ -129,9 +129,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-09T15:01:12+05:30",
+     "history": [
+      [
+       "2026-12-13T10:40:59+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-13T10:40:59+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1174,12 +1183,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-13T10:40:59+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-13T01:01:15+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-13T10:40:59+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1196,13 +1211,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-13T10:40:59+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-13T10:11:03+05:30",
+     "sold_out_at": "2026-12-13T10:40:59+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-13T10:31:26+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-13T10:40:59+05:30"
     }
    },
    "cutoff": "2026-12-13T11:20:00+05:30",
@@ -1441,21 +1463,13 @@
    "language": "Tamil",
    "movie": "Ramayana",
    "poster": "namit-malhotra-s-ramayana-et00518313-1792999979",
+   "removed": true,
+   "removed_at": "2026-12-13T10:40:59+05:30",
    "screen": "AUDI03",
    "start": "2026-12-13T10:15:00+05:30",
    "subs": "",
    "tags": [],
    "time": "10:15 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-10T10:20:51+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-10T10:20:51+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518313/CBMC/17730/20261213"
   },
@@ -1548,9 +1562,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-10T10:20:51+05:30",
+     "history": [
+      [
+       "2026-12-13T10:40:59+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-13T10:40:59+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -12219,5 +12242,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-13T10:31:26+05:30"
+ "_updated": "2026-12-13T10:40:59+05:30"
 }

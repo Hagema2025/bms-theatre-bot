@@ -285,9 +285,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-12T17:40:52+05:30",
+     "history": [
+      [
+       "2026-12-14T16:10:55+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-14T16:10:55+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-14T16:10:55+05:30"
     }
    },
    "cutoff": "2026-12-14T17:15:00+05:30",
@@ -676,6 +686,8 @@
    "language": "Tamil",
    "movie": "AOT - Aakasamlo Oka Tara",
    "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "removed": true,
+   "removed_at": "2026-12-14T16:10:55+05:30",
    "screen": "AUDI05",
    "start": "2026-12-14T15:45:00+05:30",
    "subs": "",
@@ -1198,13 +1210,20 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-14T16:10:55+05:30",
+       "s",
+       "3",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-14T15:50:57+05:30",
+     "sold_out_at": "2026-12-14T16:10:55+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-14T15:50:57+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-14T16:10:55+05:30"
     }
    },
    "cutoff": "2026-12-14T16:55:00+05:30",
@@ -5792,12 +5811,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-14T16:10:55+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-14T16:10:55+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-10T12:50:49+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-14T16:10:55+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -9763,13 +9789,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-14T16:10:55+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 104.35,
      "reopened_at": "2026-12-13T12:01:12+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-13T12:01:12+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-14T16:10:55+05:30"
     }
    },
    "cutoff": "2026-12-19T19:50:00+05:30",
@@ -13190,5 +13222,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-14T16:01:15+05:30"
+ "_updated": "2026-12-14T16:10:55+05:30"
 }

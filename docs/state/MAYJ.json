@@ -257,7 +257,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-12T17:10:50+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -798,6 +798,8 @@
    "language": "Tamil",
    "movie": "Nova",
    "poster": "nova-et00515483-1788440004",
+   "removed": true,
+   "removed_at": "2026-12-14T11:40:53+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-14T11:15:00+05:30",
    "subs": "",
@@ -891,6 +893,8 @@
    "language": "Tamil",
    "movie": "Arivu",
    "poster": "arivu-et00526280-1794569873",
+   "removed": true,
+   "removed_at": "2026-12-14T11:40:53+05:30",
    "screen": "SCREEN 16",
    "start": "2026-12-14T11:20:00+05:30",
    "subs": "",
@@ -5854,9 +5858,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-11T23:50:57+05:30",
+     "history": [
+      [
+       "2026-12-14T11:40:53+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 211.0,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-14T11:40:53+05:30"
     }
    },
    "cutoff": "2026-12-17T23:45:00+05:30",
@@ -13577,5 +13590,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/MAYJ/244480/20261220"
   }
  },
- "_updated": "2026-12-14T11:31:23+05:30"
+ "_updated": "2026-12-14T11:40:53+05:30"
 }

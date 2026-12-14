@@ -902,6 +902,8 @@
    "language": "Tamil",
    "movie": "Arikomban",
    "poster": "arikomban-et00526546-1796456837",
+   "removed": true,
+   "removed_at": "2026-12-14T10:20:54+05:30",
    "screen": "AUDI03",
    "start": "2026-12-14T11:20:00+05:30",
    "subs": "",
@@ -995,9 +997,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-12T17:40:52+05:30",
+     "history": [
+      [
+       "2026-12-14T10:20:54+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-14T10:20:54+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-14T10:20:54+05:30"
     }
    },
    "cutoff": "2026-12-14T11:25:00+05:30",
@@ -5815,13 +5827,19 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-14T10:20:54+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 111.74,
      "reopened_at": "2026-12-12T18:41:04+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-13T14:50:51+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-14T10:20:54+05:30"
     }
    },
    "cutoff": "2026-12-18T19:20:00+05:30",
@@ -12449,5 +12467,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-14T10:10:53+05:30"
+ "_updated": "2026-12-14T10:20:54+05:30"
 }

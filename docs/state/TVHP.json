@@ -1942,7 +1942,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-17T23:40:00+05:30",
+   "cutoff": "2026-12-17T23:35:00+05:30",
    "dimension": "3D",
    "duration": 155,
    "end": "2026-12-18T00:30:00+05:30",
@@ -1952,15 +1952,23 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-13T12:50:48+05:30",
+   "restored_at": "2026-12-14T18:40:57+05:30",
    "screen": "SCREEN 5",
-   "start": "2026-12-17T22:55:00+05:30",
+   "start": "2026-12-17T22:50:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY ATMOS"
    ],
-   "time": "10:55 PM",
+   "time": "10:50 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-14T18:40:57+05:30",
+     "new": "10:50 PM",
+     "old": "10:55 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/TVHP/27146/20261217"
   },
@@ -2093,8 +2101,9 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-13T12:50:48+05:30",
+   "restored_at": "2026-12-14T18:40:57+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-17T23:15:00+05:30",
    "subs": "",
@@ -3177,5 +3186,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/TVHP/27461/20261219"
   }
  },
- "_updated": "2026-12-14T18:20:54+05:30"
+ "_updated": "2026-12-14T18:40:57+05:30"
 }

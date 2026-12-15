@@ -38,6 +38,8 @@
    "language": "Tamil",
    "movie": "Train",
    "poster": "train-et00522201-1791948883",
+   "removed": true,
+   "removed_at": "2026-12-15T12:31:36+05:30",
    "screen": "AUDI 02",
    "start": "2026-12-15T12:50:00+05:30",
    "subs": "ENG subs",
@@ -399,7 +401,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-12T23:10:51+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -413,8 +415,9 @@
    "language": "Tamil",
    "movie": "Makkal Kaavalan",
    "poster": "makkal-kaavalan-et00519986-1796282982",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-14T18:10:59+05:30",
+   "restored_at": "2026-12-15T12:31:36+05:30",
    "screen": "AUDI 03",
    "start": "2026-12-15T12:45:00+05:30",
    "subs": "",
@@ -461,8 +464,9 @@
    "language": "Tamil",
    "movie": "Makkal Kaavalan",
    "poster": "makkal-kaavalan-et00519986-1796282982",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-14T18:10:59+05:30",
+   "restored_at": "2026-12-15T12:31:36+05:30",
    "screen": "AUDI 03",
    "start": "2026-12-15T15:55:00+05:30",
    "subs": "",
@@ -509,8 +513,9 @@
    "language": "Tamil",
    "movie": "Makkal Kaavalan",
    "poster": "makkal-kaavalan-et00519986-1796282982",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-14T18:10:59+05:30",
+   "restored_at": "2026-12-15T12:31:36+05:30",
    "screen": "AUDI 03",
    "start": "2026-12-15T19:05:00+05:30",
    "subs": "",
@@ -557,8 +562,9 @@
    "language": "Tamil",
    "movie": "Makkal Kaavalan",
    "poster": "makkal-kaavalan-et00519986-1796282982",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-14T18:10:59+05:30",
+   "restored_at": "2026-12-15T12:31:36+05:30",
    "screen": "AUDI 03",
    "start": "2026-12-15T22:15:00+05:30",
    "subs": "",
@@ -7816,7 +7822,7 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47591/20261217"
   },
   "47794": {
-   "censor": "UA16+",
+   "censor": "UA13+",
    "classes": {
     "CLASSIC": {
      "first_seen_status": "3",
@@ -7861,7 +7867,7 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/PVHR/47794/20261217"
   },
   "47795": {
-   "censor": "UA16+",
+   "censor": "UA13+",
    "classes": {
     "CLASSIC": {
      "first_seen_status": "3",
@@ -7906,7 +7912,7 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/PVHR/47795/20261217"
   },
   "47796": {
-   "censor": "UA16+",
+   "censor": "UA13+",
    "classes": {
     "CLASSIC": {
      "first_seen_status": "3",
@@ -7951,7 +7957,7 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/PVHR/47796/20261217"
   },
   "47797": {
-   "censor": "UA16+",
+   "censor": "UA13+",
    "classes": {
     "CLASSIC": {
      "first_seen_status": "3",
@@ -8385,9 +8391,18 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-15T00:40:54+05:30",
+     "history": [
+      [
+       "2026-12-15T12:31:36+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-15T12:31:36+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -8488,7 +8503,7 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00508620/PVHR/47809/20261217"
   },
   "47810": {
-   "censor": "UA16+",
+   "censor": "UA13+",
    "classes": {
     "CLASSIC": {
      "first_seen_status": "3",
@@ -8533,7 +8548,7 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/PVHR/47810/20261217"
   },
   "47811": {
-   "censor": "UA16+",
+   "censor": "UA13+",
    "classes": {
     "CLASSIC": {
      "first_seen_status": "3",
@@ -8578,7 +8593,7 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/PVHR/47811/20261217"
   },
   "47812": {
-   "censor": "UA16+",
+   "censor": "UA13+",
    "classes": {
     "CLASSIC": {
      "first_seen_status": "3",
@@ -14675,12 +14690,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-15T12:31:36+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-15T12:01:13+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-15T12:31:36+05:30"
     }
    },
    "cutoff": "2026-12-20T06:45:00+05:30",
@@ -15972,12 +15993,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-15T12:31:36+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-15T12:20:53+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-15T12:31:36+05:30"
     }
    },
    "cutoff": "2026-12-20T10:45:00+05:30",
@@ -16241,5 +16268,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/47665/20261220"
   }
  },
- "_updated": "2026-12-15T12:20:53+05:30"
+ "_updated": "2026-12-15T12:31:36+05:30"
 }

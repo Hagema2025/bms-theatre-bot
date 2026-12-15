@@ -386,6 +386,8 @@
    "language": "Tamil",
    "movie": "Thalapathi",
    "poster": "thalapathi-et00001742-1733908154",
+   "removed": true,
+   "removed_at": "2026-12-15T19:20:54+05:30",
    "screen": "AUDI02",
    "start": "2026-12-15T18:55:00+05:30",
    "subs": "",
@@ -595,13 +597,20 @@
        "s",
        "3",
        "1"
+      ],
+      [
+       "2026-12-15T19:20:54+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-15T19:01:20+05:30",
+     "sold_out_at": "2026-12-15T19:20:54+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-15T19:11:08+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-15T19:20:54+05:30"
     }
    },
    "cutoff": "2026-12-15T20:10:00+05:30",
@@ -1050,6 +1059,8 @@
    "language": "Tamil",
    "movie": "Train",
    "poster": "train-et00522201-1791948883",
+   "removed": true,
+   "removed_at": "2026-12-15T19:20:54+05:30",
    "screen": "AUDI05",
    "start": "2026-12-15T19:00:00+05:30",
    "subs": "",
@@ -1421,13 +1432,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-15T19:20:54+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-15T18:31:42+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-15T18:31:42+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-15T19:20:54+05:30"
     }
    },
    "cutoff": "2026-12-15T19:35:00+05:30",
@@ -6255,9 +6272,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-15T14:40:57+05:30",
+     "history": [
+      [
+       "2026-12-15T19:20:54+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-15T19:20:54+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -16726,5 +16752,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-15T19:11:08+05:30"
+ "_updated": "2026-12-15T19:20:54+05:30"
 }

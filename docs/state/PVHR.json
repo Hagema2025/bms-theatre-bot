@@ -637,7 +637,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-12T23:10:51+05:30",
      "price": 223.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -1900,9 +1900,18 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-14T19:11:01+05:30",
+     "history": [
+      [
+       "2026-12-15T12:20:53+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-15T12:20:53+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -10399,12 +10408,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-15T12:20:53+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-15T11:50:57+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-15T12:20:53+05:30"
     }
    },
    "cutoff": "2026-12-18T23:50:00+05:30",
@@ -12444,12 +12459,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-15T12:20:53+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 94.35,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-14T22:40:57+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-15T12:20:53+05:30"
     },
     "PRIME": {
      "first_seen_status": "2",
@@ -15945,12 +15966,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-15T12:20:53+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-15T12:01:13+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-15T12:20:53+05:30"
     }
    },
    "cutoff": "2026-12-20T10:45:00+05:30",
@@ -16214,5 +16241,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/47665/20261220"
   }
  },
- "_updated": "2026-12-15T12:10:51+05:30"
+ "_updated": "2026-12-15T12:20:53+05:30"
 }

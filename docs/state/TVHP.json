@@ -1520,21 +1520,48 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/TVHP/27139/20261217"
   },
   "27140": {
-   "censor": "UA16+",
+   "censor": "UA13+",
    "classes": {
     "BUDGET+BROWINE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-12T16:31:28+05:30",
+     "history": [
+      [
+       "2026-12-15T21:31:36+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 205.0,
+     "sold_out_at": "2026-12-15T21:31:36+05:30",
+     "soon_alerted": false,
+     "status": "0",
+     "status_changed_at": "2026-12-15T21:31:36+05:30"
+    },
+    "ELITE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-15T21:31:36+05:30",
+     "price": 211.44,
      "soon_alerted": false,
      "status": "3"
     },
     "ELITE+BROWNIE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-12T16:31:28+05:30",
+     "history": [
+      [
+       "2026-12-15T21:31:36+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 350.0,
+     "sold_out_at": "2026-12-15T21:31:36+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-15T21:31:36+05:30"
     }
    },
    "cutoff": "2026-12-17T07:45:00+05:30",
@@ -1547,8 +1574,9 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00439706-1796383342",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-13T12:50:48+05:30",
+   "restored_at": "2026-12-15T21:31:36+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-17T07:00:00+05:30",
    "subs": "",
@@ -2765,6 +2793,37 @@
    "time": "12:10 AM",
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/TVHP/27475/20261217"
+  },
+  "27476": {
+   "censor": "UA13+",
+   "classes": {
+    "ELITE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-15T21:31:36+05:30",
+     "price": 211.44,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-18T00:25:00+05:30",
+   "dimension": "2D",
+   "duration": 155,
+   "end": "2026-12-18T00:30:00+05:30",
+   "event_code": "ET00439706",
+   "first_seen": "2026-12-15T21:31:36+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00439706-1796383342",
+   "screen": "SCREEN 3",
+   "start": "2026-12-17T23:40:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "11:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/TVHP/27476/20261217"
   }
  },
  "20261218": {
@@ -3489,5 +3548,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/TVHP/27461/20261219"
   }
  },
- "_updated": "2026-12-15T21:20:56+05:30"
+ "_updated": "2026-12-15T21:31:36+05:30"
 }

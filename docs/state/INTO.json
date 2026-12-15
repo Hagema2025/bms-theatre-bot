@@ -750,6 +750,8 @@
    "language": "Telugu",
    "movie": "Train",
    "poster": "train-telugu-et00526574-1796712443",
+   "removed": true,
+   "removed_at": "2026-12-15T15:01:14+05:30",
    "replaced_show": {
     "dimension": "2D",
     "language": "Telugu",
@@ -1845,14 +1847,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-15T15:01:14+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 210.98,
      "reopened_at": "2026-12-15T13:40:55+05:30",
-     "sold_out_at": "2026-12-15T07:31:47+05:30",
+     "sold_out_at": "2026-12-15T15:01:14+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-15T13:40:55+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-15T15:01:14+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -4265,9 +4273,19 @@
     "EXECUTIVE": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-15T13:01:10+05:30",
+     "history": [
+      [
+       "2026-12-15T15:01:14+05:30",
+       "s",
+       "0",
+       "1"
+      ]
+     ],
      "price": 121.74,
+     "reopened_at": "2026-12-15T15:01:14+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "1",
+     "status_changed_at": "2026-12-15T15:01:14+05:30"
     }
    },
    "cutoff": "2026-12-18T00:30:00+05:30",
@@ -6832,12 +6850,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-15T15:01:14+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-15T14:53:04+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-15T15:01:14+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "0",
@@ -7007,12 +7031,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-15T15:01:14+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
+     "sold_out_at": "2026-12-15T15:01:14+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-15T13:40:55+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-15T15:01:14+05:30"
     }
    },
    "cutoff": "2026-12-17T06:55:00+05:30",
@@ -13528,12 +13559,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-15T15:01:14+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-15T14:31:31+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-15T15:01:14+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -14043,5 +14080,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/INTO/94331/20261220"
   }
  },
- "_updated": "2026-12-15T14:53:04+05:30"
+ "_updated": "2026-12-15T15:01:14+05:30"
 }

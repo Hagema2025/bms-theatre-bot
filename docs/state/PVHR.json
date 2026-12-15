@@ -8253,12 +8253,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-15T11:50:57+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-15T11:40:57+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-15T11:50:57+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -8607,9 +8613,18 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-15T01:10:53+05:30",
+     "history": [
+      [
+       "2026-12-15T11:50:57+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-15T11:50:57+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -10354,12 +10369,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-15T11:50:57+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-15T11:31:32+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-15T11:50:57+05:30"
     }
    },
    "cutoff": "2026-12-18T23:50:00+05:30",
@@ -15410,14 +15431,20 @@
        "s",
        "0",
        "2"
+      ],
+      [
+       "2026-12-15T11:50:57+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 250.98,
      "reopened_at": "2026-12-14T15:31:44+05:30",
      "sold_out_at": "2026-12-09T19:40:57+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-14T15:31:44+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-15T11:50:57+05:30"
     }
    },
    "cutoff": "2026-12-20T10:50:00+05:30",
@@ -16139,5 +16166,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/47665/20261220"
   }
  },
- "_updated": "2026-12-15T11:40:57+05:30"
+ "_updated": "2026-12-15T11:50:57+05:30"
 }

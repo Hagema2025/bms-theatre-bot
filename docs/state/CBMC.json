@@ -377,6 +377,8 @@
    "language": "Tamil",
    "movie": "Thalapathi",
    "poster": "thalapathi-et00001742-1733908154",
+   "removed": true,
+   "removed_at": "2026-12-16T19:20:59+05:30",
    "screen": "AUDI02",
    "start": "2026-12-16T18:55:00+05:30",
    "subs": "",
@@ -1014,6 +1016,8 @@
    "language": "Tamil",
    "movie": "Train",
    "poster": "train-et00522201-1791948883",
+   "removed": true,
+   "removed_at": "2026-12-16T19:20:59+05:30",
    "screen": "AUDI05",
    "start": "2026-12-16T19:00:00+05:30",
    "subs": "",
@@ -4391,14 +4395,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-16T19:20:59+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 260.98,
-     "reopened_at": "2026-12-16T16:31:43+05:30",
+     "reopened_at": "2026-12-16T19:20:59+05:30",
      "sold_out_at": "2026-12-16T19:10:53+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-16T19:10:53+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-16T19:20:59+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -5158,13 +5168,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-16T19:20:59+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-16T16:01:12+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-16T17:20:53+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-16T19:20:59+05:30"
     }
    },
    "cutoff": "2026-12-17T07:30:00+05:30",
@@ -18140,5 +18156,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526288/CBMC/18064/20261223"
   }
  },
- "_updated": "2026-12-16T19:10:53+05:30"
+ "_updated": "2026-12-16T19:20:59+05:30"
 }

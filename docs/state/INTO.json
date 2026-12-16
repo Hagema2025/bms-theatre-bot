@@ -284,8 +284,9 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T10:01:26+05:30",
+   "restored_at": "2026-12-16T11:10:52+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-16T19:25:00+05:30",
    "subs": "ENG subs",
@@ -458,14 +459,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-16T11:10:52+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 210.98,
      "reopened_at": "2026-12-16T07:50:58+05:30",
-     "sold_out_at": "2026-12-16T02:31:30+05:30",
+     "sold_out_at": "2026-12-16T11:10:52+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-16T07:50:58+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-16T11:10:52+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -1560,6 +1567,8 @@
    "language": "Tamil",
    "movie": "America Aavi",
    "poster": "america-aavi-et00526589-1796811242",
+   "removed": true,
+   "removed_at": "2026-12-16T11:10:52+05:30",
    "screen": "SCREEN 7",
    "start": "2026-12-16T12:25:00+05:30",
    "subs": "",
@@ -1947,7 +1956,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-15T04:10:53+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -1985,8 +1994,9 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T10:01:26+05:30",
+   "restored_at": "2026-12-16T11:10:52+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-16T12:55:00+05:30",
    "subs": "",
@@ -2042,8 +2052,9 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T10:01:26+05:30",
+   "restored_at": "2026-12-16T11:10:52+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-16T16:05:00+05:30",
    "subs": "",
@@ -2875,14 +2886,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-16T11:10:52+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 243.8,
      "reopened_at": "2026-12-16T10:31:32+05:30",
-     "sold_out_at": "2026-12-16T06:31:32+05:30",
+     "sold_out_at": "2026-12-16T11:10:52+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-16T10:31:32+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-16T11:10:52+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "0",
@@ -15702,5 +15719,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523997/INTO/94458/20261220"
   }
  },
- "_updated": "2026-12-16T11:01:14+05:30"
+ "_updated": "2026-12-16T11:10:52+05:30"
 }

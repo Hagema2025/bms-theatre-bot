@@ -1669,6 +1669,8 @@
    "language": "Tamil",
    "movie": "Gentleman (Tamil)",
    "poster": "gentleman-tamil-et00118035-1796035957",
+   "removed": true,
+   "removed_at": "2026-12-16T14:40:54+05:30",
    "screen": "SCREEN 7",
    "start": "2026-12-16T15:45:00+05:30",
    "subs": "",
@@ -6617,14 +6619,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-16T14:40:54+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 270.98,
      "reopened_at": "2026-12-16T13:40:54+05:30",
-     "sold_out_at": "2026-12-16T02:31:30+05:30",
+     "sold_out_at": "2026-12-16T14:40:54+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-16T13:40:54+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-16T14:40:54+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "0",
@@ -12253,9 +12261,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-16T03:20:54+05:30",
+     "history": [
+      [
+       "2026-12-16T14:40:54+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 66.74,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-16T14:40:54+05:30"
     }
    },
    "cutoff": "2026-12-19T17:35:00+05:30",
@@ -12735,14 +12752,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-16T14:40:54+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-16T03:01:23+05:30",
-     "sold_out_at": "2026-12-16T02:31:30+05:30",
+     "sold_out_at": "2026-12-16T14:40:54+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-16T03:01:23+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-16T14:40:54+05:30"
     }
    },
    "cutoff": "2026-12-19T22:40:00+05:30",
@@ -16900,5 +16923,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94461/20261220"
   }
  },
- "_updated": "2026-12-16T14:31:29+05:30"
+ "_updated": "2026-12-16T14:40:54+05:30"
 }

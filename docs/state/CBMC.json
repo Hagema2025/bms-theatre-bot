@@ -909,9 +909,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-15T14:01:25+05:30",
+     "history": [
+      [
+       "2026-12-16T13:10:52+05:30",
+       "s",
+       "0",
+       "1"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-16T13:10:52+05:30",
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-16T13:10:52+05:30"
     }
    },
    "cutoff": "2026-12-16T14:15:00+05:30",
@@ -1356,6 +1366,8 @@
    "language": "Telugu",
    "movie": "Idupu Kayitham",
    "poster": "idupu-kayitham-et00526528-1796300439",
+   "removed": true,
+   "removed_at": "2026-12-16T13:10:52+05:30",
    "screen": "AUDI07",
    "start": "2026-12-16T12:50:00+05:30",
    "subs": "",
@@ -3729,14 +3741,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-16T13:10:52+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 233.8,
-     "reopened_at": "2026-12-16T11:21:04+05:30",
+     "reopened_at": "2026-12-16T13:10:52+05:30",
      "sold_out_at": "2026-12-16T12:40:51+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-16T12:40:51+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-16T13:10:52+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -5282,13 +5300,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-16T13:10:52+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-16T12:31:46+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-16T13:01:14+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-16T13:10:52+05:30"
     }
    },
    "cutoff": "2026-12-17T06:50:00+05:30",
@@ -15854,5 +15878,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-16T13:01:14+05:30"
+ "_updated": "2026-12-16T13:10:52+05:30"
 }

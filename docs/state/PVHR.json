@@ -1206,6 +1206,8 @@
    "language": "Telugu",
    "movie": "Train",
    "poster": "train-telugu-et00526574-1796712443",
+   "removed": true,
+   "removed_at": "2026-12-16T13:31:29+05:30",
    "replaced_show": {
     "dimension": "2D",
     "language": "Telugu",
@@ -3662,12 +3664,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-16T13:31:29+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-16T10:40:58+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-16T13:31:29+05:30"
     }
    },
    "cutoff": "2026-12-17T14:05:00+05:30",
@@ -7800,6 +7808,13 @@
    "language": "Tamil",
    "movie": "Makkal Kaavalan",
    "poster": "makkal-kaavalan-et00519986-1796282982",
+   "removed": true,
+   "removed_at": "2026-12-16T13:31:29+05:30",
+   "rescheduled_to": {
+    "date": "20261217",
+    "session": "47910",
+    "time": "07:55 PM"
+   },
    "screen": "AUDI 10",
    "start": "2026-12-17T19:50:00+05:30",
    "subs": "",
@@ -8095,6 +8110,47 @@
    "time": "11:25 PM",
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/PVHR/47908/20261217"
+  },
+  "47910": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T13:31:29+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T13:31:29+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-17T20:40:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-18T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-16T13:31:29+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "rescheduled_from": {
+    "date": "20261217",
+    "session": "47822",
+    "time": "07:50 PM"
+   },
+   "screen": "AUDI 10",
+   "start": "2026-12-17T19:55:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:55 PM",
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/PVHR/47910/20261217"
   }
  },
  "20261218": {
@@ -15477,14 +15533,20 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-16T13:31:29+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 250.98,
      "reopened_at": "2026-12-16T01:40:55+05:30",
      "sold_out_at": "2026-12-15T19:41:03+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-16T01:50:58+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-16T13:31:29+05:30"
     }
    },
    "cutoff": "2026-12-20T13:50:00+05:30",
@@ -19187,5 +19249,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/PVHR/47905/20261220"
   }
  },
- "_updated": "2026-12-16T13:20:53+05:30"
+ "_updated": "2026-12-16T13:31:29+05:30"
 }

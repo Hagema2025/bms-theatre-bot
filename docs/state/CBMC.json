@@ -77,7 +77,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-15T14:01:25+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -663,9 +663,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-15T14:01:25+05:30",
+     "history": [
+      [
+       "2026-12-16T11:51:04+05:30",
+       "s",
+       "0",
+       "1"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-16T11:51:04+05:30",
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-16T11:51:04+05:30"
     }
    },
    "cutoff": "2026-12-16T12:45:00+05:30",
@@ -4200,13 +4210,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-16T11:51:04+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 61.74,
      "reopened_at": "2026-12-15T16:50:50+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-16T01:50:58+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-16T11:51:04+05:30"
     }
    },
    "cutoff": "2026-12-17T23:45:00+05:30",
@@ -4257,12 +4273,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-16T11:51:04+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 210.98,
+     "sold_out_at": "2026-12-16T11:51:04+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-15T20:31:36+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-16T11:51:04+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -15649,5 +15672,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16631/20261221"
   }
  },
- "_updated": "2026-12-16T11:40:53+05:30"
+ "_updated": "2026-12-16T11:51:04+05:30"
 }

@@ -5995,12 +5995,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-16T14:31:29+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 94.35,
+     "sold_out_at": "2026-12-16T14:31:29+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-16T05:40:55+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-16T14:31:29+05:30"
     }
    },
    "cutoff": "2026-12-17T10:30:00+05:30",
@@ -7861,14 +7868,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-16T14:31:29+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 94.35,
-     "reopened_at": "2026-12-15T11:40:57+05:30",
+     "reopened_at": "2026-12-16T14:31:29+05:30",
      "sold_out_at": "2026-12-16T14:11:05+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-16T14:11:05+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-16T14:31:29+05:30"
     }
    },
    "cutoff": "2026-12-19T00:20:00+05:30",
@@ -9657,6 +9670,52 @@
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94423/20261218"
   },
+  "94424": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T14:31:29+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T14:31:29+05:30",
+     "price": 66.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-18T13:00:00+05:30",
+   "dimension": "2D",
+   "duration": 150,
+   "end": "2026-12-19T00:30:00+05:30",
+   "event_code": "ET00491771",
+   "first_seen": "2026-12-16T14:31:29+05:30",
+   "genre": "Action,Adventure,Drama,Sci-Fi",
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "poster": "dune-part-three-et00491771-1796981405",
+   "screen": "SCREEN 8",
+   "start": "2026-12-18T12:15:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "12:15 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94424/20261218"
+  },
   "94425": {
    "censor": "UA16+",
    "classes": {
@@ -10151,9 +10210,19 @@
     "CLUB": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-15T13:01:10+05:30",
+     "history": [
+      [
+       "2026-12-16T14:31:29+05:30",
+       "s",
+       "0",
+       "1"
+      ]
+     ],
      "price": 270.98,
+     "reopened_at": "2026-12-16T14:31:29+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "1",
+     "status_changed_at": "2026-12-16T14:31:29+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "0",
@@ -12055,13 +12124,24 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:40:55+05:30",
+   "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 5",
    "start": "2026-12-19T06:00:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "06:00 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94426/20261219"
   },
@@ -12093,13 +12173,24 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:40:55+05:30",
+   "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 5",
    "start": "2026-12-19T09:25:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "09:25 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94427/20261219"
   },
@@ -12177,13 +12268,24 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:40:55+05:30",
+   "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 5",
    "start": "2026-12-19T16:50:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "04:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94429/20261219"
   },
@@ -12215,13 +12317,24 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:40:55+05:30",
+   "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 5",
    "start": "2026-12-19T20:15:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "08:15 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94430/20261219"
   },
@@ -12253,13 +12366,24 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:40:55+05:30",
+   "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 5",
    "start": "2026-12-19T23:40:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "11:40 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94431/20261219"
   },
@@ -12301,13 +12425,24 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:20:54+05:30",
+   "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-19T06:50:00+05:30",
    "subs": "",
    "tags": [],
    "time": "06:50 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94432/20261219"
   },
@@ -12356,13 +12491,24 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:20:54+05:30",
+   "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-19T09:50:00+05:30",
    "subs": "",
    "tags": [],
    "time": "09:50 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94433/20261219"
   },
@@ -12411,13 +12557,24 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:20:54+05:30",
+   "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-19T12:50:00+05:30",
    "subs": "",
    "tags": [],
    "time": "12:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94434/20261219"
   },
@@ -12466,13 +12623,24 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:20:54+05:30",
+   "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-19T15:50:00+05:30",
    "subs": "",
    "tags": [],
    "time": "03:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94435/20261219"
   },
@@ -12521,13 +12689,24 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:20:54+05:30",
+   "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-19T18:50:00+05:30",
    "subs": "",
    "tags": [],
    "time": "06:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94436/20261219"
   },
@@ -12576,13 +12755,24 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:20:54+05:30",
+   "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-19T21:55:00+05:30",
    "subs": "",
    "tags": [],
    "time": "09:55 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94437/20261219"
   },
@@ -12809,6 +12999,52 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/INTO/94447/20261219"
+  },
+  "94452": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T14:31:29+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T14:31:29+05:30",
+     "price": 66.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-19T13:00:00+05:30",
+   "dimension": "2D",
+   "duration": 150,
+   "end": "2026-12-20T00:30:00+05:30",
+   "event_code": "ET00491771",
+   "first_seen": "2026-12-16T14:31:29+05:30",
+   "genre": "Action,Adventure,Drama,Sci-Fi",
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "poster": "dune-part-three-et00491771-1796981405",
+   "screen": "SCREEN 8",
+   "start": "2026-12-19T12:15:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "12:15 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94452/20261219"
   },
   "94453": {
    "censor": "UA16+",
@@ -15855,13 +16091,24 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:10:55+05:30",
+   "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-20T06:50:00+05:30",
    "subs": "",
    "tags": [],
    "time": "06:50 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94438/20261220"
   },
@@ -15893,13 +16140,24 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:10:55+05:30",
+   "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-20T09:50:00+05:30",
    "subs": "",
    "tags": [],
    "time": "09:50 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94439/20261220"
   },
@@ -15931,13 +16189,24 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:10:55+05:30",
+   "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-20T12:50:00+05:30",
    "subs": "",
    "tags": [],
    "time": "12:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94440/20261220"
   },
@@ -15969,13 +16238,24 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:10:55+05:30",
+   "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-20T15:50:00+05:30",
    "subs": "",
    "tags": [],
    "time": "03:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94441/20261220"
   },
@@ -16007,13 +16287,24 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:10:55+05:30",
+   "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-20T18:50:00+05:30",
    "subs": "",
    "tags": [],
    "time": "06:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94442/20261220"
   },
@@ -16045,13 +16336,24 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:10:55+05:30",
+   "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-20T21:55:00+05:30",
    "subs": "",
    "tags": [],
    "time": "09:55 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94443/20261220"
   },
@@ -16239,6 +16541,52 @@
    "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/INTO/94451/20261220"
   },
+  "94454": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T14:31:29+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T14:31:29+05:30",
+     "price": 66.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-20T13:00:00+05:30",
+   "dimension": "2D",
+   "duration": 150,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00491771",
+   "first_seen": "2026-12-16T14:31:29+05:30",
+   "genre": "Action,Adventure,Drama,Sci-Fi",
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "poster": "dune-part-three-et00491771-1796981405",
+   "screen": "SCREEN 8",
+   "start": "2026-12-20T12:15:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "12:15 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94454/20261220"
+  },
   "94455": {
    "censor": "UA16+",
    "classes": {
@@ -16274,6 +16622,98 @@
    "time": "03:40 PM",
    "trailer": "https://www.youtube.com/watch?v=nCa4BGy3MJ8",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00502500/INTO/94455/20261220"
+  },
+  "94456": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T14:31:29+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T14:31:29+05:30",
+     "price": 66.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-20T06:45:00+05:30",
+   "dimension": "2D",
+   "duration": 150,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00491771",
+   "first_seen": "2026-12-16T14:31:29+05:30",
+   "genre": "Action,Adventure,Drama,Sci-Fi",
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "poster": "dune-part-three-et00491771-1796981405",
+   "screen": "SCREEN 5",
+   "start": "2026-12-20T06:00:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "06:00 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94456/20261220"
+  },
+  "94457": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T14:31:29+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T14:31:29+05:30",
+     "price": 66.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-20T10:10:00+05:30",
+   "dimension": "2D",
+   "duration": 150,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00491771",
+   "first_seen": "2026-12-16T14:31:29+05:30",
+   "genre": "Action,Adventure,Drama,Sci-Fi",
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "poster": "dune-part-three-et00491771-1796981405",
+   "screen": "SCREEN 5",
+   "start": "2026-12-20T09:25:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "09:25 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94457/20261220"
   },
   "94458": {
    "censor": "U",
@@ -16320,7 +16760,145 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523997/INTO/94458/20261220"
+  },
+  "94459": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T14:31:29+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T14:31:29+05:30",
+     "price": 66.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-20T17:35:00+05:30",
+   "dimension": "2D",
+   "duration": 150,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00491771",
+   "first_seen": "2026-12-16T14:31:29+05:30",
+   "genre": "Action,Adventure,Drama,Sci-Fi",
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "poster": "dune-part-three-et00491771-1796981405",
+   "screen": "SCREEN 5",
+   "start": "2026-12-20T16:50:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "04:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94459/20261220"
+  },
+  "94460": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T14:31:29+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T14:31:29+05:30",
+     "price": 66.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-20T21:00:00+05:30",
+   "dimension": "2D",
+   "duration": 150,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00491771",
+   "first_seen": "2026-12-16T14:31:29+05:30",
+   "genre": "Action,Adventure,Drama,Sci-Fi",
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "poster": "dune-part-three-et00491771-1796981405",
+   "screen": "SCREEN 5",
+   "start": "2026-12-20T20:15:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "08:15 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94460/20261220"
+  },
+  "94461": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T14:31:29+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T14:31:29+05:30",
+     "price": 66.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-21T00:25:00+05:30",
+   "dimension": "2D",
+   "duration": 150,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00491771",
+   "first_seen": "2026-12-16T14:31:29+05:30",
+   "genre": "Action,Adventure,Drama,Sci-Fi",
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "poster": "dune-part-three-et00491771-1796981405",
+   "screen": "SCREEN 5",
+   "start": "2026-12-20T23:40:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "11:40 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T14:31:29+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94461/20261220"
   }
  },
- "_updated": "2026-12-16T14:20:59+05:30"
+ "_updated": "2026-12-16T14:31:29+05:30"
 }

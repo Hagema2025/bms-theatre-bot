@@ -811,6 +811,8 @@
    "language": "Telugu",
    "movie": "Vrushakarma",
    "poster": "vrushakarma-et00472260-1792574134",
+   "removed": true,
+   "removed_at": "2026-12-16T13:40:54+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-16T14:55:00+05:30",
    "subs": "ENG subs",
@@ -971,7 +973,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-14T23:10:59+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -1162,7 +1164,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-14T23:10:59+05:30",
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -1396,6 +1398,8 @@
    "language": "Tamil",
    "movie": "Murattu Kalai",
    "poster": "murattu-kalai-et00526575-1796892440",
+   "removed": true,
+   "removed_at": "2026-12-16T13:40:54+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-16T15:10:00+05:30",
    "subs": "",
@@ -6576,14 +6580,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-16T13:40:54+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 270.98,
-     "reopened_at": "2026-12-16T01:01:18+05:30",
+     "reopened_at": "2026-12-16T13:40:54+05:30",
      "sold_out_at": "2026-12-16T02:31:30+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-16T02:31:30+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-16T13:40:54+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "0",
@@ -8997,13 +9007,24 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:20:54+05:30",
+   "restored_at": "2026-12-16T13:40:54+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-18T12:50:00+05:30",
    "subs": "",
    "tags": [],
    "time": "12:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T13:40:54+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T13:40:54+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94406/20261218"
   },
@@ -9045,13 +9066,24 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:20:54+05:30",
+   "restored_at": "2026-12-16T13:40:54+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-18T15:50:00+05:30",
    "subs": "",
    "tags": [],
    "time": "03:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T13:40:54+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T13:40:54+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94407/20261218"
   },
@@ -9093,13 +9125,24 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:20:54+05:30",
+   "restored_at": "2026-12-16T13:40:54+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-18T18:50:00+05:30",
    "subs": "",
    "tags": [],
    "time": "06:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T13:40:54+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T13:40:54+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94408/20261218"
   },
@@ -9141,13 +9184,24 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-16T03:20:54+05:30",
+   "restored_at": "2026-12-16T13:40:54+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-18T21:55:00+05:30",
    "subs": "",
    "tags": [],
    "time": "09:55 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T13:40:54+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T13:40:54+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94409/20261218"
   },
@@ -15065,12 +15119,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-16T13:40:54+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-16T12:10:53+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-16T13:40:54+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -16074,5 +16134,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523997/INTO/94458/20261220"
   }
  },
- "_updated": "2026-12-16T13:31:29+05:30"
+ "_updated": "2026-12-16T13:40:54+05:30"
 }

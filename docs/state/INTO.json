@@ -3245,14 +3245,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-16T18:31:39+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 243.8,
-     "reopened_at": "2026-12-15T22:41:19+05:30",
+     "reopened_at": "2026-12-16T18:31:39+05:30",
      "sold_out_at": "2026-12-15T23:31:36+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-15T23:31:36+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-16T18:31:39+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "0",
@@ -6656,9 +6662,18 @@
     "CLUB": {
      "first_seen_status": "2",
      "first_seen_time": "2026-12-16T12:40:51+05:30",
+     "history": [
+      [
+       "2026-12-16T18:31:39+05:30",
+       "s",
+       "2",
+       "1"
+      ]
+     ],
      "price": 210.98,
      "soon_alerted": false,
-     "status": "2"
+     "status": "1",
+     "status_changed_at": "2026-12-16T18:31:39+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "0",
@@ -10154,6 +10169,52 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00508620/INTO/94466/20261218"
+  },
+  "94467": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T18:31:39+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "2",
+     "first_seen_time": "2026-12-16T18:31:39+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "2"
+    }
+   },
+   "cutoff": "2026-12-18T10:05:00+05:30",
+   "dimension": "2D",
+   "duration": 151,
+   "end": "2026-12-19T00:30:00+05:30",
+   "event_code": "ET00508620",
+   "first_seen": "2026-12-16T18:31:39+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00508620-1796383944",
+   "screen": "LASER 4",
+   "start": "2026-12-18T09:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:20 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-16T18:31:39+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-16T18:31:39+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00508620/INTO/94467/20261218"
   }
  },
  "20261219": {
@@ -10751,14 +10812,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-16T18:31:39+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 270.98,
-     "reopened_at": "2026-12-16T09:01:11+05:30",
+     "reopened_at": "2026-12-16T18:31:39+05:30",
      "sold_out_at": "2026-12-16T16:10:50+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-16T16:10:50+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-16T18:31:39+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "0",
@@ -13950,13 +14017,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-16T18:31:39+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 270.98,
+     "reopened_at": "2026-12-16T18:31:39+05:30",
      "sold_out_at": "2026-12-16T18:20:53+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-16T18:20:53+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-16T18:31:39+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "1",
@@ -17612,5 +17686,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94461/20261220"
   }
  },
- "_updated": "2026-12-16T18:20:53+05:30"
+ "_updated": "2026-12-16T18:31:39+05:30"
 }

@@ -472,7 +472,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-12T17:10:50+05:30",
      "price": 219.2,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -966,6 +966,68 @@
    "time": "11:30 PM",
    "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/MAYJ/244525/20261216"
+  },
+  "244526": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T12:31:46+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-16T15:40:00+05:30",
+   "dimension": "2D",
+   "duration": 132,
+   "end": "2026-12-17T00:30:00+05:30",
+   "event_code": "ET00526280",
+   "first_seen": "2026-12-16T12:31:46+05:30",
+   "genre": "Drama,Social",
+   "language": "Tamil",
+   "movie": "Arivu",
+   "poster": "arivu-et00526280-1794569873",
+   "screen": "SCREEN 1",
+   "start": "2026-12-16T15:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "03:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/MAYJ/244526/20261216"
+  },
+  "244527": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-16T12:31:46+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-16T18:40:00+05:30",
+   "dimension": "2D",
+   "duration": 132,
+   "end": "2026-12-17T00:30:00+05:30",
+   "event_code": "ET00526280",
+   "first_seen": "2026-12-16T12:31:46+05:30",
+   "genre": "Drama,Social",
+   "language": "Tamil",
+   "movie": "Arivu",
+   "poster": "arivu-et00526280-1794569873",
+   "screen": "SCREEN 1",
+   "start": "2026-12-16T18:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "06:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/MAYJ/244527/20261216"
   }
  },
  "20261217": {
@@ -3382,9 +3444,18 @@
     "SECOND CLASS 3D": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-15T13:10:54+05:30",
+     "history": [
+      [
+       "2026-12-16T12:31:46+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 94.84,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-16T12:31:46+05:30"
     }
    },
    "cutoff": "2026-12-17T14:20:00+05:30",
@@ -6521,9 +6592,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-14T15:20:57+05:30",
+     "history": [
+      [
+       "2026-12-16T12:31:46+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 211.0,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-16T12:31:46+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -14479,5 +14559,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/244523/20261220"
   }
  },
- "_updated": "2026-12-16T12:01:13+05:30"
+ "_updated": "2026-12-16T12:31:46+05:30"
 }

@@ -991,12 +991,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-17T20:20:58+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 89.76,
+     "sold_out_at": "2026-12-17T20:20:58+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-17T08:31:42+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-17T20:20:58+05:30"
     }
    },
    "cutoff": "2026-12-17T22:50:00+05:30",
@@ -1319,6 +1326,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
+   "removed": true,
+   "removed_at": "2026-12-17T20:20:58+05:30",
    "screen": "SCREEN 9",
    "start": "2026-12-17T20:00:00+05:30",
    "subs": "",
@@ -3473,13 +3482,20 @@
        "s",
        "3",
        "0"
+      ],
+      [
+       "2026-12-17T20:20:58+05:30",
+       "s",
+       "0",
+       "2"
       ]
      ],
      "price": 61.74,
+     "reopened_at": "2026-12-17T20:20:58+05:30",
      "sold_out_at": "2026-12-17T20:11:06+05:30",
      "soon_alerted": true,
-     "status": "0",
-     "status_changed_at": "2026-12-17T20:11:06+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-17T20:20:58+05:30"
     }
    },
    "cutoff": "2026-12-17T20:40:00+05:30",
@@ -4211,12 +4227,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-17T20:20:58+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 246.4,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-12T15:41:01+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-17T20:20:58+05:30"
     },
     "SECOND CLASS 3D": {
      "first_seen_status": "3",
@@ -5337,6 +5359,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00439706-1796383342",
+   "removed": true,
+   "removed_at": "2026-12-17T20:20:58+05:30",
    "screen": "SCREEN 11",
    "start": "2026-12-17T20:05:00+05:30",
    "subs": "",
@@ -6160,6 +6184,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00508620-1796383944",
+   "removed": true,
+   "removed_at": "2026-12-17T20:20:58+05:30",
    "screen": "SCREEN 16",
    "start": "2026-12-17T20:00:00+05:30",
    "subs": "",
@@ -9313,6 +9339,37 @@
    "time": "01:20 PM",
    "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/MAYJ/244534/20261218"
+  },
+  "244537": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS 3D": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T20:20:58+05:30",
+     "price": 237.9,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-18T07:30:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2026-12-19T00:30:00+05:30",
+   "event_code": "ET00526400",
+   "first_seen": "2026-12-17T20:20:58+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Telugu",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526400-1796383923",
+   "screen": "SCREEN 6",
+   "start": "2026-12-18T07:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "07:20 AM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526400/MAYJ/244537/20261218"
   }
  },
  "20261219": {
@@ -9680,9 +9737,18 @@
     "FIRST CLASS 3D": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-11T23:31:31+05:30",
+     "history": [
+      [
+       "2026-12-17T20:20:58+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 219.2,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-17T20:20:58+05:30"
     }
    },
    "cutoff": "2026-12-19T19:30:00+05:30",
@@ -15022,5 +15088,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/MAYJ/244536/20261220"
   }
  },
- "_updated": "2026-12-17T20:11:06+05:30"
+ "_updated": "2026-12-17T20:20:58+05:30"
 }

@@ -3383,6 +3383,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00439706-1796383342",
+   "removed": true,
+   "removed_at": "2026-12-17T17:31:30+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-17T17:10:00+05:30",
    "subs": "",
@@ -5623,7 +5625,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-14T17:01:17+05:30"
     },
@@ -6061,12 +6063,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-17T17:31:30+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 57.98,
+     "sold_out_at": "2026-12-17T17:31:30+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-17T15:20:52+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-17T17:31:30+05:30"
     }
    },
    "cutoff": "2026-12-17T20:10:00+05:30",
@@ -6426,7 +6435,7 @@
       ]
      ],
      "price": 211.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-15T12:20:53+05:30"
     },
@@ -6434,7 +6443,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-15T13:10:54+05:30",
      "price": 61.74,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -14932,5 +14941,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/MAYJ/244536/20261220"
   }
  },
- "_updated": "2026-12-17T17:21:02+05:30"
+ "_updated": "2026-12-17T17:31:30+05:30"
 }

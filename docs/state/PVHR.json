@@ -920,7 +920,7 @@
      "price": 223.8,
      "reopened_at": "2026-12-13T18:31:23+05:30",
      "sold_out_at": "2026-12-09T19:31:25+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-17T16:40:54+05:30"
     }
@@ -6540,7 +6540,7 @@
       ]
      ],
      "price": 61.74,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-17T15:10:57+05:30"
     },
@@ -6562,7 +6562,7 @@
       ]
      ],
      "price": 210.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-15T18:01:12+05:30"
     }
@@ -7886,7 +7886,7 @@
       ]
      ],
      "price": 54.35,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-17T16:50:56+05:30"
     },
@@ -7894,7 +7894,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-16T13:31:29+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -9100,12 +9100,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-17T18:01:15+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-17T17:50:57+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-17T18:01:15+05:30"
     }
    },
    "cutoff": "2026-12-18T13:35:00+05:30",
@@ -9439,12 +9445,18 @@
        "s",
        "1",
        "3"
+      ],
+      [
+       "2026-12-17T18:01:15+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 94.35,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-17T15:51:05+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-17T18:01:15+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -16261,24 +16273,14 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
-   "removed": false,
-   "removed_at": "2026-12-16T02:31:30+05:30",
+   "removed": true,
+   "removed_at": "2026-12-17T18:01:15+05:30",
    "restored_at": "2026-12-17T15:31:39+05:30",
    "screen": "AUDI 02",
    "start": "2026-12-19T06:15:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "06:15 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "CLASSIC": "2026-12-17T15:31:39+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-17T15:31:39+05:30"
-    }
-   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/PVHR/47898/20261219"
   },
@@ -20544,24 +20546,14 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
-   "removed": false,
-   "removed_at": "2026-12-16T02:31:30+05:30",
+   "removed": true,
+   "removed_at": "2026-12-17T18:01:15+05:30",
    "restored_at": "2026-12-17T15:31:39+05:30",
    "screen": "AUDI 02",
    "start": "2026-12-20T06:15:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "06:15 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "CLASSIC": "2026-12-17T15:31:39+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-17T15:31:39+05:30"
-    }
-   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/PVHR/47900/20261220"
   },
@@ -21442,5 +21434,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47928/20261223"
   }
  },
- "_updated": "2026-12-17T17:50:57+05:30"
+ "_updated": "2026-12-17T18:01:15+05:30"
 }

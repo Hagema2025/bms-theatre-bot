@@ -1516,7 +1516,7 @@
       ]
      ],
      "price": 219.2,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-14T10:31:37+05:30"
     },
@@ -1524,7 +1524,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-15T13:10:54+05:30",
      "price": 89.76,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -2320,7 +2320,7 @@
       ]
      ],
      "price": 246.4,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-14T13:10:53+05:30"
     },
@@ -2328,7 +2328,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-15T13:10:54+05:30",
      "price": 97.14,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -2559,15 +2559,22 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-17T11:40:51+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "prev_price": 237.9,
      "price": 237.93,
      "price_changed_at": "2026-12-15T13:10:54+05:30",
+     "reopened_at": "2026-12-17T11:40:51+05:30",
      "sold_out_at": "2026-12-17T11:31:38+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-17T11:31:38+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-17T11:40:51+05:30"
     },
     "SECOND CLASS 3D": {
      "first_seen_status": "3",
@@ -4185,7 +4192,7 @@
       ]
      ],
      "price": 211.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-14T14:50:56+05:30"
     },
@@ -4193,7 +4200,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-15T13:10:54+05:30",
      "price": 61.74,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -14484,5 +14491,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/MAYJ/244536/20261220"
   }
  },
- "_updated": "2026-12-17T11:31:38+05:30"
+ "_updated": "2026-12-17T11:40:51+05:30"
 }

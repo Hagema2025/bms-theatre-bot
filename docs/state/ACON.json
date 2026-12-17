@@ -943,7 +943,7 @@
      ],
      "price": 90.0,
      "reopened_at": "2026-12-15T23:01:15+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3",
      "status_changed_at": "2026-12-15T23:01:15+05:30"
     }
@@ -1288,13 +1288,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-17T13:41:06+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 84.0,
      "reopened_at": "2026-12-15T23:01:15+05:30",
+     "sold_out_at": "2026-12-17T13:41:06+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-17T09:01:22+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-17T13:41:06+05:30"
     }
    },
    "cutoff": "2026-12-17T19:20:00+05:30",
@@ -1501,6 +1508,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526287-1796383609",
+   "removed": true,
+   "removed_at": "2026-12-17T13:41:06+05:30",
    "replaced_show": {
     "dimension": "MS - Infinity Vision",
     "language": "English",
@@ -2336,13 +2345,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-17T13:41:06+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 240.0,
      "reopened_at": "2026-12-16T21:21:08+05:30",
+     "sold_out_at": "2026-12-17T13:41:06+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-16T21:21:08+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-17T13:41:06+05:30"
     },
     "PEARL 3D": {
      "first_seen_status": "0",
@@ -8377,5 +8393,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/ACON/49467/20261223"
   }
  },
- "_updated": "2026-12-17T13:11:03+05:30"
+ "_updated": "2026-12-17T13:41:06+05:30"
 }

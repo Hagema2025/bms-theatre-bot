@@ -735,14 +735,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-17T16:40:54+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 270.98,
      "reopened_at": "2026-12-17T16:10:59+05:30",
-     "sold_out_at": "2026-12-17T16:01:19+05:30",
+     "sold_out_at": "2026-12-17T16:40:54+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-17T16:10:59+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-17T16:40:54+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "0",
@@ -6014,13 +6020,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-17T16:40:54+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-16T20:01:24+05:30",
+     "sold_out_at": "2026-12-17T16:40:54+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-17T14:10:53+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-17T16:40:54+05:30"
     }
    },
    "cutoff": "2026-12-17T18:20:00+05:30",
@@ -11125,6 +11138,52 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/INTO/94595/20261218"
+  },
+  "94596": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T16:40:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T16:40:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-18T08:15:00+05:30",
+   "dimension": "2D",
+   "duration": 151,
+   "end": "2026-12-19T00:30:00+05:30",
+   "event_code": "ET00508620",
+   "first_seen": "2026-12-17T16:40:54+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00508620-1796383944",
+   "screen": "SCREEN 8",
+   "start": "2026-12-18T07:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:30 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-17T16:40:54+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-17T16:40:54+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00508620/INTO/94596/20261218"
   }
  },
  "20261219": {
@@ -11482,14 +11541,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-17T16:40:54+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 270.98,
      "reopened_at": "2026-12-17T14:41:00+05:30",
      "sold_out_at": "2026-12-17T07:20:53+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-17T16:31:33+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-17T16:40:54+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "0",
@@ -14480,24 +14545,14 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
-   "removed": false,
-   "removed_at": "2026-12-16T03:20:54+05:30",
+   "removed": true,
+   "removed_at": "2026-12-17T16:40:54+05:30",
    "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-19T06:50:00+05:30",
    "subs": "",
    "tags": [],
    "time": "06:50 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-16T14:31:29+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94432/20261219"
   },
@@ -15823,14 +15878,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-17T16:40:54+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 270.98,
-     "reopened_at": "2026-12-17T01:11:05+05:30",
+     "reopened_at": "2026-12-17T16:40:54+05:30",
      "sold_out_at": "2026-12-17T07:31:31+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-17T07:31:31+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-17T16:40:54+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "1",
@@ -18586,24 +18647,14 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
-   "removed": false,
-   "removed_at": "2026-12-16T03:10:55+05:30",
+   "removed": true,
+   "removed_at": "2026-12-17T16:40:54+05:30",
    "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-20T06:50:00+05:30",
    "subs": "",
    "tags": [],
    "time": "06:50 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-16T14:31:29+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94438/20261220"
   },
@@ -23650,5 +23701,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00502500/INTO/94593/20261223"
   }
  },
- "_updated": "2026-12-17T16:31:33+05:30"
+ "_updated": "2026-12-17T16:40:54+05:30"
 }

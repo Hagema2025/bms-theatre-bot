@@ -3455,7 +3455,7 @@
       ]
      ],
      "price": 223.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-17T14:10:53+05:30"
     },
@@ -3515,7 +3515,7 @@
      "price": 94.35,
      "reopened_at": "2026-12-17T18:21:09+05:30",
      "sold_out_at": "2026-12-17T14:50:53+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-17T18:21:09+05:30"
     }
@@ -4160,12 +4160,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-17T18:40:58+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 101.74,
+     "sold_out_at": "2026-12-17T18:40:58+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-17T16:50:56+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-17T18:40:58+05:30"
     }
    },
    "cutoff": "2026-12-17T20:30:00+05:30",
@@ -6539,7 +6546,7 @@
       ]
      ],
      "price": 210.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-17T01:11:05+05:30"
     },
@@ -10122,14 +10129,20 @@
        "s",
        "2",
        "0"
+      ],
+      [
+       "2026-12-17T18:40:58+05:30",
+       "s",
+       "0",
+       "2"
       ]
      ],
      "price": 54.35,
-     "reopened_at": "2026-12-17T16:31:33+05:30",
+     "reopened_at": "2026-12-17T18:40:58+05:30",
      "sold_out_at": "2026-12-17T18:21:09+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-17T18:21:09+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-17T18:40:58+05:30"
     }
    },
    "cutoff": "2026-12-18T10:35:00+05:30",
@@ -13888,13 +13901,24 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-17T16:10:59+05:30",
+   "restored_at": "2026-12-17T18:40:58+05:30",
    "screen": "LASER 4",
    "start": "2026-12-19T06:00:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "06:00 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-17T18:40:58+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-17T18:40:58+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/INTO/94320/20261219"
   },
@@ -14447,14 +14471,24 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-17T16:20:59+05:30",
-   "restored_at": "2026-12-16T14:31:29+05:30",
+   "restored_at": "2026-12-17T18:40:58+05:30",
    "screen": "SCREEN 5",
    "start": "2026-12-19T06:00:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "06:00 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-17T18:40:58+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-17T18:40:58+05:30"
+    }
+   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94426/20261219"
   },
@@ -14884,14 +14918,20 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-17T18:40:58+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-17T10:50:53+05:30",
      "sold_out_at": "2026-12-16T14:50:53+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-17T10:50:53+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-17T18:40:58+05:30"
     }
    },
    "cutoff": "2026-12-19T10:35:00+05:30",
@@ -15622,6 +15662,52 @@
    "time": "07:30 AM",
    "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00508620/INTO/94598/20261219"
+  },
+  "94599": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T18:40:58+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T18:40:58+05:30",
+     "price": 66.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-19T20:15:00+05:30",
+   "dimension": "2D",
+   "duration": 151,
+   "end": "2026-12-20T00:30:00+05:30",
+   "event_code": "ET00439706",
+   "first_seen": "2026-12-17T18:40:58+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00439706-1796383342",
+   "screen": "SCREEN 8",
+   "start": "2026-12-19T19:30:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "07:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-17T18:40:58+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-17T18:40:58+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/INTO/94599/20261219"
   }
  },
  "20261220": {
@@ -18585,13 +18671,24 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-17T16:10:59+05:30",
+   "restored_at": "2026-12-17T18:40:58+05:30",
    "screen": "LASER 4",
    "start": "2026-12-20T06:00:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "06:00 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-17T18:40:58+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-17T18:40:58+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/INTO/94326/20261220"
   },
@@ -19587,13 +19684,24 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-17T16:20:59+05:30",
+   "restored_at": "2026-12-17T18:40:58+05:30",
    "screen": "SCREEN 5",
    "start": "2026-12-20T06:00:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "06:00 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-17T18:40:58+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-17T18:40:58+05:30"
+    }
+   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94456/20261220"
   },
@@ -24090,5 +24198,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00502500/INTO/94593/20261223"
   }
  },
- "_updated": "2026-12-17T18:31:40+05:30"
+ "_updated": "2026-12-17T18:40:58+05:30"
 }

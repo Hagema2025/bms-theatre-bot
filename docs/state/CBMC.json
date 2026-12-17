@@ -342,14 +342,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-17T10:01:12+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.8,
-     "reopened_at": "2026-12-17T08:31:42+05:30",
+     "reopened_at": "2026-12-17T10:01:12+05:30",
      "sold_out_at": "2026-12-17T09:50:53+05:30",
      "soon_alerted": true,
-     "status": "0",
-     "status_changed_at": "2026-12-17T09:50:53+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-17T10:01:12+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -3625,9 +3631,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-15T14:40:57+05:30",
+     "history": [
+      [
+       "2026-12-17T10:01:12+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-17T10:01:12+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -4259,6 +4274,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00508620-1796383944",
+   "removed": true,
+   "removed_at": "2026-12-17T10:01:12+05:30",
    "screen": "AUDI02",
    "start": "2026-12-17T09:35:00+05:30",
    "subs": "",
@@ -12119,12 +12136,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-17T10:01:12+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 210.98,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-17T08:50:56+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-17T10:01:12+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -19086,5 +19109,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/18119/20261223"
   }
  },
- "_updated": "2026-12-17T09:50:53+05:30"
+ "_updated": "2026-12-17T10:01:12+05:30"
 }

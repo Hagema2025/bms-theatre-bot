@@ -1271,14 +1271,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-17T20:11:06+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 121.74,
      "reopened_at": "2026-12-16T19:40:56+05:30",
-     "sold_out_at": "2026-12-16T16:31:43+05:30",
+     "sold_out_at": "2026-12-17T20:11:06+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-17T15:31:39+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-17T20:11:06+05:30"
     }
    },
    "cutoff": "2026-12-18T00:30:00+05:30",
@@ -11682,6 +11688,52 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/INTO/94597/20261218"
+  },
+  "94608": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T20:11:06+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T20:11:06+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-18T08:15:00+05:30",
+   "dimension": "2D",
+   "duration": 151,
+   "end": "2026-12-19T00:30:00+05:30",
+   "event_code": "ET00508620",
+   "first_seen": "2026-12-17T20:11:06+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00508620-1796383944",
+   "screen": "SCREEN 8",
+   "start": "2026-12-18T07:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:30 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-17T20:11:06+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-17T20:11:06+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00508620/INTO/94608/20261218"
   }
  },
  "20261219": {
@@ -13753,14 +13805,20 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-17T20:11:06+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 94.35,
      "reopened_at": "2026-12-16T16:20:54+05:30",
      "sold_out_at": "2026-12-16T16:10:50+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-17T20:01:23+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-17T20:11:06+05:30"
     }
    },
    "cutoff": "2026-12-19T14:30:00+05:30",
@@ -21982,6 +22040,44 @@
    "time": "03:40 PM",
    "trailer": "https://www.youtube.com/watch?v=nCa4BGy3MJ8",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00502500/INTO/94589/20261221"
+  },
+  "94610": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T20:11:06+05:30",
+     "price": 243.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T20:11:06+05:30",
+     "price": 114.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-21T07:20:00+05:30",
+   "dimension": "MS INFVSN 3D",
+   "duration": 151,
+   "end": "2026-12-22T00:30:00+05:30",
+   "event_code": "ET00526312",
+   "first_seen": "2026-12-17T20:11:06+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526312-1796383645",
+   "screen": "SCREEN 1",
+   "start": "2026-12-21T06:35:00+05:30",
+   "subs": "",
+   "tags": [
+    "BIGPIX"
+   ],
+   "time": "06:35 AM",
+   "trailer": "https://m.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526312/INTO/94610/20261221"
   }
  },
  "20261222": {
@@ -24681,5 +24777,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00502500/INTO/94593/20261223"
   }
  },
- "_updated": "2026-12-17T20:01:23+05:30"
+ "_updated": "2026-12-17T20:11:06+05:30"
 }

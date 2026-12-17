@@ -5700,14 +5700,20 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-17T22:21:02+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-16T19:50:57+05:30",
      "sold_out_at": "2026-12-15T04:10:53+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-17T22:10:55+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-17T22:21:02+05:30"
     }
    },
    "cutoff": "2026-12-17T23:05:00+05:30",
@@ -11855,9 +11861,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-17T20:11:06+05:30",
+     "history": [
+      [
+       "2026-12-17T22:21:02+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-17T22:21:02+05:30"
     }
    },
    "cutoff": "2026-12-18T08:15:00+05:30",
@@ -16321,6 +16336,54 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/INTO/94600/20261219"
+  },
+  "94621": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T22:21:02+05:30",
+     "price": 270.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T22:21:02+05:30",
+     "price": 121.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-19T07:20:00+05:30",
+   "dimension": "MS INFVSN 3D",
+   "duration": 151,
+   "end": "2026-12-20T00:30:00+05:30",
+   "event_code": "ET00526306",
+   "first_seen": "2026-12-17T22:21:02+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526306-1796383638",
+   "screen": "SCREEN 1",
+   "start": "2026-12-19T06:35:00+05:30",
+   "subs": "ENG subs",
+   "tags": [
+    "BIGPIX"
+   ],
+   "time": "06:35 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-17T22:21:02+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-17T22:21:02+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/94621/20261219"
   }
  },
  "20261220": {
@@ -25124,5 +25187,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00502500/INTO/94593/20261223"
   }
  },
- "_updated": "2026-12-17T22:10:55+05:30"
+ "_updated": "2026-12-17T22:21:02+05:30"
 }

@@ -5953,7 +5953,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-15T00:40:54+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -11677,13 +11677,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-17T20:31:36+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
+     "reopened_at": "2026-12-17T20:31:36+05:30",
      "sold_out_at": "2026-12-17T20:11:06+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-17T20:11:06+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-17T20:31:36+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -12017,12 +12024,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-17T20:31:36+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
+     "sold_out_at": "2026-12-17T20:31:36+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-17T18:40:58+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-17T20:31:36+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -22938,6 +22952,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
+   "removed": true,
+   "removed_at": "2026-12-17T20:31:36+05:30",
    "screen": "AUDI 08",
    "start": "2026-12-21T09:25:00+05:30",
    "subs": "",
@@ -23787,6 +23803,42 @@
    "time": "10:35 PM",
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/PVHR/48031/20261221"
+  },
+  "48035": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T20:31:36+05:30",
+     "price": 101.74,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T20:31:36+05:30",
+     "price": 250.98,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-21T22:55:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2026-12-22T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-17T20:31:36+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "AUDI 06",
+   "start": "2026-12-21T22:10:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "10:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/48035/20261221"
   }
  },
  "20261222": {
@@ -24111,5 +24163,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47928/20261223"
   }
  },
- "_updated": "2026-12-17T20:20:58+05:30"
+ "_updated": "2026-12-17T20:31:36+05:30"
 }

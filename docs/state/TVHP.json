@@ -429,12 +429,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-17T14:20:57+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 218.0,
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-17T09:31:44+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-17T14:20:57+05:30"
     }
    },
    "cutoff": "2026-12-17T16:55:00+05:30",
@@ -3712,12 +3718,29 @@
   "27482": {
    "censor": "UA13+",
    "classes": {
+    "ELITE+3D": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T14:20:57+05:30",
+     "price": 218.0,
+     "soon_alerted": false,
+     "status": "3"
+    },
     "ELITE+BROWNIE+3D": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-17T09:50:53+05:30",
+     "history": [
+      [
+       "2026-12-17T14:20:57+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 358.0,
+     "sold_out_at": "2026-12-17T14:20:57+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-17T14:20:57+05:30"
     }
    },
    "cutoff": "2026-12-20T19:15:00+05:30",
@@ -3739,6 +3762,37 @@
    "time": "06:30 PM",
    "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/TVHP/27482/20261220"
+  },
+  "27483": {
+   "censor": "UA13+",
+   "classes": {
+    "ELITE+3D": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T14:20:57+05:30",
+     "price": 218.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-20T22:35:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-17T14:20:57+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "SCREEN 5",
+   "start": "2026-12-20T21:50:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "09:50 PM",
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/TVHP/27483/20261220"
   },
   "27484": {
    "censor": "UA13+",
@@ -5943,5 +5997,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/TVHP/27569/20261223"
   }
  },
- "_updated": "2026-12-17T14:10:53+05:30"
+ "_updated": "2026-12-17T14:20:57+05:30"
 }

@@ -207,13 +207,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-17T09:50:53+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 84.0,
      "reopened_at": "2026-12-15T23:01:15+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-17T09:40:59+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-17T09:50:53+05:30"
     }
    },
    "cutoff": "2026-12-17T12:50:00+05:30",
@@ -356,6 +362,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526312-1796383645",
+   "removed": true,
+   "removed_at": "2026-12-17T09:50:53+05:30",
    "replaced_show": {
     "dimension": "MS-Infinity Vsn 3d",
     "language": "Tamil",
@@ -633,14 +641,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-17T09:50:53+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 213.0,
-     "reopened_at": "2026-12-15T23:01:15+05:30",
+     "reopened_at": "2026-12-17T09:50:53+05:30",
      "sold_out_at": "2026-12-17T09:01:22+05:30",
      "soon_alerted": true,
-     "status": "0",
-     "status_changed_at": "2026-12-17T09:01:22+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-17T09:50:53+05:30"
     },
     "PEARL 3D": {
      "first_seen_status": "0",
@@ -8265,5 +8279,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/ACON/49467/20261223"
   }
  },
- "_updated": "2026-12-17T09:40:59+05:30"
+ "_updated": "2026-12-17T09:50:53+05:30"
 }

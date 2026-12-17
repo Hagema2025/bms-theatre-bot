@@ -1152,7 +1152,7 @@
      "price": 223.8,
      "reopened_at": "2026-12-14T08:50:52+05:30",
      "sold_out_at": "2026-12-14T02:31:36+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-17T18:21:09+05:30"
     }
@@ -5437,7 +5437,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-15T00:40:54+05:30",
      "price": 61.74,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "PRIME": {
@@ -5506,7 +5506,7 @@
       ]
      ],
      "price": 210.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-17T19:11:06+05:30"
     }
@@ -7329,14 +7329,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-17T21:20:54+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-17T16:31:33+05:30",
-     "sold_out_at": "2026-12-17T16:20:59+05:30",
+     "sold_out_at": "2026-12-17T21:20:54+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-17T17:21:02+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-17T21:20:54+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -11586,12 +11592,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-17T21:20:54+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-17T20:11:06+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-17T21:20:54+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -12211,12 +12223,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-17T21:20:54+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-17T15:51:05+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-17T21:20:54+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -16581,12 +16599,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-17T21:20:54+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-17T21:01:13+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-17T21:20:54+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -24035,6 +24059,150 @@
    "time": "10:40 PM",
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/PVHR/48039/20261221"
+  },
+  "48095": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-21T13:05:00+05:30",
+   "dimension": "2D",
+   "duration": 118,
+   "end": "2026-12-22T00:30:00+05:30",
+   "event_code": "ET00526297",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Fantasy,Mystery,Thriller",
+   "language": "Tamil",
+   "movie": "606",
+   "poster": "606-et00526297-1794801959",
+   "screen": "AUDI 10",
+   "start": "2026-12-21T12:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=nMj6pIdRpIY",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526297/PVHR/48095/20261221"
+  },
+  "48096": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-21T15:50:00+05:30",
+   "dimension": "2D",
+   "duration": 132,
+   "end": "2026-12-22T00:30:00+05:30",
+   "event_code": "ET00526280",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Drama,Social",
+   "language": "Tamil",
+   "movie": "Arivu",
+   "poster": "arivu-et00526280-1794569873",
+   "screen": "AUDI 10",
+   "start": "2026-12-21T15:05:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:05 PM",
+   "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/PVHR/48096/20261221"
+  },
+  "48097": {
+   "censor": "A",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-21T19:45:00+05:30",
+   "dimension": "2D",
+   "duration": 95,
+   "end": "2026-12-22T00:30:00+05:30",
+   "event_code": "ET00526553",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Crime,Drama",
+   "language": "Tamil",
+   "movie": "Deluxe",
+   "poster": "deluxe-et00526553-1796557591",
+   "screen": "AUDI 10",
+   "start": "2026-12-21T19:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=DT8BWEXXQbo",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526553/PVHR/48097/20261221"
+  },
+  "48098": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-21T22:40:00+05:30",
+   "dimension": "2D",
+   "duration": 132,
+   "end": "2026-12-22T00:30:00+05:30",
+   "event_code": "ET00526280",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Drama,Social",
+   "language": "Tamil",
+   "movie": "Arivu",
+   "poster": "arivu-et00526280-1794569873",
+   "screen": "AUDI 10",
+   "start": "2026-12-21T21:55:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:55 PM",
+   "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/PVHR/48098/20261221"
   }
  },
  "20261222": {
@@ -24384,6 +24552,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
+   "removed": true,
+   "removed_at": "2026-12-17T21:20:54+05:30",
    "screen": "AUDI 08",
    "start": "2026-12-22T09:25:00+05:30",
    "subs": "",
@@ -24535,6 +24705,150 @@
    "time": "11:05 PM",
    "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/48008/20261222"
+  },
+  "48040": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-22T13:45:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-23T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "AUDI 09",
+   "start": "2026-12-22T13:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "01:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/PVHR/48040/20261222"
+  },
+  "48041": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 61.74,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-22T16:55:00+05:30",
+   "dimension": "2D",
+   "duration": 151,
+   "end": "2026-12-23T00:30:00+05:30",
+   "event_code": "ET00439706",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00439706-1796383342",
+   "screen": "AUDI 09",
+   "start": "2026-12-22T16:10:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "04:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/PVHR/48041/20261222"
+  },
+  "48042": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-22T20:15:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-23T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "AUDI 09",
+   "start": "2026-12-22T19:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/PVHR/48042/20261222"
+  },
+  "48043": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 61.74,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-22T23:25:00+05:30",
+   "dimension": "2D",
+   "duration": 151,
+   "end": "2026-12-23T00:30:00+05:30",
+   "event_code": "ET00439706",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00439706-1796383342",
+   "screen": "AUDI 09",
+   "start": "2026-12-22T22:40:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "10:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/PVHR/48043/20261222"
   },
   "48053": {
    "censor": "UA16+",
@@ -25291,6 +25605,150 @@
    "time": "10:10 PM",
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/48090/20261222"
+  },
+  "48099": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-22T13:05:00+05:30",
+   "dimension": "2D",
+   "duration": 118,
+   "end": "2026-12-23T00:30:00+05:30",
+   "event_code": "ET00526297",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Fantasy,Mystery,Thriller",
+   "language": "Tamil",
+   "movie": "606",
+   "poster": "606-et00526297-1794801959",
+   "screen": "AUDI 10",
+   "start": "2026-12-22T12:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=nMj6pIdRpIY",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526297/PVHR/48099/20261222"
+  },
+  "48100": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-22T15:50:00+05:30",
+   "dimension": "2D",
+   "duration": 132,
+   "end": "2026-12-23T00:30:00+05:30",
+   "event_code": "ET00526280",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Drama,Social",
+   "language": "Tamil",
+   "movie": "Arivu",
+   "poster": "arivu-et00526280-1794569873",
+   "screen": "AUDI 10",
+   "start": "2026-12-22T15:05:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:05 PM",
+   "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/PVHR/48100/20261222"
+  },
+  "48101": {
+   "censor": "A",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-22T19:45:00+05:30",
+   "dimension": "2D",
+   "duration": 95,
+   "end": "2026-12-23T00:30:00+05:30",
+   "event_code": "ET00526553",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Crime,Drama",
+   "language": "Tamil",
+   "movie": "Deluxe",
+   "poster": "deluxe-et00526553-1796557591",
+   "screen": "AUDI 10",
+   "start": "2026-12-22T19:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=DT8BWEXXQbo",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526553/PVHR/48101/20261222"
+  },
+  "48102": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-22T22:40:00+05:30",
+   "dimension": "2D",
+   "duration": 132,
+   "end": "2026-12-23T00:30:00+05:30",
+   "event_code": "ET00526280",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Drama,Social",
+   "language": "Tamil",
+   "movie": "Arivu",
+   "poster": "arivu-et00526280-1794569873",
+   "screen": "AUDI 10",
+   "start": "2026-12-22T21:55:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:55 PM",
+   "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/PVHR/48102/20261222"
   }
  },
  "20261223": {
@@ -25725,6 +26183,150 @@
    "time": "11:05 PM",
    "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/48013/20261223"
+  },
+  "48044": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-23T13:45:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-24T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "AUDI 09",
+   "start": "2026-12-23T13:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "01:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/PVHR/48044/20261223"
+  },
+  "48045": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 61.74,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-23T16:55:00+05:30",
+   "dimension": "2D",
+   "duration": 151,
+   "end": "2026-12-24T00:30:00+05:30",
+   "event_code": "ET00439706",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00439706-1796383342",
+   "screen": "AUDI 09",
+   "start": "2026-12-23T16:10:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "04:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/PVHR/48045/20261223"
+  },
+  "48046": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-23T20:15:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-24T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "screen": "AUDI 09",
+   "start": "2026-12-23T19:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/PVHR/48046/20261223"
+  },
+  "48047": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 61.74,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-23T23:25:00+05:30",
+   "dimension": "2D",
+   "duration": 151,
+   "end": "2026-12-24T00:30:00+05:30",
+   "event_code": "ET00439706",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00439706-1796383342",
+   "screen": "AUDI 09",
+   "start": "2026-12-23T22:40:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "10:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/PVHR/48047/20261223"
   },
   "48057": {
    "censor": "UA16+",
@@ -26481,7 +27083,151 @@
    "time": "10:10 PM",
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/48094/20261223"
+  },
+  "48103": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-23T13:05:00+05:30",
+   "dimension": "2D",
+   "duration": 118,
+   "end": "2026-12-24T00:30:00+05:30",
+   "event_code": "ET00526297",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Fantasy,Mystery,Thriller",
+   "language": "Tamil",
+   "movie": "606",
+   "poster": "606-et00526297-1794801959",
+   "screen": "AUDI 10",
+   "start": "2026-12-23T12:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=nMj6pIdRpIY",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526297/PVHR/48103/20261223"
+  },
+  "48104": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-23T15:50:00+05:30",
+   "dimension": "2D",
+   "duration": 132,
+   "end": "2026-12-24T00:30:00+05:30",
+   "event_code": "ET00526280",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Drama,Social",
+   "language": "Tamil",
+   "movie": "Arivu",
+   "poster": "arivu-et00526280-1794569873",
+   "screen": "AUDI 10",
+   "start": "2026-12-23T15:05:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:05 PM",
+   "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/PVHR/48104/20261223"
+  },
+  "48105": {
+   "censor": "A",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-23T19:45:00+05:30",
+   "dimension": "2D",
+   "duration": 95,
+   "end": "2026-12-24T00:30:00+05:30",
+   "event_code": "ET00526553",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Crime,Drama",
+   "language": "Tamil",
+   "movie": "Deluxe",
+   "poster": "deluxe-et00526553-1796557591",
+   "screen": "AUDI 10",
+   "start": "2026-12-23T19:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=DT8BWEXXQbo",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526553/PVHR/48105/20261223"
+  },
+  "48106": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T21:20:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-23T22:40:00+05:30",
+   "dimension": "2D",
+   "duration": 132,
+   "end": "2026-12-24T00:30:00+05:30",
+   "event_code": "ET00526280",
+   "first_seen": "2026-12-17T21:20:54+05:30",
+   "genre": "Drama,Social",
+   "language": "Tamil",
+   "movie": "Arivu",
+   "poster": "arivu-et00526280-1794569873",
+   "screen": "AUDI 10",
+   "start": "2026-12-23T21:55:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:55 PM",
+   "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/PVHR/48106/20261223"
   }
  },
- "_updated": "2026-12-17T21:10:55+05:30"
+ "_updated": "2026-12-17T21:20:54+05:30"
 }

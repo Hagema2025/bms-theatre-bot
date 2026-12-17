@@ -1952,6 +1952,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
+   "removed": true,
+   "removed_at": "2026-12-17T16:10:59+05:30",
    "screen": "AUDI01",
    "start": "2026-12-17T15:50:00+05:30",
    "subs": "",
@@ -3789,14 +3791,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-17T16:10:59+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 210.98,
-     "reopened_at": "2026-12-16T19:01:31+05:30",
+     "reopened_at": "2026-12-17T16:10:59+05:30",
      "sold_out_at": "2026-12-16T20:50:59+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-16T20:50:59+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-17T16:10:59+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -10811,14 +10819,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-17T16:10:59+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 233.8,
      "reopened_at": "2026-12-16T18:51:00+05:30",
-     "sold_out_at": "2026-12-14T00:01:08+05:30",
+     "sold_out_at": "2026-12-17T16:10:59+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-16T18:51:00+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-17T16:10:59+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -21361,5 +21375,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/18166/20261223"
   }
  },
- "_updated": "2026-12-17T16:01:19+05:30"
+ "_updated": "2026-12-17T16:10:59+05:30"
 }

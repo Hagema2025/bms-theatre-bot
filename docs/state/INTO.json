@@ -2578,14 +2578,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-17T16:20:59+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 94.35,
-     "reopened_at": "2026-12-16T19:40:56+05:30",
+     "reopened_at": "2026-12-17T16:20:59+05:30",
      "sold_out_at": "2026-12-17T12:31:39+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-17T12:31:39+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-17T16:20:59+05:30"
     }
    },
    "cutoff": "2026-12-17T20:55:00+05:30",
@@ -9459,12 +9465,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-17T16:20:59+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 250.98,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-17T15:31:39+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-17T16:20:59+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "2",
@@ -14015,24 +14027,14 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
-   "removed": false,
-   "removed_at": "2026-12-16T03:40:55+05:30",
+   "removed": true,
+   "removed_at": "2026-12-17T16:20:59+05:30",
    "restored_at": "2026-12-16T14:31:29+05:30",
    "screen": "SCREEN 5",
    "start": "2026-12-19T06:00:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "06:00 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-16T14:31:29+05:30"
-    }
-   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94426/20261219"
   },
@@ -14265,12 +14267,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-17T16:20:59+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 66.74,
+     "sold_out_at": "2026-12-17T16:20:59+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-16T17:10:53+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-17T16:20:59+05:30"
     }
    },
    "cutoff": "2026-12-19T21:00:00+05:30",
@@ -19083,21 +19092,13 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
+   "removed": true,
+   "removed_at": "2026-12-17T16:20:59+05:30",
    "screen": "SCREEN 5",
    "start": "2026-12-20T06:00:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "06:00 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-12-16T14:31:29+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-16T14:31:29+05:30"
-    }
-   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94456/20261220"
   },
@@ -23585,5 +23586,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00502500/INTO/94593/20261223"
   }
  },
- "_updated": "2026-12-17T16:10:59+05:30"
+ "_updated": "2026-12-17T16:20:59+05:30"
 }

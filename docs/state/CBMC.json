@@ -3164,13 +3164,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-17T13:20:53+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 111.74,
      "reopened_at": "2026-12-15T18:31:42+05:30",
+     "sold_out_at": "2026-12-17T13:20:53+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-16T13:01:14+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-17T13:20:53+05:30"
     }
    },
    "cutoff": "2026-12-17T22:45:00+05:30",
@@ -3451,14 +3458,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-17T13:20:53+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 210.98,
      "reopened_at": "2026-12-17T12:40:54+05:30",
-     "sold_out_at": "2026-12-17T09:50:53+05:30",
+     "sold_out_at": "2026-12-17T13:20:53+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-17T12:40:54+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-17T13:20:53+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -10882,14 +10895,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-17T13:20:53+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 104.35,
-     "reopened_at": "2026-12-17T12:01:18+05:30",
+     "reopened_at": "2026-12-17T13:20:53+05:30",
      "sold_out_at": "2026-12-17T13:11:03+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-17T13:11:03+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-17T13:20:53+05:30"
     }
    },
    "cutoff": "2026-12-19T06:50:00+05:30",
@@ -13061,21 +13080,13 @@
    "language": "Tamil",
    "movie": "Train",
    "poster": "train-et00522201-1791948883",
+   "removed": true,
+   "removed_at": "2026-12-17T13:20:53+05:30",
    "screen": "AUDI08",
    "start": "2026-12-19T22:20:00+05:30",
    "subs": "",
    "tags": [],
    "time": "10:20 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-15T18:40:57+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-15T18:40:57+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=RpjvbsqyUUQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522201/CBMC/18039/20261219"
   },
@@ -13354,6 +13365,52 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18131/20261219"
+  },
+  "18167": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T13:20:53+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-17T13:20:53+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-19T22:35:00+05:30",
+   "dimension": "2D",
+   "duration": 147,
+   "end": "2026-12-20T00:30:00+05:30",
+   "event_code": "ET00522201",
+   "first_seen": "2026-12-17T13:20:53+05:30",
+   "genre": "Action,Thriller",
+   "language": "Tamil",
+   "movie": "Train",
+   "poster": "train-et00522201-1791948883",
+   "screen": "AUDI08",
+   "start": "2026-12-19T22:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:20 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-17T13:20:53+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-17T13:20:53+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=RpjvbsqyUUQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522201/CBMC/18167/20261219"
   }
  },
  "20261220": {
@@ -16581,21 +16638,13 @@
    "language": "Tamil",
    "movie": "Train",
    "poster": "train-et00522201-1791948883",
+   "removed": true,
+   "removed_at": "2026-12-17T13:20:53+05:30",
    "screen": "AUDI08",
    "start": "2026-12-20T22:20:00+05:30",
    "subs": "",
    "tags": [],
    "time": "10:20 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-15T18:40:57+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-15T18:40:57+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=RpjvbsqyUUQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522201/CBMC/18045/20261220"
   },
@@ -17327,6 +17376,52 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18137/20261220"
+  },
+  "18168": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-17T13:20:53+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-17T13:20:53+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-20T22:35:00+05:30",
+   "dimension": "2D",
+   "duration": 147,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00522201",
+   "first_seen": "2026-12-17T13:20:53+05:30",
+   "genre": "Action,Thriller",
+   "language": "Tamil",
+   "movie": "Train",
+   "poster": "train-et00522201-1791948883",
+   "screen": "AUDI08",
+   "start": "2026-12-20T22:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:20 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-17T13:20:53+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-17T13:20:53+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=RpjvbsqyUUQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522201/CBMC/18168/20261220"
   }
  },
  "20261221": {
@@ -21028,5 +21123,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/18166/20261223"
   }
  },
- "_updated": "2026-12-17T13:11:03+05:30"
+ "_updated": "2026-12-17T13:20:53+05:30"
 }

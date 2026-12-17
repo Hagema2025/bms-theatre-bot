@@ -1129,14 +1129,20 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-17T18:21:09+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 223.8,
      "reopened_at": "2026-12-14T08:50:52+05:30",
      "sold_out_at": "2026-12-14T02:31:36+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-17T18:10:56+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-17T18:21:09+05:30"
     }
    },
    "cutoff": "2026-12-18T00:05:00+05:30",
@@ -4892,7 +4898,7 @@
      "price": 101.74,
      "reopened_at": "2026-12-15T10:50:56+05:30",
      "sold_out_at": "2026-12-13T14:31:35+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-17T03:11:00+05:30"
     },
@@ -4916,7 +4922,7 @@
      "price": 250.98,
      "reopened_at": "2026-12-17T16:40:54+05:30",
      "sold_out_at": "2026-12-10T03:01:08+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-17T16:40:54+05:30"
     }
@@ -7901,12 +7907,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-17T18:21:09+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
+     "sold_out_at": "2026-12-17T18:21:09+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-17T16:50:56+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-17T18:21:09+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -9124,12 +9137,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-17T18:21:09+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-17T18:01:15+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-17T18:21:09+05:30"
     }
    },
    "cutoff": "2026-12-18T13:35:00+05:30",
@@ -10023,14 +10042,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-17T18:21:09+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 250.98,
      "reopened_at": "2026-12-14T00:51:08+05:30",
      "sold_out_at": "2026-12-14T00:40:53+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-16T13:10:52+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-17T18:21:09+05:30"
     }
    },
    "cutoff": "2026-12-18T13:50:00+05:30",
@@ -10446,14 +10471,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-17T18:21:09+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 250.98,
      "reopened_at": "2026-12-16T02:31:30+05:30",
      "sold_out_at": "2026-12-09T19:31:25+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-17T18:10:56+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-17T18:21:09+05:30"
     }
    },
    "cutoff": "2026-12-18T14:15:00+05:30",
@@ -11315,12 +11346,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-17T18:21:09+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-17T18:10:56+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-17T18:21:09+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -12041,12 +12078,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-17T18:21:09+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 210.98,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-16T16:31:43+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-17T18:21:09+05:30"
     }
    },
    "cutoff": "2026-12-18T16:55:00+05:30",
@@ -12420,21 +12463,13 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
+   "removed": true,
+   "removed_at": "2026-12-17T18:21:09+05:30",
    "screen": "AUDI 01",
    "start": "2026-12-18T06:15:00+05:30",
    "subs": "",
    "tags": [],
    "time": "06:15 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "CLASSIC": "2026-12-16T03:20:54+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-16T03:20:54+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/47906/20261218"
   },
@@ -15924,9 +15959,18 @@
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-16T01:10:58+05:30",
+     "history": [
+      [
+       "2026-12-17T18:21:09+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-17T18:21:09+05:30"
     }
    },
    "cutoff": "2026-12-19T17:45:00+05:30",
@@ -20896,12 +20940,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-17T18:21:09+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-17T18:10:56+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-17T18:21:09+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -21470,5 +21520,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/47928/20261223"
   }
  },
- "_updated": "2026-12-17T18:10:56+05:30"
+ "_updated": "2026-12-17T18:21:09+05:30"
 }

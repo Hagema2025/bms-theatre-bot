@@ -1451,14 +1451,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-17T11:51:00+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 233.8,
-     "reopened_at": "2026-12-16T18:40:53+05:30",
+     "reopened_at": "2026-12-17T11:51:00+05:30",
      "sold_out_at": "2026-12-16T22:31:38+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-16T22:31:38+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-17T11:51:00+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -3276,13 +3282,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-17T11:51:00+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 210.98,
+     "reopened_at": "2026-12-17T11:51:00+05:30",
      "sold_out_at": "2026-12-17T11:40:51+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-17T11:40:51+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-17T11:51:00+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -3309,7 +3322,7 @@
      ],
      "price": 61.74,
      "reopened_at": "2026-12-15T16:50:50+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-17T11:20:58+05:30"
     }
@@ -10676,13 +10689,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-17T11:51:00+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 104.35,
      "reopened_at": "2026-12-13T12:01:12+05:30",
+     "sold_out_at": "2026-12-17T11:51:00+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-16T11:10:52+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-17T11:51:00+05:30"
     }
    },
    "cutoff": "2026-12-19T06:50:00+05:30",
@@ -20685,5 +20705,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522201/CBMC/18162/20261223"
   }
  },
- "_updated": "2026-12-17T11:40:51+05:30"
+ "_updated": "2026-12-17T11:51:00+05:30"
 }

@@ -326,6 +326,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526287-1796383609",
+   "removed": true,
+   "removed_at": "2026-12-18T23:41:01+05:30",
    "replaced_show": {
     "dimension": "MS - Infinity Vision",
     "language": "English",
@@ -337,16 +339,6 @@
    "subs": "ENG subs",
    "tags": [],
    "time": "11:15 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-09T11:20:51+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-09T11:20:51+05:30"
-    }
-   ],
    "trailer": "https://m.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/16503/20261218"
   },
@@ -3998,14 +3990,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-18T23:41:01+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
-     "reopened_at": "2026-12-18T23:21:02+05:30",
+     "reopened_at": "2026-12-18T23:41:01+05:30",
      "sold_out_at": "2026-12-18T23:31:39+05:30",
      "soon_alerted": true,
-     "status": "0",
-     "status_changed_at": "2026-12-18T23:31:39+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-18T23:41:01+05:30"
     }
    },
    "cutoff": "2026-12-18T23:50:00+05:30",
@@ -10188,14 +10186,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-18T23:41:01+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 233.8,
      "reopened_at": "2026-12-17T20:40:58+05:30",
-     "sold_out_at": "2026-12-17T20:31:36+05:30",
+     "sold_out_at": "2026-12-18T23:41:01+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-17T20:40:58+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-18T23:41:01+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -18437,5 +18441,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18189/20261227"
   }
  },
- "_updated": "2026-12-18T23:31:39+05:30"
+ "_updated": "2026-12-18T23:41:01+05:30"
 }

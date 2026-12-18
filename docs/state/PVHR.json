@@ -9641,12 +9641,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-18T23:41:01+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 210.98,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-18T23:01:19+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-18T23:41:01+05:30"
     }
    },
    "cutoff": "2026-12-19T23:30:00+05:30",
@@ -9695,12 +9701,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-18T23:41:01+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
+     "sold_out_at": "2026-12-18T23:41:01+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-18T13:01:18+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-18T23:41:01+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -9768,12 +9781,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-18T23:41:01+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
+     "sold_out_at": "2026-12-18T23:41:01+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-18T22:21:02+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-18T23:41:01+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -16114,9 +16134,18 @@
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-16T01:40:55+05:30",
+     "history": [
+      [
+       "2026-12-18T23:41:01+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-18T23:41:01+05:30"
     }
    },
    "cutoff": "2026-12-20T20:45:00+05:30",
@@ -23492,5 +23521,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/PVHR/48122/20261227"
   }
  },
- "_updated": "2026-12-18T23:31:39+05:30"
+ "_updated": "2026-12-18T23:41:01+05:30"
 }

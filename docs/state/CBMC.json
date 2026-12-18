@@ -18,14 +18,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-18T12:41:10+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 210.98,
-     "reopened_at": "2026-12-16T17:10:53+05:30",
+     "reopened_at": "2026-12-18T12:41:10+05:30",
      "sold_out_at": "2026-12-17T07:01:14+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-17T07:01:14+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-18T12:41:10+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -513,14 +519,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-18T12:41:10+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 260.98,
      "reopened_at": "2026-12-18T11:40:50+05:30",
-     "sold_out_at": "2026-12-15T16:11:00+05:30",
+     "sold_out_at": "2026-12-18T12:41:10+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-18T11:40:50+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-18T12:41:10+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1580,12 +1592,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-18T12:41:10+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 233.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-18T12:10:59+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-18T12:41:10+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -3013,12 +3031,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-18T12:41:10+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 210.98,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-15T00:40:54+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-18T12:41:10+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -4060,21 +4084,13 @@
    "language": "Tamil",
    "movie": "Arivu",
    "poster": "arivu-et00526280-1794569873",
+   "removed": true,
+   "removed_at": "2026-12-18T12:41:10+05:30",
    "screen": "AUDI08",
    "start": "2026-12-18T12:15:00+05:30",
    "subs": "",
    "tags": [],
    "time": "12:15 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-15T18:40:57+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-15T18:40:57+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/CBMC/18032/20261218"
   },
@@ -16630,5 +16646,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/18166/20261223"
   }
  },
- "_updated": "2026-12-18T12:31:31+05:30"
+ "_updated": "2026-12-18T12:41:10+05:30"
 }

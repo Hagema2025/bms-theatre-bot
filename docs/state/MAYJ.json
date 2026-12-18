@@ -104,7 +104,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-11T23:20:54+05:30",
      "price": 246.4,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -324,7 +324,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-11T23:31:31+05:30",
      "price": 219.2,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -706,6 +706,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
+   "removed": true,
+   "removed_at": "2026-12-18T14:01:14+05:30",
    "screen": "SCREEN 10",
    "start": "2026-12-18T13:35:00+05:30",
    "subs": "",
@@ -1618,6 +1620,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
+   "removed": true,
+   "removed_at": "2026-12-18T14:01:14+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-18T13:35:00+05:30",
    "subs": "",
@@ -2124,6 +2128,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00439706-1796383342",
+   "removed": true,
+   "removed_at": "2026-12-18T14:01:14+05:30",
    "screen": "SCREEN 14",
    "start": "2026-12-18T13:35:00+05:30",
    "subs": "",
@@ -3790,12 +3796,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-18T14:01:14+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 219.2,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-18T11:21:00+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-18T14:01:14+05:30"
     }
    },
    "cutoff": "2026-12-19T20:25:00+05:30",
@@ -8810,5 +8822,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/MAYJ/244536/20261220"
   }
  },
- "_updated": "2026-12-18T13:50:58+05:30"
+ "_updated": "2026-12-18T14:01:14+05:30"
 }

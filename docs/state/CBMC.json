@@ -505,14 +505,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-19T05:20:59+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 260.98,
-     "reopened_at": "2026-12-08T18:20:50+05:30",
+     "reopened_at": "2026-12-19T05:20:59+05:30",
      "sold_out_at": "2026-12-10T00:40:59+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-10T00:40:59+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-19T05:20:59+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -3582,19 +3588,35 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-19T05:20:59+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 210.98,
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-19T00:31:32+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-19T05:20:59+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-15T18:40:57+05:30",
+     "history": [
+      [
+       "2026-12-19T05:20:59+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 61.74,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-19T05:20:59+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-19T05:20:59+05:30"
     }
    },
    "cutoff": "2026-12-19T06:20:00+05:30",
@@ -13540,5 +13562,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18189/20261227"
   }
  },
- "_updated": "2026-12-19T04:40:59+05:30"
+ "_updated": "2026-12-19T05:20:59+05:30"
 }

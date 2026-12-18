@@ -425,6 +425,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526288-1796383615",
+   "removed": true,
+   "removed_at": "2026-12-18T10:40:58+05:30",
    "replaced_show": {
     "dimension": "MS - Infinity Vision",
     "language": "Tamil",
@@ -436,16 +438,6 @@
    "subs": "",
    "tags": [],
    "time": "10:15 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-15T13:01:10+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-15T13:01:10+05:30"
-    }
-   ],
    "trailer": "https://m.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526288/CBMC/17257/20261218"
   },
@@ -579,7 +571,7 @@
      ],
      "price": 111.74,
      "reopened_at": "2026-12-12T18:41:04+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-17T17:21:02+05:30"
     }
@@ -3859,19 +3851,35 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-18T10:40:58+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-18T10:31:52+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-18T10:40:58+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-15T18:40:57+05:30",
+     "history": [
+      [
+       "2026-12-18T10:40:58+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-18T10:40:58+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-18T10:40:58+05:30"
     }
    },
    "cutoff": "2026-12-18T11:50:00+05:30",
@@ -5996,13 +6004,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-18T10:40:58+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 111.74,
      "reopened_at": "2026-12-13T12:10:54+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-13T12:10:54+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-18T10:40:58+05:30"
     }
    },
    "cutoff": "2026-12-19T16:35:00+05:30",
@@ -16478,5 +16492,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/18166/20261223"
   }
  },
- "_updated": "2026-12-18T10:31:52+05:30"
+ "_updated": "2026-12-18T10:40:58+05:30"
 }

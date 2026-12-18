@@ -197,7 +197,7 @@
       ]
      ],
      "price": 246.4,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-15T20:20:57+05:30"
     }
@@ -407,7 +407,7 @@
       ]
      ],
      "price": 219.2,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-18T15:10:56+05:30"
     }
@@ -805,6 +805,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
+   "removed": true,
+   "removed_at": "2026-12-18T20:41:04+05:30",
    "screen": "SCREEN 10",
    "start": "2026-12-18T20:15:00+05:30",
    "subs": "",
@@ -1773,6 +1775,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
+   "removed": true,
+   "removed_at": "2026-12-18T20:41:04+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-18T20:15:00+05:30",
    "subs": "",
@@ -2312,6 +2316,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00439706-1796383342",
+   "removed": true,
+   "removed_at": "2026-12-18T20:41:04+05:30",
    "screen": "SCREEN 14",
    "start": "2026-12-18T20:15:00+05:30",
    "subs": "",
@@ -3236,12 +3242,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-18T20:41:04+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-18T20:01:21+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-18T20:41:04+05:30"
     }
    },
    "cutoff": "2026-12-18T23:10:00+05:30",
@@ -4683,12 +4695,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-18T20:41:04+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 237.9,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-17T09:20:54+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-18T20:41:04+05:30"
     }
    },
    "cutoff": "2026-12-19T14:20:00+05:30",
@@ -7265,9 +7283,18 @@
     "FIRST CLASS 3D": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-11T23:31:31+05:30",
+     "history": [
+      [
+       "2026-12-18T20:41:04+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 219.2,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-18T20:41:04+05:30"
     }
    },
    "cutoff": "2026-12-20T17:05:00+05:30",
@@ -7923,12 +7950,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-18T20:41:04+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 202.5,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-18T19:51:03+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-18T20:41:04+05:30"
     }
    },
    "cutoff": "2026-12-20T17:00:00+05:30",
@@ -9662,5 +9695,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/MAYJ/244561/20261220"
   }
  },
- "_updated": "2026-12-18T20:31:39+05:30"
+ "_updated": "2026-12-18T20:41:04+05:30"
 }

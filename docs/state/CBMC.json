@@ -714,14 +714,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-18T19:01:27+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 260.98,
      "reopened_at": "2026-12-18T18:11:00+05:30",
-     "sold_out_at": "2026-12-17T08:01:19+05:30",
+     "sold_out_at": "2026-12-18T19:01:27+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-18T18:11:00+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-18T19:01:27+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -3895,9 +3901,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-15T18:31:42+05:30",
+     "history": [
+      [
+       "2026-12-18T19:01:27+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-18T19:01:27+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -4125,12 +4140,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-18T19:01:27+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-18T18:41:00+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-18T19:01:27+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -12168,12 +12189,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-18T19:01:27+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 210.98,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-18T18:01:22+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-18T19:01:27+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -17304,6 +17331,78 @@
    "time": "10:15 PM",
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18173/20261224"
+  },
+  "18192": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-18T19:01:27+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-18T19:01:27+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-24T18:15:00+05:30",
+   "dimension": "2D",
+   "duration": 179,
+   "end": "2026-12-25T00:30:00+05:30",
+   "event_code": "ET00524933",
+   "first_seen": "2026-12-18T19:01:27+05:30",
+   "genre": "Crime,Drama,Family,Thriller",
+   "language": "Malayalam",
+   "movie": "Athimanoharam",
+   "poster": "athimanoharam-et00524933-1793598992",
+   "screen": "AUDI08",
+   "start": "2026-12-24T18:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=OE0tIlx6smE",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/CBMC/18192/20261224"
+  },
+  "18193": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-18T19:01:27+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-18T19:01:27+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-24T21:55:00+05:30",
+   "dimension": "2D",
+   "duration": 179,
+   "end": "2026-12-25T00:30:00+05:30",
+   "event_code": "ET00524933",
+   "first_seen": "2026-12-18T19:01:27+05:30",
+   "genre": "Crime,Drama,Family,Thriller",
+   "language": "Malayalam",
+   "movie": "Athimanoharam",
+   "poster": "athimanoharam-et00524933-1793598992",
+   "screen": "AUDI08",
+   "start": "2026-12-24T21:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=OE0tIlx6smE",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/CBMC/18193/20261224"
   }
  },
  "20261225": {
@@ -17852,5 +17951,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18189/20261227"
   }
  },
- "_updated": "2026-12-18T18:51:20+05:30"
+ "_updated": "2026-12-18T19:01:27+05:30"
 }

@@ -3057,7 +3057,7 @@
      "price": 250.98,
      "reopened_at": "2026-12-16T02:31:30+05:30",
      "sold_out_at": "2026-12-09T19:31:25+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-18T17:41:05+05:30"
     }
@@ -3570,7 +3570,7 @@
       ]
      ],
      "price": 223.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-18T17:51:20+05:30"
     }
@@ -5640,9 +5640,18 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-17T19:01:15+05:30",
+     "history": [
+      [
+       "2026-12-18T18:21:02+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 61.74,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-18T18:21:02+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -9677,12 +9686,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-18T18:21:02+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
+     "sold_out_at": "2026-12-18T18:21:02+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-18T16:20:55+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-18T18:21:02+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -13200,14 +13216,20 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-18T18:21:02+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 250.98,
      "reopened_at": "2026-12-14T15:31:44+05:30",
      "sold_out_at": "2026-12-09T19:40:57+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-15T19:11:08+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-18T18:21:02+05:30"
     }
    },
    "cutoff": "2026-12-20T10:50:00+05:30",
@@ -22001,5 +22023,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/PVHR/48106/20261223"
   }
  },
- "_updated": "2026-12-18T18:11:00+05:30"
+ "_updated": "2026-12-18T18:21:02+05:30"
 }

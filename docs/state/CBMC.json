@@ -210,14 +210,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-19T18:51:12+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 210.98,
-     "reopened_at": "2026-12-18T13:31:37+05:30",
+     "reopened_at": "2026-12-19T18:51:12+05:30",
      "sold_out_at": "2026-12-18T15:31:37+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-18T15:31:37+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-19T18:51:12+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -3947,7 +3953,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-19T10:20:56+05:30"
     },
@@ -4721,21 +4727,13 @@
    "language": "Tamil",
    "movie": "Ramayana",
    "poster": "namit-malhotra-s-ramayana-et00518313-1792999979",
+   "removed": true,
+   "removed_at": "2026-12-19T18:51:12+05:30",
    "screen": "AUDI08",
    "start": "2026-12-19T18:25:00+05:30",
    "subs": "",
    "tags": [],
    "time": "06:25 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-15T18:40:57+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-15T18:40:57+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518313/CBMC/18038/20261219"
   },
@@ -5169,13 +5167,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-19T18:51:12+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.8,
+     "reopened_at": "2026-12-19T18:51:12+05:30",
      "sold_out_at": "2026-12-19T15:51:00+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-19T15:51:00+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-19T18:51:12+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -9177,12 +9182,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-19T18:51:12+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-19T18:41:01+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-19T18:51:12+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -14760,5 +14771,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18189/20261227"
   }
  },
- "_updated": "2026-12-19T18:41:01+05:30"
+ "_updated": "2026-12-19T18:51:12+05:30"
 }

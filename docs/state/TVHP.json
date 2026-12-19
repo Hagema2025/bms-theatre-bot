@@ -483,12 +483,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-19T15:41:02+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 218.0,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-19T14:41:01+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-19T15:41:02+05:30"
     }
    },
    "cutoff": "2026-12-19T22:35:00+05:30",
@@ -921,13 +927,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-19T15:41:02+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.0,
+     "reopened_at": "2026-12-19T15:41:02+05:30",
      "sold_out_at": "2026-12-19T15:31:33+05:30",
      "soon_alerted": true,
-     "status": "0",
-     "status_changed_at": "2026-12-19T15:31:33+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-19T15:41:02+05:30"
     }
    },
    "cutoff": "2026-12-19T16:15:00+05:30",
@@ -968,12 +981,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-19T15:41:02+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-19T13:31:29+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-19T15:41:02+05:30"
     }
    },
    "cutoff": "2026-12-19T22:55:00+05:30",
@@ -3247,7 +3266,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-22T19:40:00+05:30",
+   "cutoff": "2026-12-22T19:05:00+05:30",
    "dimension": "3D",
    "duration": 151,
    "end": "2026-12-23T00:30:00+05:30",
@@ -3258,12 +3277,19 @@
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
    "screen": "SCREEN 2",
-   "start": "2026-12-22T18:55:00+05:30",
+   "start": "2026-12-22T18:20:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY ATMOS"
    ],
-   "time": "06:55 PM",
+   "time": "06:20 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-19T15:41:02+05:30",
+     "new": "06:20 PM",
+     "old": "06:55 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/TVHP/27548/20261222"
   },
@@ -4044,6 +4070,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00439706-1796383342",
+   "removed": true,
+   "removed_at": "2026-12-19T15:41:02+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-23T20:20:00+05:30",
    "subs": "",
@@ -4177,6 +4205,68 @@
    "time": "10:00 PM",
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/TVHP/27586/20261223"
+  },
+  "27647": {
+   "censor": "UA16+",
+   "classes": {
+    "ELITE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T15:41:02+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-23T21:30:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-24T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-19T15:41:02+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1795770117",
+   "screen": "SCREEN 4",
+   "start": "2026-12-23T20:45:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "08:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/TVHP/27647/20261223"
+  },
+  "27648": {
+   "censor": "UA16+",
+   "classes": {
+    "ELITE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T15:41:02+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-23T22:45:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-24T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-19T15:41:02+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1795770117",
+   "screen": "SCREEN 3",
+   "start": "2026-12-23T22:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "10:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/TVHP/27648/20261223"
   }
  },
  "20261224": {
@@ -5709,5 +5799,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526666/TVHP/27618/20261227"
   }
  },
- "_updated": "2026-12-19T15:31:33+05:30"
+ "_updated": "2026-12-19T15:41:02+05:30"
 }

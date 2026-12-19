@@ -3973,12 +3973,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-19T13:31:29+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
+     "sold_out_at": "2026-12-19T13:31:29+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-19T12:01:15+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-19T13:31:29+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -5961,21 +5968,13 @@
    "language": "Tamil",
    "movie": "Deluxe",
    "poster": "deluxe-et00526553-1796557591",
+   "removed": true,
+   "removed_at": "2026-12-19T13:31:29+05:30",
    "screen": "AUDI 10",
    "start": "2026-12-19T19:00:00+05:30",
    "subs": "",
    "tags": [],
    "time": "07:00 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "CLASSIC": "2026-12-17T19:21:02+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-17T19:21:02+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=DT8BWEXXQbo",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526553/PVHR/47956/20261219"
   }
@@ -10210,12 +10209,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-19T13:31:29+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-19T00:41:01+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-19T13:31:29+05:30"
     }
    },
    "cutoff": "2026-12-20T13:00:00+05:30",
@@ -11854,21 +11859,13 @@
    "language": "Tamil",
    "movie": "Deluxe",
    "poster": "deluxe-et00526553-1796557591",
+   "removed": true,
+   "removed_at": "2026-12-19T13:31:29+05:30",
    "screen": "AUDI 10",
    "start": "2026-12-20T19:00:00+05:30",
    "subs": "",
    "tags": [],
    "time": "07:00 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "CLASSIC": "2026-12-17T19:21:02+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-17T19:21:02+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=DT8BWEXXQbo",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526553/PVHR/47958/20261220"
   }
@@ -18261,12 +18258,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-19T13:31:29+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-19T13:20:53+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-19T13:31:29+05:30"
     }
    },
    "cutoff": "2026-12-25T19:15:00+05:30",
@@ -18616,5 +18619,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/PVHR/48122/20261227"
   }
  },
- "_updated": "2026-12-19T13:20:53+05:30"
+ "_updated": "2026-12-19T13:31:29+05:30"
 }

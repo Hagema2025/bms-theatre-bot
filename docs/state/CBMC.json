@@ -1694,14 +1694,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-19T15:31:33+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 260.98,
      "reopened_at": "2026-12-19T15:10:55+05:30",
-     "sold_out_at": "2026-12-19T15:01:15+05:30",
+     "sold_out_at": "2026-12-19T15:31:33+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-19T15:10:55+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-19T15:31:33+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -2727,12 +2733,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-19T15:31:33+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 210.98,
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-19T15:20:56+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-19T15:31:33+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -2761,14 +2773,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-19T15:31:33+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 61.74,
-     "reopened_at": "2026-12-19T10:40:56+05:30",
+     "reopened_at": "2026-12-19T15:31:33+05:30",
      "sold_out_at": "2026-12-19T15:20:56+05:30",
      "soon_alerted": true,
-     "status": "0",
-     "status_changed_at": "2026-12-19T15:20:56+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-19T15:31:33+05:30"
     }
    },
    "cutoff": "2026-12-19T16:35:00+05:30",
@@ -4460,21 +4478,13 @@
    "language": "Tamil",
    "movie": "AOT - Aakasamlo Oka Tara",
    "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "removed": true,
+   "removed_at": "2026-12-19T15:31:33+05:30",
    "screen": "AUDI08",
    "start": "2026-12-19T15:05:00+05:30",
    "subs": "",
    "tags": [],
    "time": "03:05 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-15T18:40:57+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-15T18:40:57+05:30"
-    }
-   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526277/CBMC/18037/20261219"
   },
@@ -4941,13 +4951,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-19T15:31:33+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.8,
+     "reopened_at": "2026-12-19T15:31:33+05:30",
      "sold_out_at": "2026-12-19T13:50:56+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-19T13:50:56+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-19T15:31:33+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -14568,5 +14585,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18189/20261227"
   }
  },
- "_updated": "2026-12-19T15:20:56+05:30"
+ "_updated": "2026-12-19T15:31:33+05:30"
 }

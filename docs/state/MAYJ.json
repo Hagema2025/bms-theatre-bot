@@ -706,6 +706,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
+   "removed": true,
+   "removed_at": "2026-12-19T20:20:58+05:30",
    "screen": "SCREEN 9",
    "start": "2026-12-19T20:00:00+05:30",
    "subs": "",
@@ -713,16 +715,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "08:00 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "SECOND CLASS 3D": "2026-12-19T19:11:03+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-19T19:11:03+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/MAYJ/244171/20261219"
   },
@@ -1559,9 +1551,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-19T19:11:03+05:30",
+     "history": [
+      [
+       "2026-12-19T20:20:58+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2026-12-19T20:20:58+05:30"
     }
    },
    "cutoff": "2026-12-19T23:40:00+05:30",
@@ -2687,9 +2688,18 @@
     "SECOND CLASS 3D": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-19T19:11:03+05:30",
+     "history": [
+      [
+       "2026-12-19T20:20:58+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 89.76,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-19T20:20:58+05:30"
     }
    },
    "cutoff": "2026-12-20T00:09:00+05:30",
@@ -4102,6 +4112,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00508620-1796383944",
+   "removed": true,
+   "removed_at": "2026-12-19T20:20:58+05:30",
    "screen": "SCREEN 16",
    "start": "2026-12-19T20:00:00+05:30",
    "subs": "",
@@ -4109,16 +4121,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "08:00 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "SECOND CLASS": "2026-12-19T19:11:03+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-19T19:11:03+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00508620/MAYJ/244555/20261219"
   },
@@ -4406,8 +4408,9 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-18T22:40:59+05:30",
+   "restored_at": "2026-12-19T20:20:58+05:30",
    "screen": "SCREEN 7",
    "start": "2026-12-20T06:01:00+05:30",
    "subs": "",
@@ -5217,6 +5220,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00439706-1796383342",
+   "removed": true,
+   "removed_at": "2026-12-19T20:20:58+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-20T06:01:00+05:30",
    "subs": "",
@@ -16213,5 +16218,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/MAYJ/244819/20261227"
   }
  },
- "_updated": "2026-12-19T20:01:17+05:30"
+ "_updated": "2026-12-19T20:20:58+05:30"
 }

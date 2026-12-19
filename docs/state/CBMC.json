@@ -2665,12 +2665,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-19T09:31:33+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 210.98,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-19T09:21:02+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-19T09:31:33+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -3571,13 +3577,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-19T09:31:33+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-19T06:31:31+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-19T06:31:31+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-19T09:31:33+05:30"
     }
    },
    "cutoff": "2026-12-19T11:50:00+05:30",
@@ -3830,6 +3842,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00439706-1796383342",
+   "removed": true,
+   "removed_at": "2026-12-19T09:31:33+05:30",
    "screen": "AUDI08",
    "start": "2026-12-19T09:05:00+05:30",
    "subs": "",
@@ -3840,16 +3854,6 @@
      "at": "2026-12-17T07:20:53+05:30",
      "new": "09:05 AM",
      "old": "09:00 AM"
-    }
-   ],
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-15T18:40:57+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-15T18:40:57+05:30"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
@@ -13812,5 +13816,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18189/20261227"
   }
  },
- "_updated": "2026-12-19T09:21:02+05:30"
+ "_updated": "2026-12-19T09:31:33+05:30"
 }

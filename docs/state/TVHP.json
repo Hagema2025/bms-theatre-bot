@@ -1578,12 +1578,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-19T18:41:01+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 246.44,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-19T00:10:58+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-19T18:41:01+05:30"
     }
    },
    "cutoff": "2026-12-20T13:25:00+05:30",
@@ -2212,7 +2218,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-20T21:45:00+05:30",
+   "cutoff": "2026-12-20T20:35:00+05:30",
    "dimension": "2D",
    "duration": 143,
    "end": "2026-12-21T00:30:00+05:30",
@@ -2223,12 +2229,19 @@
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
    "screen": "SCREEN 1",
-   "start": "2026-12-20T21:00:00+05:30",
+   "start": "2026-12-20T19:50:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY ATMOS"
    ],
-   "time": "09:00 PM",
+   "time": "07:50 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-19T18:41:01+05:30",
+     "new": "07:50 PM",
+     "old": "09:00 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/TVHP/27649/20261220"
   },
@@ -2243,7 +2256,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-20T20:45:00+05:30",
+   "cutoff": "2026-12-20T19:55:00+05:30",
    "dimension": "2D",
    "duration": 143,
    "end": "2026-12-21T00:30:00+05:30",
@@ -2254,14 +2267,52 @@
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
    "screen": "SCREEN 3",
-   "start": "2026-12-20T20:00:00+05:30",
+   "start": "2026-12-20T19:10:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY ATMOS"
    ],
-   "time": "08:00 PM",
+   "time": "07:10 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-19T18:41:01+05:30",
+     "new": "07:10 PM",
+     "old": "08:00 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/TVHP/27650/20261220"
+  },
+  "27651": {
+   "censor": "UA16+",
+   "classes": {
+    "ELITE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T18:41:01+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-20T16:35:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-19T18:41:01+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1795770117",
+   "screen": "SCREEN 3",
+   "start": "2026-12-20T15:50:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "03:50 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/TVHP/27651/20261220"
   }
  },
  "20261221": {
@@ -5968,5 +6019,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526666/TVHP/27618/20261227"
   }
  },
- "_updated": "2026-12-19T18:31:31+05:30"
+ "_updated": "2026-12-19T18:41:01+05:30"
 }

@@ -475,12 +475,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-19T14:41:01+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 218.0,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-18T11:10:59+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-19T14:41:01+05:30"
     }
    },
    "cutoff": "2026-12-19T22:35:00+05:30",
@@ -1585,6 +1591,8 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
+   "removed": true,
+   "removed_at": "2026-12-19T14:41:01+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-20T16:15:00+05:30",
    "subs": "",
@@ -2017,6 +2025,37 @@
    "time": "10:40 PM",
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/TVHP/27627/20261220"
+  },
+  "27629": {
+   "censor": "UA16+",
+   "classes": {
+    "ELITE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T14:41:01+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-20T17:05:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-19T14:41:01+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1795770117",
+   "screen": "SCREEN 1",
+   "start": "2026-12-20T16:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "04:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/TVHP/27629/20261220"
   }
  },
  "20261221": {
@@ -5266,5 +5305,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526666/TVHP/27618/20261227"
   }
  },
- "_updated": "2026-12-19T14:31:37+05:30"
+ "_updated": "2026-12-19T14:41:01+05:30"
 }

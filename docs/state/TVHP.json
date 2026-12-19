@@ -677,12 +677,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-19T16:50:56+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 211.44,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-19T16:41:11+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-19T16:50:56+05:30"
     }
    },
    "cutoff": "2026-12-19T19:45:00+05:30",
@@ -765,7 +771,7 @@
       ]
      ],
      "price": 183.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-19T14:10:55+05:30"
     }
@@ -1204,6 +1210,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
+   "removed": true,
+   "removed_at": "2026-12-19T16:50:56+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-19T16:25:00+05:30",
    "subs": "",
@@ -1226,12 +1234,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-19T16:50:56+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-19T15:01:15+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-19T16:50:56+05:30"
     }
    },
    "cutoff": "2026-12-20T00:05:00+05:30",
@@ -5835,5 +5849,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526666/TVHP/27618/20261227"
   }
  },
- "_updated": "2026-12-19T16:41:11+05:30"
+ "_updated": "2026-12-19T16:50:56+05:30"
 }

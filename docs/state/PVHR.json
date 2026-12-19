@@ -1004,7 +1004,7 @@
      "price": 94.35,
      "reopened_at": "2026-12-08T14:20:53+05:30",
      "sold_out_at": "2026-12-08T14:01:18+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-08T14:20:53+05:30"
     },
@@ -1029,12 +1029,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-19T14:20:54+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 223.8,
-     "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-19T12:01:15+05:30"
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-19T14:20:54+05:30"
     }
    },
    "cutoff": "2026-12-19T17:00:00+05:30",
@@ -2084,14 +2090,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-19T14:20:54+05:30",
+       "s",
+       "0",
+       "2"
       ]
      ],
      "price": 250.98,
-     "reopened_at": "2026-12-16T02:31:30+05:30",
+     "reopened_at": "2026-12-19T14:20:54+05:30",
      "sold_out_at": "2026-12-16T22:10:55+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-16T22:10:55+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-19T14:20:54+05:30"
     }
    },
    "cutoff": "2026-12-19T17:40:00+05:30",
@@ -2675,12 +2687,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-19T14:20:54+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-19T00:01:29+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-19T14:20:54+05:30"
     }
    },
    "cutoff": "2026-12-19T17:35:00+05:30",
@@ -4900,12 +4918,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-19T14:20:54+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-19T14:10:55+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-19T14:20:54+05:30"
     }
    },
    "cutoff": "2026-12-19T17:45:00+05:30",
@@ -5236,7 +5260,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-16T01:10:58+05:30",
      "price": 61.74,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "PRIME": {
@@ -5353,7 +5377,7 @@
       ]
      ],
      "price": 210.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3",
      "status_changed_at": "2026-12-18T22:01:23+05:30"
     }
@@ -6014,6 +6038,52 @@
    "time": "07:00 PM",
    "trailer": "https://www.youtube.com/watch?v=DT8BWEXXQbo",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526553/PVHR/47956/20261219"
+  },
+  "48127": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "1",
+     "first_seen_time": "2026-12-19T14:20:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "1"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T14:20:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-19T19:35:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-20T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-19T14:20:54+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1795770117",
+   "screen": "AUDI 10",
+   "start": "2026-12-19T18:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-19T14:20:54+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-19T14:20:54+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/PVHR/48127/20261219"
   }
  },
  "20261220": {
@@ -7560,12 +7630,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-19T14:20:54+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-19T11:50:59+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-19T14:20:54+05:30"
     }
    },
    "cutoff": "2026-12-20T13:35:00+05:30",
@@ -11938,6 +12014,52 @@
    "time": "07:00 PM",
    "trailer": "https://www.youtube.com/watch?v=DT8BWEXXQbo",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526553/PVHR/47958/20261220"
+  },
+  "48126": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T14:20:54+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T14:20:54+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-20T19:35:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-19T14:20:54+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1795770117",
+   "screen": "AUDI 10",
+   "start": "2026-12-20T18:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-19T14:20:54+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-19T14:20:54+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/PVHR/48126/20261220"
   }
  },
  "20261221": {
@@ -16550,6 +16672,42 @@
    "time": "09:55 PM",
    "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/PVHR/48102/20261222"
+  },
+  "48124": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T14:20:54+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T14:20:54+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-22T10:25:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2026-12-23T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-19T14:20:54+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "AUDI 01",
+   "start": "2026-12-22T09:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:40 AM",
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/48124/20261222"
   }
  },
  "20261223": {
@@ -18028,6 +18186,42 @@
    "time": "09:55 PM",
    "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/PVHR/48106/20261223"
+  },
+  "48125": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T14:20:54+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T14:20:54+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-23T10:25:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2026-12-24T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-19T14:20:54+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "AUDI 01",
+   "start": "2026-12-23T09:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:40 AM",
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/48125/20261223"
   }
  },
  "20261224": {
@@ -18346,12 +18540,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-19T14:20:54+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-19T14:10:55+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-19T14:20:54+05:30"
     }
    },
    "cutoff": "2026-12-25T19:15:00+05:30",
@@ -18701,5 +18901,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/PVHR/48122/20261227"
   }
  },
- "_updated": "2026-12-19T14:10:55+05:30"
+ "_updated": "2026-12-19T14:20:54+05:30"
 }

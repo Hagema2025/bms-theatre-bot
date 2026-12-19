@@ -304,14 +304,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-19T16:01:15+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 250.98,
      "reopened_at": "2026-12-16T01:10:58+05:30",
      "sold_out_at": "2026-12-16T01:01:18+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-19T15:20:56+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-19T16:01:15+05:30"
     }
    },
    "cutoff": "2026-12-19T17:15:00+05:30",
@@ -4455,12 +4461,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-19T16:01:15+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-19T11:50:59+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-19T16:01:15+05:30"
     }
    },
    "cutoff": "2026-12-19T22:50:00+05:30",
@@ -4986,12 +4998,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-19T16:01:15+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-19T16:01:15+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-19T14:20:54+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-19T16:01:15+05:30"
     }
    },
    "cutoff": "2026-12-19T17:45:00+05:30",
@@ -7796,12 +7815,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-19T16:01:15+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-19T15:51:00+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-19T16:01:15+05:30"
     }
    },
    "cutoff": "2026-12-20T13:35:00+05:30",
@@ -12018,9 +12043,18 @@
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-17T17:31:30+05:30",
+     "history": [
+      [
+       "2026-12-19T16:01:15+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-19T16:01:15+05:30"
     }
    },
    "cutoff": "2026-12-20T15:55:00+05:30",
@@ -15170,6 +15204,42 @@
    "time": "09:40 AM",
    "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/48123/20261221"
+  },
+  "48128": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T16:01:15+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T16:01:15+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-21T19:15:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-22T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-19T16:01:15+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1795770117",
+   "screen": "AUDI 10",
+   "start": "2026-12-21T18:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/PVHR/48128/20261221"
   }
  },
  "20261222": {
@@ -17020,6 +17090,42 @@
    "time": "09:40 AM",
    "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/48124/20261222"
+  },
+  "48129": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T16:01:15+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T16:01:15+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-22T19:15:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-23T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-19T16:01:15+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1795770117",
+   "screen": "AUDI 10",
+   "start": "2026-12-22T18:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/PVHR/48129/20261222"
   }
  },
  "20261223": {
@@ -18536,6 +18642,42 @@
    "time": "09:40 AM",
    "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/48125/20261223"
+  },
+  "48130": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T16:01:15+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T16:01:15+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-23T19:15:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-24T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-19T16:01:15+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1795770117",
+   "screen": "AUDI 10",
+   "start": "2026-12-23T18:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/PVHR/48130/20261223"
   }
  },
  "20261224": {
@@ -18893,12 +19035,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-19T16:01:15+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-19T15:41:02+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-19T16:01:15+05:30"
     }
    },
    "cutoff": "2026-12-25T19:15:00+05:30",
@@ -19248,5 +19396,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/PVHR/48122/20261227"
   }
  },
- "_updated": "2026-12-19T15:51:00+05:30"
+ "_updated": "2026-12-19T16:01:15+05:30"
 }

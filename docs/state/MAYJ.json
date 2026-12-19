@@ -79,7 +79,7 @@
       ]
      ],
      "price": 246.4,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-15T17:10:56+05:30"
     }
@@ -306,7 +306,7 @@
       ]
      ],
      "price": 219.2,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-18T19:41:15+05:30"
     }
@@ -721,6 +721,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
+   "removed": true,
+   "removed_at": "2026-12-19T10:40:56+05:30",
    "screen": "SCREEN 10",
    "start": "2026-12-19T10:15:00+05:30",
    "subs": "",
@@ -1847,12 +1849,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-19T10:40:56+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 211.0,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-19T09:01:37+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-19T10:40:56+05:30"
     }
    },
    "cutoff": "2026-12-19T20:20:00+05:30",
@@ -1960,6 +1968,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
+   "removed": true,
+   "removed_at": "2026-12-19T10:40:56+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-19T10:15:00+05:30",
    "subs": "",
@@ -2585,8 +2595,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00439706-1796383342",
-   "removed": false,
-   "removed_at": "2026-12-14T14:40:55+05:30",
+   "removed": true,
+   "removed_at": "2026-12-19T10:40:56+05:30",
    "restored_at": "2026-12-18T11:40:50+05:30",
    "screen": "SCREEN 14",
    "start": "2026-12-19T10:15:00+05:30",
@@ -7878,5 +7888,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526666/MAYJ/244600/20261227"
   }
  },
- "_updated": "2026-12-19T10:31:52+05:30"
+ "_updated": "2026-12-19T10:40:56+05:30"
 }

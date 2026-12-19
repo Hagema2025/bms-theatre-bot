@@ -932,6 +932,8 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
+   "removed": true,
+   "removed_at": "2026-12-19T16:41:11+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-19T16:20:00+05:30",
    "subs": "",
@@ -939,16 +941,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "04:20 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "PEARL": "2026-12-14T22:01:18+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-14T22:01:18+05:30"
-    }
-   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/ACON/49382/20261219"
   },
@@ -1925,13 +1917,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-19T16:41:11+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.0,
      "reopened_at": "2026-12-19T14:50:59+05:30",
+     "sold_out_at": "2026-12-19T16:41:11+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-19T15:20:56+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-19T16:41:11+05:30"
     }
    },
    "cutoff": "2026-12-19T22:00:00+05:30",
@@ -5909,5 +5908,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/ACON/49467/20261223"
   }
  },
- "_updated": "2026-12-19T16:31:32+05:30"
+ "_updated": "2026-12-19T16:41:11+05:30"
 }

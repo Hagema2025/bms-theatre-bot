@@ -721,6 +721,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526312-1796383645",
+   "removed": true,
+   "removed_at": "2026-12-19T22:31:38+05:30",
    "replaced_show": {
     "dimension": "MS-Infinity Vsn 3d",
     "language": "Tamil",
@@ -734,16 +736,6 @@
     "4K DOLBY ATMOS"
    ],
    "time": "10:05 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "PEARL 3D": "2026-12-15T13:01:10+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-15T13:01:10+05:30"
-    }
-   ],
    "trailer": "https://m.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526312/ACON/49065/20261219"
   },
@@ -2179,13 +2171,19 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-19T22:31:38+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.0,
      "reopened_at": "2026-12-17T18:40:58+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-19T20:40:57+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-19T22:31:38+05:30"
     }
    },
    "cutoff": "2026-12-20T07:15:00+05:30",
@@ -2565,14 +2563,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-19T22:31:38+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 240.0,
      "reopened_at": "2026-12-19T20:40:57+05:30",
-     "sold_out_at": "2026-12-19T20:20:58+05:30",
+     "sold_out_at": "2026-12-19T22:31:38+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-19T20:40:57+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-19T22:31:38+05:30"
     },
     "PEARL 3D": {
      "first_seen_status": "0",
@@ -3310,12 +3314,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-19T22:31:38+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-19T16:31:32+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-19T22:31:38+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -6138,5 +6148,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/ACON/49467/20261223"
   }
  },
- "_updated": "2026-12-19T22:21:00+05:30"
+ "_updated": "2026-12-19T22:31:38+05:30"
 }

@@ -1456,7 +1456,7 @@
       ]
      ],
      "price": 101.74,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-18T07:31:33+05:30"
     },
@@ -1558,7 +1558,7 @@
      "price": 250.98,
      "reopened_at": "2026-12-13T15:01:11+05:30",
      "sold_out_at": "2026-12-13T14:50:51+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-15T16:50:50+05:30"
     }
@@ -3061,7 +3061,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-16T01:10:58+05:30",
      "price": 61.74,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "PRIME": {
@@ -3094,7 +3094,7 @@
       ]
      ],
      "price": 210.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3",
      "status_changed_at": "2026-12-18T22:01:23+05:30"
     }
@@ -3792,13 +3792,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-19T07:41:04+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
+     "reopened_at": "2026-12-19T07:41:04+05:30",
      "sold_out_at": "2026-12-19T07:31:32+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-19T07:31:32+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-19T07:41:04+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -5041,7 +5048,7 @@
       ]
      ],
      "price": 61.74,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-18T23:01:19+05:30"
     },
@@ -5049,7 +5056,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-16T01:10:58+05:30",
      "price": 210.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -17826,5 +17833,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/PVHR/48122/20261227"
   }
  },
- "_updated": "2026-12-19T07:31:32+05:30"
+ "_updated": "2026-12-19T07:41:04+05:30"
 }

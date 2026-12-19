@@ -438,13 +438,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-19T13:40:59+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 84.0,
      "reopened_at": "2026-12-19T10:50:59+05:30",
-     "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-19T12:31:31+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-19T13:40:59+05:30"
     }
    },
    "cutoff": "2026-12-19T15:50:00+05:30",
@@ -764,6 +770,8 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
+   "removed": true,
+   "removed_at": "2026-12-19T13:40:59+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-19T13:15:00+05:30",
    "subs": "",
@@ -771,16 +779,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "01:15 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "PEARL": "2026-12-14T22:01:18+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-14T22:01:18+05:30"
-    }
-   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/ACON/49380/20261219"
   },
@@ -1151,6 +1149,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
+   "removed": true,
+   "removed_at": "2026-12-19T13:40:59+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-19T13:20:00+05:30",
    "subs": "",
@@ -1158,16 +1158,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "01:20 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "PEARL": "2026-12-14T22:01:18+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-14T22:01:18+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/ACON/49385/20261219"
   },
@@ -5535,5 +5525,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/ACON/49467/20261223"
   }
  },
- "_updated": "2026-12-19T13:31:29+05:30"
+ "_updated": "2026-12-19T13:40:59+05:30"
 }

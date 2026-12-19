@@ -1108,7 +1108,7 @@
       ]
      ],
      "price": 211.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-19T15:41:02+05:30"
     }
@@ -3235,6 +3235,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-19T15:20:56+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T18:31:31+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2026-12-19T21:10:00+05:30",
@@ -3254,6 +3261,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "09:00 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2026-12-19T18:31:31+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-19T18:31:31+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/244516/20261219"
   },
@@ -3281,6 +3298,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-19T17:31:31+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T18:31:31+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2026-12-20T00:09:00+05:30",
@@ -3300,6 +3324,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "11:59 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2026-12-19T18:31:31+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-19T18:31:31+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/244517/20261219"
   },
@@ -3719,6 +3753,13 @@
      "soon_alerted": false,
      "status": "0",
      "status_changed_at": "2026-12-19T18:01:20+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T18:31:31+05:30",
+     "price": 57.98,
+     "soon_alerted": true,
+     "status": "3"
     }
    },
    "cutoff": "2026-12-19T20:40:00+05:30",
@@ -3738,6 +3779,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "08:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2026-12-19T18:31:31+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-19T18:31:31+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/244570/20261219"
   },
@@ -3765,6 +3816,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-19T17:20:58+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-19T18:31:31+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2026-12-20T00:00:00+05:30",
@@ -3784,6 +3842,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "11:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2026-12-19T18:31:31+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-19T18:31:31+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/244571/20261219"
   }
@@ -6526,9 +6594,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-14T17:31:32+05:30",
+     "history": [
+      [
+       "2026-12-19T18:31:31+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-19T18:31:31+05:30"
     }
    },
    "cutoff": "2026-12-20T15:10:00+05:30",
@@ -11457,6 +11534,8 @@
    "language": "Malayalam",
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-24T11:00:00+05:30",
    "subs": "",
@@ -11488,6 +11567,8 @@
    "language": "Malayalam",
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-24T14:40:00+05:30",
    "subs": "",
@@ -11958,6 +12039,8 @@
    "language": "Tamil",
    "movie": "Moonwalk (2026)",
    "poster": "moonwalk-2026-et00482656-1768929181",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 11",
    "start": "2026-12-24T09:00:00+05:30",
    "subs": "",
@@ -12103,6 +12186,8 @@
    "language": "Tamil",
    "movie": "Moonwalk (2026)",
    "poster": "moonwalk-2026-et00482656-1768929181",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 11",
    "start": "2026-12-24T23:59:00+05:30",
    "subs": "",
@@ -12132,6 +12217,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1792934109",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-24T10:00:00+05:30",
    "subs": "",
@@ -12194,6 +12281,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1792934109",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-24T16:00:00+05:30",
    "subs": "",
@@ -12256,6 +12345,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1792934109",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-24T22:30:00+05:30",
    "subs": "",
@@ -12537,6 +12628,8 @@
    "language": "Malayalam",
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-25T11:00:00+05:30",
    "subs": "",
@@ -12644,6 +12737,8 @@
    "language": "Malayalam",
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-25T22:00:00+05:30",
    "subs": "",
@@ -13038,6 +13133,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1792934109",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-25T10:00:00+05:30",
    "subs": "",
@@ -13100,6 +13197,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1792934109",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-25T16:00:00+05:30",
    "subs": "",
@@ -13162,6 +13261,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1792934109",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-25T22:30:00+05:30",
    "subs": "",
@@ -13193,6 +13294,8 @@
    "language": "Tamil",
    "movie": "Moonwalk (2026)",
    "poster": "moonwalk-2026-et00482656-1768929181",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 11",
    "start": "2026-12-25T09:00:00+05:30",
    "subs": "",
@@ -13348,6 +13451,8 @@
    "language": "Tamil",
    "movie": "Moonwalk (2026)",
    "poster": "moonwalk-2026-et00482656-1768929181",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 11",
    "start": "2026-12-25T23:59:00+05:30",
    "subs": "",
@@ -13629,6 +13734,8 @@
    "language": "Malayalam",
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-26T11:00:00+05:30",
    "subs": "",
@@ -13736,6 +13843,8 @@
    "language": "Malayalam",
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-26T22:00:00+05:30",
    "subs": "",
@@ -14130,6 +14239,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1792934109",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-26T10:00:00+05:30",
    "subs": "",
@@ -14192,6 +14303,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1792934109",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-26T16:00:00+05:30",
    "subs": "",
@@ -14254,6 +14367,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1792934109",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-26T22:30:00+05:30",
    "subs": "",
@@ -14285,6 +14400,8 @@
    "language": "Tamil",
    "movie": "Moonwalk (2026)",
    "poster": "moonwalk-2026-et00482656-1768929181",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 11",
    "start": "2026-12-26T09:00:00+05:30",
    "subs": "",
@@ -14440,6 +14557,8 @@
    "language": "Tamil",
    "movie": "Moonwalk (2026)",
    "poster": "moonwalk-2026-et00482656-1768929181",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 11",
    "start": "2026-12-26T23:59:00+05:30",
    "subs": "",
@@ -14721,6 +14840,8 @@
    "language": "Malayalam",
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-27T11:00:00+05:30",
    "subs": "",
@@ -14828,6 +14949,8 @@
    "language": "Malayalam",
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-27T22:00:00+05:30",
    "subs": "",
@@ -15222,6 +15345,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1792934109",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-27T10:00:00+05:30",
    "subs": "",
@@ -15284,6 +15409,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1792934109",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-27T16:00:00+05:30",
    "subs": "",
@@ -15346,6 +15473,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1792934109",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-27T22:30:00+05:30",
    "subs": "",
@@ -15377,6 +15506,8 @@
    "language": "Tamil",
    "movie": "Moonwalk (2026)",
    "poster": "moonwalk-2026-et00482656-1768929181",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 11",
    "start": "2026-12-27T09:00:00+05:30",
    "subs": "",
@@ -15532,6 +15663,8 @@
    "language": "Tamil",
    "movie": "Moonwalk (2026)",
    "poster": "moonwalk-2026-et00482656-1768929181",
+   "removed": true,
+   "removed_at": "2026-12-19T18:31:31+05:30",
    "screen": "SCREEN 11",
    "start": "2026-12-27T23:59:00+05:30",
    "subs": "",
@@ -15543,5 +15676,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/MAYJ/244819/20261227"
   }
  },
- "_updated": "2026-12-19T18:20:58+05:30"
+ "_updated": "2026-12-19T18:31:31+05:30"
 }

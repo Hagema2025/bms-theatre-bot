@@ -1415,12 +1415,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-19T16:10:57+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 237.9,
+     "sold_out_at": "2026-12-19T16:10:57+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-18T10:20:56+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-19T16:10:57+05:30"
     }
    },
    "cutoff": "2026-12-19T17:40:00+05:30",
@@ -5254,9 +5261,18 @@
     "FIRST CLASS 3D": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-12T12:50:52+05:30",
+     "history": [
+      [
+       "2026-12-19T16:10:57+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 246.4,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-19T16:10:57+05:30"
     }
    },
    "cutoff": "2026-12-20T16:30:00+05:30",
@@ -11372,7 +11388,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-24T14:40:00+05:30",
+   "cutoff": "2026-12-24T14:50:00+05:30",
    "dimension": "2D",
    "duration": 179,
    "end": "2026-12-25T00:30:00+05:30",
@@ -11383,12 +11399,19 @@
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
    "screen": "SCREEN 4",
-   "start": "2026-12-24T14:30:00+05:30",
+   "start": "2026-12-24T14:40:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY 7.1"
    ],
-   "time": "02:30 PM",
+   "time": "02:40 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-19T16:10:57+05:30",
+     "new": "02:40 PM",
+     "old": "02:30 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=OE0tIlx6smE",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/MAYJ/244728/20261224"
   },
@@ -11403,7 +11426,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-24T18:10:00+05:30",
+   "cutoff": "2026-12-24T18:30:00+05:30",
    "dimension": "2D",
    "duration": 179,
    "end": "2026-12-25T00:30:00+05:30",
@@ -11414,12 +11437,19 @@
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
    "screen": "SCREEN 4",
-   "start": "2026-12-24T18:00:00+05:30",
+   "start": "2026-12-24T18:20:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY 7.1"
    ],
-   "time": "06:00 PM",
+   "time": "06:20 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-19T16:10:57+05:30",
+     "new": "06:20 PM",
+     "old": "06:00 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=OE0tIlx6smE",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/MAYJ/244729/20261224"
   },
@@ -12438,7 +12468,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-25T14:40:00+05:30",
+   "cutoff": "2026-12-25T14:50:00+05:30",
    "dimension": "2D",
    "duration": 179,
    "end": "2026-12-26T00:30:00+05:30",
@@ -12449,12 +12479,19 @@
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
    "screen": "SCREEN 4",
-   "start": "2026-12-25T14:30:00+05:30",
+   "start": "2026-12-25T14:40:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY 7.1"
    ],
-   "time": "02:30 PM",
+   "time": "02:40 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-19T16:10:57+05:30",
+     "new": "02:40 PM",
+     "old": "02:30 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=OE0tIlx6smE",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/MAYJ/244743/20261225"
   },
@@ -12469,7 +12506,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-25T18:10:00+05:30",
+   "cutoff": "2026-12-25T18:30:00+05:30",
    "dimension": "2D",
    "duration": 179,
    "end": "2026-12-26T00:30:00+05:30",
@@ -12480,12 +12517,19 @@
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
    "screen": "SCREEN 4",
-   "start": "2026-12-25T18:00:00+05:30",
+   "start": "2026-12-25T18:20:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY 7.1"
    ],
-   "time": "06:00 PM",
+   "time": "06:20 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-19T16:10:57+05:30",
+     "new": "06:20 PM",
+     "old": "06:00 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=OE0tIlx6smE",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/MAYJ/244744/20261225"
   },
@@ -13516,7 +13560,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-26T14:40:00+05:30",
+   "cutoff": "2026-12-26T14:50:00+05:30",
    "dimension": "2D",
    "duration": 179,
    "end": "2026-12-27T00:30:00+05:30",
@@ -13527,12 +13571,19 @@
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
    "screen": "SCREEN 4",
-   "start": "2026-12-26T14:30:00+05:30",
+   "start": "2026-12-26T14:40:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY 7.1"
    ],
-   "time": "02:30 PM",
+   "time": "02:40 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-19T16:10:57+05:30",
+     "new": "02:40 PM",
+     "old": "02:30 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=OE0tIlx6smE",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/MAYJ/244747/20261226"
   },
@@ -13547,7 +13598,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-26T18:10:00+05:30",
+   "cutoff": "2026-12-26T18:30:00+05:30",
    "dimension": "2D",
    "duration": 179,
    "end": "2026-12-27T00:30:00+05:30",
@@ -13558,12 +13609,19 @@
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
    "screen": "SCREEN 4",
-   "start": "2026-12-26T18:00:00+05:30",
+   "start": "2026-12-26T18:20:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY 7.1"
    ],
-   "time": "06:00 PM",
+   "time": "06:20 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-19T16:10:57+05:30",
+     "new": "06:20 PM",
+     "old": "06:00 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=OE0tIlx6smE",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/MAYJ/244748/20261226"
   },
@@ -14594,7 +14652,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-27T14:40:00+05:30",
+   "cutoff": "2026-12-27T14:50:00+05:30",
    "dimension": "2D",
    "duration": 179,
    "end": "2026-12-28T00:30:00+05:30",
@@ -14605,12 +14663,19 @@
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
    "screen": "SCREEN 4",
-   "start": "2026-12-27T14:30:00+05:30",
+   "start": "2026-12-27T14:40:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY 7.1"
    ],
-   "time": "02:30 PM",
+   "time": "02:40 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-19T16:10:57+05:30",
+     "new": "02:40 PM",
+     "old": "02:30 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=OE0tIlx6smE",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/MAYJ/244751/20261227"
   },
@@ -14625,7 +14690,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-27T18:10:00+05:30",
+   "cutoff": "2026-12-27T18:30:00+05:30",
    "dimension": "2D",
    "duration": 179,
    "end": "2026-12-28T00:30:00+05:30",
@@ -14636,12 +14701,19 @@
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
    "screen": "SCREEN 4",
-   "start": "2026-12-27T18:00:00+05:30",
+   "start": "2026-12-27T18:20:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY 7.1"
    ],
-   "time": "06:00 PM",
+   "time": "06:20 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-19T16:10:57+05:30",
+     "new": "06:20 PM",
+     "old": "06:00 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=OE0tIlx6smE",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/MAYJ/244752/20261227"
   },
@@ -15381,5 +15453,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/MAYJ/244819/20261227"
   }
  },
- "_updated": "2026-12-19T16:01:15+05:30"
+ "_updated": "2026-12-19T16:10:57+05:30"
 }

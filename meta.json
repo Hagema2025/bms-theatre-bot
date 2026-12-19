@@ -1,57 +1,57 @@
 {
  "fail_streaks": {
-  "INTO": 1
+  "INTO": 2
  },
  "outage_alerted": [],
  "scan_health": {
   "ACON": {
    "failed_dates": 0,
-   "last_checked_at": "2026-12-19T19:31:27+05:30",
+   "last_checked_at": "2026-12-19T19:41:04+05:30",
    "last_result": "success",
-   "last_success_at": "2026-12-19T19:31:27+05:30",
+   "last_success_at": "2026-12-19T19:41:04+05:30",
    "successful_dates": 5
   },
   "CBMC": {
-   "failed_dates": 1,
-   "last_checked_at": "2026-12-19T19:31:27+05:30",
+   "failed_dates": 2,
+   "last_checked_at": "2026-12-19T19:41:04+05:30",
    "last_result": "partial",
-   "last_success_at": "2026-12-19T19:31:27+05:30",
-   "successful_dates": 8
+   "last_success_at": "2026-12-19T19:41:04+05:30",
+   "successful_dates": 7
   },
   "INTO": {
    "failed_dates": 1,
-   "last_checked_at": "2026-12-19T19:31:27+05:30",
+   "last_checked_at": "2026-12-19T19:41:04+05:30",
    "last_result": "failed",
    "last_success_at": "2026-12-19T19:21:18+05:30",
    "successful_dates": 0
   },
   "MAYJ": {
-   "failed_dates": 1,
-   "last_checked_at": "2026-12-19T19:31:27+05:30",
-   "last_result": "partial",
-   "last_success_at": "2026-12-19T19:31:27+05:30",
-   "successful_dates": 8
+   "failed_dates": 0,
+   "last_checked_at": "2026-12-19T19:41:04+05:30",
+   "last_result": "success",
+   "last_success_at": "2026-12-19T19:41:04+05:30",
+   "successful_dates": 9
   },
   "MCSK": {
    "failed_dates": 1,
-   "last_checked_at": "2026-12-19T19:31:27+05:30",
+   "last_checked_at": "2026-12-19T19:41:04+05:30",
    "last_result": "partial",
-   "last_success_at": "2026-12-19T19:31:27+05:30",
+   "last_success_at": "2026-12-19T19:41:04+05:30",
    "successful_dates": 4
   },
   "PVHR": {
-   "failed_dates": 1,
-   "last_checked_at": "2026-12-19T19:31:27+05:30",
+   "failed_dates": 6,
+   "last_checked_at": "2026-12-19T19:41:04+05:30",
    "last_result": "partial",
-   "last_success_at": "2026-12-19T19:31:27+05:30",
-   "successful_dates": 8
+   "last_success_at": "2026-12-19T19:41:04+05:30",
+   "successful_dates": 3
   },
   "TVHP": {
-   "failed_dates": 1,
-   "last_checked_at": "2026-12-19T19:31:27+05:30",
+   "failed_dates": 3,
+   "last_checked_at": "2026-12-19T19:41:04+05:30",
    "last_result": "partial",
-   "last_success_at": "2026-12-19T19:31:27+05:30",
-   "successful_dates": 8
+   "last_success_at": "2026-12-19T19:41:04+05:30",
+   "successful_dates": 6
   }
  },
  "thread_map": {},

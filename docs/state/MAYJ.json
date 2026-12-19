@@ -1075,6 +1075,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00439706-1796383342",
+   "removed": true,
+   "removed_at": "2026-12-19T17:31:31+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-19T17:10:00+05:30",
    "subs": "",
@@ -2947,6 +2949,8 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
+   "removed": true,
+   "removed_at": "2026-12-19T17:31:31+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-19T17:10:00+05:30",
    "subs": "",
@@ -3259,12 +3263,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-19T17:31:31+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-19T14:01:12+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-19T17:31:31+05:30"
     }
    },
    "cutoff": "2026-12-20T00:09:00+05:30",
@@ -3464,7 +3474,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-18T14:20:59+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -3494,9 +3504,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-18T14:20:59+05:30",
+     "history": [
+      [
+       "2026-12-19T17:31:31+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-19T17:31:31+05:30"
     }
    },
    "cutoff": "2026-12-19T23:00:00+05:30",
@@ -4374,9 +4393,18 @@
     "FIRST CLASS 3D": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-11T23:31:31+05:30",
+     "history": [
+      [
+       "2026-12-19T17:31:31+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 219.2,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-19T17:31:31+05:30"
     }
    },
    "cutoff": "2026-12-20T10:25:00+05:30",
@@ -15484,5 +15512,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/MAYJ/244819/20261227"
   }
  },
- "_updated": "2026-12-19T17:20:58+05:30"
+ "_updated": "2026-12-19T17:31:31+05:30"
 }

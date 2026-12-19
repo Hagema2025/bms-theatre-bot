@@ -3479,14 +3479,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-19T21:40:58+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 111.74,
      "reopened_at": "2026-12-19T21:31:26+05:30",
-     "sold_out_at": "2026-12-19T21:11:14+05:30",
+     "sold_out_at": "2026-12-19T21:40:58+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-19T21:31:26+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-19T21:40:58+05:30"
     }
    },
    "cutoff": "2026-12-19T22:45:00+05:30",
@@ -3638,7 +3644,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-19T18:31:31+05:30"
     },
@@ -5378,21 +5384,13 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
+   "removed": true,
+   "removed_at": "2026-12-19T21:40:58+05:30",
    "screen": "AUDI07",
    "start": "2026-12-19T23:00:00+05:30",
    "subs": "",
    "tags": [],
    "time": "11:00 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-17T09:10:55+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-17T09:10:55+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18131/20261219"
   },
@@ -14909,5 +14907,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18189/20261227"
   }
  },
- "_updated": "2026-12-19T21:31:26+05:30"
+ "_updated": "2026-12-19T21:40:58+05:30"
 }

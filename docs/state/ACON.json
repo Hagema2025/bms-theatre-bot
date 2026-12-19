@@ -540,7 +540,7 @@
      ],
      "price": 240.0,
      "reopened_at": "2026-12-19T14:50:59+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-19T14:50:59+05:30"
     },
@@ -557,7 +557,7 @@
      ],
      "price": 90.0,
      "reopened_at": "2026-12-19T14:50:59+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3",
      "status_changed_at": "2026-12-19T14:50:59+05:30"
     }
@@ -1414,6 +1414,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526287-1796383609",
+   "removed": true,
+   "removed_at": "2026-12-19T17:01:33+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-19T16:35:00+05:30",
    "subs": "",
@@ -1421,16 +1423,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "04:35 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "PEARL": "2026-12-14T22:01:18+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-14T22:01:18+05:30"
-    }
-   ],
    "trailer": "https://m.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/ACON/49387/20261219"
   },
@@ -5908,5 +5900,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/ACON/49467/20261223"
   }
  },
- "_updated": "2026-12-19T16:41:11+05:30"
+ "_updated": "2026-12-19T17:01:33+05:30"
 }

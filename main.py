@@ -67,6 +67,7 @@ from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 import re
 from html.parser import HTMLParser
+from urllib.parse import urljoin
 
 from curl_cffi import requests as bms_req
 
@@ -1618,6 +1619,7 @@ class MovieLinks(HTMLParser):
     def __init__(self):
         super().__init__()
         self.movies = {}
+        self.urls = {}
         self.current = None
 
     def handle_starttag(self, tag, attrs):
@@ -1625,6 +1627,8 @@ class MovieLinks(HTMLParser):
             href = dict(attrs).get("href") or ""
             match = re.search(r"/(?:movies|buytickets)/(?:[^/?#]+/){1,3}(ET\d+)(?:[/?#-]|$)", href, re.I)
             self.current = match.group(1).upper() if match else None
+            if self.current:
+                self.urls[self.current] = urljoin("https://in.bookmyshow.com/", href)
 
     def handle_data(self, data):
         if self.current and data.strip():
@@ -1636,24 +1640,66 @@ class MovieLinks(HTMLParser):
 
 
 def refresh_movie_catalog():
+    from check_chennai_movies import upcoming_discovery, summarize, URL
+    path = os.path.join(STATE_DIR, "..", "movies.json")
+    old = read_json(path, {})
+    updated = parse_iso(old.get("updated"))
+    now = datetime.now(IST)
+    if updated and now - updated < timedelta(hours=12) and old.get("catalog_version") == 2:
+        return
+    previous = {m.get("code"): m for m in old.get("movies", []) if isinstance(m, dict) and m.get("code")}
     movies = {}
-    for section in ("movies", "upcoming-movies"):
+    try:
+        response = bms_req.get(URL, impersonate="chrome", cookies={"Rgn": "Code=CHEN|text=Chennai"}, timeout=25)
+        response.raise_for_status()
+        quick = response.json()["moviesData"]["BookMyShow"]
+        for event in summarize(quick.get("arrEvents") or []):
+            code = event.get("code")
+            if not code:
+                continue
+            variants = event["variants"]
+            dates = sorted(v["event_date"] for v in variants if v.get("event_date"))
+            movies[code] = {"code": code, "title": event["title"], "status": "now_showing",
+                            "languages": sorted({v["language"] for v in variants if v.get("language")}),
+                            "release_date": dates[0] if dates else None}
+    except Exception as exc:
+        logging.warning("Quickbook catalog unavailable: %s", type(exc).__name__)
+    for language in ("Tamil", "English", "Hindi", "Telugu", "Malayalam", "Kannada"):
+        for item in upcoming_discovery([language], verbose=False):
+            match = re.search(r"/((?:ET)\d+)(?:[/?#]|$)", item["url"], re.I)
+            if not match:
+                continue
+            code = match.group(1).upper()
+            movie = movies.setdefault(code, {"code": code, "title": item["title"], "url": item["url"],
+                                             "status": "upcoming", "languages": []})
+            movie["languages"] = sorted(set(movie["languages"] + [language]))
+    if not movies:
+        return
+    # Spread detail requests across runs and retain previously discovered dates.
+    lookups = 0
+    for code, movie in movies.items():
+        prior = previous.get(code, {})
+        for key in ("release_date", "release_year", "date_checked"):
+            if prior.get(key) and not movie.get(key):
+                movie[key] = prior[key]
+        if movie.get("status") == "now_showing" or movie.get("date_checked") or lookups >= 100:
+            continue
         try:
-            response = bms_req.get(f"https://in.bookmyshow.com/explore/{section}-chennai",
-                                   headers=BMS_HEADERS, impersonate="chrome", timeout=15)
+            url = movie.get("url") or f"https://in.bookmyshow.com/movies/chennai/movie/{code}"
+            response = bms_req.get(url, impersonate="chrome", timeout=12)
             response.raise_for_status()
-            parser = MovieLinks()
-            parser.feed(response.text)
-            for code, title in parser.movies.items():
-                if code not in movies:
-                    movies[code] = {"title": title, "status": "now_showing" if section == "movies" else "upcoming"}
+            match = re.search(r'"datePublished"\s*:\s*"(\d{4})(-\d{2}-\d{2})?"', response.text)
+            if match:
+                movie["release_year"] = match.group(1)
+                if match.group(2):
+                    movie["release_date"] = match.group(0).split('"')[-2]
+            movie["date_checked"] = now.isoformat(timespec="seconds")
         except Exception as exc:
-            logging.warning("Movie catalog %s unavailable: %s", section, type(exc).__name__)
-    if movies:
-        path = os.path.join(STATE_DIR, "..", "movies.json")
-        titles = sorted(movies.values(), key=lambda m: m["title"].casefold())
-        if read_json(path, {}).get("movies") != titles:
-            write_json(path, {"movies": titles, "updated": datetime.now(IST).isoformat(timespec="seconds")})
+            logging.warning("Release date %s unavailable: %s", code, type(exc).__name__)
+        lookups += 1
+        time.sleep(0.15)
+    titles = sorted(movies.values(), key=lambda m: (m.get("release_date") or m.get("release_year") or "9999", m["title"].casefold()))
+    write_json(path, {"catalog_version": 2, "movies": titles, "updated": now.isoformat(timespec="seconds")})
 
 
 if __name__ == "__main__":

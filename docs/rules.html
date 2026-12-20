@@ -337,7 +337,8 @@ async function loadThreads() {
 const uniq = f => [...new Set(shows.map(x => String(f(x) || "").trim()).filter(Boolean))].sort((a, b) => a.localeCompare(b));
 async function loadMovieCatalog() {
   try {
-    const r = await fetch(`${RAW}/data/docs/movies.json?t=${Date.now()}`, { cache: "no-store" });
+    let r = await fetch(`${RAW}/data/docs/movies.json?t=${Date.now()}`, { cache: "no-store" });
+    if (!r.ok) r = await fetch(`${RAW}/main/docs/movies.json?t=${Date.now()}`, { cache: "no-store" });
     if (r.ok) {
       const j = await r.json(); catalogMovies = Array.isArray(j.movies) ? j.movies.map(x => typeof x === "string" ? {title:x,status:"unknown"} : x).filter(x => x && typeof x.title === "string") : [];
       if (draft && $("movie-picker")) $("movie-picker").innerHTML = movieOptions().groups;
@@ -628,11 +629,23 @@ function openMatches(i) {
 const chip = (g, val, label, on) => `<button type="button" class="chip" data-g="${g}" data-val="${esc(val)}" aria-pressed="${on}">${esc(label)}</button>`;
 function movieOptions() {
   const catalog = new Map(catalogMovies.map(m => [m.title.toLowerCase(), m]));
-  for (const title of uniq(x => x.s.movie)) if (!catalog.has(title.toLowerCase())) catalog.set(title.toLowerCase(), {title,status:"now_showing"});
-  const movies = [...catalog.values()].sort((a,b) => a.title.localeCompare(b.title));
+  for (const x of shows) {
+    const title = x.s.movie; if (!title) continue;
+    const key = title.toLowerCase();
+    if (!catalog.has(key)) catalog.set(key, {title,status:"now_showing",languages:[]});
+    const entry = catalog.get(key);
+    if (x.s.language) entry.languages = [...new Set([...(entry.languages || []), x.s.language])];
+  }
+  const lang = $("movie-language-filter")?.value || "";
+  const movies = [...catalog.values()].filter(m => !lang || (m.languages || []).some(l => l.toLowerCase() === lang.toLowerCase()));
+  const dateKey = m => m.release_date || (m.release_year ? `${m.release_year}-99-99` : "9999-99-99");
+  movies.sort((a,b) => (a.status === "upcoming" && b.status === "upcoming" ? dateKey(a).localeCompare(dateKey(b)) : 0) || a.title.localeCompare(b.title));
   const movieGroups = [["now_showing","Now showing"],["upcoming","Upcoming"],["unknown","Other listings"]].map(([status,label]) => {
     const items = movies.filter(m => m.status === status);
-    return items.length ? `<optgroup label="${label}">${items.map(m => `<option value="${esc(m.title)}">${esc(m.title)}${m.release_date ? ` · ${esc(m.release_date)}` : ""}</option>`).join("")}</optgroup>` : "";
+    return items.length ? `<optgroup label="${label}">${items.map(m => {
+      const info = status === "upcoming" ? (m.release_date || (m.release_year ? `${m.release_year}, tentative` : "Date unknown")) : (m.languages || []).join(", ") || "Language unknown";
+      return `<option value="${esc(m.title)}">${esc(m.title)} (${esc(info)})</option>`;
+    }).join("")}</optgroup>` : "";
   }).join("");
   return { movies, groups: '<option value="">Add a Chennai movie</option>' + movieGroups };
 }
@@ -647,6 +660,7 @@ function openEditor(r, isNew) {
     <div class="f"><span class="lbl">Theatres</span><p class="hint">Leave all unselected to cover every theatre.</p>
       <div class="chips">${Object.entries(THEATRES).map(([c, n]) => chip("venues", c, n, d.venues.includes(c))).join("")}</div></div>
     <div class="f"><label for="f-movie">Movie name contains</label><p class="hint">Works for movies that are not listed yet. Leave empty for any movie.</p>
+      <select id="movie-language-filter" aria-label="Filter movie picker by language" style="width:100%;padding:10px;margin-bottom:8px;background:#13294a;color:white;border-radius:10px"><option value="">All movie languages</option>${BASE_LANGS.map(l=>`<option value="${esc(l)}">${esc(l)}</option>`).join("")}</select>
       <select id="movie-picker" aria-label="Add a listed movie" style="width:100%;padding:10px;margin-bottom:8px;background:#13294a;color:white;border-radius:10px">${groups}</select>
       <div id="movie-selected" class="chips"></div>
       <input type="text" id="f-movie" list="movie-list" value="${esc(d.movie)}" placeholder="Example: Leo">
@@ -866,6 +880,9 @@ document.addEventListener("click", e => {
   }
 });
 document.addEventListener("change", e => {
+  if (draft && e.target.id === "movie-language-filter") {
+    $("movie-picker").innerHTML = movieOptions().groups; return;
+  }
   if (draft && e.target.id === "movie-picker" && e.target.value) {
     draft.movies = [...new Set([...(draft.movies || []), e.target.value])];
     e.target.value = ""; renderMovieSelection(); preview(); return;

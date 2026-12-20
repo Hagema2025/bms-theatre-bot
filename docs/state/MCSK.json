@@ -528,7 +528,7 @@
       ]
      ],
      "price": 223.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-20T13:10:57+05:30"
     },
@@ -557,7 +557,7 @@
      ],
      "price": 94.35,
      "reopened_at": "2026-12-18T02:01:12+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-20T17:41:07+05:30"
     }
@@ -1987,6 +1987,98 @@
    "time": "10:30 PM",
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/MCSK/17778/20261220"
+  },
+  "17852": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-20T17:50:59+05:30",
+     "price": 183.8,
+     "soon_alerted": true,
+     "status": "3"
+    },
+    "SPECIAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-20T17:50:59+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-20T20:15:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-20T17:50:59+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1795770117",
+   "screen": "SCREEN 4",
+   "start": "2026-12-20T19:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SPECIAL": "2026-12-20T17:50:59+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-20T17:50:59+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MCSK/17852/20261220"
+  },
+  "17853": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-20T17:50:59+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "SPECIAL": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-20T17:50:59+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-20T23:15:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-20T17:50:59+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1795770117",
+   "screen": "SCREEN 4",
+   "start": "2026-12-20T22:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SPECIAL": "2026-12-20T17:50:59+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-20T17:50:59+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MCSK/17853/20261220"
   }
  },
  "20261221": {
@@ -4889,5 +4981,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/MCSK/17850/20261223"
   }
  },
- "_updated": "2026-12-20T17:41:07+05:30"
+ "_updated": "2026-12-20T17:50:59+05:30"
 }

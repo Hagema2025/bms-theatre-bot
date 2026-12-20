@@ -1308,9 +1308,19 @@
     "PEARL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-14T22:01:18+05:30",
+     "history": [
+      [
+       "2026-12-20T21:01:15+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.0,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-20T21:01:15+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-20T21:01:15+05:30"
     }
    },
    "cutoff": "2026-12-20T22:00:00+05:30",
@@ -1922,7 +1932,7 @@
       ]
      ],
      "price": 210.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3",
      "status_changed_at": "2026-12-20T16:31:32+05:30"
     },
@@ -2149,9 +2159,19 @@
     "PEARL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-20T16:20:55+05:30",
+     "history": [
+      [
+       "2026-12-20T21:01:15+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.0,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-20T21:01:15+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-20T21:01:15+05:30"
     }
    },
    "cutoff": "2026-12-20T22:45:00+05:30",
@@ -4603,5 +4623,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/ACON/49467/20261223"
   }
  },
- "_updated": "2026-12-20T20:31:43+05:30"
+ "_updated": "2026-12-20T21:01:15+05:30"
 }

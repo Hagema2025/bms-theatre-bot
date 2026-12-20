@@ -1041,7 +1041,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-12T00:01:14+05:30",
      "price": 211.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -3206,6 +3206,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-20T16:10:59+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-20T18:31:28+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2026-12-20T21:10:00+05:30",
@@ -3225,6 +3232,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "09:00 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2026-12-20T18:31:28+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-20T18:31:28+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/244522/20261220"
   },
@@ -3651,9 +3668,16 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-20T15:31:30+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "2",
+     "first_seen_time": "2026-12-20T18:31:28+05:30",
+     "price": 57.98,
+     "soon_alerted": true,
+     "status": "2"
     }
    },
    "cutoff": "2026-12-20T20:40:00+05:30",
@@ -3673,6 +3697,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "08:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2026-12-20T18:31:28+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-20T18:31:28+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/244572/20261220"
   },
@@ -17200,5 +17234,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/MAYJ/244977/20261227"
   }
  },
- "_updated": "2026-12-20T18:21:01+05:30"
+ "_updated": "2026-12-20T18:31:28+05:30"
 }

@@ -62,7 +62,7 @@ def save_response_json(directory, filename, data):
     print(f"  Saved raw JSON: {path.resolve()}")
 
 
-def upcoming_discovery(languages=None, max_pages=20, verbose=True, dump_dir=None):
+def upcoming_discovery(languages=None, max_pages=20, verbose=True, dump_dir=None, strict=False, raw_pages=None):
     url = "https://in.bookmyshow.com/api/explore/v1/discover/upcoming-movies-chennai"
     headers = {
         "Referer": "https://in.bookmyshow.com/explore/upcoming-movies-chennai?referrerBase=movies",
@@ -82,6 +82,8 @@ def upcoming_discovery(languages=None, max_pages=20, verbose=True, dump_dir=None
                 print(f"Upcoming discovery: HTTP {response.status_code}")
             response.raise_for_status()
             data = response.json()
+            if raw_pages is not None:
+                raw_pages.append(data)
             language_label = "-".join(lang.strip().lower() for lang in (languages or []) if lang.strip()) or "all"
             save_response_json(dump_dir, f"upcoming_{language_label}_page_{page}.json", data)
             before = len(movies)
@@ -93,8 +95,13 @@ def upcoming_discovery(languages=None, max_pages=20, verbose=True, dump_dir=None
             if not scroll_id or not page_id or len(movies) == before:
                 break
             params.update(scrollId=scroll_id, pageId=page_id)
+        else:
+            if strict:
+                raise RuntimeError(f"Discovery reached the {max_pages}-page limit")
         return list(movies.values())
     except Exception as exc:
+        if strict:
+            raise RuntimeError(f"Upcoming discovery failed for {languages or 'all'}: {exc}") from exc
         print(f"Upcoming discovery failed: {type(exc).__name__}")
         return list(movies.values())
 

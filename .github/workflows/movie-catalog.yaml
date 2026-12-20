@@ -41,7 +41,7 @@ jobs:
           git config user.name bms-bot
           git config user.email bms-bot@users.noreply.github.com
           test -f docs/movies.json || exit 1
-          git add docs/movies.json
+          git add docs/movies.json docs/chennai-upcoming-raw.json
           git diff --cached --quiet && exit 0
           git commit -m "Update Chennai movie catalog"
           for i in 1 2 3; do

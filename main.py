@@ -1645,11 +1645,14 @@ def refresh_movie_catalog():
     old = read_json(path, {})
     updated = parse_iso(old.get("updated"))
     now = datetime.now(IST)
-    if (updated and now - updated < timedelta(hours=12) and old.get("catalog_version") == 3
+    if (updated and now - updated < timedelta(hours=12) and old.get("catalog_version") == 5
+            and os.path.exists(os.path.join(STATE_DIR, "..", "chennai-upcoming-raw.json"))
+            and not old.get("failed_languages") and old.get("quickbook_available")
             and any(m.get("status") == "upcoming" for m in old.get("movies", []) if isinstance(m, dict))):
         return
     previous = {m.get("code"): m for m in old.get("movies", []) if isinstance(m, dict) and m.get("code")}
     movies = {}
+    quick_ok = False
     logging.info("Fetching Chennai current and upcoming movie listings")
     try:
         response = bms_req.get(URL, impersonate="chrome", cookies={"Rgn": "Code=CHEN|text=Chennai"}, timeout=25)
@@ -1664,53 +1667,42 @@ def refresh_movie_catalog():
             movies[code] = {"code": code, "title": event["title"], "status": "now_showing",
                             "languages": sorted({v["language"] for v in variants if v.get("language")}),
                             "listed_show_date": dates[0] if dates else None}
+        quick_ok = True
     except Exception as exc:
         logging.warning("Quickbook catalog unavailable: %s", type(exc).__name__)
-    discovery_count = 0
-    for language in ("Tamil", "English", "Hindi", "Telugu", "Malayalam", "Kannada"):
-        logging.info("Fetching upcoming movies: %s", language)
-        for item in upcoming_discovery([language], verbose=False):
-            match = re.search(r"/((?:ET)\d+)(?:[/?#]|$)", item["url"], re.I)
-            if not match:
-                continue
-            discovery_count += 1
-            code = match.group(1).upper()
-            movie = movies.setdefault(code, {"code": code, "title": item["title"], "url": item["url"],
-                                             "status": "upcoming", "languages": []})
-            movie["languages"] = sorted(set(movie["languages"] + [language]))
-            for key in ("release_date", "release_month", "release_year"):
-                if item.get(key):
-                    movie[key] = item[key]
-    if not discovery_count:
+        for code, prior in previous.items():
+            if prior.get("status") == "now_showing":
+                movies[code] = dict(prior)
+    logging.info("Fetching upcoming movies for all languages")
+    raw_pages = []
+    items = upcoming_discovery(max_pages=100, verbose=False, strict=True, raw_pages=raw_pages)
+    if not items:
         raise RuntimeError("Upcoming discovery returned no movie links; keeping the previous catalog")
-    # Spread detail requests across runs and retain previously discovered dates.
-    lookups = 0
-    logging.info("Checking release dates for upcoming movies (up to 100 requests)")
+    for item in items:
+        match = re.search(r"/(ET\d+)(?:[/?#]|$)", item["url"], re.I)
+        if not match:
+            continue
+        code = match.group(1).upper()
+        movie = movies.setdefault(code, {"code": code, "title": item["title"], "url": item["url"],
+                                         "status": "upcoming", "languages": []})
+        if item.get("language"):
+            movie["languages"] = sorted(set(movie["languages"] + [item["language"].title()]))
+        for key in ("release_date", "release_month", "release_year"):
+            if item.get(key):
+                movie[key] = item[key]
+    # Dates from discovery poster URLs need no additional movie-page requests.
     for code, movie in movies.items():
         prior = previous.get(code, {})
-        for key in ("release_date", "release_month", "release_year", "date_checked"):
-            if prior.get(key) and not movie.get(key):
-                movie[key] = prior[key]
-        if movie.get("status") == "now_showing" or any(movie.get(k) for k in ("release_date", "release_month", "release_year", "date_checked")) or lookups >= 100:
-            continue
-        try:
-            url = movie.get("url") or f"https://in.bookmyshow.com/movies/chennai/movie/{code}"
-            response = bms_req.get(url, impersonate="chrome", timeout=12)
-            response.raise_for_status()
-            match = re.search(r'"datePublished"\s*:\s*"(\d{4})(-\d{2}-\d{2})?"', response.text)
-            if match:
-                movie["release_year"] = match.group(1)
-                if match.group(2):
-                    movie["release_date"] = match.group(0).split('"')[-2]
-            movie["date_checked"] = now.isoformat(timespec="seconds")
-        except Exception as exc:
-            logging.warning("Release date %s unavailable: %s", code, type(exc).__name__)
-        lookups += 1
-        if lookups % 10 == 0:
-            logging.info("Release date lookups completed: %s", lookups)
-        time.sleep(0.15)
-    titles = sorted(movies.values(), key=lambda m: (m.get("release_date") or m.get("release_year") or "9999", m["title"].casefold()))
-    write_json(path, {"catalog_version": 3, "movies": titles, "updated": now.isoformat(timespec="seconds")})
+        if not any(movie.get(key) for key in ("release_date", "release_month", "release_year")):
+            for key in ("release_date", "release_month", "release_year"):
+                if prior.get(key):
+                    movie[key] = prior[key]
+    titles = sorted(movies.values(), key=lambda m: (m.get("release_date") or m.get("release_month") or m.get("release_year") or "9999", m["title"].casefold()))
+    raw_path = os.path.join(STATE_DIR, "..", "chennai-upcoming-raw.json")
+    write_json(raw_path, {"fetched_at": now.isoformat(timespec="seconds"), "pages": raw_pages})
+    write_json(path, {"catalog_version": 5, "movies": titles, "updated": now.isoformat(timespec="seconds"),
+                      "quickbook_available": quick_ok})
+    logging.info("Saved %s raw upcoming pages", len(raw_pages))
     logging.info("Movie catalog saved: %s titles, %s upcoming", len(titles),
                  sum(m.get("status") == "upcoming" for m in titles))
 

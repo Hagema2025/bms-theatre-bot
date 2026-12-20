@@ -1650,6 +1650,7 @@ def refresh_movie_catalog():
         return
     previous = {m.get("code"): m for m in old.get("movies", []) if isinstance(m, dict) and m.get("code")}
     movies = {}
+    logging.info("Fetching Chennai current and upcoming movie listings")
     try:
         response = bms_req.get(URL, impersonate="chrome", cookies={"Rgn": "Code=CHEN|text=Chennai"}, timeout=25)
         response.raise_for_status()
@@ -1667,6 +1668,7 @@ def refresh_movie_catalog():
         logging.warning("Quickbook catalog unavailable: %s", type(exc).__name__)
     discovery_count = 0
     for language in ("Tamil", "English", "Hindi", "Telugu", "Malayalam", "Kannada"):
+        logging.info("Fetching upcoming movies: %s", language)
         for item in upcoming_discovery([language], verbose=False):
             match = re.search(r"/((?:ET)\d+)(?:[/?#]|$)", item["url"], re.I)
             if not match:
@@ -1680,6 +1682,7 @@ def refresh_movie_catalog():
         raise RuntimeError("Upcoming discovery returned no movie links; keeping the previous catalog")
     # Spread detail requests across runs and retain previously discovered dates.
     lookups = 0
+    logging.info("Checking release dates for upcoming movies (up to 100 requests)")
     for code, movie in movies.items():
         prior = previous.get(code, {})
         for key in ("release_date", "release_year", "date_checked"):
@@ -1700,6 +1703,8 @@ def refresh_movie_catalog():
         except Exception as exc:
             logging.warning("Release date %s unavailable: %s", code, type(exc).__name__)
         lookups += 1
+        if lookups % 10 == 0:
+            logging.info("Release date lookups completed: %s", lookups)
         time.sleep(0.15)
     titles = sorted(movies.values(), key=lambda m: (m.get("release_date") or m.get("release_year") or "9999", m["title"].casefold()))
     write_json(path, {"catalog_version": 2, "movies": titles, "updated": now.isoformat(timespec="seconds")})

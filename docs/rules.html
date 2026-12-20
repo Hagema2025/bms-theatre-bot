@@ -637,7 +637,7 @@ function movieOptions() {
     if (x.s.language) entry.languages = [...new Set([...(entry.languages || []), x.s.language])];
   }
   const lang = $("movie-language-filter")?.value || "";
-  const movies = [...catalog.values()].filter(m => !lang || (m.languages || []).some(l => l.toLowerCase() === lang.toLowerCase()));
+  const movies = [...catalog.values()].filter(m => m.status !== "upcoming" || !lang || (m.languages || []).some(l => l.toLowerCase() === lang.toLowerCase()));
   const dateKey = m => m.release_date || (m.release_year ? `${m.release_year}-99-99` : "9999-99-99");
   movies.sort((a,b) => (a.status === "upcoming" && b.status === "upcoming" ? dateKey(a).localeCompare(dateKey(b)) : 0) || a.title.localeCompare(b.title));
   const movieGroups = [["now_showing","Now showing"],["upcoming","Upcoming"],["unknown","Other listings"]].map(([status,label]) => {
@@ -660,7 +660,7 @@ function openEditor(r, isNew) {
     <div class="f"><span class="lbl">Theatres</span><p class="hint">Leave all unselected to cover every theatre.</p>
       <div class="chips">${Object.entries(THEATRES).map(([c, n]) => chip("venues", c, n, d.venues.includes(c))).join("")}</div></div>
     <div class="f"><label for="f-movie">Movie name contains</label><p class="hint">Works for movies that are not listed yet. Leave empty for any movie.</p>
-      <select id="movie-language-filter" aria-label="Filter movie picker by language" style="width:100%;padding:10px;margin-bottom:8px;background:#13294a;color:white;border-radius:10px"><option value="">All movie languages</option>${BASE_LANGS.map(l=>`<option value="${esc(l)}">${esc(l)}</option>`).join("")}</select>
+      <select id="movie-language-filter" aria-label="Filter upcoming movies by language" style="width:100%;padding:10px;margin-bottom:8px;background:#13294a;color:white;border-radius:10px"><option value="">All upcoming movie languages</option>${BASE_LANGS.map(l=>`<option value="${esc(l)}">${esc(l)}</option>`).join("")}</select>
       <select id="movie-picker" aria-label="Add a listed movie" style="width:100%;padding:10px;margin-bottom:8px;background:#13294a;color:white;border-radius:10px">${groups}</select>
       <div id="movie-selected" class="chips"></div>
       <input type="text" id="f-movie" list="movie-list" value="${esc(d.movie)}" placeholder="Example: Leo">

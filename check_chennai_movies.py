@@ -1,12 +1,23 @@
 """Inspect BookMyShow Quickbook's Chennai movie and premiere listings."""
 import json
 import argparse
+from pathlib import Path
 from curl_cffi import requests
 
 URL = "https://in.bookmyshow.com/serv/getData?cmd=QUICKBOOK&type=MT"
 
 
-def upcoming_discovery(languages=None, max_pages=20, verbose=True):
+def save_response_json(directory, filename, data):
+    if directory is None:
+        return
+    directory = Path(directory)
+    directory.mkdir(parents=True, exist_ok=True)
+    path = directory / filename
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"  Saved raw JSON: {path.resolve()}")
+
+
+def upcoming_discovery(languages=None, max_pages=20, verbose=True, dump_dir=None):
     url = "https://in.bookmyshow.com/api/explore/v1/discover/upcoming-movies-chennai"
     headers = {
         "Referer": "https://in.bookmyshow.com/explore/upcoming-movies-chennai?referrerBase=movies",
@@ -36,12 +47,14 @@ def upcoming_discovery(languages=None, max_pages=20, verbose=True):
             for child in widget.get("childWidgets") or []:
                 if isinstance(child, dict):
                     collect(child)
-        for _ in range(max_pages):
+        for page in range(1, max_pages + 1):
             response = requests.get(url, params=params, headers=headers, impersonate="chrome", timeout=25)
             if verbose:
                 print(f"Upcoming discovery: HTTP {response.status_code}")
             response.raise_for_status()
             data = response.json()
+            language_label = "-".join(lang.strip().lower() for lang in (languages or []) if lang.strip()) or "all"
+            save_response_json(dump_dir, f"upcoming_{language_label}_page_{page}.json", data)
             before = len(movies)
             for widget in data.get("listings") or []:
                 collect(widget)
@@ -77,9 +90,10 @@ def main():
     cli = argparse.ArgumentParser(description="Check Chennai movie listings")
     cli.add_argument("--languages", default="tamil|kannada|malayalam",
                      help="Pipe-separated languages, or 'all' for no filter")
+    cli.add_argument("--dump-dir", default="bms_raw_json", help="Folder for raw API JSON responses")
     args = cli.parse_args()
     languages = [] if args.languages.lower() == "all" else args.languages.split("|")
-    upcoming = upcoming_discovery(languages)
+    upcoming = upcoming_discovery(languages, dump_dir=args.dump_dir)
     print(f"\nUpcoming discovery movies ({len(upcoming)})")
     for movie in upcoming:
         print(f"  {movie['title']}")
@@ -91,7 +105,9 @@ def main():
                                 timeout=25)
         print(f"Quickbook: HTTP {response.status_code}")
         response.raise_for_status()
-        data = response.json()["moviesData"]["BookMyShow"]
+        raw = response.json()
+        save_response_json(args.dump_dir, "quickbook.json", raw)
+        data = raw["moviesData"]["BookMyShow"]
     except Exception as exc:
         print(f"Quickbook failed: {type(exc).__name__}: {exc}")
         return

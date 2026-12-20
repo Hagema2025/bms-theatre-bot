@@ -42,14 +42,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-20T12:40:58+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 210.98,
-     "reopened_at": "2026-12-18T16:50:57+05:30",
+     "reopened_at": "2026-12-20T12:40:58+05:30",
      "sold_out_at": "2026-12-18T17:20:59+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-18T17:20:59+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-20T12:40:58+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -2893,12 +2899,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-20T12:40:58+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 210.98,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-14T12:31:36+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-20T12:40:58+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -3927,21 +3939,13 @@
    "language": "Tamil",
    "movie": "Arivu",
    "poster": "arivu-et00526280-1794569873",
+   "removed": true,
+   "removed_at": "2026-12-20T12:40:58+05:30",
    "screen": "AUDI08",
    "start": "2026-12-20T12:15:00+05:30",
    "subs": "",
    "tags": [],
    "time": "12:15 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-15T18:40:57+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-15T18:40:57+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=v9Tg2zkl8co",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526280/CBMC/18042/20261220"
   },
@@ -4755,14 +4759,20 @@
        "s",
        "0",
        "2"
+      ],
+      [
+       "2026-12-20T12:40:58+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-20T12:21:18+05:30",
      "sold_out_at": "2026-12-20T12:10:59+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-20T12:21:18+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-20T12:40:58+05:30"
     }
    },
    "cutoff": "2026-12-20T21:00:00+05:30",
@@ -11736,5 +11746,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18189/20261227"
   }
  },
- "_updated": "2026-12-20T12:31:35+05:30"
+ "_updated": "2026-12-20T12:40:58+05:30"
 }

@@ -686,9 +686,19 @@
     "DIAMOND 3D": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-15T13:01:10+05:30",
+     "history": [
+      [
+       "2026-12-20T14:40:59+05:30",
+       "s",
+       "0",
+       "1"
+      ]
+     ],
      "price": 240.0,
+     "reopened_at": "2026-12-20T14:40:59+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "1",
+     "status_changed_at": "2026-12-20T14:40:59+05:30"
     },
     "PEARL 3D": {
      "first_seen_status": "0",
@@ -1110,14 +1120,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-20T14:40:59+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.0,
-     "reopened_at": "2026-12-20T14:01:15+05:30",
+     "reopened_at": "2026-12-20T14:40:59+05:30",
      "sold_out_at": "2026-12-20T14:31:29+05:30",
      "soon_alerted": true,
-     "status": "0",
-     "status_changed_at": "2026-12-20T14:31:29+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-20T14:40:59+05:30"
     }
    },
    "cutoff": "2026-12-20T15:45:00+05:30",
@@ -1542,6 +1558,8 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
+   "removed": true,
+   "removed_at": "2026-12-20T14:40:59+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-20T22:30:00+05:30",
    "subs": "",
@@ -1549,16 +1567,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "10:30 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "PEARL": "2026-12-14T22:01:18+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-14T22:01:18+05:30"
-    }
-   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/ACON/49402/20261220"
   },
@@ -1688,6 +1696,8 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
+   "removed": true,
+   "removed_at": "2026-12-20T14:40:59+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-20T19:50:00+05:30",
    "subs": "",
@@ -1695,16 +1705,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "07:50 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "PEARL": "2026-12-14T22:01:18+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-14T22:01:18+05:30"
-    }
-   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/ACON/49404/20261220"
   },
@@ -1805,7 +1805,7 @@
       ]
      ],
      "price": 210.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-16T20:11:02+05:30"
     },
@@ -1822,7 +1822,7 @@
      ],
      "price": 60.0,
      "reopened_at": "2026-12-19T14:50:59+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3",
      "status_changed_at": "2026-12-19T14:50:59+05:30"
     }
@@ -1913,6 +1913,102 @@
    ],
    "trailer": "https://m.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/ACON/49407/20261220"
+  },
+  "49468": {
+   "censor": "UA16+",
+   "classes": {
+    "DIAMOND": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-20T14:40:59+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PEARL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-20T14:40:59+05:30",
+     "price": 54.0,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-20T20:10:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-20T14:40:59+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1795770117",
+   "screen": "SCREEN 1",
+   "start": "2026-12-20T19:55:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "07:55 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "PEARL": "2026-12-20T14:40:59+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-20T14:40:59+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/ACON/49468/20261220"
+  },
+  "49469": {
+   "censor": "UA13+",
+   "classes": {
+    "DIAMOND 3D": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-20T14:40:59+05:30",
+     "price": 240.0,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PEARL 3D": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-20T14:40:59+05:30",
+     "price": 90.0,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-20T22:45:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-20T14:40:59+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "SCREEN 2",
+   "start": "2026-12-20T22:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "PEARL 3D": "2026-12-20T14:40:59+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-20T14:40:59+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/ACON/49469/20261220"
   }
  },
  "20261221": {
@@ -4300,5 +4396,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/ACON/49467/20261223"
   }
  },
- "_updated": "2026-12-20T14:31:29+05:30"
+ "_updated": "2026-12-20T14:40:59+05:30"
 }

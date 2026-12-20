@@ -1623,8 +1623,8 @@ class MovieLinks(HTMLParser):
     def handle_starttag(self, tag, attrs):
         if tag == "a":
             href = dict(attrs).get("href") or ""
-            match = re.search(r"/(?:movies/[^/]+/|buytickets/)([^/?]+).*?\b(ET\d+)\b", href, re.I)
-            self.current = match.group(2).upper() if match else None
+            match = re.search(r"/(?:movies|buytickets)/(?:[^/?#]+/){1,3}(ET\d+)(?:[/?#-]|$)", href, re.I)
+            self.current = match.group(1).upper() if match else None
 
     def handle_data(self, data):
         if self.current and data.strip():

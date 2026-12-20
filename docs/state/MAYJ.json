@@ -1976,6 +1976,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00439706-1796383342",
+   "removed": true,
+   "removed_at": "2026-12-20T22:01:11+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-20T23:30:00+05:30",
    "subs": "",
@@ -2336,7 +2338,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-13T18:31:23+05:30",
      "price": 219.2,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -2546,7 +2548,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-13T18:31:23+05:30",
      "price": 246.4,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -2787,8 +2789,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00439706-1796383342",
-   "removed": false,
-   "removed_at": "2026-12-14T15:01:16+05:30",
+   "removed": true,
+   "removed_at": "2026-12-20T22:01:11+05:30",
    "restored_at": "2026-12-18T22:40:59+05:30",
    "screen": "SCREEN 14",
    "start": "2026-12-20T23:35:00+05:30",
@@ -3314,7 +3316,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-20T21:50:55+05:30"
     }
@@ -4112,6 +4114,37 @@
    "time": "11:00 PM",
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/244983/20261220"
+  },
+  "244984": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-20T22:01:11+05:30",
+     "price": 183.8,
+     "soon_alerted": true,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-21T00:09:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-21T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-20T22:01:11+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1795770117",
+   "screen": "SCREEN 2",
+   "start": "2026-12-20T23:59:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "11:59 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/244984/20261220"
   }
  },
  "20261221": {
@@ -17421,5 +17454,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/MAYJ/244977/20261227"
   }
  },
- "_updated": "2026-12-20T21:50:55+05:30"
+ "_updated": "2026-12-20T22:01:11+05:30"
 }

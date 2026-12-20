@@ -729,13 +729,19 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-20T11:10:59+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 111.74,
      "reopened_at": "2026-12-13T12:10:54+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-20T10:01:19+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-20T11:10:59+05:30"
     }
    },
    "cutoff": "2026-12-20T12:50:00+05:30",
@@ -1459,12 +1465,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-20T11:10:59+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 233.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-16T18:51:00+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-20T11:10:59+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1925,7 +1937,7 @@
       ]
      ],
      "price": 233.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-10T12:50:49+05:30"
     },
@@ -2804,7 +2816,7 @@
       ]
      ],
      "price": 210.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-14T12:31:36+05:30"
     },
@@ -2821,7 +2833,7 @@
      ],
      "price": 61.74,
      "reopened_at": "2026-12-20T07:40:59+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3",
      "status_changed_at": "2026-12-20T07:40:59+05:30"
     }
@@ -4552,13 +4564,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-20T11:10:59+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-20T08:50:59+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-20T10:50:58+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-20T11:10:59+05:30"
     }
    },
    "cutoff": "2026-12-20T21:00:00+05:30",
@@ -6258,6 +6276,13 @@
    "language": "Tamil",
    "movie": "Makkal Kaavalan",
    "poster": "makkal-kaavalan-et00519986-1796282982",
+   "removed": true,
+   "removed_at": "2026-12-20T11:10:59+05:30",
+   "rescheduled_to": {
+    "date": "20261221",
+    "session": "18201",
+    "time": "05:05 PM"
+   },
    "screen": "AUDI02",
    "start": "2026-12-21T17:05:00+05:30",
    "subs": "",
@@ -6423,6 +6448,8 @@
    "language": "Tamil",
    "movie": "AOT - Aakasamlo Oka Tara",
    "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "removed": true,
+   "removed_at": "2026-12-20T11:10:59+05:30",
    "screen": "AUDI08",
    "start": "2026-12-21T14:55:00+05:30",
    "subs": "",
@@ -6449,7 +6476,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-21T18:30:00+05:30",
+   "cutoff": "2026-12-21T18:25:00+05:30",
    "dimension": "2D",
    "duration": 195,
    "end": "2026-12-22T00:30:00+05:30",
@@ -6460,10 +6487,17 @@
    "movie": "Ramayana",
    "poster": "namit-malhotra-s-ramayana-et00518313-1792999979",
    "screen": "AUDI08",
-   "start": "2026-12-21T18:15:00+05:30",
+   "start": "2026-12-21T18:10:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "06:15 PM",
+   "time": "06:10 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-20T11:10:59+05:30",
+     "new": "06:10 PM",
+     "old": "06:15 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518313/CBMC/18110/20261221"
   },
@@ -6495,6 +6529,8 @@
    "language": "Tamil",
    "movie": "Train",
    "poster": "train-et00522201-1791948883",
+   "removed": true,
+   "removed_at": "2026-12-20T11:10:59+05:30",
    "screen": "AUDI08",
    "start": "2026-12-21T22:10:00+05:30",
    "subs": "",
@@ -6756,6 +6792,263 @@
    "time": "09:45 AM",
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/18164/20261221"
+  },
+  "18199": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 260.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 111.74,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-21T18:45:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2026-12-22T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-20T11:10:59+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "AUDI01",
+   "start": "2026-12-21T18:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/18199/20261221"
+  },
+  "18201": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-21T17:20:00+05:30",
+   "dimension": "2D",
+   "duration": 146,
+   "end": "2026-12-22T00:30:00+05:30",
+   "event_code": "ET00519986",
+   "first_seen": "2026-12-20T11:10:59+05:30",
+   "genre": "Action,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Makkal Kaavalan",
+   "poster": "makkal-kaavalan-et00519986-1796282982",
+   "rescheduled_from": {
+    "date": "20261221",
+    "session": "18105",
+    "time": "05:05 PM"
+   },
+   "screen": "AUDI02",
+   "start": "2026-12-21T17:05:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "05:05 PM",
+   "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/18201/20261221"
+  },
+  "18202": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-21T15:10:00+05:30",
+   "dimension": "2D",
+   "duration": 151,
+   "end": "2026-12-22T00:30:00+05:30",
+   "event_code": "ET00508619",
+   "first_seen": "2026-12-20T11:10:59+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Hindi",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00508619-1796383957",
+   "screen": "AUDI08",
+   "start": "2026-12-21T14:55:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "02:55 PM",
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00508619/CBMC/18202/20261221"
+  },
+  "18203": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-21T22:20:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-22T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-20T11:10:59+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1795770117",
+   "screen": "AUDI08",
+   "start": "2026-12-21T22:05:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:05 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18203/20261221"
+  },
+  "18211": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 260.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 111.74,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-21T22:00:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2026-12-22T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-20T11:10:59+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "AUDI01",
+   "start": "2026-12-21T21:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/18211/20261221"
+  },
+  "18212": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 260.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 111.74,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-21T15:30:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2026-12-22T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-20T11:10:59+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "AUDI01",
+   "start": "2026-12-21T15:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/18212/20261221"
+  },
+  "18213": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 260.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 111.74,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-21T12:15:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2026-12-22T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-20T11:10:59+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "AUDI01",
+   "start": "2026-12-21T12:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/18213/20261221"
   }
  },
  "20261222": {
@@ -7932,6 +8225,8 @@
    "language": "Tamil",
    "movie": "AOT - Aakasamlo Oka Tara",
    "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "removed": true,
+   "removed_at": "2026-12-20T11:10:59+05:30",
    "screen": "AUDI08",
    "start": "2026-12-22T14:55:00+05:30",
    "subs": "",
@@ -7958,7 +8253,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-22T18:30:00+05:30",
+   "cutoff": "2026-12-22T18:25:00+05:30",
    "dimension": "2D",
    "duration": 195,
    "end": "2026-12-23T00:30:00+05:30",
@@ -7969,10 +8264,17 @@
    "movie": "Ramayana",
    "poster": "namit-malhotra-s-ramayana-et00518313-1792999979",
    "screen": "AUDI08",
-   "start": "2026-12-22T18:15:00+05:30",
+   "start": "2026-12-22T18:10:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "06:15 PM",
+   "time": "06:10 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-20T11:10:59+05:30",
+     "new": "06:10 PM",
+     "old": "06:15 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518313/CBMC/18152/20261222"
   },
@@ -8004,6 +8306,8 @@
    "language": "Tamil",
    "movie": "Train",
    "poster": "train-et00522201-1791948883",
+   "removed": true,
+   "removed_at": "2026-12-20T11:10:59+05:30",
    "screen": "AUDI08",
    "start": "2026-12-22T22:10:00+05:30",
    "subs": "",
@@ -8050,6 +8354,78 @@
    "time": "09:45 AM",
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/18165/20261222"
+  },
+  "18206": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-22T22:20:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-23T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-20T11:10:59+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1795770117",
+   "screen": "AUDI08",
+   "start": "2026-12-22T22:05:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:05 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18206/20261222"
+  },
+  "18209": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-22T15:10:00+05:30",
+   "dimension": "2D",
+   "duration": 151,
+   "end": "2026-12-23T00:30:00+05:30",
+   "event_code": "ET00508619",
+   "first_seen": "2026-12-20T11:10:59+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Hindi",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00508619-1796383957",
+   "screen": "AUDI08",
+   "start": "2026-12-22T14:55:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "02:55 PM",
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00508619/CBMC/18209/20261222"
   }
  },
  "20261223": {
@@ -9236,6 +9612,8 @@
    "language": "Tamil",
    "movie": "AOT - Aakasamlo Oka Tara",
    "poster": "aot--aakasamlo-oka-tara-et00526277-1795410472",
+   "removed": true,
+   "removed_at": "2026-12-20T11:10:59+05:30",
    "screen": "AUDI08",
    "start": "2026-12-23T14:55:00+05:30",
    "subs": "",
@@ -9262,7 +9640,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-23T18:30:00+05:30",
+   "cutoff": "2026-12-23T18:25:00+05:30",
    "dimension": "2D",
    "duration": 195,
    "end": "2026-12-24T00:30:00+05:30",
@@ -9273,10 +9651,17 @@
    "movie": "Ramayana",
    "poster": "namit-malhotra-s-ramayana-et00518313-1792999979",
    "screen": "AUDI08",
-   "start": "2026-12-23T18:15:00+05:30",
+   "start": "2026-12-23T18:10:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "06:15 PM",
+   "time": "06:10 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-20T11:10:59+05:30",
+     "new": "06:10 PM",
+     "old": "06:15 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518313/CBMC/18161/20261223"
   },
@@ -9308,6 +9693,8 @@
    "language": "Tamil",
    "movie": "Train",
    "poster": "train-et00522201-1791948883",
+   "removed": true,
+   "removed_at": "2026-12-20T11:10:59+05:30",
    "screen": "AUDI08",
    "start": "2026-12-23T22:10:00+05:30",
    "subs": "",
@@ -9354,6 +9741,78 @@
    "time": "09:45 AM",
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/18166/20261223"
+  },
+  "18205": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-23T22:20:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-24T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-20T11:10:59+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1795770117",
+   "screen": "AUDI08",
+   "start": "2026-12-23T22:05:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:05 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18205/20261223"
+  },
+  "18210": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-20T11:10:59+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-23T15:10:00+05:30",
+   "dimension": "2D",
+   "duration": 151,
+   "end": "2026-12-24T00:30:00+05:30",
+   "event_code": "ET00508619",
+   "first_seen": "2026-12-20T11:10:59+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Hindi",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00508619-1796383957",
+   "screen": "AUDI08",
+   "start": "2026-12-23T14:55:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "02:55 PM",
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00508619/CBMC/18210/20261223"
   }
  },
  "20261224": {
@@ -10276,5 +10735,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18189/20261227"
   }
  },
- "_updated": "2026-12-20T11:01:16+05:30"
+ "_updated": "2026-12-20T11:10:59+05:30"
 }

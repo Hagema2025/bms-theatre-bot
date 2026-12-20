@@ -1644,12 +1644,14 @@ def refresh_movie_catalog():
             response.raise_for_status()
             parser = MovieLinks()
             parser.feed(response.text)
-            movies.update(parser.movies)
+            for code, title in parser.movies.items():
+                if code not in movies:
+                    movies[code] = {"title": title, "status": "now_showing" if section == "movies" else "upcoming"}
         except Exception as exc:
             logging.warning("Movie catalog %s unavailable: %s", section, type(exc).__name__)
     if movies:
         path = os.path.join(STATE_DIR, "..", "movies.json")
-        titles = sorted(set(movies.values()), key=str.casefold)
+        titles = sorted(movies.values(), key=lambda m: m["title"].casefold())
         if read_json(path, {}).get("movies") != titles:
             write_json(path, {"movies": titles, "updated": datetime.now(IST).isoformat(timespec="seconds")})
 

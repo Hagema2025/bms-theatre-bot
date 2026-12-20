@@ -338,7 +338,7 @@ const uniq = f => [...new Set(shows.map(x => String(f(x) || "").trim()).filter(B
 async function loadMovieCatalog() {
   try {
     const r = await fetch(`${RAW}/data/docs/movies.json?t=${Date.now()}`, { cache: "no-store" });
-    if (r.ok) { const j = await r.json(); catalogMovies = Array.isArray(j.movies) ? j.movies.filter(x => typeof x === "string") : []; }
+    if (r.ok) { const j = await r.json(); catalogMovies = Array.isArray(j.movies) ? j.movies.map(x => typeof x === "string" ? {title:x,status:"unknown"} : x).filter(x => x && typeof x.title === "string") : []; }
   } catch {}
 }
 const priced = s => Object.entries(s.classes || {}).filter(([n, c]) => n && Number(c.price) > 0);
@@ -628,16 +628,22 @@ function openEditor(r, isNew) {
   $("ed-title").textContent = isNew ? "New rule" : "Edit rule";
   const d = draft;
   const langs = [...new Set([...BASE_LANGS, ...uniq(x => x.s.language), ...d.languages])];
-  const movies = [...new Set([...uniq(x => x.s.movie), ...catalogMovies])].sort((a,b) => a.localeCompare(b));
+  const catalog = new Map(catalogMovies.map(m => [m.title.toLowerCase(), m]));
+  for (const title of uniq(x => x.s.movie)) if (!catalog.has(title.toLowerCase())) catalog.set(title.toLowerCase(), {title,status:"now_showing"});
+  const movies = [...catalog.values()].sort((a,b) => a.title.localeCompare(b.title));
+  const movieGroups = [["now_showing","Now showing"],["upcoming","Upcoming"],["unknown","Other listings"]].map(([status,label]) => {
+    const items = movies.filter(m => m.status === status);
+    return items.length ? `<optgroup label="${label}">${items.map(m => `<option value="${esc(m.title)}">${esc(m.title)}${m.release_date ? ` · ${esc(m.release_date)}` : ""}</option>`).join("")}</optgroup>` : "";
+  }).join("");
   $("ed-body").innerHTML = `
     <div class="f"><label for="f-name">Rule name *</label><p class="hint">Required. Used as the Telegram thread name, so keep it unique.</p><input type="text" id="f-name" maxlength="100" value="${esc(d.name)}" placeholder="Example: Leo Tamil weekend evenings"></div>
     <div class="f"><span class="lbl">Theatres</span><p class="hint">Leave all unselected to cover every theatre.</p>
       <div class="chips">${Object.entries(THEATRES).map(([c, n]) => chip("venues", c, n, d.venues.includes(c))).join("")}</div></div>
     <div class="f"><label for="f-movie">Movie name contains</label><p class="hint">Works for movies that are not listed yet. Leave empty for any movie.</p>
-      <select id="movie-picker" aria-label="Add a listed movie" style="width:100%;padding:10px;margin-bottom:8px;background:#13294a;color:white;border-radius:10px"><option value="">Add a Chennai movie</option>${movies.map(m => `<option value="${esc(m)}">${esc(m)}</option>`).join("")}</select>
+      <select id="movie-picker" aria-label="Add a listed movie" style="width:100%;padding:10px;margin-bottom:8px;background:#13294a;color:white;border-radius:10px"><option value="">Add a Chennai movie</option>${movieGroups}</select>
       <div id="movie-selected" class="chips"></div>
       <input type="text" id="f-movie" list="movie-list" value="${esc(d.movie)}" placeholder="Example: Leo">
-      <datalist id="movie-list">${movies.map(m => `<option value="${esc(m)}">`).join("")}</datalist></div>
+      <datalist id="movie-list">${movies.map(m => `<option value="${esc(m.title)}">`).join("")}</datalist></div>
     <div class="f"><span class="lbl">Languages</span><p class="hint">Leave all unselected to track every language.</p><div class="chips">${langs.map(l => chip("languages", l, l, d.languages.includes(l))).join("")}</div></div>
     <div class="f"><span class="lbl">Days of the week</span><p class="hint">Leave all unselected for every day.</p>
       <div class="chips" style="margin-bottom:8px"><button type="button" class="chip" data-dpreset="weekdays">Weekdays</button><button type="button" class="chip" data-dpreset="weekends">Weekends</button><button type="button" class="chip" data-dpreset="every">Every day</button></div>

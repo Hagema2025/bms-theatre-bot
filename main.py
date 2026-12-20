@@ -1645,7 +1645,8 @@ def refresh_movie_catalog():
     old = read_json(path, {})
     updated = parse_iso(old.get("updated"))
     now = datetime.now(IST)
-    if updated and now - updated < timedelta(hours=12) and old.get("catalog_version") == 2:
+    if (updated and now - updated < timedelta(hours=12) and old.get("catalog_version") == 2
+            and any(m.get("status") == "upcoming" for m in old.get("movies", []) if isinstance(m, dict))):
         return
     previous = {m.get("code"): m for m in old.get("movies", []) if isinstance(m, dict) and m.get("code")}
     movies = {}
@@ -1664,17 +1665,19 @@ def refresh_movie_catalog():
                             "release_date": dates[0] if dates else None}
     except Exception as exc:
         logging.warning("Quickbook catalog unavailable: %s", type(exc).__name__)
+    discovery_count = 0
     for language in ("Tamil", "English", "Hindi", "Telugu", "Malayalam", "Kannada"):
         for item in upcoming_discovery([language], verbose=False):
             match = re.search(r"/((?:ET)\d+)(?:[/?#]|$)", item["url"], re.I)
             if not match:
                 continue
+            discovery_count += 1
             code = match.group(1).upper()
             movie = movies.setdefault(code, {"code": code, "title": item["title"], "url": item["url"],
                                              "status": "upcoming", "languages": []})
             movie["languages"] = sorted(set(movie["languages"] + [language]))
-    if not movies:
-        return
+    if not discovery_count:
+        raise RuntimeError("Upcoming discovery returned no movie links; keeping the previous catalog")
     # Spread detail requests across runs and retain previously discovered dates.
     lookups = 0
     for code, movie in movies.items():
@@ -1700,11 +1703,12 @@ def refresh_movie_catalog():
         time.sleep(0.15)
     titles = sorted(movies.values(), key=lambda m: (m.get("release_date") or m.get("release_year") or "9999", m["title"].casefold()))
     write_json(path, {"catalog_version": 2, "movies": titles, "updated": now.isoformat(timespec="seconds")})
+    logging.info("Movie catalog saved: %s titles, %s upcoming", len(titles),
+                 sum(m.get("status") == "upcoming" for m in titles))
 
 
 if __name__ == "__main__":
-    try:
+    if "--refresh-movie-catalog" in sys.argv:
         refresh_movie_catalog()
-    except Exception:
-        logging.exception("Movie catalog refresh failed")
+        sys.exit(0)
     sys.exit(main())

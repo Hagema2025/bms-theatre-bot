@@ -638,12 +638,15 @@ function movieOptions() {
   }
   const lang = $("movie-language-filter")?.value || "";
   const movies = [...catalog.values()].filter(m => m.status !== "upcoming" || !lang || (m.languages || []).some(l => l.toLowerCase() === lang.toLowerCase()));
-  const dateKey = m => m.release_date || (m.release_year ? `${m.release_year}-99-99` : "9999-99-99");
+  const dateKey = m => m.release_date || (m.release_month ? `${m.release_month}-99` : m.release_year ? `${m.release_year}-99-99` : "9999-99-99");
   movies.sort((a,b) => (a.status === "upcoming" && b.status === "upcoming" ? dateKey(a).localeCompare(dateKey(b)) : 0) || a.title.localeCompare(b.title));
   const movieGroups = [["now_showing","Now showing"],["upcoming","Upcoming"],["unknown","Other listings"]].map(([status,label]) => {
     const items = movies.filter(m => m.status === status);
     return items.length ? `<optgroup label="${label}">${items.map(m => {
-      const info = status === "upcoming" ? (m.release_date || (m.release_year ? `${m.release_year}, tentative` : "Date unknown")) : (m.languages || []).join(", ") || "Language unknown";
+      const language = (m.languages || []).join(", ") || "Language unknown";
+      const date = m.release_date || (m.release_month ? `${m.release_month}, tentative` : m.release_year ? `${m.release_year}, tentative` : "Date unknown");
+      const displayDate = status === "now_showing" && !m.release_date && !m.release_month && !m.release_year && m.listed_show_date ? `Listed show date ${m.listed_show_date}` : date;
+      const info = `${language} · ${displayDate}`;
       return `<option value="${esc(m.title)}">${esc(m.title)} (${esc(info)})</option>`;
     }).join("")}</optgroup>` : "";
   }).join("");

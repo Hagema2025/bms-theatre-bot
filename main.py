@@ -1645,7 +1645,7 @@ def refresh_movie_catalog():
     old = read_json(path, {})
     updated = parse_iso(old.get("updated"))
     now = datetime.now(IST)
-    if (updated and now - updated < timedelta(hours=12) and old.get("catalog_version") == 2
+    if (updated and now - updated < timedelta(hours=12) and old.get("catalog_version") == 3
             and any(m.get("status") == "upcoming" for m in old.get("movies", []) if isinstance(m, dict))):
         return
     previous = {m.get("code"): m for m in old.get("movies", []) if isinstance(m, dict) and m.get("code")}
@@ -1663,7 +1663,7 @@ def refresh_movie_catalog():
             dates = sorted(v["event_date"] for v in variants if v.get("event_date"))
             movies[code] = {"code": code, "title": event["title"], "status": "now_showing",
                             "languages": sorted({v["language"] for v in variants if v.get("language")}),
-                            "release_date": dates[0] if dates else None}
+                            "listed_show_date": dates[0] if dates else None}
     except Exception as exc:
         logging.warning("Quickbook catalog unavailable: %s", type(exc).__name__)
     discovery_count = 0
@@ -1678,6 +1678,9 @@ def refresh_movie_catalog():
             movie = movies.setdefault(code, {"code": code, "title": item["title"], "url": item["url"],
                                              "status": "upcoming", "languages": []})
             movie["languages"] = sorted(set(movie["languages"] + [language]))
+            for key in ("release_date", "release_month", "release_year"):
+                if item.get(key):
+                    movie[key] = item[key]
     if not discovery_count:
         raise RuntimeError("Upcoming discovery returned no movie links; keeping the previous catalog")
     # Spread detail requests across runs and retain previously discovered dates.
@@ -1685,10 +1688,10 @@ def refresh_movie_catalog():
     logging.info("Checking release dates for upcoming movies (up to 100 requests)")
     for code, movie in movies.items():
         prior = previous.get(code, {})
-        for key in ("release_date", "release_year", "date_checked"):
+        for key in ("release_date", "release_month", "release_year", "date_checked"):
             if prior.get(key) and not movie.get(key):
                 movie[key] = prior[key]
-        if movie.get("status") == "now_showing" or movie.get("date_checked") or lookups >= 100:
+        if movie.get("status") == "now_showing" or any(movie.get(k) for k in ("release_date", "release_month", "release_year", "date_checked")) or lookups >= 100:
             continue
         try:
             url = movie.get("url") or f"https://in.bookmyshow.com/movies/chennai/movie/{code}"
@@ -1707,7 +1710,7 @@ def refresh_movie_catalog():
             logging.info("Release date lookups completed: %s", lookups)
         time.sleep(0.15)
     titles = sorted(movies.values(), key=lambda m: (m.get("release_date") or m.get("release_year") or "9999", m["title"].casefold()))
-    write_json(path, {"catalog_version": 2, "movies": titles, "updated": now.isoformat(timespec="seconds")})
+    write_json(path, {"catalog_version": 3, "movies": titles, "updated": now.isoformat(timespec="seconds")})
     logging.info("Movie catalog saved: %s titles, %s upcoming", len(titles),
                  sum(m.get("status") == "upcoming" for m in titles))
 

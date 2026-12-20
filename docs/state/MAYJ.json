@@ -187,7 +187,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-11T23:20:54+05:30",
      "price": 246.4,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -412,7 +412,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-11T23:31:31+05:30",
      "price": 219.2,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -838,6 +838,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
+   "removed": true,
+   "removed_at": "2026-12-20T20:41:18+05:30",
    "screen": "SCREEN 10",
    "start": "2026-12-20T20:15:00+05:30",
    "subs": "",
@@ -2167,6 +2169,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
+   "removed": true,
+   "removed_at": "2026-12-20T20:41:18+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-20T20:15:00+05:30",
    "subs": "",
@@ -2736,8 +2740,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00439706-1796383342",
-   "removed": false,
-   "removed_at": "2026-12-14T15:01:16+05:30",
+   "removed": true,
+   "removed_at": "2026-12-20T20:41:18+05:30",
    "restored_at": "2026-12-18T22:40:59+05:30",
    "screen": "SCREEN 14",
    "start": "2026-12-20T20:15:00+05:30",
@@ -3208,12 +3212,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-20T20:41:18+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-20T20:41:18+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-20T16:10:59+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-20T20:41:18+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -17370,5 +17381,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/MAYJ/244977/20261227"
   }
  },
- "_updated": "2026-12-20T20:10:56+05:30"
+ "_updated": "2026-12-20T20:41:18+05:30"
 }

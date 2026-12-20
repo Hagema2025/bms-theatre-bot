@@ -572,7 +572,7 @@
      "price": 213.0,
      "reopened_at": "2026-12-20T13:10:57+05:30",
      "sold_out_at": "2026-12-19T18:31:31+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-20T13:10:57+05:30"
     },
@@ -625,7 +625,7 @@
      ],
      "price": 84.0,
      "reopened_at": "2026-12-19T15:01:15+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-20T11:10:59+05:30"
     }
@@ -1031,12 +1031,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-20T13:40:57+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.0,
+     "sold_out_at": "2026-12-20T13:40:57+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-19T18:51:12+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-20T13:40:57+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -1377,6 +1384,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
+   "removed": true,
+   "removed_at": "2026-12-20T13:40:57+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-20T13:20:00+05:30",
    "subs": "",
@@ -1384,16 +1393,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "01:20 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "PEARL": "2026-12-14T22:01:18+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-14T22:01:18+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/ACON/49400/20261220"
   },
@@ -1661,6 +1660,8 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
+   "removed": true,
+   "removed_at": "2026-12-20T13:40:57+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-20T13:15:00+05:30",
    "subs": "",
@@ -1668,16 +1669,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "01:15 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "PEARL": "2026-12-14T22:01:18+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-14T22:01:18+05:30"
-    }
-   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/ACON/49405/20261220"
   },
@@ -4224,5 +4215,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/ACON/49467/20261223"
   }
  },
- "_updated": "2026-12-20T13:31:52+05:30"
+ "_updated": "2026-12-20T13:40:57+05:30"
 }

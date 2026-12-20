@@ -54,7 +54,7 @@ jobs:
           git config user.name "bms-bot"
           git config user.email "bms-bot@users.noreply.github.com"
           # Only state and meta; never touch docs/tracking (the Telegram bot owns it)
-          for p in docs/state docs/rule_threads.json meta.json; do
+          for p in docs/state docs/movies.json docs/rule_threads.json meta.json; do
             [ -e "$p" ] && git add -A "$p"
           done
           git diff --cached --quiet && exit 0

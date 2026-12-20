@@ -297,6 +297,7 @@ let saved = JSON.stringify(store.get("rules_saved", { rules: [] }).rules || []);
 let live = [];                     // every unexpired show (includes ones past the tracking cutoff)
 let shows = [];                    // live shows still open for tracking, for previews and suggestions
 let threads = {};                  // docs/rule_threads.json: weekly Telegram topics
+let catalogMovies = [];
 let token = sessionStorage.getItem("tracking_token") || null;
 let draft = null, editingNew = false, pendingSave = false;
 let openSecs = (() => { const o = store.get("rules_open", {}); return Array.isArray(o) ? {} : o; })();   // key -> open?
@@ -334,6 +335,12 @@ async function loadThreads() {
   } catch {}
 }
 const uniq = f => [...new Set(shows.map(x => String(f(x) || "").trim()).filter(Boolean))].sort((a, b) => a.localeCompare(b));
+async function loadMovieCatalog() {
+  try {
+    const r = await fetch(`${RAW}/data/docs/movies.json?t=${Date.now()}`, { cache: "no-store" });
+    if (r.ok) { const j = await r.json(); catalogMovies = Array.isArray(j.movies) ? j.movies.filter(x => typeof x === "string") : []; }
+  } catch {}
+}
 const priced = s => Object.entries(s.classes || {}).filter(([n, c]) => n && Number(c.price) > 0);
 const key = x => `${x.v}_${x.d}_${x.id}`;
 
@@ -367,7 +374,8 @@ const winText = w => !w || (!w.from && !w.to) ? "" : w.from && w.to ? `${t12(w.f
 function ruleMatches(r, x) {
   const s = x.s, ci = (a, b) => String(a || "").toLowerCase().includes(String(b).toLowerCase());
   if (r.venues.length && !r.venues.includes(x.v)) return false;
-  if (r.movie && !ci(s.movie, r.movie)) return false;
+  const movieTerms = [...(r.movies || []), r.movie].filter(Boolean);
+  if (movieTerms.length && !movieTerms.some(m => ci(s.movie, m))) return false;
   if (r.languages.length && !r.languages.some(l => l.toLowerCase() === String(s.language || "").toLowerCase())) return false;
   const dow = new Date(+x.d.slice(0, 4), +x.d.slice(4, 6) - 1, +x.d.slice(6)).getDay();
   if (r.days.length && !r.days.includes(dow)) return false;
@@ -389,7 +397,7 @@ function describe(r) {
   const j = (a, m) => a.length ? a.slice(0, m).join(", ") + (a.length > m ? ` +${a.length - m}` : "") : "";
   const parts = [
     `<b>${r.venues.length ? esc(j(r.venues.map(v => THEATRES[v] || v), 2)) : "Any theatre"}</b>`,
-    r.movie ? `movie “${esc(r.movie)}”` : "any movie",
+    [...(r.movies || []), r.movie].filter(Boolean).length ? `movies ${esc([...(r.movies || []), r.movie].filter(Boolean).join(", "))}` : "any movie",
     r.languages.length ? esc(j(r.languages, 3)) : "any language",
   ];
   const dd = DAY_ORDER.filter(x => r.days.includes(x));
@@ -620,12 +628,14 @@ function openEditor(r, isNew) {
   $("ed-title").textContent = isNew ? "New rule" : "Edit rule";
   const d = draft;
   const langs = [...new Set([...BASE_LANGS, ...uniq(x => x.s.language), ...d.languages])];
-  const movies = uniq(x => x.s.movie);
+  const movies = [...new Set([...uniq(x => x.s.movie), ...catalogMovies])].sort((a,b) => a.localeCompare(b));
   $("ed-body").innerHTML = `
     <div class="f"><label for="f-name">Rule name *</label><p class="hint">Required. Used as the Telegram thread name, so keep it unique.</p><input type="text" id="f-name" maxlength="100" value="${esc(d.name)}" placeholder="Example: Leo Tamil weekend evenings"></div>
     <div class="f"><span class="lbl">Theatres</span><p class="hint">Leave all unselected to cover every theatre.</p>
       <div class="chips">${Object.entries(THEATRES).map(([c, n]) => chip("venues", c, n, d.venues.includes(c))).join("")}</div></div>
     <div class="f"><label for="f-movie">Movie name contains</label><p class="hint">Works for movies that are not listed yet. Leave empty for any movie.</p>
+      <select id="movie-picker" aria-label="Add a listed movie" style="width:100%;padding:10px;margin-bottom:8px;background:#13294a;color:white;border-radius:10px"><option value="">Add a Chennai movie</option>${movies.map(m => `<option value="${esc(m)}">${esc(m)}</option>`).join("")}</select>
+      <div id="movie-selected" class="chips"></div>
       <input type="text" id="f-movie" list="movie-list" value="${esc(d.movie)}" placeholder="Example: Leo">
       <datalist id="movie-list">${movies.map(m => `<option value="${esc(m)}">`).join("")}</datalist></div>
     <div class="f"><span class="lbl">Languages</span><p class="hint">Leave all unselected to track every language.</p><div class="chips">${langs.map(l => chip("languages", l, l, d.languages.includes(l))).join("")}</div></div>
@@ -643,8 +653,12 @@ function openEditor(r, isNew) {
     <p class="err" id="ed-err"></p>
     <div class="f hint" id="ed-preview"></div>
     <div class="sticky"><button class="btn ghost" id="ed-cancel">Cancel</button><button class="btn" id="ed-save">${isNew ? "Add rule" : "Update rule"}</button></div>`;
-  modeUI(); renderTime(); preview();
+  renderMovieSelection(); modeUI(); renderTime(); preview();
   $("ed").hidden = false;
+}
+function renderMovieSelection() {
+  if (!draft || !$("movie-selected")) return;
+  $("movie-selected").innerHTML = (draft.movies || []).map((m,i) => `<button type="button" class="chip" data-remove-movie="${i}">${esc(m)} ×</button>`).join("");
 }
 function winRow(key, label, w) {
   w = w || {};
@@ -797,6 +811,9 @@ document.addEventListener("click", e => {
   if (t.id === "save") return saveRules();
   if (t.id === "ed-close" || t.id === "ed-cancel") { draft = null; $("ed").hidden = true; return; }
   if (t.id === "ed-save") return saveDraft();
+  if (draft && t.dataset.removeMovie !== undefined) {
+    (draft.movies || []).splice(Number(t.dataset.removeMovie), 1); renderMovieSelection(); preview(); return;
+  }
   if (t.id === "io") { $("io-text").value = JSON.stringify(config(), null, 2); $("io-err").textContent = ""; $("io-ov").hidden = false; return; }
   if (t.id === "io-close") { $("io-ov").hidden = true; return; }
   if (t.id === "io-copy") { navigator.clipboard?.writeText($("io-text").value).then(() => toast("Copied."), () => { $("io-text").select(); toast("Press copy on the selected text."); }); return; }
@@ -836,6 +853,10 @@ document.addEventListener("click", e => {
   }
 });
 document.addEventListener("change", e => {
+  if (draft && e.target.id === "movie-picker" && e.target.value) {
+    draft.movies = [...new Set([...(draft.movies || []), e.target.value])];
+    e.target.value = ""; renderMovieSelection(); preview(); return;
+  }
   if (e.target.dataset.toggle !== undefined) { rules[+e.target.dataset.toggle].enabled = e.target.checked; renderList(); return; }
   if (e.target.name === "mode") { modeUI(); }
   if (draft) preview();
@@ -854,6 +875,7 @@ document.addEventListener("keydown", e => {
 window.addEventListener("beforeunload", e => { if (JSON.stringify(rules) !== saved) { e.preventDefault(); e.returnValue = ""; } });
 
 renderList();
+loadMovieCatalog();
 loadShows();
 loadThreads();
 loadRemote();

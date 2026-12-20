@@ -66,6 +66,7 @@ import time
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 import re
+from html.parser import HTMLParser
 
 from curl_cffi import requests as bms_req
 
@@ -1131,7 +1132,10 @@ def rule_matches(rule, venue, date_code, show):
         return False
 
     movie = str(rule.get("movie") or "").strip().lower()
-    if movie and movie not in str(show.get("movie") or "").lower():
+    terms = [str(x).strip().lower() for x in (rule.get("movies") or []) if str(x).strip()]
+    if movie:
+        terms.append(movie)
+    if terms and not any(term in str(show.get("movie") or "").lower() for term in terms):
         return False
 
     langs = [str(x).lower() for x in (rule.get("languages") or [])]
@@ -1187,11 +1191,33 @@ def describe_rule(rule):
     else:
         when = (" ".join(DAY_ABBR[d] for d in days) or "Every day") + " · " + _win_text(rule.get("time"))
     seats = f"Seats up to ₹{rule.get('max_price')}" if rule.get("mode") == "budget" else "All seat types"
-    return " · ".join([rule.get("movie") or "Any movie",
+    titles = [*(rule.get("movies") or []), *([rule["movie"]] if rule.get("movie") else [])]
+    return " · ".join([", ".join(titles) or "Any movie",
                        ", ".join(rule.get("languages") or []) or "Any language", when, seats])
 
 
-def ensure_rule_thread(rule_threads, venue, rule, ws, we):
+def rule_movie_summary(rule, state, venue, ws, we):
+    titles = list(dict.fromkeys([*(rule.get("movies") or []), *([rule["movie"]] if rule.get("movie") else [])]))
+    if not titles:
+        return ""
+    current = set()
+    for day, shows in (state.get(venue) or {}).items():
+        if not re.fullmatch(r"\d{8}", day) or not (f"{ws:%Y%m%d}" <= day <= f"{we:%Y%m%d}"):
+            continue
+        for show in shows.values():
+            if not show.get("removed"):
+                current.add(str(show.get("movie") or "").casefold())
+    available = [t for t in titles if any(t.casefold() in m for m in current)]
+    waiting = [t for t in titles if t not in available]
+    lines = []
+    if available:
+        lines.append("🎬 Listed this week\n" + "\n".join("• " + html.escape(t) for t in available))
+    if waiting:
+        lines.append("🍿 Awaiting showtimes this week\n" + "\n".join("• " + html.escape(t) for t in waiting))
+    return "\n\n" + "\n\n".join(lines)
+
+
+def ensure_rule_thread(rule_threads, venue, rule, ws, we, state=None):
     """Find or create the topic for (rule, theatre, week). Returns its record or None."""
     chat = TRACK_CHATS.get(venue)
     if not chat:
@@ -1223,7 +1249,8 @@ def ensure_rule_thread(rule_threads, venue, rule, ws, we):
         "text": (f"📌 <b>{html.escape(rule['name'])}</b>\n"
                  f"🎟️ {html.escape(TARGET_THEATRES[venue])}\n"
                  f"📅 {_fmt_day(ws)} to {_fmt_day(we)}\n"
-                 f"⚙️ {html.escape(describe_rule(rule))}\n\n"
+                 f"⚙️ {html.escape(describe_rule(rule))}"
+                 f"{rule_movie_summary(rule, state or {}, venue, ws, we)}\n\n"
                  f"🔔 Alerts for shows matching this rule appear in this topic."),
         **({"reply_markup": markup} if markup else {})})
 
@@ -1307,7 +1334,7 @@ def apply_rules(state, rules, rule_threads, now):
                         if low is None or low > float(rule.get("max_price") or 0):
                             continue
                     ws, we = week_bounds(date_code)
-                    if not ensure_rule_thread(rule_threads, venue, rule, ws, we):
+                    if not ensure_rule_thread(rule_threads, venue, rule, ws, we, state):
                         continue                                       # try again next run
                     done = done + [{"rule": rule["name"], "rule_id": rule["id"],
                                     "tracked_at": now.isoformat(timespec="seconds")}]
@@ -1587,5 +1614,49 @@ def main():
     return 0 if healthy else 1
 
 
+class MovieLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.movies = {}
+        self.current = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            href = dict(attrs).get("href") or ""
+            match = re.search(r"/(?:movies/[^/]+/|buytickets/)([^/?]+).*?\b(ET\d+)\b", href, re.I)
+            self.current = match.group(2).upper() if match else None
+
+    def handle_data(self, data):
+        if self.current and data.strip():
+            self.movies.setdefault(self.current, data.strip())
+
+    def handle_endtag(self, tag):
+        if tag == "a":
+            self.current = None
+
+
+def refresh_movie_catalog():
+    movies = {}
+    for section in ("movies", "upcoming-movies"):
+        try:
+            response = bms_req.get(f"https://in.bookmyshow.com/explore/{section}-chennai",
+                                   headers=BMS_HEADERS, impersonate="chrome", timeout=15)
+            response.raise_for_status()
+            parser = MovieLinks()
+            parser.feed(response.text)
+            movies.update(parser.movies)
+        except Exception as exc:
+            logging.warning("Movie catalog %s unavailable: %s", section, type(exc).__name__)
+    if movies:
+        path = os.path.join(STATE_DIR, "..", "movies.json")
+        titles = sorted(set(movies.values()), key=str.casefold)
+        if read_json(path, {}).get("movies") != titles:
+            write_json(path, {"movies": titles, "updated": datetime.now(IST).isoformat(timespec="seconds")})
+
+
 if __name__ == "__main__":
+    try:
+        refresh_movie_catalog()
+    except Exception:
+        logging.exception("Movie catalog refresh failed")
     sys.exit(main())

@@ -1651,21 +1651,13 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
+   "removed": true,
+   "removed_at": "2026-12-20T22:40:59+05:30",
    "screen": "AUDI01",
    "start": "2026-12-20T22:20:00+05:30",
    "subs": "",
    "tags": [],
    "time": "10:20 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-04T19:50:56+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-04T19:50:56+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/CBMC/17290/20261220"
   },
@@ -4774,19 +4766,35 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-20T22:40:59+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-20T20:50:54+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-20T22:40:59+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-15T18:50:56+05:30",
+     "history": [
+      [
+       "2026-12-20T22:40:59+05:30",
+       "s",
+       "0",
+       "1"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-20T22:40:59+05:30",
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-20T22:40:59+05:30"
     }
    },
    "cutoff": "2026-12-20T23:50:00+05:30",
@@ -5952,21 +5960,13 @@
    "language": "Tamil",
    "movie": "Train",
    "poster": "train-et00522201-1791948883",
+   "removed": true,
+   "removed_at": "2026-12-20T22:40:59+05:30",
    "screen": "AUDI08",
    "start": "2026-12-20T22:20:00+05:30",
    "subs": "",
    "tags": [],
    "time": "10:20 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-17T13:20:53+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-17T13:20:53+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=RpjvbsqyUUQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522201/CBMC/18168/20261220"
   }
@@ -12129,5 +12129,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18189/20261227"
   }
  },
- "_updated": "2026-12-20T22:31:34+05:30"
+ "_updated": "2026-12-20T22:40:59+05:30"
 }

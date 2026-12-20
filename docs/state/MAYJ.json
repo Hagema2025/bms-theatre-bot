@@ -1842,6 +1842,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
+   "removed": true,
+   "removed_at": "2026-12-20T19:01:19+05:30",
    "screen": "SCREEN 5",
    "start": "2026-12-20T23:00:00+05:30",
    "subs": "",
@@ -2194,6 +2196,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
+   "removed": true,
+   "removed_at": "2026-12-20T19:01:19+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-20T23:35:00+05:30",
    "subs": "",
@@ -3205,7 +3209,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-20T16:10:59+05:30"
     },
@@ -3227,7 +3231,7 @@
       ]
      ],
      "price": 57.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-20T18:50:59+05:30"
     }
@@ -3704,12 +3708,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-20T19:01:19+05:30",
+       "s",
+       "2",
+       "0"
       ]
      ],
      "price": 57.98,
+     "sold_out_at": "2026-12-20T19:01:19+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-20T18:50:59+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-20T19:01:19+05:30"
     }
    },
    "cutoff": "2026-12-20T20:40:00+05:30",
@@ -17297,5 +17308,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/MAYJ/244977/20261227"
   }
  },
- "_updated": "2026-12-20T18:50:59+05:30"
+ "_updated": "2026-12-20T19:01:19+05:30"
 }

@@ -249,6 +249,7 @@ details.wk{border-color:rgba(119,169,231,.34)}
       <details class="picker-language-filter" id="picker-language-filter">
         <summary id="picker-language-summary">Languages · All</summary>
         <div class="chips" id="picker-languages" aria-label="Filter by language"></div>
+        <p class="hint" id="picker-language-hint" hidden></p>
       </details>
     </div>
     <div class="picker-scroll" id="picker-scroll"><div class="poster-grid" id="poster-grid"></div><button type="button" class="btn ghost" id="picker-more" hidden>Load more</button></div>
@@ -351,6 +352,7 @@ let threads = {};                  // docs/rule_threads.json: weekly Telegram to
 let catalogMovies = [];
 let pickerMovies = [], pickerSelection = new Map(), pickerTab = "now_showing", pickerLimit = 60;
 let pickerLanguageOptions = {}, pickerLanguages = {now_showing: new Set(), upcoming: new Set()};
+let upcomingIndexedLanguages = new Set();
 let pickerPage = 0;
 const pickerBatch = () => pickerTab === "upcoming" ? 32 : 60;
 const resetPickerLimit = () => { pickerPage = 0; pickerLimit = pickerTab === "upcoming" ? 28 : 60; };
@@ -393,6 +395,7 @@ async function loadThreads() {
 const uniq = f => [...new Set(shows.map(x => String(f(x) || "").trim()).filter(Boolean))].sort((a, b) => a.localeCompare(b));
 function rawPickerCatalog(snapshot) {
   const result = new Map(), options = {};
+  const languageLabels = new Map(), movieLanguages = new Map();
   const walk = function*(widget) {
     if (!widget || widget.id === "COMING_SOON_WEB") return;
     yield* (widget.cards || []);
@@ -425,7 +428,10 @@ function rawPickerCatalog(snapshot) {
     const languages = new Set();
     for (const [pageIndex, page] of pages.entries()) {
       const filter = (page.filters || []).find(f => f.queryParam === "languages");
-      for (const item of filter?.items || []) if (item.label) languages.add(item.label);
+      for (const item of filter?.items || []) if (item.label) {
+        languages.add(item.label);
+        if (status === "upcoming" && item.code) languageLabels.set(String(item.code).toLowerCase(), item.label);
+      }
       for (const widget of page.listings || []) for (const card of walk(widget)) {
         if (status === "now_showing" && card.styleId !== "listings-movie-card-style") continue;
         const code = (card.ctaUrl || "").match(/\/(ET\d+)(?:[/?#]|$)/i)?.[1];
@@ -454,6 +460,19 @@ function rawPickerCatalog(snapshot) {
     }
     options[status] = [...languages].sort((a,b) => a.localeCompare(b));
   }
+  for (const [language, codes] of Object.entries(snapshot.upcoming_language_index || {})) {
+    const label = languageLabels.get(language.toLowerCase());
+    if (!label || !Array.isArray(codes)) continue;
+    for (const code of codes) {
+      const key = String(code).toUpperCase();
+      if (!movieLanguages.has(key)) movieLanguages.set(key, new Set());
+      movieLanguages.get(key).add(label);
+    }
+  }
+  for (const movie of result.values()) {
+    if (movie.status === "upcoming" && movieLanguages.has(movie.code.toUpperCase()))
+      movie.languages = [...new Set([...movie.languages, ...movieLanguages.get(movie.code.toUpperCase())])];
+  }
   return {movies:[...result.values()], options};
 }
 async function loadMovieCatalog() {
@@ -470,7 +489,12 @@ async function loadMovieCatalog() {
     if (r.ok) {
       const j = await r.json();
       const raw = rawPickerCatalog(j);
-      if (raw.movies.length) { pickerMovies = raw.movies; pickerLanguageOptions = raw.options; }
+      if (raw.movies.length) {
+        pickerMovies = raw.movies; pickerLanguageOptions = raw.options;
+        const expected = (j.pages?.[0]?.filters || []).find(f => f.queryParam === "languages")?.items || [];
+        upcomingIndexedLanguages = new Set(expected.filter(i =>
+          Array.isArray(j.upcoming_language_index?.[String(i.code).toLowerCase()])).map(i => i.label));
+      }
     }
   } catch {}
   if (draft) renderMovieSelection();
@@ -876,6 +900,9 @@ function pickerDateLabel(m) {
 function renderPosterGrid(append = false) {
   document.querySelectorAll("[data-picker-tab]").forEach(b => b.setAttribute("aria-pressed", b.dataset.pickerTab === pickerTab));
   const selected = pickerLanguages[pickerTab];
+  const missing = pickerTab === "upcoming" ? [...selected].filter(l => !upcomingIndexedLanguages.has(l)) : [];
+  $("picker-language-hint").hidden = !missing.length;
+  $("picker-language-hint").textContent = missing.length ? "Language results may be incomplete for " + missing.join(", ") + ". Refresh the upcoming catalog." : "";
   const langs = pickerLanguageOptions[pickerTab] || [...new Set(pickerMovies.filter(m => m.status === pickerTab).flatMap(m => m.languages || []))].sort();
   $("picker-language-summary").textContent = selected.size > 2 ? "Languages · " + selected.size + " selected" :
     selected.size ? "Languages · " + [...selected].join(", ") : "Languages · All";

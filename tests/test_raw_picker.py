@@ -26,5 +26,13 @@ assert.deepEqual(result.movies[0].languages, ["Tamil", "English"]);
 assert.deepEqual(result.options.upcoming, ["English", "Tamil"]);
 assert.deepEqual(result.movies.filter(m => m.status === "upcoming").map(m => [m.title, m.page_index]),
   [["One", 0], ["Two", 1]]);
+const maa = card("ET00403679", "Maa Kaali");
+maa.analytics.language = "hindi";
+const indexed = rawPickerCatalog({
+  pages: [{listings: [{cards: [maa]}], filters: [{queryParam: "languages",
+    items: [{code: "hindi", label: "Hindi"}, {code: "bengali", label: "Bengali"}]}]}],
+  upcoming_language_index: {bengali: ["ET00403679"], hindi: ["ET00403679"]}
+});
+assert.deepEqual(indexed.movies[0].languages, ["Hindi", "Bengali"]);
 """
         subprocess.run(["node"], input=source + checks, encoding="utf-8", check=True)

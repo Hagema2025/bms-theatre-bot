@@ -795,7 +795,7 @@ def rule_date_matches(rule, venue, date_code):
     return not ((d_from and date_code < d_from) or (d_to and date_code > d_to))
 
 
-def scan(session, state, now, rules=None):
+def scan(session, state, now, rules=None, observed_categories=None):
     """Check near-term dates plus available dates needed by enabled rules.
     Returns (hits, stats, changes). stats is {venue: {"ok": n, "failed": n}}."""
     rules = rules or []
@@ -872,6 +872,8 @@ def scan(session, state, now, rules=None):
 
     reconcile_scanned_state(state, scanned, present_shows, seen, now,
                             observed_shows=observed_shows, existing_show_keys=existing_show_keys)
+    if observed_categories is not None:
+        observed_categories.update(seen)
 
 
     return hits, stats, changes
@@ -1574,7 +1576,8 @@ def main():
     try:
         session = bms_req.Session(impersonate="chrome")
         try:
-            hits, stats, changes = scan(session, state, now, list(rules_by_id.values()))
+            observed_categories = set()
+            hits, stats, changes = scan(session, state, now, list(rules_by_id.values()), observed_categories)
         finally:
             session.close()
         ok     = sum(s["ok"] for s in stats.values())
@@ -1582,6 +1585,10 @@ def main():
         record_scan_health(meta, stats, now)
         prune_deleted_rules(state, rule_threads, all_rule_ids())
         newly = apply_rules(state, list(rules_by_id.values()), rule_threads, now)
+        from autolock import send_autolock
+        lock_messages = send_autolock(state, rules_by_id, observed_categories, now)
+        if lock_messages:
+            logging.info("AutoLock ntfy messages delivered: %s", lock_messages)
         if newly:
             logging.info(f"Rules: {newly} show(s) newly tracked")
         if hits or rules_by_id:

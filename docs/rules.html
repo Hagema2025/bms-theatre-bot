@@ -131,6 +131,10 @@ input[type=text],input[type=number],input[type=date],input[type=time],select{wid
 .mode input{width:18px;height:18px;margin-top:2px;accent-color:var(--accent)}
 .mode b{font-size:13px;display:block}
 .mode small{color:var(--muted);font-size:11px}
+.auto-venue-row{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.auto-venue-row label{display:flex;align-items:center;gap:6px}
+.auto-venue-row input[type=checkbox]{width:18px;height:18px}
+.auto-venue-row input[type=number]{width:68px}
 .sticky{display:flex;gap:10px;margin-top:8px}
 .sticky .btn{flex:1}
 .err{color:var(--low);font-size:12px;min-height:16px;margin:8px 0 0}
@@ -537,6 +541,10 @@ function describe(r) {
   else { parts.push(winText(r.time) ? esc(winText(r.time)) : "any time"); if (dd.length && dd.length < 7) parts.push(esc(dd.map(x => DAYS[x]).join(" "))); }
   if (r.from || r.to) parts.push(`${esc(r.from || "…")} to ${esc(r.to || "…")}`);
   parts.push(r.mode === "budget" ? `seats up to ₹${esc(r.max_price)}` : "all seat types");
+  if (r.autolock?.enabled) {
+    const active = Object.entries(r.autolock.venues || {}).filter(([code, v]) => v.enabled && (!r.venues.length || r.venues.includes(code)));
+    if (active.length) parts.push("AutoLock · " + active.map(([code, v]) => esc(THEATRES[code] || code) + " × " + esc(v.seat_count)).join(", "));
+  }
   return parts.join(" · ");
 }
 
@@ -781,11 +789,27 @@ function openEditor(r, isNew) {
       <label class="mode"><input type="radio" name="mode" value="budget" ${d.mode === "budget" ? "checked" : ""}><span><b>Under my budget</b><small>Only categories priced at or below your limit.</small></span></label>
       <div id="m-budget" hidden><input type="number" id="f-price" min="1" inputmode="numeric" placeholder="Maximum price in ₹" value="${esc(d.max_price ?? "")}"></div>
     </div>
+    <div class="f"><span class="lbl">AutoLock NTFY</span>
+      <p class="hint">Send available seat categories to your AutoLock NTFY topic. Choose theatres and seat counts below.</p>
+      <div id="autolock-settings"></div>
+    </div>
     <p class="err" id="ed-err"></p>
     <div class="f hint" id="ed-preview"></div>
     <div class="sticky"><button class="btn ghost" id="ed-cancel">Cancel</button><button class="btn" id="ed-save">${isNew ? "Add rule" : "Update rule"}</button></div>`;
-  renderMovieSelection(); modeUI(); renderTime(); preview();
+  renderMovieSelection(); modeUI(); renderTime(); renderAutoLock(); preview();
   $("ed").hidden = false;
+}
+function renderAutoLock() {
+  const el = $("autolock-settings"); if (!el || !draft) return;
+  const settings = draft.autolock || {}, venues = settings.venues || {};
+  const targets = draft.venues.length ? draft.venues : Object.keys(THEATRES);
+  el.innerHTML = `<label class="mode"><input type="checkbox" id="auto-enabled" ${settings.enabled ? "checked" : ""}><span><b>Enable AutoLock messages</b><small>Messages may trigger your external seat-locking service.</small></span></label>` +
+    (settings.enabled ? `<div class="chips"><button type="button" class="chip" data-auto-all>Enable all listed theatres</button><button type="button" class="chip" data-auto-none>Disable all</button></div>` +
+      targets.map(code => {
+        const v = venues[code] || {};
+        return `<div class="mode auto-venue-row"><label><input type="checkbox" data-auto-venue="${code}" ${v.enabled ? "checked" : ""}> ${esc(THEATRES[code] || code)}</label>
+          <label>Seats <input type="number" min="1" max="100" data-auto-count="${code}" value="${esc(v.seat_count || 2)}" ${v.enabled ? "" : "disabled"} style="width:65px"></label></div>`;
+      }).join("") : "");
 }
 function renderMovieSelection() {
   if (!draft || !$("movie-selected")) return;
@@ -948,6 +972,15 @@ function readInputs() {
   draft.from = g("f-from"); draft.to = g("f-to");
   draft.mode = document.querySelector('input[name="mode"]:checked')?.value || "all";
   draft.max_price = draft.mode === "budget" ? Math.round(Number(g("f-price"))) || null : null;
+  if ($("auto-enabled")) {
+    const venues = {...(draft.autolock?.venues || {})};
+    document.querySelectorAll("[data-auto-venue]").forEach(input => {
+      const code = input.dataset.autoVenue;
+      const count = document.querySelector('[data-auto-count="' + code + '"]');
+      venues[code] = {enabled:input.checked, seat_count:Number(count?.value || 2)};
+    });
+    draft.autolock = {enabled:$("auto-enabled").checked, venues};
+  }
 }
 function preview() {
   if (!draft) return;
@@ -962,6 +995,13 @@ function validate() {
   if (!d.name) return "Enter a rule name. It becomes the Telegram thread name.";
   if (rules.some(r => r.id !== d.id && (r.name || "").trim().toLowerCase() === d.name.toLowerCase())) return "Another rule already uses this name.";
   if (d.mode === "budget" && !(d.max_price > 0)) return "Enter a maximum price in ₹.";
+  if (d.autolock?.enabled) {
+    const targets = d.venues.length ? d.venues : Object.keys(THEATRES);
+    const active = targets.map(v => d.autolock.venues?.[v]).filter(v => v?.enabled);
+    if (!active.length) return "Enable at least one theatre for AutoLock, or turn AutoLock off.";
+    if (active.some(v => !Number.isInteger(v.seat_count) || v.seat_count < 1 || v.seat_count > 100))
+      return "AutoLock seat count must be between 1 and 100.";
+  }
   if (d.from && d.to && d.from > d.to) return "The start date is after the end date.";
   const bad = w => w && w.from && w.to && w.from > w.to;
   if (d.per_day && d.days.length) {
@@ -1071,6 +1111,10 @@ document.addEventListener("click", e => {
   if (t.id === "ed-close" || t.id === "ed-cancel") { draft = null; $("ed").hidden = true; return; }
   if (t.id === "ed-save") return saveDraft();
   if (t.id === "open-poster-picker") return openPosterPicker();
+  if (draft && (t.hasAttribute("data-auto-all") || t.hasAttribute("data-auto-none"))) {
+    document.querySelectorAll("[data-auto-venue]").forEach(input => input.checked = t.hasAttribute("data-auto-all"));
+    readInputs(); renderAutoLock(); preview(); return;
+  }
   if (draft && t.dataset.removeMovie !== undefined) {
     const [removed] = (draft.movies || []).splice(Number(t.dataset.removeMovie), 1);
     if (draft.movie_sources && removed) delete draft.movie_sources[removed];
@@ -1111,10 +1155,14 @@ document.addEventListener("click", e => {
     const i = arr.indexOf(val); if (i < 0) arr.push(val); else arr.splice(i, 1);
     t.setAttribute("aria-pressed", i < 0);
     if (t.dataset.g === "days") renderTime();
+    if (t.dataset.g === "venues") { readInputs(); renderAutoLock(); }
     preview();
   }
 });
 document.addEventListener("change", e => {
+  if (draft && (e.target.id === "auto-enabled" || e.target.matches("[data-auto-venue]"))) {
+    readInputs(); renderAutoLock(); preview(); return;
+  }
   if (e.target.dataset.toggle !== undefined) { rules[+e.target.dataset.toggle].enabled = e.target.checked; renderList(); return; }
   if (e.target.name === "mode") { modeUI(); }
   if (draft) preview();

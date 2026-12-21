@@ -52,6 +52,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
+   "removed": true,
+   "removed_at": "2026-12-21T10:40:57+05:30",
    "screen": "SCREEN 5",
    "start": "2026-12-21T13:15:00+05:30",
    "subs": "",
@@ -182,6 +184,13 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
+   "removed": true,
+   "removed_at": "2026-12-21T10:40:57+05:30",
+   "rescheduled_to": {
+    "date": "20261221",
+    "session": "27657",
+    "time": "07:15 PM"
+   },
    "screen": "SCREEN 4",
    "start": "2026-12-21T10:15:00+05:30",
    "subs": "",
@@ -649,7 +658,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-21T19:45:00+05:30",
+   "cutoff": "2026-12-21T18:50:00+05:30",
    "dimension": "2D",
    "duration": 143,
    "end": "2026-12-22T00:30:00+05:30",
@@ -660,14 +669,57 @@
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1795770117",
    "screen": "SCREEN 1",
-   "start": "2026-12-21T19:00:00+05:30",
+   "start": "2026-12-21T18:05:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY ATMOS"
    ],
-   "time": "07:00 PM",
+   "time": "06:05 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-21T10:40:57+05:30",
+     "new": "06:05 PM",
+     "old": "07:00 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/TVHP/27656/20261221"
+  },
+  "27657": {
+   "censor": "UA16+",
+   "classes": {
+    "ELITE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-21T10:40:57+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-21T20:00:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-22T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-21T10:40:57+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1795770117",
+   "rescheduled_from": {
+    "date": "20261221",
+    "session": "27520",
+    "time": "10:15 AM"
+   },
+   "screen": "SCREEN 5",
+   "start": "2026-12-21T19:15:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "07:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/TVHP/27657/20261221"
   }
  },
  "20261222": {
@@ -1447,6 +1499,8 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
+   "removed": true,
+   "removed_at": "2026-12-21T10:40:57+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-22T18:35:00+05:30",
    "subs": "",
@@ -1478,6 +1532,8 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
+   "removed": true,
+   "removed_at": "2026-12-21T10:40:57+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-22T21:55:00+05:30",
    "subs": "",
@@ -2108,6 +2164,8 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
+   "removed": true,
+   "removed_at": "2026-12-21T10:40:57+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-23T18:40:00+05:30",
    "subs": "",
@@ -2139,6 +2197,8 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
+   "removed": true,
+   "removed_at": "2026-12-21T10:40:57+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-23T22:00:00+05:30",
    "subs": "",
@@ -3742,5 +3802,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526666/TVHP/27618/20261227"
   }
  },
- "_updated": "2026-12-21T10:31:38+05:30"
+ "_updated": "2026-12-21T10:40:57+05:30"
 }

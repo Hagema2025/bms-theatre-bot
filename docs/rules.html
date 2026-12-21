@@ -135,6 +135,9 @@ input[type=text],input[type=number],input[type=date],input[type=time],select{wid
 .auto-venue-row label{display:flex;align-items:center;gap:6px}
 .auto-venue-row input[type=checkbox]{width:18px;height:18px}
 .auto-venue-row input[type=number]{width:68px}
+.movie-guide{margin-top:9px;color:var(--muted);font-size:12px}
+.movie-guide summary{cursor:pointer;font-weight:700}
+.movie-guide ul{padding-left:19px;margin:8px 0;display:grid;gap:5px}
 .sticky{display:flex;gap:10px;margin-top:8px}
 .sticky .btn{flex:1}
 .err{color:var(--low);font-size:12px;min-height:16px;margin:8px 0 0}
@@ -803,11 +806,23 @@ function openEditor(r, isNew) {
     <div class="f"><label for="f-name">Rule name *</label><p class="hint">Required. Used as the Telegram thread name, so keep it unique.</p><input type="text" id="f-name" maxlength="100" value="${esc(d.name)}" placeholder="Example: Leo Tamil weekend evenings"></div>
     <div class="f"><span class="lbl">Theatres</span><p class="hint">Leave all unselected to cover every theatre.</p>
       <div class="chips">${Object.entries(THEATRES).map(([c, n]) => chip("venues", c, n, d.venues.includes(c))).join("")}</div></div>
+    <div class="f"><span class="lbl">AutoLock NTFY</span>
+      <p class="hint">Send available seat categories to your AutoLock NTFY topic. Choose theatres and seat counts below.</p>
+      <div id="autolock-settings"></div>
+    </div>
     <div class="f"><span class="lbl">Movies</span><p class="hint">Choose posters from current or upcoming movies. Leave empty for any movie.</p>
       <button type="button" class="btn ghost" id="open-poster-picker">＋ Add movies</button>
       <div id="movie-selected" class="picker-review" style="margin:10px 0"></div>
       <label for="f-movie">Other movie name contains</label>
-      <input type="text" id="f-movie" value="${esc(d.movie)}" placeholder="Example: Leo"></div>
+      <input type="text" id="f-movie" value="${esc(d.movie)}" placeholder="Example: Leo">
+      <details class="movie-guide"><summary>How movie matching works</summary>
+        <ul>
+          <li><b>Nothing selected, field empty</b> · All movies</li>
+          <li><b>Avengers and Dune selected, field empty</b> · Avengers or Dune</li>
+          <li><b>Nothing selected, field says Leo</b> · Any title containing Leo</li>
+          <li><b>Avengers and Dune selected, field says Leo</b> · Avengers, Dune, or any title containing Leo</li>
+        </ul>
+      </details></div>
     <div class="f"><span class="lbl">Languages</span><p class="hint">Leave all unselected to track every language.</p><div class="chips">${langs.map(l => chip("languages", l, l, d.languages.includes(l))).join("")}</div></div>
     <div class="f"><span class="lbl">Days of the week</span><p class="hint">Leave all unselected for every day.</p>
       <div class="chips" style="margin-bottom:8px"><button type="button" class="chip" data-dpreset="weekdays">Weekdays</button><button type="button" class="chip" data-dpreset="weekends">Weekends</button><button type="button" class="chip" data-dpreset="every">Every day</button></div>
@@ -819,10 +834,6 @@ function openEditor(r, isNew) {
       <label class="mode"><input type="radio" name="mode" value="all" ${d.mode === "all" ? "checked" : ""}><span><b>All categories</b><small>Including new ones, whatever the price.</small></span></label>
       <label class="mode"><input type="radio" name="mode" value="budget" ${d.mode === "budget" ? "checked" : ""}><span><b>Under my budget</b><small>Only categories priced at or below your limit.</small></span></label>
       <div id="m-budget" hidden><input type="number" id="f-price" min="1" inputmode="numeric" placeholder="Maximum price in ₹" value="${esc(d.max_price ?? "")}"></div>
-    </div>
-    <div class="f"><span class="lbl">AutoLock NTFY</span>
-      <p class="hint">Send available seat categories to your AutoLock NTFY topic. Choose theatres and seat counts below.</p>
-      <div id="autolock-settings"></div>
     </div>
     <p class="err" id="ed-err"></p>
     <div class="f hint" id="ed-preview"></div>

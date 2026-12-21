@@ -328,7 +328,11 @@ function toast(m, ms = 4500) { const t = $("toast"); t.textContent = m; t.hidden
 const uid = () => "r" + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
 const blank = () => ({ id: uid(), name: "", enabled: true, venues: [], movie: "", languages: [], days: [], per_day: false, time: { from: "", to: "" }, day_times: {}, from: "", to: "", mode: "all", max_price: null });
 
-const normRule = r => { const o = { ...blank(), ...r, mode: r.mode === "budget" ? "budget" : "all" }; delete o.categories; delete o.times; delete o.dimensions; delete o.screen; return o; };
+const normRule = r => {
+  const o = { ...blank(), ...r, mode: r.mode === "budget" ? "budget" : "all" };
+  if (Array.isArray(o.movies) && o.movies.some(m => m === o.movie)) o.movie = "";
+  delete o.categories; delete o.times; delete o.dimensions; delete o.screen; return o;
+};
 
 const fmtWhen = iso => {
   const t = Date.parse(iso);
@@ -359,7 +363,10 @@ const resetPickerLimit = () => { pickerPage = 0; pickerLimit = pickerTab === "up
 let token = sessionStorage.getItem("tracking_token") || null;
 let draft = null, editingNew = false, pendingSave = false;
 let openSecs = (() => { const o = store.get("rules_open", {}); return Array.isArray(o) ? {} : o; })();   // key -> open?
-const config = () => ({ version: 1, updated: new Date().toISOString(), rules });
+// Older APIs retain only `movie`. Keep a restrictive fallback for selected titles.
+const config = () => ({ version: 1, updated: new Date().toISOString(), rules: rules.map(r => ({
+  ...r, movie: r.movie || (r.movies || [])[0] || ""
+})) });
 function persist() {
   store.set("rules_draft", { rules });
   $("dirty").hidden = JSON.stringify(rules) === saved;
@@ -1074,6 +1081,11 @@ async function saveRules() {
     if (!r.ok) { let m = ""; try { m = (await r.json()).error; } catch {} throw new Error(m || `Server returned ${r.status}.`); }
     const data = await r.json().catch(() => ({}));
     if (data.success === false || data.ok === false) throw new Error(data.error || data.message || "Save failed.");
+    if (rules.some(rule => (rule.movies || []).length) && data.rule_schema !== 2) {
+      useFreshSha(data.commit_sha);
+      toast("Older rules API detected. GitHub may contain only the fallback movie name. Deploy the updated bot API, then save again.", 10000);
+      return;
+    }
     saved = JSON.stringify(rules); store.set("rules_saved", { rules, updated: cfg.updated }); persist();
     useFreshSha(data.commit_sha);
     renderList();

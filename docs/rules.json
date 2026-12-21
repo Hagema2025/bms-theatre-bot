@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21T17:56:40.390Z",
+  "updated": "2026-12-21T18:11:40.896Z",
   "rules": [
     {
       "id": "rmw9hsgbj5m8",
@@ -47,73 +47,6 @@
       "to": "",
       "mode": "budget",
       "max_price": 130
-    },
-    {
-      "id": "rmxxkm9ss5dn",
-      "name": "TEST2",
-      "enabled": true,
-      "venues": [
-        "INTO",
-        "ACON"
-      ],
-      "movie": "Avengers: Doomsday",
-      "movies": [
-        "Avengers: Doomsday",
-        "Love Bite"
-      ],
-      "movie_sources": {
-        "Avengers: Doomsday": "now_showing",
-        "Love Bite": "now_showing"
-      },
-      "autolock": {
-        "enabled": true,
-        "venues": {
-          "INTO": {
-            "enabled": true,
-            "seat_count": 2
-          },
-          "PVHR": {
-            "enabled": false,
-            "seat_count": 2
-          },
-          "MCSK": {
-            "enabled": false,
-            "seat_count": 2
-          },
-          "TVHP": {
-            "enabled": false,
-            "seat_count": 2
-          },
-          "CBMC": {
-            "enabled": false,
-            "seat_count": 2
-          },
-          "MAYJ": {
-            "enabled": false,
-            "seat_count": 2
-          },
-          "ACON": {
-            "enabled": true,
-            "seat_count": 1
-          }
-        }
-      },
-      "languages": [
-        "Tamil"
-      ],
-      "days": [
-        2
-      ],
-      "per_day": false,
-      "time": {
-        "from": "",
-        "to": ""
-      },
-      "day_times": {},
-      "from": "",
-      "to": "",
-      "mode": "all",
-      "max_price": null
     }
   ]
 }

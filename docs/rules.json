@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21T17:28:44.484Z",
+  "updated": "2026-12-21T17:35:51.188Z",
   "rules": [
     {
       "id": "rmw9hsgbj5m8",
@@ -41,30 +41,6 @@
       "to": "",
       "mode": "budget",
       "max_price": 130
-    },
-    {
-      "id": "rmxxjr8931hy",
-      "name": "TEST1",
-      "enabled": true,
-      "venues": [
-        "INTO",
-        "ACON"
-      ],
-      "movie": "",
-      "languages": [],
-      "days": [
-        2
-      ],
-      "per_day": false,
-      "time": {
-        "from": "",
-        "to": ""
-      },
-      "day_times": {},
-      "from": "",
-      "to": "2026-12-24",
-      "mode": "all",
-      "max_price": null
     }
   ]
 }

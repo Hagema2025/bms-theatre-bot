@@ -234,7 +234,8 @@ details.wk{border-color:rgba(119,169,231,.34)}
         <button type="button" class="chip" data-picker-tab="now_showing" aria-pressed="true">Current</button>
         <button type="button" class="chip" data-picker-tab="upcoming" aria-pressed="false">Upcoming</button>
       </div>
-      <div class="picker-filters"><input type="text" id="picker-search" placeholder="Search movies" aria-label="Search movies"><select id="picker-language" aria-label="Filter by language"><option value="">All languages</option></select></div>
+      <input type="text" id="picker-search" placeholder="Search movies" aria-label="Search movies">
+      <div><div class="chips" id="picker-languages" aria-label="Filter by language"></div></div>
     </div>
     <div class="picker-scroll" id="picker-scroll"><div class="poster-grid" id="poster-grid"></div><button type="button" class="btn ghost" id="picker-more" hidden>Load more</button></div>
     <div class="picker-foot"><span id="picker-count" role="status"></span><div class="chips"><button type="button" class="btn ghost" id="picker-cancel">Cancel</button><button type="button" class="btn" id="picker-save">Save selections</button></div></div>
@@ -335,6 +336,7 @@ let shows = [];                    // live shows still open for tracking, for pr
 let threads = {};                  // docs/rule_threads.json: weekly Telegram topics
 let catalogMovies = [];
 let pickerMovies = [], pickerSelection = new Map(), pickerTab = "now_showing", pickerLimit = 60;
+let pickerLanguageOptions = {}, pickerLanguages = {now_showing: new Set(), upcoming: new Set()};
 let token = sessionStorage.getItem("tracking_token") || null;
 let draft = null, editingNew = false, pendingSave = false;
 let openSecs = (() => { const o = store.get("rules_open", {}); return Array.isArray(o) ? {} : o; })();   // key -> open?
@@ -372,6 +374,64 @@ async function loadThreads() {
   } catch {}
 }
 const uniq = f => [...new Set(shows.map(x => String(f(x) || "").trim()).filter(Boolean))].sort((a, b) => a.localeCompare(b));
+function rawPickerCatalog(snapshot) {
+  const result = new Map(), options = {};
+  const walk = function*(widget) {
+    if (!widget || widget.id === "COMING_SOON_WEB") return;
+    yield* (widget.cards || []);
+    for (const child of widget.childWidgets || []) yield* walk(child);
+  };
+  function release(image) {
+    let labels = [];
+    try {
+      const decoded = decodeURIComponent(image);
+      for (const match of decoded.matchAll(/l-text,ie-([^, /:]+)/g)) {
+        try { labels.push(atob(match[1].replace(/-/g, "+").replace(/_/g, "/"))); } catch {}
+      }
+    } catch {}
+    const tentative = labels.some(x => /TENTATIVE RELEASE/i.test(x));
+    for (const label of labels) {
+      if (/^\d{4}$/.test(label)) return {release_year:label, release_tentative:tentative};
+      const m = label.match(/^(?:(\d{1,2}), )?([A-Za-z]{3}) (\d{4})$/);
+      if (m) {
+        const month = ["jan","feb","mar","apr","may","jun","jul","aug","sep","oct","nov","dec"].indexOf(m[2].toLowerCase()) + 1;
+        if (month) {
+          const ym = m[3] + "-" + String(month).padStart(2, "0");
+          return m[1] ? {release_date:ym + "-" + m[1].padStart(2, "0"), release_tentative:tentative}
+                      : {release_month:ym, release_tentative:tentative};
+        }
+      }
+    }
+    return {release_tentative:tentative};
+  }
+  for (const [status, pages] of [["now_showing", snapshot.current ? [snapshot.current] : []], ["upcoming", snapshot.pages || []]]) {
+    const languages = new Set();
+    for (const page of pages) {
+      const filter = (page.filters || []).find(f => f.queryParam === "languages");
+      for (const item of filter?.items || []) if (item.label) languages.add(item.label);
+      for (const widget of page.listings || []) for (const card of walk(widget)) {
+        if (status === "now_showing" && card.styleId !== "listings-movie-card-style") continue;
+        const code = (card.ctaUrl || "").match(/\/(ET\d+)(?:[/?#]|$)/i)?.[1];
+        const fields = (card.text || []).map(f => (f.components || []).filter(c => c.type === "text" && c.text).map(c => c.text).join(", "));
+        if (!code || !fields[0]) continue;
+        const image = card.image?.url || "";
+        let poster = "";
+        try {
+          const u = new URL(image);
+          if (u.protocol === "https:" && (u.hostname === "bmscdn.com" || u.hostname.endsWith(".bmscdn.com")))
+            poster = image.replace(/\/tr:[^/]+\//, "/tr:w-300,h-450/");
+        } catch {}
+        const language = card.analytics?.language;
+        const langs = status === "now_showing" && fields[2] ? fields[2].split(",").map(x => x.trim()).filter(Boolean)
+                    : language ? [language[0].toUpperCase() + language.slice(1).toLowerCase()] : [];
+        result.set(status + ":" + code, {code, title:fields[0], status, languages:langs, poster_url:poster,
+          url:card.ctaUrl, ...(status === "upcoming" ? release(image) : {})});
+      }
+    }
+    options[status] = [...languages].sort((a,b) => a.localeCompare(b));
+  }
+  return {movies:[...result.values()], options};
+}
 async function loadMovieCatalog() {
   try {
     let r = await fetch(`${RAW}/data/docs/movies.json?t=${Date.now()}`, { cache: "no-store" });
@@ -382,11 +442,11 @@ async function loadMovieCatalog() {
     }
   } catch {}
   try {
-    let r = await fetch(`${RAW}/data/docs/movie-picker.json?t=${Date.now()}`, { cache: "no-store" });
-    if (!r.ok) r = await fetch(`${RAW}/main/docs/movie-picker.json?t=${Date.now()}`, { cache: "no-store" });
+    let r = await fetch(`${RAW}/data/catalog-input/chennai-catalog-input.json?t=${Date.now()}`, { cache: "no-store" });
     if (r.ok) {
       const j = await r.json();
-      if (Array.isArray(j.movies) && j.movies.length) pickerMovies = j.movies.filter(m => m && typeof m.title === "string");
+      const raw = rawPickerCatalog(j);
+      if (raw.movies.length) { pickerMovies = raw.movies; pickerLanguageOptions = raw.options; }
     }
   } catch {}
   if (draft) renderMovieSelection();
@@ -743,15 +803,23 @@ function openPosterPicker() {
     const status = draft.movie_sources?.[title] || pickerMovies.find(m => titleKey(m.title) === titleKey(title))?.status || "other";
     return [titleKey(title), {title, status}];
   }));
-  pickerTab = "now_showing"; pickerLimit = 60; $("picker-search").value = ""; $("picker-language").value = "";
-  const langs = [...new Set(pickerMovies.flatMap(m => m.languages || []))].sort((a,b) => a.localeCompare(b));
-  $("picker-language").innerHTML = '<option value="">All languages</option>' + langs.map(l => `<option value="${esc(l)}">${esc(l)}</option>`).join("");
+  pickerTab = "now_showing"; pickerLimit = 60; $("picker-search").value = "";
+  pickerLanguages = {now_showing:new Set(), upcoming:new Set()};
   $("poster-picker").showModal(); renderPosterGrid();
 }
+function pickerMatches(m) {
+  const selected = pickerLanguages[pickerTab];
+  return m.status === pickerTab && titleKey(m.title).includes(titleKey($("picker-search").value)) &&
+    (!selected.size || (m.languages || []).some(l => [...selected].some(s => titleKey(s) === titleKey(l))));
+}
 function renderPosterGrid() {
-  const query = titleKey($("picker-search").value), lang = $("picker-language").value;
   document.querySelectorAll("[data-picker-tab]").forEach(b => b.setAttribute("aria-pressed", b.dataset.pickerTab === pickerTab));
-  const items = pickerMovies.filter(m => m.status === pickerTab && titleKey(m.title).includes(query) && (!lang || (m.languages || []).some(l => titleKey(l) === titleKey(lang))));
+  const selected = pickerLanguages[pickerTab];
+  const langs = pickerLanguageOptions[pickerTab] || [...new Set(pickerMovies.filter(m => m.status === pickerTab).flatMap(m => m.languages || []))].sort();
+  $("picker-languages").innerHTML = `<button type="button" class="chip" data-pick-clear aria-pressed="${!selected.size}">All languages</button>` +
+    langs.map(l => `<button type="button" class="chip" data-pick-lang="${esc(l)}" aria-pressed="${selected.has(l)}">${esc(l)}</button>`).join("") +
+    (selected.size ? '<button type="button" class="chip" data-pick-clear>Clear</button>' : "");
+  const items = pickerMovies.filter(pickerMatches);
   if (pickerTab === "upcoming") {
     const dateKey = m => m.release_date || (m.release_month ? `${m.release_month}-99` : m.release_year ? `${m.release_year}-99-99` : "9999");
     items.sort((a,b) => dateKey(a).localeCompare(dateKey(b)) || a.title.localeCompare(b.title));
@@ -767,6 +835,12 @@ function renderPosterGrid() {
   $("picker-count").textContent = `${pickerSelection.size} selected · ${items.length} ${pickerTab === "upcoming" ? "upcoming" : "current"} matches`;
 }
 $("poster-picker").addEventListener("click", e => {
+  const language = e.target.closest("[data-pick-lang]"), clear = e.target.closest("[data-pick-clear]");
+  if (language || clear) {
+    const selected = pickerLanguages[pickerTab], lang = language?.dataset.pickLang;
+    if (clear) selected.clear(); else if (selected.has(lang)) selected.delete(lang); else selected.add(lang);
+    pickerLimit = 60; $("picker-scroll").scrollTop = 0; renderPosterGrid(); return;
+  }
   const tab = e.target.closest("[data-picker-tab]");
   if (tab) { pickerTab = tab.dataset.pickerTab; pickerLimit = 60; $("picker-scroll").scrollTop = 0; renderPosterGrid(); return; }
   const card = e.target.closest("[data-pick-index]");
@@ -775,7 +849,7 @@ $("poster-picker").addEventListener("click", e => {
     const key = titleKey(m.title), selected = !pickerSelection.has(key);
     if (selected) pickerSelection.set(key, {title:m.title, status:pickerTab}); else pickerSelection.delete(key);
     card.setAttribute("aria-pressed", selected); card.querySelector(".poster-check").textContent = selected ? "✓" : "";
-    $("picker-count").textContent = `${pickerSelection.size} selected · ${pickerMovies.filter(x => x.status === pickerTab && titleKey(x.title).includes(titleKey($("picker-search").value)) && (!$("picker-language").value || (x.languages || []).some(l => titleKey(l) === titleKey($("picker-language").value)))).length} matches`;
+    $("picker-count").textContent = `${pickerSelection.size} selected · ${pickerMovies.filter(pickerMatches).length} matches`;
     return;
   }
   if (e.target.closest("#picker-more")) { pickerLimit += 60; renderPosterGrid(); return; }
@@ -787,7 +861,6 @@ $("poster-picker").addEventListener("click", e => {
   }
 });
 $("picker-search").addEventListener("input", () => { pickerLimit = 60; $("picker-scroll").scrollTop = 0; renderPosterGrid(); });
-$("picker-language").addEventListener("change", () => { pickerLimit = 60; $("picker-scroll").scrollTop = 0; renderPosterGrid(); });
 $("poster-picker").addEventListener("error", e => { if (e.target.tagName === "IMG") e.target.hidden = true; }, true);
 function winRow(key, label, w) {
   w = w || {};

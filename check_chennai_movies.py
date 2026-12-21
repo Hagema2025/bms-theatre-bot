@@ -13,23 +13,23 @@ URL = "https://in.bookmyshow.com/serv/getData?cmd=QUICKBOOK&type=MT"
 
 def poster_release(image_url):
     """Read the date text BMS embeds in its poster transformation URL."""
-    match = re.search(r"(?:^|:)l-text,ie-([^, /]+)", unquote(image_url or ""))
-    if not match:
-        return {}
-    try:
-        encoded = match.group(1)
-        text = base64.urlsafe_b64decode(encoded + "=" * (-len(encoded) % 4)).decode().strip()
+    labels = []
+    for encoded in re.findall(r"(?:^|:)l-text,ie-([^, /:]+)", unquote(image_url or "")):
+        try:
+            labels.append(base64.urlsafe_b64decode(encoded + "=" * (-len(encoded) % 4)).decode().strip())
+        except (ValueError, UnicodeError):
+            continue
+    flags = {"release_tentative": True} if any("TENTATIVE RELEASE" in s.upper() for s in labels) else {}
+    for text in labels:
         if re.fullmatch(r"\d{4}", text):
-            return {"release_year": text}
+            return {"release_year": text, **flags}
         for fmt, key in (("%d, %b %Y", "release_date"), ("%b %Y", "release_month")):
             try:
                 value = datetime.strptime(text, fmt)
-                return {key: value.strftime("%Y-%m-%d" if key == "release_date" else "%Y-%m")}
+                return {key: value.strftime("%Y-%m-%d" if key == "release_date" else "%Y-%m"), **flags}
             except ValueError:
                 continue
-    except (ValueError, UnicodeError):
-        pass
-    return {}
+    return flags
 
 
 def collect_movies(widget, movies):

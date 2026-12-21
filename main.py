@@ -1690,6 +1690,8 @@ def refresh_movie_catalog():
         for key in ("release_date", "release_month", "release_year"):
             if item.get(key):
                 movie[key] = item[key]
+        if item.get("release_tentative"):
+            movie["release_tentative"] = True
     # Dates from discovery poster URLs need no additional movie-page requests.
     for code, movie in movies.items():
         prior = previous.get(code, {})
@@ -1697,6 +1699,8 @@ def refresh_movie_catalog():
             for key in ("release_date", "release_month", "release_year"):
                 if prior.get(key):
                     movie[key] = prior[key]
+            if prior.get("release_tentative"):
+                movie["release_tentative"] = True
     titles = sorted(movies.values(), key=lambda m: (m.get("release_date") or m.get("release_month") or m.get("release_year") or "9999", m["title"].casefold()))
     raw_path = os.path.join(STATE_DIR, "..", "chennai-upcoming-raw.json")
     write_json(raw_path, {"fetched_at": now.isoformat(timespec="seconds"), "pages": raw_pages})

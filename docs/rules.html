@@ -644,7 +644,7 @@ function movieOptions() {
     const items = movies.filter(m => m.status === status);
     return items.length ? `<optgroup label="${label}">${items.map(m => {
       const language = (m.languages || []).join(", ") || "Language unknown";
-      const date = m.release_date || (m.release_month ? `${m.release_month}, tentative` : m.release_year ? `${m.release_year}, tentative` : "Date unknown");
+      const date = m.release_date ? `${m.release_date}${m.release_tentative ? ", tentative" : ""}` : (m.release_month ? `${m.release_month}, tentative` : m.release_year ? `${m.release_year}, tentative` : "Date unknown");
       const displayDate = status === "now_showing" && !m.release_date && !m.release_month && !m.release_year && m.listed_show_date ? `Listed show date ${m.listed_show_date}` : date;
       const info = `${language} · ${displayDate}`;
       return `<option value="${esc(m.title)}">${esc(m.title)} (${esc(info)})</option>`;

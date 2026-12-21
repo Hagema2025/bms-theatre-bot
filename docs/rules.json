@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21T18:53:12.403Z",
+  "updated": "2026-12-21T19:24:49.000Z",
   "rules": [
     {
       "id": "rmw9hsgbj5m8",
@@ -106,53 +106,6 @@
       "to": "",
       "mode": "budget",
       "max_price": 100
-    },
-    {
-      "id": "rmxxmtawck9i",
-      "name": "test",
-      "enabled": true,
-      "venues": [
-        "INTO",
-        "ACON"
-      ],
-      "movie": "Love Bite",
-      "movies": [
-        "Love Bite",
-        "Avengers: Doomsday"
-      ],
-      "movie_sources": {
-        "Love Bite": "now_showing",
-        "Avengers: Doomsday": "now_showing"
-      },
-      "autolock": {
-        "enabled": true,
-        "venues": {
-          "INTO": {
-            "enabled": true,
-            "seat_count": 1
-          },
-          "ACON": {
-            "enabled": true,
-            "seat_count": 2
-          }
-        }
-      },
-      "languages": [
-        "Tamil"
-      ],
-      "days": [
-        2
-      ],
-      "per_day": false,
-      "time": {
-        "from": "",
-        "to": ""
-      },
-      "day_times": {},
-      "from": "",
-      "to": "",
-      "mode": "all",
-      "max_price": null
     }
   ]
 }

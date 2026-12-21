@@ -91,6 +91,27 @@ details.show[open]>summary:after{content:"▴"}
 .panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:18px;margin-bottom:14px}
 .x{width:36px;height:36px;flex:none;display:grid;place-items:center;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.055);color:#e8edf5;font:inherit;cursor:pointer}
 @media(min-width:600px){.overlay{align-items:center;padding:20px}.panel{border-radius:24px}}
+.movie-picker-dialog{width:min(960px,96vw);max-width:none;max-height:min(90dvh,900px);padding:0;border:1px solid var(--line);border-radius:22px;background:#10223a;color:#edf2f8;overflow:hidden}
+.movie-picker-dialog::backdrop{background:rgba(2,6,13,.78);backdrop-filter:blur(4px)}
+.picker-layout{display:flex;flex-direction:column;max-height:min(90dvh,900px)}
+.picker-head,.picker-foot{padding:14px 18px;background:#142941;display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.picker-tools{padding:12px 18px;display:grid;gap:9px;border-bottom:1px solid var(--line)}
+.picker-tabs{display:flex;gap:8px}.picker-tabs button{flex:1}
+.picker-filters{display:grid;grid-template-columns:2fr 1fr;gap:8px}
+.picker-scroll{overflow:auto;min-height:140px;padding:14px 18px;overscroll-behavior:contain}
+#picker-more[hidden]{display:none}
+.poster-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:13px}
+.poster-card{position:relative;display:flex;flex-direction:column;align-items:stretch;text-align:left;gap:5px;background:#172d47;color:#edf2f8;border:1px solid var(--line);border-radius:12px;padding:7px;cursor:pointer;min-width:0;font:inherit}
+.poster-card[aria-pressed="true"]{border:2px solid #50d6ad;padding:6px;background:#173b42}
+.poster-art{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:7px;background:linear-gradient(145deg,#284363,#111e31);display:grid;place-items:center;color:var(--muted);overflow:hidden}
+.poster-art img{width:100%;height:100%;object-fit:cover}
+.poster-check{position:absolute;right:12px;top:12px;border-radius:50%;width:26px;height:26px;display:grid;place-items:center;background:#172a43dd;border:1px solid #aabbd0;color:white;font-weight:800}
+.poster-card[aria-pressed="true"] .poster-check{background:#50d6ad;color:#09251d;border-color:#50d6ad}
+.poster-card b{font-size:13px;overflow-wrap:anywhere}.poster-card small{font-size:11px;color:var(--muted)}
+.picker-review{display:grid;gap:8px}.picker-review-group{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.picker-review-group strong{font-size:11px;color:var(--muted);width:100%}
+.review-movie{display:flex;align-items:center;gap:6px;text-align:left}.review-thumb{width:25px;height:36px;object-fit:cover;border-radius:4px;background:#243b56}
+.rule-movie-review{margin:8px 0;color:var(--muted);font-size:12px}.rule-movie-review summary{cursor:pointer;font-weight:700}.rule-movie-review .picker-review-group{margin-top:7px}
+@media(max-width:599px){.movie-picker-dialog{width:100%;max-height:94dvh;margin:auto 0 0;border-radius:20px 20px 0 0}.picker-layout{max-height:94dvh}.poster-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.picker-scroll,.picker-tools,.picker-head,.picker-foot{padding:10px}.picker-filters{grid-template-columns:1fr}.poster-card{padding:5px}.poster-card[aria-pressed="true"]{padding:4px}}
 .f{margin-bottom:18px}
 .f>label,.f>.lbl{display:block;font-size:12px;font-weight:800;color:var(--accent-2);margin-bottom:4px}
 .hint{color:var(--muted);font-size:11px;margin:0 0 8px}
@@ -205,6 +226,21 @@ details.wk{border-color:rgba(119,169,231,.34)}
   </section>
 </div>
 
+<dialog id="poster-picker" class="movie-picker-dialog" aria-labelledby="poster-picker-title">
+  <div class="picker-layout">
+    <div class="picker-head"><strong id="poster-picker-title">Add movies</strong><button type="button" class="x" id="picker-close" aria-label="Close movie picker">✕</button></div>
+    <div class="picker-tools">
+      <div class="picker-tabs" aria-label="Movie category">
+        <button type="button" class="chip" data-picker-tab="now_showing" aria-pressed="true">Current</button>
+        <button type="button" class="chip" data-picker-tab="upcoming" aria-pressed="false">Upcoming</button>
+      </div>
+      <div class="picker-filters"><input type="text" id="picker-search" placeholder="Search movies" aria-label="Search movies"><select id="picker-language" aria-label="Filter by language"><option value="">All languages</option></select></div>
+    </div>
+    <div class="picker-scroll" id="picker-scroll"><div class="poster-grid" id="poster-grid"></div><button type="button" class="btn ghost" id="picker-more" hidden>Load more</button></div>
+    <div class="picker-foot"><span id="picker-count" role="status"></span><div class="chips"><button type="button" class="btn ghost" id="picker-cancel">Cancel</button><button type="button" class="btn" id="picker-save">Save selections</button></div></div>
+  </div>
+</dialog>
+
 <div class="overlay" id="io-ov" hidden>
   <section class="panel" role="dialog" aria-modal="true" aria-label="Import or export">
     <div class="panel-head"><strong>Import / Export</strong><button class="x" id="io-close" aria-label="Close">✕</button></div>
@@ -298,6 +334,7 @@ let live = [];                     // every unexpired show (includes ones past t
 let shows = [];                    // live shows still open for tracking, for previews and suggestions
 let threads = {};                  // docs/rule_threads.json: weekly Telegram topics
 let catalogMovies = [];
+let pickerMovies = [], pickerSelection = new Map(), pickerTab = "now_showing", pickerLimit = 60;
 let token = sessionStorage.getItem("tracking_token") || null;
 let draft = null, editingNew = false, pendingSave = false;
 let openSecs = (() => { const o = store.get("rules_open", {}); return Array.isArray(o) ? {} : o; })();   // key -> open?
@@ -341,9 +378,20 @@ async function loadMovieCatalog() {
     if (!r.ok) r = await fetch(`${RAW}/main/docs/movies.json?t=${Date.now()}`, { cache: "no-store" });
     if (r.ok) {
       const j = await r.json(); catalogMovies = Array.isArray(j.movies) ? j.movies.map(x => typeof x === "string" ? {title:x,status:"unknown"} : x).filter(x => x && typeof x.title === "string") : [];
-      if (draft && $("movie-picker")) $("movie-picker").innerHTML = movieOptions().groups;
+      pickerMovies = catalogMovies;
     }
   } catch {}
+  try {
+    let r = await fetch(`${RAW}/data/docs/movie-picker.json?t=${Date.now()}`, { cache: "no-store" });
+    if (!r.ok) r = await fetch(`${RAW}/main/docs/movie-picker.json?t=${Date.now()}`, { cache: "no-store" });
+    if (r.ok) {
+      const j = await r.json();
+      if (Array.isArray(j.movies) && j.movies.length) pickerMovies = j.movies.filter(m => m && typeof m.title === "string");
+    }
+  } catch {}
+  if (draft) renderMovieSelection();
+  if ($("poster-picker").open) renderPosterGrid();
+  renderList();
 }
 const priced = s => Object.entries(s.classes || {}).filter(([n, c]) => n && Number(c.price) > 0);
 const key = x => `${x.v}_${x.d}_${x.id}`;
@@ -598,7 +646,7 @@ function renderList() {
     return `<article class="rule ${r.enabled ? "" : "off"}">
       <div class="rule-top"><h2 class="rule-name">${esc(r.name || "Untitled rule")}${unsaved}</h2>
         <label class="sw"><input type="checkbox" data-toggle="${i}" ${r.enabled ? "checked" : ""} aria-label="Rule enabled"><span></span></label></div>
-      <p class="rule-desc">${describe(r)}</p>${match}${stats}${info}${note}${weeks}
+      <p class="rule-desc">${describe(r)}</p>${ruleMovieReview(r)}${match}${stats}${info}${note}${weeks}
       <div class="rule-actions">
         <button class="btn ghost sm" data-edit="${i}">Edit</button>
         <button class="btn ghost sm" data-dup="${i}">Duplicate</button>
@@ -627,47 +675,20 @@ function openMatches(i) {
 
 // ── Editor ────────────────────────────────────────────────
 const chip = (g, val, label, on) => `<button type="button" class="chip" data-g="${g}" data-val="${esc(val)}" aria-pressed="${on}">${esc(label)}</button>`;
-function movieOptions() {
-  const catalog = new Map(catalogMovies.map(m => [m.title.toLowerCase(), m]));
-  for (const x of shows) {
-    const title = x.s.movie; if (!title) continue;
-    const key = title.toLowerCase();
-    if (!catalog.has(key)) catalog.set(key, {title,status:"now_showing",languages:[]});
-    const entry = catalog.get(key);
-    if (x.s.language) entry.languages = [...new Set([...(entry.languages || []), x.s.language])];
-  }
-  const lang = $("movie-language-filter")?.value || "";
-  const movies = [...catalog.values()].filter(m => m.status !== "upcoming" || !lang || (m.languages || []).some(l => l.toLowerCase() === lang.toLowerCase()));
-  const dateKey = m => m.release_date || (m.release_month ? `${m.release_month}-99` : m.release_year ? `${m.release_year}-99-99` : "9999-99-99");
-  movies.sort((a,b) => (a.status === "upcoming" && b.status === "upcoming" ? dateKey(a).localeCompare(dateKey(b)) : 0) || a.title.localeCompare(b.title));
-  const movieGroups = [["now_showing","Now showing"],["upcoming","Upcoming"],["unknown","Other listings"]].map(([status,label]) => {
-    const items = movies.filter(m => m.status === status);
-    return items.length ? `<optgroup label="${label}">${items.map(m => {
-      const language = (m.languages || []).join(", ") || "Language unknown";
-      const date = m.release_date ? `${m.release_date}${m.release_tentative ? ", tentative" : ""}` : (m.release_month ? `${m.release_month}, tentative` : m.release_year ? `${m.release_year}, tentative` : "Date unknown");
-      const displayDate = status === "now_showing" && !m.release_date && !m.release_month && !m.release_year && m.listed_show_date ? `Listed show date ${m.listed_show_date}` : date;
-      const info = `${language} · ${displayDate}`;
-      return `<option value="${esc(m.title)}">${esc(m.title)} (${esc(info)})</option>`;
-    }).join("")}</optgroup>` : "";
-  }).join("");
-  return { movies, groups: '<option value="">Add a Chennai movie</option>' + movieGroups };
-}
 function openEditor(r, isNew) {
   draft = JSON.parse(JSON.stringify(r)); editingNew = isNew;
   $("ed-title").textContent = isNew ? "New rule" : "Edit rule";
   const d = draft;
   const langs = [...new Set([...BASE_LANGS, ...uniq(x => x.s.language), ...d.languages])];
-  const { movies, groups } = movieOptions();
   $("ed-body").innerHTML = `
     <div class="f"><label for="f-name">Rule name *</label><p class="hint">Required. Used as the Telegram thread name, so keep it unique.</p><input type="text" id="f-name" maxlength="100" value="${esc(d.name)}" placeholder="Example: Leo Tamil weekend evenings"></div>
     <div class="f"><span class="lbl">Theatres</span><p class="hint">Leave all unselected to cover every theatre.</p>
       <div class="chips">${Object.entries(THEATRES).map(([c, n]) => chip("venues", c, n, d.venues.includes(c))).join("")}</div></div>
-    <div class="f"><label for="f-movie">Movie name contains</label><p class="hint">Works for movies that are not listed yet. Leave empty for any movie.</p>
-      <select id="movie-language-filter" aria-label="Filter upcoming movies by language" style="width:100%;padding:10px;margin-bottom:8px;background:#13294a;color:white;border-radius:10px"><option value="">All upcoming movie languages</option>${BASE_LANGS.map(l=>`<option value="${esc(l)}">${esc(l)}</option>`).join("")}</select>
-      <select id="movie-picker" aria-label="Add a listed movie" style="width:100%;padding:10px;margin-bottom:8px;background:#13294a;color:white;border-radius:10px">${groups}</select>
-      <div id="movie-selected" class="chips"></div>
-      <input type="text" id="f-movie" list="movie-list" value="${esc(d.movie)}" placeholder="Example: Leo">
-      <datalist id="movie-list">${movies.map(m => `<option value="${esc(m.title)}">`).join("")}</datalist></div>
+    <div class="f"><span class="lbl">Movies</span><p class="hint">Choose posters from current or upcoming movies. Leave empty for any movie.</p>
+      <button type="button" class="btn ghost" id="open-poster-picker">＋ Add movies</button>
+      <div id="movie-selected" class="picker-review" style="margin:10px 0"></div>
+      <label for="f-movie">Other movie name contains</label>
+      <input type="text" id="f-movie" value="${esc(d.movie)}" placeholder="Example: Leo"></div>
     <div class="f"><span class="lbl">Languages</span><p class="hint">Leave all unselected to track every language.</p><div class="chips">${langs.map(l => chip("languages", l, l, d.languages.includes(l))).join("")}</div></div>
     <div class="f"><span class="lbl">Days of the week</span><p class="hint">Leave all unselected for every day.</p>
       <div class="chips" style="margin-bottom:8px"><button type="button" class="chip" data-dpreset="weekdays">Weekdays</button><button type="button" class="chip" data-dpreset="weekends">Weekends</button><button type="button" class="chip" data-dpreset="every">Every day</button></div>
@@ -688,8 +709,86 @@ function openEditor(r, isNew) {
 }
 function renderMovieSelection() {
   if (!draft || !$("movie-selected")) return;
-  $("movie-selected").innerHTML = (draft.movies || []).map((m,i) => `<button type="button" class="chip" data-remove-movie="${i}">${esc(m)} ×</button>`).join("");
+  const selected = draft.movies || [];
+  const source = draft.movie_sources || {};
+  const groupOf = title => { const s = source[title] || pickerMovies.find(m => titleKey(m.title) === titleKey(title))?.status; return ["now_showing", "upcoming"].includes(s) ? s : "other"; };
+  const groups = [["now_showing","Selected current"],["upcoming","Selected upcoming"],["other","Other selected movies"]];
+  $("movie-selected").innerHTML = groups.map(([key,label]) => {
+    const items = selected.map((m,i) => ({m,i})).filter(x => groupOf(x.m) === key);
+    return items.length ? `<div class="picker-review-group"><strong>${label} · ${items.length}</strong>${items.map(({m,i}) => {
+      const poster = pickerMovies.find(x => titleKey(x.title) === titleKey(m))?.poster_url;
+      return `<button type="button" class="chip review-movie" data-remove-movie="${i}" aria-label="Remove ${esc(m)}">${poster ? `<img class="review-thumb" src="${esc(poster)}" alt="" loading="lazy">` : ""}✓ ${esc(m)} ×</button>`;
+    }).join("")}</div>` : "";
+  }).join("") || '<span class="hint">No movies selected.</span>';
 }
+function ruleMovieReview(rule) {
+  const titles = rule.movies || [];
+  if (!titles.length) return "";
+  const rows = titles.map(title => {
+    const movie = pickerMovies.find(m => titleKey(m.title) === titleKey(title));
+    const status = rule.movie_sources?.[title] || movie?.status;
+    return {title, poster:movie?.poster_url, status:["now_showing","upcoming"].includes(status) ? status : "other"};
+  });
+  const groups = [["now_showing","Current"],["upcoming","Upcoming"],["other","Other"]].map(([status,label]) => {
+    const items = rows.filter(x => x.status === status);
+    return items.length ? `<div class="picker-review-group"><strong>${label}</strong>${items.map(x => `<span class="chip review-movie">${x.poster ? `<img class="review-thumb" src="${esc(x.poster)}" alt="" loading="lazy">` : ""}${esc(x.title)}</span>`).join("")}</div>` : "";
+  }).join("");
+  return `<details class="rule-movie-review" open><summary>Selected movies · ${rows.length}</summary>${groups}</details>`;
+}
+const titleKey = title => String(title || "").trim().toLocaleLowerCase();
+function openPosterPicker() {
+  if (!draft) return;
+  readInputs();
+  pickerSelection = new Map((draft.movies || []).map(title => {
+    const status = draft.movie_sources?.[title] || pickerMovies.find(m => titleKey(m.title) === titleKey(title))?.status || "other";
+    return [titleKey(title), {title, status}];
+  }));
+  pickerTab = "now_showing"; pickerLimit = 60; $("picker-search").value = ""; $("picker-language").value = "";
+  const langs = [...new Set(pickerMovies.flatMap(m => m.languages || []))].sort((a,b) => a.localeCompare(b));
+  $("picker-language").innerHTML = '<option value="">All languages</option>' + langs.map(l => `<option value="${esc(l)}">${esc(l)}</option>`).join("");
+  $("poster-picker").showModal(); renderPosterGrid();
+}
+function renderPosterGrid() {
+  const query = titleKey($("picker-search").value), lang = $("picker-language").value;
+  document.querySelectorAll("[data-picker-tab]").forEach(b => b.setAttribute("aria-pressed", b.dataset.pickerTab === pickerTab));
+  const items = pickerMovies.filter(m => m.status === pickerTab && titleKey(m.title).includes(query) && (!lang || (m.languages || []).some(l => titleKey(l) === titleKey(lang))));
+  if (pickerTab === "upcoming") {
+    const dateKey = m => m.release_date || (m.release_month ? `${m.release_month}-99` : m.release_year ? `${m.release_year}-99-99` : "9999");
+    items.sort((a,b) => dateKey(a).localeCompare(dateKey(b)) || a.title.localeCompare(b.title));
+  }
+  const grid = $("poster-grid");
+  grid.innerHTML = items.slice(0, pickerLimit).map(m => {
+    const index = pickerMovies.indexOf(m), checked = pickerSelection.has(titleKey(m.title));
+    const date = m.release_date || m.release_month || m.release_year || "";
+    const art = m.poster_url ? `<img src="${esc(m.poster_url)}" alt="" loading="lazy" decoding="async">` : esc(m.title.slice(0,2).toUpperCase());
+    return `<button type="button" class="poster-card" data-pick-index="${index}" aria-pressed="${checked}"><span class="poster-art">${art}</span><span class="poster-check" aria-hidden="true">${checked ? "✓" : ""}</span><b>${esc(m.title)}</b><small>${esc((m.languages || []).join(", ") || "Language unknown")}</small>${date && pickerTab === "upcoming" ? `<small>${esc(date)}${m.release_tentative ? " · tentative" : ""}</small>` : ""}</button>`;
+  }).join("") || '<p class="hint">No movies found. Try another search or language.</p>';
+  $("picker-more").hidden = items.length <= pickerLimit;
+  $("picker-count").textContent = `${pickerSelection.size} selected · ${items.length} ${pickerTab === "upcoming" ? "upcoming" : "current"} matches`;
+}
+$("poster-picker").addEventListener("click", e => {
+  const tab = e.target.closest("[data-picker-tab]");
+  if (tab) { pickerTab = tab.dataset.pickerTab; pickerLimit = 60; $("picker-scroll").scrollTop = 0; renderPosterGrid(); return; }
+  const card = e.target.closest("[data-pick-index]");
+  if (card) {
+    const m = pickerMovies[Number(card.dataset.pickIndex)]; if (!m) return;
+    const key = titleKey(m.title), selected = !pickerSelection.has(key);
+    if (selected) pickerSelection.set(key, {title:m.title, status:pickerTab}); else pickerSelection.delete(key);
+    card.setAttribute("aria-pressed", selected); card.querySelector(".poster-check").textContent = selected ? "✓" : "";
+    $("picker-count").textContent = `${pickerSelection.size} selected · ${pickerMovies.filter(x => x.status === pickerTab && titleKey(x.title).includes(titleKey($("picker-search").value)) && (!$("picker-language").value || (x.languages || []).some(l => titleKey(l) === titleKey($("picker-language").value)))).length} matches`;
+    return;
+  }
+  if (e.target.closest("#picker-more")) { pickerLimit += 60; renderPosterGrid(); return; }
+  if (e.target.closest("#picker-close, #picker-cancel")) { $("poster-picker").close(); return; }
+  if (e.target.closest("#picker-save") && draft) {
+    draft.movies = [...pickerSelection.values()].map(x => x.title);
+    draft.movie_sources = Object.fromEntries([...pickerSelection.values()].map(x => [x.title, x.status]));
+    $("poster-picker").close(); renderMovieSelection(); preview();
+  }
+});
+$("picker-search").addEventListener("input", () => { pickerLimit = 60; $("picker-scroll").scrollTop = 0; renderPosterGrid(); });
+$("picker-language").addEventListener("change", () => { pickerLimit = 60; $("picker-scroll").scrollTop = 0; renderPosterGrid(); });
+$("poster-picker").addEventListener("error", e => { if (e.target.tagName === "IMG") e.target.hidden = true; }, true);
 function winRow(key, label, w) {
   w = w || {};
   return `<div class="twin"><b>${label}</b><input type="time" data-t="${key}" data-e="from" value="${esc(w.from || "")}" aria-label="${label} from"><span>to</span><input type="time" data-t="${key}" data-e="to" value="${esc(w.to || "")}" aria-label="${label} to"></div>`;
@@ -841,8 +940,11 @@ document.addEventListener("click", e => {
   if (t.id === "save") return saveRules();
   if (t.id === "ed-close" || t.id === "ed-cancel") { draft = null; $("ed").hidden = true; return; }
   if (t.id === "ed-save") return saveDraft();
+  if (t.id === "open-poster-picker") return openPosterPicker();
   if (draft && t.dataset.removeMovie !== undefined) {
-    (draft.movies || []).splice(Number(t.dataset.removeMovie), 1); renderMovieSelection(); preview(); return;
+    const [removed] = (draft.movies || []).splice(Number(t.dataset.removeMovie), 1);
+    if (draft.movie_sources && removed) delete draft.movie_sources[removed];
+    renderMovieSelection(); preview(); return;
   }
   if (t.id === "io") { $("io-text").value = JSON.stringify(config(), null, 2); $("io-err").textContent = ""; $("io-ov").hidden = false; return; }
   if (t.id === "io-close") { $("io-ov").hidden = true; return; }
@@ -883,13 +985,6 @@ document.addEventListener("click", e => {
   }
 });
 document.addEventListener("change", e => {
-  if (draft && e.target.id === "movie-language-filter") {
-    $("movie-picker").innerHTML = movieOptions().groups; return;
-  }
-  if (draft && e.target.id === "movie-picker" && e.target.value) {
-    draft.movies = [...new Set([...(draft.movies || []), e.target.value])];
-    e.target.value = ""; renderMovieSelection(); preview(); return;
-  }
   if (e.target.dataset.toggle !== undefined) { rules[+e.target.dataset.toggle].enabled = e.target.checked; renderList(); return; }
   if (e.target.name === "mode") { modeUI(); }
   if (draft) preview();
@@ -902,6 +997,7 @@ document.addEventListener("input", e => {
   }
   if (draft && e.target.closest("#ed-body") && e.target.id !== "f-name") preview(); });
 document.addEventListener("keydown", e => {
+  if ($("poster-picker").open) return;
   if (e.key === "Escape") { draft = null; $("ed").hidden = true; $("io-ov").hidden = true; $("mt-ov").hidden = true; }
   if (e.key === "Enter" && e.target.id === "pin") login();
 });

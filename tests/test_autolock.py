@@ -27,16 +27,34 @@ class AutoLockTests(unittest.TestCase):
         self.calls.append((categories, count))
         return True
 
-    def test_overlap_and_repeat_are_deduplicated(self):
-        self.assertEqual(send_autolock(self.state, self.rules, self.observed, self.now, self.deliver), 1)
-        self.assertEqual(self.calls, [(["SILVER"], 3)])
+    def test_overlap_is_independent_per_rule_and_repeats_are_deduplicated(self):
+        self.assertEqual(send_autolock(self.state, self.rules, self.observed, self.now, self.deliver), 2)
+        self.assertEqual(self.calls, [(["SILVER"], 3), (["SILVER"], 2)])
         self.assertEqual(send_autolock(self.state, self.rules, self.observed, self.now, self.deliver), 0)
-        self.assertEqual(self.show["classes"]["SILVER"]["autolock_ntfy"]["rule_id"], "a")
+        self.assertEqual(self.show["tracked_by_rules"][0]["autolock_ntfy"]["SILVER"]["seat_count"], 3)
+        self.assertEqual(self.show["tracked_by_rules"][1]["autolock_ntfy"]["SILVER"]["seat_count"], 2)
 
     def test_failed_delivery_retries_and_stale_data_never_sends(self):
         self.assertEqual(send_autolock(self.state, self.rules, set(), self.now, self.deliver), 0)
         self.assertEqual(send_autolock(self.state, self.rules, self.observed, self.now, lambda *args: False), 0)
+        self.assertEqual(send_autolock(self.state, self.rules, self.observed, self.now, self.deliver), 2)
+
+    def test_reopened_category_uses_live_status_before_telegram_retry(self):
+        self.show["classes"]["SILVER"]["status"] = "0"
+        hits = [{"venue": "INTO", "date": "20261222", "session": "123",
+                 "category": "SILVER", "status": "1", "price": 100}]
+        self.assertEqual(send_autolock(self.state, self.rules, self.observed, self.now,
+                                       self.deliver, hits=hits), 2)
+        self.assertEqual(self.show["classes"]["SILVER"]["status"], "0")
+        self.assertEqual(self.show["tracked_by_rules"][0]["autolock_ntfy"]["SILVER"]["seat_count"], 3)
+
+    def test_legacy_marker_migrates_only_to_owning_rule(self):
+        self.show["classes"]["SILVER"]["autolock_ntfy"] = {
+            "rule_id": "a", "sent_at": "2026-12-21T12:00:00+00:00", "seat_count": 3}
         self.assertEqual(send_autolock(self.state, self.rules, self.observed, self.now, self.deliver), 1)
+        self.assertEqual(self.calls, [(["SILVER"], 2)])
+        self.assertNotIn("autolock_ntfy", self.show["classes"]["SILVER"])
+        self.assertIn("SILVER", self.show["tracked_by_rules"][0]["autolock_ntfy"])
 
     def test_disabled_budget_and_removed(self):
         self.rules["a"]["mode"] = "budget"

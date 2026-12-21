@@ -1585,15 +1585,15 @@ def main():
         record_scan_health(meta, stats, now)
         prune_deleted_rules(state, rule_threads, all_rule_ids())
         newly = apply_rules(state, list(rules_by_id.values()), rule_threads, now)
-        from autolock import send_autolock
-        lock_messages = send_autolock(state, rules_by_id, observed_categories, now)
-        if lock_messages:
-            logging.info("AutoLock ntfy messages delivered: %s", lock_messages)
         if newly:
             logging.info(f"Rules: {newly} show(s) newly tracked")
         if hits or rules_by_id:
             logging.info(f"Telegram alerts delivered: "
                          f"{send_alerts(hits, state, tracking, now, rules_by_id, rule_threads)}/{len(hits)}")
+        from autolock import send_autolock
+        lock_messages = send_autolock(state, rules_by_id, observed_categories, now, hits=hits)
+        if lock_messages:
+            logging.info("AutoLock ntfy messages delivered: %s", lock_messages)
         stamp_rule_categories(state, rules_by_id, now)
 
         if changes:

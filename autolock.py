@@ -2,7 +2,6 @@
 import logging
 import os
 import re
-from collections import defaultdict
 from datetime import datetime
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
@@ -35,12 +34,32 @@ def send_message(show, categories, seat_count):
         return False
 
 
-def send_autolock(state, rules_by_id, observed_categories, now, deliver=send_message):
-    """One successful notification per show category, even when rules overlap."""
+def migrate_autolock_records(state):
+    """Move legacy category markers to their owning rule, discarding orphaned markers."""
+    for dates in state.values():
+        for shows in dates.values():
+            for show in shows.values():
+                marks = {m.get("rule_id"): m for m in show.get("tracked_by_rules") or []}
+                for category, info in (show.get("classes") or {}).items():
+                    old = info.pop("autolock_ntfy", None)
+                    if not isinstance(old, dict):
+                        continue
+                    mark = marks.get(old.get("rule_id"))
+                    if mark is not None:
+                        record = {k: v for k, v in old.items() if k != "rule_id"}
+                        mark.setdefault("autolock_ntfy", {}).setdefault(category, record)
+
+
+def send_autolock(state, rules_by_id, observed_categories, now, deliver=send_message, hits=()):
+    """One successful notification per rule, show and seat category."""
+    migrate_autolock_records(state)
     if deliver is send_message and not os.environ.get("NTFY_AUTOLOCK_TOPIC", "").strip():
         if any((rule.get("autolock") or {}).get("enabled") for rule in rules_by_id.values()):
             logging.warning("AutoLock is enabled but NTFY_AUTOLOCK_TOPIC is not configured")
         return 0
+    # Alert delivery can fail, leaving the saved status unchanged for a retry.
+    # Use the freshly observed hit for availability in that case as well.
+    live_hits = {(h["venue"], h["date"], h["session"], h["category"]): h for h in hits}
     sent = 0
     for venue, dates in state.items():
         for date, shows in dates.items():
@@ -52,37 +71,42 @@ def send_autolock(state, rules_by_id, observed_categories, now, deliver=send_mes
                         continue
                 except (TypeError, ValueError):
                     continue
-                groups = defaultdict(list)
-                for category, info in (show.get("classes") or {}).items():
-                    if (venue, date, sid, category) not in observed_categories:
+                for mark in show.get("tracked_by_rules") or []:
+                    rule = rules_by_id.get(mark.get("rule_id"))
+                    if not rule:
                         continue
-                    if str(info.get("status")) not in ("1", "2", "3") or info.get("autolock_ntfy"):
+                    settings = rule.get("autolock") or {}
+                    venue_settings = (settings.get("venues") or {}).get(venue) or {}
+                    if not settings.get("enabled") or not venue_settings.get("enabled"):
                         continue
-                    for mark in show.get("tracked_by_rules") or []:
-                        rule = rules_by_id.get(mark.get("rule_id"))
-                        if not rule:
+                    try:
+                        count = int(venue_settings.get("seat_count", 2))
+                        if not 1 <= count <= 100:
                             continue
-                        settings = rule.get("autolock") or {}
-                        if not settings.get("enabled"):
+                    except (TypeError, ValueError):
+                        continue
+                    categories = []
+                    records = mark.get("autolock_ntfy") or {}
+                    for category, info in (show.get("classes") or {}).items():
+                        key = (venue, date, sid, category)
+                        if key not in observed_categories or category in records:
                             continue
-                        venue_settings = (settings.get("venues") or {}).get(venue) or {}
-                        if not venue_settings.get("enabled"):
+                        live = live_hits.get(key, info)
+                        if str(live.get("status")) not in ("1", "2", "3"):
                             continue
                         try:
-                            count = int(venue_settings.get("seat_count", 2))
-                            price = float(info.get("price") or 0)
-                            if not 1 <= count <= 100 or price <= 0:
+                            price = float(live.get("price") or 0)
+                            if price <= 0:
                                 continue
                             if rule.get("mode") == "budget" and price > float(rule.get("max_price") or 0):
                                 continue
                         except (TypeError, ValueError):
                             continue
-                        groups[count].append((category, info, mark.get("rule_id")))
-                        break
-                for count, entries in groups.items():
-                    if deliver(show, [entry[0] for entry in entries], count):
-                        for _, info, rule_id in entries:
-                            info["autolock_ntfy"] = {"sent_at": now.isoformat(timespec="seconds"),
-                                                     "rule_id": rule_id, "seat_count": count}
+                        categories.append(category)
+                    if categories and deliver(show, categories, count):
+                        records = mark.setdefault("autolock_ntfy", {})
+                        for category in categories:
+                            records[category] = {"sent_at": now.isoformat(timespec="seconds"),
+                                                 "seat_count": count}
                         sent += 1
     return sent

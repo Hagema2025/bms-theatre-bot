@@ -24,5 +24,7 @@ assert.equal(result.movies.length, 3);
 assert.equal(result.movies.filter(m => m.status === "upcoming").length, 2);
 assert.deepEqual(result.movies[0].languages, ["Tamil", "English"]);
 assert.deepEqual(result.options.upcoming, ["English", "Tamil"]);
+assert.deepEqual(result.movies.filter(m => m.status === "upcoming").map(m => [m.title, m.page_index]),
+  [["One", 0], ["Two", 1]]);
 """
         subprocess.run(["node"], input=source + checks, encoding="utf-8", check=True)

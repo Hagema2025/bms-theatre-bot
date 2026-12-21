@@ -99,12 +99,18 @@ details.show[open]>summary:after{content:"▴"}
 .picker-tabs{display:flex;gap:8px}.picker-tabs button{flex:1}
 .picker-filters{display:grid;grid-template-columns:2fr 1fr;gap:8px}
 .picker-scroll{overflow:auto;min-height:140px;padding:14px 18px;overscroll-behavior:contain}
+.picker-language-filter{border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.picker-language-filter summary{cursor:pointer;font-weight:700;font-size:13px}
+.picker-language-filter .chips{margin-top:9px;max-height:min(24dvh,180px);overflow:auto;overscroll-behavior:contain}
+.picker-language-filter .chip[aria-pressed="true"]{border-color:#50d6ad;background:#173b42;color:#baf5e4}
+#picker-more{display:block;margin:14px auto 0}
 #picker-more[hidden]{display:none}
 .poster-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:13px}
 .poster-card{position:relative;display:flex;flex-direction:column;align-items:stretch;text-align:left;gap:5px;background:#172d47;color:#edf2f8;border:1px solid var(--line);border-radius:12px;padding:7px;cursor:pointer;min-width:0;font:inherit}
 .poster-card[aria-pressed="true"]{border:2px solid #50d6ad;padding:6px;background:#173b42}
-.poster-art{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:7px;background:linear-gradient(145deg,#284363,#111e31);display:grid;place-items:center;color:var(--muted);overflow:hidden}
+.poster-art{position:relative;width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:7px;background:linear-gradient(145deg,#284363,#111e31);display:grid;place-items:center;color:var(--muted);overflow:hidden}
 .poster-art img{width:100%;height:100%;object-fit:cover}
+.poster-date{position:absolute;bottom:0;left:0;right:0;background:#07111be8;padding:5px 3px;text-align:center;color:#fff;font-size:11px;font-weight:700}
 .poster-check{position:absolute;right:12px;top:12px;border-radius:50%;width:26px;height:26px;display:grid;place-items:center;background:#172a43dd;border:1px solid #aabbd0;color:white;font-weight:800}
 .poster-card[aria-pressed="true"] .poster-check{background:#50d6ad;color:#09251d;border-color:#50d6ad}
 .poster-card b{font-size:13px;overflow-wrap:anywhere}.poster-card small{font-size:11px;color:var(--muted)}
@@ -112,6 +118,7 @@ details.show[open]>summary:after{content:"▴"}
 .review-movie{display:flex;align-items:center;gap:6px;text-align:left}.review-thumb{width:25px;height:36px;object-fit:cover;border-radius:4px;background:#243b56}
 .rule-movie-review{margin:8px 0;color:var(--muted);font-size:12px}.rule-movie-review summary{cursor:pointer;font-weight:700}.rule-movie-review .picker-review-group{margin-top:7px}
 @media(max-width:599px){.movie-picker-dialog{width:100%;max-height:94dvh;margin:auto 0 0;border-radius:20px 20px 0 0}.picker-layout{max-height:94dvh}.poster-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.picker-scroll,.picker-tools,.picker-head,.picker-foot{padding:10px}.picker-filters{grid-template-columns:1fr}.poster-card{padding:5px}.poster-card[aria-pressed="true"]{padding:4px}}
+@media(max-width:420px){.poster-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .f{margin-bottom:18px}
 .f>label,.f>.lbl{display:block;font-size:12px;font-weight:800;color:var(--accent-2);margin-bottom:4px}
 .hint{color:var(--muted);font-size:11px;margin:0 0 8px}
@@ -235,7 +242,10 @@ details.wk{border-color:rgba(119,169,231,.34)}
         <button type="button" class="chip" data-picker-tab="upcoming" aria-pressed="false">Upcoming</button>
       </div>
       <input type="text" id="picker-search" placeholder="Search movies" aria-label="Search movies">
-      <div><div class="chips" id="picker-languages" aria-label="Filter by language"></div></div>
+      <details class="picker-language-filter" id="picker-language-filter">
+        <summary id="picker-language-summary">Languages · All</summary>
+        <div class="chips" id="picker-languages" aria-label="Filter by language"></div>
+      </details>
     </div>
     <div class="picker-scroll" id="picker-scroll"><div class="poster-grid" id="poster-grid"></div><button type="button" class="btn ghost" id="picker-more" hidden>Load more</button></div>
     <div class="picker-foot"><span id="picker-count" role="status"></span><div class="chips"><button type="button" class="btn ghost" id="picker-cancel">Cancel</button><button type="button" class="btn" id="picker-save">Save selections</button></div></div>
@@ -337,6 +347,9 @@ let threads = {};                  // docs/rule_threads.json: weekly Telegram to
 let catalogMovies = [];
 let pickerMovies = [], pickerSelection = new Map(), pickerTab = "now_showing", pickerLimit = 60;
 let pickerLanguageOptions = {}, pickerLanguages = {now_showing: new Set(), upcoming: new Set()};
+let pickerPage = 0;
+const pickerBatch = () => pickerTab === "upcoming" ? 32 : 60;
+const resetPickerLimit = () => { pickerPage = 0; pickerLimit = pickerTab === "upcoming" ? 28 : 60; };
 let token = sessionStorage.getItem("tracking_token") || null;
 let draft = null, editingNew = false, pendingSave = false;
 let openSecs = (() => { const o = store.get("rules_open", {}); return Array.isArray(o) ? {} : o; })();   // key -> open?
@@ -406,7 +419,7 @@ function rawPickerCatalog(snapshot) {
   }
   for (const [status, pages] of [["now_showing", snapshot.current ? [snapshot.current] : []], ["upcoming", snapshot.pages || []]]) {
     const languages = new Set();
-    for (const page of pages) {
+    for (const [pageIndex, page] of pages.entries()) {
       const filter = (page.filters || []).find(f => f.queryParam === "languages");
       for (const item of filter?.items || []) if (item.label) languages.add(item.label);
       for (const widget of page.listings || []) for (const card of walk(widget)) {
@@ -424,8 +437,15 @@ function rawPickerCatalog(snapshot) {
         const language = card.analytics?.language;
         const langs = status === "now_showing" && fields[2] ? fields[2].split(",").map(x => x.trim()).filter(Boolean)
                     : language ? [language[0].toUpperCase() + language.slice(1).toLowerCase()] : [];
-        result.set(status + ":" + code, {code, title:fields[0], status, languages:langs, poster_url:poster,
-          url:card.ctaUrl, ...(status === "upcoming" ? release(image) : {})});
+        const key = status + ":" + code;
+        if (result.has(key)) continue;
+        const textByStyle = style => {
+          const field = (card.text || []).find(f => f.styleId === style);
+          return (field?.components || []).filter(c => c.type === "text" && c.text).map(c => c.text).join(", ").trim();
+        };
+        result.set(key, {code, title:fields[0], status, languages:langs, poster_url:poster,
+          url:card.ctaUrl, genre:textByStyle("card-muted-text-01"), likes:textByStyle("card-sa-text-01"),
+          ...(status === "upcoming" ? {page_index:pageIndex, ...release(image)} : {})});
       }
     }
     options[status] = [...languages].sort((a,b) => a.localeCompare(b));
@@ -803,7 +823,7 @@ function openPosterPicker() {
     const status = draft.movie_sources?.[title] || pickerMovies.find(m => titleKey(m.title) === titleKey(title))?.status || "other";
     return [titleKey(title), {title, status}];
   }));
-  pickerTab = "now_showing"; pickerLimit = 60; $("picker-search").value = "";
+  pickerTab = "now_showing"; resetPickerLimit(); $("picker-search").value = "";
   pickerLanguages = {now_showing:new Set(), upcoming:new Set()};
   $("poster-picker").showModal(); renderPosterGrid();
 }
@@ -812,37 +832,61 @@ function pickerMatches(m) {
   return m.status === pickerTab && titleKey(m.title).includes(titleKey($("picker-search").value)) &&
     (!selected.size || (m.languages || []).some(l => [...selected].some(s => titleKey(s) === titleKey(l))));
 }
-function renderPosterGrid() {
+function advancePicker() {
+  if (pickerTab === "upcoming" && pickerMovies.some(m => m.status === "upcoming" && Number.isInteger(m.page_index))) pickerPage++;
+  else pickerLimit += pickerBatch();
+  renderPosterGrid(true);
+}
+function pickerDateLabel(m) {
+  if (m.release_date) {
+    const [year, month, day] = m.release_date.split("-").map(Number);
+    const date = new Date(Date.UTC(year, month - 1, day));
+    return day + ", " + date.toLocaleString("en", {month:"short", timeZone:"UTC"}) + " " + year;
+  }
+  if (m.release_month) {
+    const [year, month] = m.release_month.split("-").map(Number);
+    return new Date(Date.UTC(year, month - 1, 1)).toLocaleString("en", {month:"short", year:"numeric", timeZone:"UTC"});
+  }
+  return m.release_year || "";
+}
+function renderPosterGrid(append = false) {
   document.querySelectorAll("[data-picker-tab]").forEach(b => b.setAttribute("aria-pressed", b.dataset.pickerTab === pickerTab));
   const selected = pickerLanguages[pickerTab];
   const langs = pickerLanguageOptions[pickerTab] || [...new Set(pickerMovies.filter(m => m.status === pickerTab).flatMap(m => m.languages || []))].sort();
+  $("picker-language-summary").textContent = selected.size > 2 ? "Languages · " + selected.size + " selected" :
+    selected.size ? "Languages · " + [...selected].join(", ") : "Languages · All";
   $("picker-languages").innerHTML = `<button type="button" class="chip" data-pick-clear aria-pressed="${!selected.size}">All languages</button>` +
     langs.map(l => `<button type="button" class="chip" data-pick-lang="${esc(l)}" aria-pressed="${selected.has(l)}">${esc(l)}</button>`).join("") +
     (selected.size ? '<button type="button" class="chip" data-pick-clear>Clear</button>' : "");
   const items = pickerMovies.filter(pickerMatches);
-  if (pickerTab === "upcoming") {
-    const dateKey = m => m.release_date || (m.release_month ? `${m.release_month}-99` : m.release_year ? `${m.release_year}-99-99` : "9999");
-    items.sort((a,b) => dateKey(a).localeCompare(dateKey(b)) || a.title.localeCompare(b.title));
-  }
+  // Keep the order and page boundaries supplied by BMS.
+  const hasPages = pickerTab === "upcoming" && items.some(m => Number.isInteger(m.page_index));
+  const visible = hasPages ? items.filter(m => m.page_index <= pickerPage) : items.slice(0, pickerLimit);
   const grid = $("poster-grid");
-  grid.innerHTML = items.slice(0, pickerLimit).map(m => {
+  const start = append ? (hasPages ? items.filter(m => m.page_index < pickerPage).length : Math.max(0, pickerLimit - pickerBatch())) : 0;
+  const cards = visible.slice(start).map(m => {
     const index = pickerMovies.indexOf(m), checked = pickerSelection.has(titleKey(m.title));
-    const date = m.release_date || m.release_month || m.release_year || "";
+    const date = pickerDateLabel(m);
     const art = m.poster_url ? `<img src="${esc(m.poster_url)}" alt="" loading="lazy" decoding="async">` : esc(m.title.slice(0,2).toUpperCase());
-    return `<button type="button" class="poster-card" data-pick-index="${index}" aria-pressed="${checked}"><span class="poster-art">${art}</span><span class="poster-check" aria-hidden="true">${checked ? "✓" : ""}</span><b>${esc(m.title)}</b><small>${esc((m.languages || []).join(", ") || "Language unknown")}</small>${date && pickerTab === "upcoming" ? `<small>${esc(date)}${m.release_tentative ? " · tentative" : ""}</small>` : ""}</button>`;
-  }).join("") || '<p class="hint">No movies found. Try another search or language.</p>';
-  $("picker-more").hidden = items.length <= pickerLimit;
+    const dateLabel = date && pickerTab === "upcoming" ? `<span class="poster-date">${esc(date)}${m.release_tentative ? " · tentative" : ""}</span>` : "";
+    const description = pickerTab === "upcoming" ? m.genre : (m.languages || []).join(", ");
+    return `<button type="button" class="poster-card" data-pick-index="${index}" aria-pressed="${checked}"><span class="poster-art">${art}${dateLabel}</span><span class="poster-check" aria-hidden="true">${checked ? "✓" : ""}</span><b>${esc(m.title)}</b>${description ? `<small>${esc(description)}</small>` : ""}${pickerTab === "upcoming" && m.likes ? `<small class="poster-likes">👍 ${esc(m.likes)}</small>` : ""}</button>`;
+  }).join("");
+  if (append) { grid.querySelector(".hint")?.remove(); grid.insertAdjacentHTML("beforeend", cards); }
+  else grid.innerHTML = cards || '<p class="hint">No movies found. Try another search or language.</p>';
+  $("picker-more").hidden = hasPages ? !items.some(m => m.page_index > pickerPage) : items.length <= pickerLimit;
   $("picker-count").textContent = `${pickerSelection.size} selected · ${items.length} ${pickerTab === "upcoming" ? "upcoming" : "current"} matches`;
+  if (!$("picker-more").hidden) requestAnimationFrame(fillPickerViewport);
 }
 $("poster-picker").addEventListener("click", e => {
   const language = e.target.closest("[data-pick-lang]"), clear = e.target.closest("[data-pick-clear]");
   if (language || clear) {
     const selected = pickerLanguages[pickerTab], lang = language?.dataset.pickLang;
     if (clear) selected.clear(); else if (selected.has(lang)) selected.delete(lang); else selected.add(lang);
-    pickerLimit = 60; $("picker-scroll").scrollTop = 0; renderPosterGrid(); return;
+    resetPickerLimit(); $("picker-scroll").scrollTop = 0; renderPosterGrid(); return;
   }
   const tab = e.target.closest("[data-picker-tab]");
-  if (tab) { pickerTab = tab.dataset.pickerTab; pickerLimit = 60; $("picker-scroll").scrollTop = 0; renderPosterGrid(); return; }
+  if (tab) { pickerTab = tab.dataset.pickerTab; resetPickerLimit(); $("picker-scroll").scrollTop = 0; renderPosterGrid(); return; }
   const card = e.target.closest("[data-pick-index]");
   if (card) {
     const m = pickerMovies[Number(card.dataset.pickIndex)]; if (!m) return;
@@ -852,7 +896,7 @@ $("poster-picker").addEventListener("click", e => {
     $("picker-count").textContent = `${pickerSelection.size} selected · ${pickerMovies.filter(pickerMatches).length} matches`;
     return;
   }
-  if (e.target.closest("#picker-more")) { pickerLimit += 60; renderPosterGrid(); return; }
+  if (e.target.closest("#picker-more")) { advancePicker(); return; }
   if (e.target.closest("#picker-close, #picker-cancel")) { $("poster-picker").close(); return; }
   if (e.target.closest("#picker-save") && draft) {
     draft.movies = [...pickerSelection.values()].map(x => x.title);
@@ -860,7 +904,20 @@ $("poster-picker").addEventListener("click", e => {
     $("poster-picker").close(); renderMovieSelection(); preview();
   }
 });
-$("picker-search").addEventListener("input", () => { pickerLimit = 60; $("picker-scroll").scrollTop = 0; renderPosterGrid(); });
+$("picker-search").addEventListener("input", () => { resetPickerLimit(); $("picker-scroll").scrollTop = 0; renderPosterGrid(); });
+let pickerScrollFrame = 0;
+function fillPickerViewport() {
+  const scroll = $("picker-scroll");
+  if (!$("poster-picker").open || $("picker-more").hidden) return;
+  if (scroll.scrollHeight - scroll.scrollTop - scroll.clientHeight < 450) advancePicker();
+}
+$("picker-scroll").addEventListener("scroll", () => {
+  if (pickerScrollFrame) return;
+  pickerScrollFrame = requestAnimationFrame(() => {
+    pickerScrollFrame = 0;
+    fillPickerViewport();
+  });
+}, {passive:true});
 $("poster-picker").addEventListener("error", e => { if (e.target.tagName === "IMG") e.target.hidden = true; }, true);
 function winRow(key, label, w) {
   w = w || {};

@@ -101,8 +101,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526287-1796383609",
-   "removed": false,
-   "removed_at": "2026-12-17T18:51:03+05:30",
+   "removed": true,
+   "removed_at": "2026-12-21T17:10:55+05:30",
    "replaced_show": {
     "dimension": "MS - Infinity Vision",
     "language": "English",
@@ -1546,6 +1546,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-21T17:10:55+05:30",
    "screen": "AUDI07",
    "start": "2026-12-21T16:45:00+05:30",
    "subs": "",
@@ -6107,12 +6109,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-21T17:10:55+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 202.49,
+     "sold_out_at": "2026-12-21T17:10:55+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-20T11:40:56+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-21T17:10:55+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -7183,5 +7192,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18189/20261227"
   }
  },
- "_updated": "2026-12-21T17:01:17+05:30"
+ "_updated": "2026-12-21T17:10:55+05:30"
 }

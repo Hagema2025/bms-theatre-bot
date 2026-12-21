@@ -190,9 +190,19 @@
     "CLASSIC": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-17T19:21:02+05:30",
+     "history": [
+      [
+       "2026-12-21T12:01:16+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 61.74,
+     "reopened_at": "2026-12-21T12:01:16+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2026-12-21T12:01:16+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -2578,13 +2588,20 @@
        "s",
        "3",
        "0"
+      ],
+      [
+       "2026-12-21T12:01:16+05:30",
+       "s",
+       "0",
+       "3"
       ]
      ],
      "price": 94.35,
+     "reopened_at": "2026-12-21T12:01:16+05:30",
      "sold_out_at": "2026-12-18T13:21:01+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-18T13:21:01+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-21T12:01:16+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -7735,12 +7752,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-21T12:01:16+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-21T11:31:32+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-21T12:01:16+05:30"
     }
    },
    "cutoff": "2026-12-27T15:05:00+05:30",
@@ -7834,5 +7857,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/PVHR/48122/20261227"
   }
  },
- "_updated": "2026-12-21T11:50:58+05:30"
+ "_updated": "2026-12-21T12:01:16+05:30"
 }

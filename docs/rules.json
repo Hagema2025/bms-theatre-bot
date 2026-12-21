@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21T17:36:29.194Z",
+  "updated": "2026-12-21T17:52:31.798Z",
   "rules": [
     {
       "id": "rmw9hsgbj5m8",
@@ -41,6 +41,32 @@
       "to": "",
       "mode": "budget",
       "max_price": 130
+    },
+    {
+      "id": "rmxxkm9ss5dn",
+      "name": "TEST2",
+      "enabled": true,
+      "venues": [
+        "INTO",
+        "ACON"
+      ],
+      "movie": "Avengers: Doomsday",
+      "languages": [
+        "Tamil"
+      ],
+      "days": [
+        2
+      ],
+      "per_day": false,
+      "time": {
+        "from": "",
+        "to": ""
+      },
+      "day_times": {},
+      "from": "",
+      "to": "",
+      "mode": "all",
+      "max_price": null
     }
   ]
 }

@@ -237,7 +237,8 @@ const priced = s => Object.entries(s.classes || {}).filter(([n, c]) => n && Numb
 function ruleMatches(r, d, s) {
   const ci = (a, b) => String(a || "").toLowerCase().includes(String(b).toLowerCase());
   if (r.venues && r.venues.length && !r.venues.includes(venue)) return false;
-  if (r.movie && !ci(s.movie, r.movie)) return false;
+  const terms = [...(r.movies || []), r.movie || ""].map(x => String(x).trim()).filter(Boolean);
+  if (terms.length && !terms.some(term => ci(s.movie, term))) return false;
   if (r.languages && r.languages.length && !r.languages.some(l => l.toLowerCase() === String(s.language || "").toLowerCase())) return false;
   const dow = new Date(+d.slice(0, 4), +d.slice(4, 6) - 1, +d.slice(6)).getDay();
   if (r.days && r.days.length && !r.days.includes(dow)) return false;

@@ -80,6 +80,12 @@ class RuleRecheckTests(unittest.TestCase):
         self.assertEqual(added, 1)
         self.assertEqual(self.show["tracked_by_rules"][0]["rule_id"], "r1")
 
+    def test_rule_button_uses_site_directory(self):
+        with patch.object(main, "MINI_APP_URL", "https://example.github.io/bot/index.html?old=1"):
+            markup = main._rule_markup("INTO", "r1", self.now)
+        url = markup["inline_keyboard"][0][0]["url"]
+        self.assertEqual(url, "https://example.github.io/bot/tracked.html?view=rule&venue=INTO&rule_id=r1&week=20261205")
+
 
 class ScanHealthTests(unittest.TestCase):
     def test_records_partial_health_per_theatre_and_preserves_last_success(self):

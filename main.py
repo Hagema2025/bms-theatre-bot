@@ -67,7 +67,7 @@ from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 import re
 from html.parser import HTMLParser
-from urllib.parse import urljoin
+from urllib.parse import urlencode, urljoin, urlsplit, urlunsplit
 
 from curl_cffi import requests as bms_req
 
@@ -123,9 +123,17 @@ def _rule_markup(venue: str, rule_id: str, ws: datetime) -> dict:
     if not MINI_APP_URL:
         return None
         
-    # Strip query params and index.html to get the base directory
-    base = MINI_APP_URL
-    url = f"{base}/tracked.html?view=rule&venue={venue}&rule_id={rule_id}&week={ws.strftime('%Y%m%d')}"
+    # Accept either a site directory or a page URL in MINI_APP_URL.
+    parts = urlsplit(MINI_APP_URL.strip())
+    if parts.scheme != "https" or not parts.netloc:
+        logging.warning("Invalid MINI_APP_URL; skipping rule button")
+        return None
+    path = parts.path.rstrip("/")
+    if path.lower().endswith(".html"):
+        path = path.rsplit("/", 1)[0]
+    query = urlencode({"view": "rule", "venue": venue, "rule_id": rule_id,
+                       "week": ws.strftime("%Y%m%d")})
+    url = urlunsplit((parts.scheme, parts.netloc, path + "/tracked.html", query, ""))
     
     return {
         "inline_keyboard": [[

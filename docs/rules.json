@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21T18:11:40.896Z",
+  "updated": "2026-12-21T18:17:11.961Z",
   "rules": [
     {
       "id": "rmw9hsgbj5m8",
@@ -47,6 +47,65 @@
       "to": "",
       "mode": "budget",
       "max_price": 130
+    },
+    {
+      "id": "rmxxlgl2i7vn",
+      "name": "Christmas kondatam",
+      "enabled": true,
+      "venues": [
+        "INTO"
+      ],
+      "movie": "Love Bite",
+      "movies": [
+        "Love Bite",
+        "Thagappan",
+        "Athimanoharam",
+        "Irandu Vaanam"
+      ],
+      "movie_sources": {
+        "Love Bite": "now_showing",
+        "Thagappan": "now_showing",
+        "Athimanoharam": "now_showing",
+        "Irandu Vaanam": "upcoming"
+      },
+      "autolock": {
+        "enabled": true,
+        "venues": {
+          "INTO": {
+            "enabled": true,
+            "seat_count": 3
+          }
+        }
+      },
+      "languages": [],
+      "days": [
+        4,
+        5,
+        6
+      ],
+      "per_day": true,
+      "time": {
+        "from": "",
+        "to": ""
+      },
+      "day_times": {
+        "4": {
+          "from": "19:30",
+          "to": ""
+        },
+        "5": {
+          "from": "",
+          "to": ""
+        },
+        "6": {
+          "from": "",
+          "to": ""
+        }
+      },
+      "from": "",
+      "to": "",
+      "mode": "budget",
+      "max_price": 100
     }
   ]
 }

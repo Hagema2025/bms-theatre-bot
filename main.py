@@ -564,16 +564,20 @@ def announce_time_changes(state, tracking, changes):
         
 # ───────────────────────── BMS fetching ─────────────────────────
 
-def fetch_showtimes(session, venue, date_code):
+def fetch_showtimes(session, venue, date_code, diagnostic=None):
     url = SHOWTIMES_URL.format(date=date_code, venue=venue)
+    diagnostic = diagnostic if diagnostic is not None else {}
     for attempt in (1, 2):
+        diagnostic["attempts"] = attempt
         t0 = time.monotonic()
         try:
             r = session.get(url, headers=BMS_HEADERS, timeout=12)
             ms = int((time.monotonic() - t0) * 1000)
             if r.status_code == 200:
                 logging.info(f"{venue} {date_code}: HTTP 200 in {ms}ms (try {attempt})")
+                diagnostic["reason"] = "HTTP 200"
                 return r.json()
+            diagnostic["reason"] = f"HTTP {r.status_code}"
             server = r.headers.get("server", "?")
             snippet = (r.text or "")[:120].replace("\n", " ")
             logging.warning(f"{venue} {date_code}: HTTP {r.status_code} in {ms}ms (try {attempt}) "
@@ -581,6 +585,7 @@ def fetch_showtimes(session, venue, date_code):
             if 400 <= r.status_code < 500:
                 return None
         except Exception as e:
+            diagnostic["reason"] = type(e).__name__
             logging.warning(f"{venue} {date_code}: {type(e).__name__}: {e} (try {attempt})")
         time.sleep(2)
     return None
@@ -808,7 +813,7 @@ def scan(session, state, now, rules=None, observed_categories=None):
     Returns (hits, stats, changes). stats is {venue: {"ok": n, "failed": n}}."""
     rules = rules or []
     hits, keys, changes = [], set(), []
-    stats = {venue: {"ok": 0, "failed": 0} for venue in TARGET_THEATRES}
+    stats = {venue: {"ok": 0, "failed": 0, "dates": {}} for venue in TARGET_THEATRES}
     seen, present_shows, scanned = set(), set(), set()
     existing_show_keys = {(venue, date_code, sid)
                           for venue, dates in state.items()
@@ -827,13 +832,16 @@ def scan(session, state, now, rules=None, observed_categories=None):
                 continue
             done.add(date_code)
 
-            data = fetch_showtimes(session, venue, date_code)
+            diagnostic = {}
+            data = fetch_showtimes(session, venue, date_code, diagnostic)
+            stats[venue]["dates"][date_code] = diagnostic
             time.sleep(0.5)
 
             if data is None:
                 stats[venue]["failed"] += 1
                 continue
             if not isinstance(data, dict) or not isinstance(data.get("ShowDetails"), list):
+                diagnostic["reason"] = "Unexpected response format"
                 stats[venue]["failed"] += 1
                 logging.warning(f"{venue} {date_code}: unexpected showtimes response; skipping state reconciliation")
                 continue
@@ -1538,25 +1546,21 @@ def send_alerts(hits, state, tracking, now, rules_by_id=None, rule_threads=None)
     return sent
 
 def check_health(meta, stats):
-    """Per theatre: warn in its Errors topic when BMS has failed for several runs in a row,
-    and again when it recovers. Returns False if no theatre could be reached at all."""
-    streaks, alerted = meta["fail_streaks"], meta["outage_alerted"]
+    """Report every partial or complete scan failure in the theatre's Errors topic."""
     for venue, s in stats.items():
-        name = TARGET_THEATRES[venue]
-        if s["ok"] == 0:
-            # Capped so a long outage doesn't change meta.json (and commit) every run
-            streaks[venue] = min(streaks.get(venue, 0) + 1, FAIL_ALERT_AFTER)
-            if streaks[venue] == FAIL_ALERT_AFTER and venue not in alerted:
-                if send_error(meta, venue,
-                              f"⚠️ BMS bot: couldn't fetch showtimes for {name} on {FAIL_ALERT_AFTER} "
-                              f"checks in a row ({s['failed']} failed requests). "
-                              f"No alerts for this theatre until it recovers."):
-                    alerted.append(venue)
-        else:
-            if venue in alerted:
-                alerted.remove(venue)
-                send_error(meta, venue, f"✅ BMS bot: {name} is reachable again, alerts resumed.")
-            streaks.pop(venue, None)
+        if not s.get("failed"):
+            continue
+        timestamp = datetime.now(IST).strftime("%d %b %Y %I:%M:%S %p IST")
+        header = (f"⚠️ BMS scan · {TARGET_THEATRES[venue]} ({venue})\n{timestamp}\n"
+                  f"✅ Successful dates: {s['ok']}\n❌ Failed dates: {s['failed']}")
+        lines = []
+        for date_code, result in sorted((s.get("dates") or {}).items()):
+            reason = result.get("reason", "Unknown")
+            if reason != "HTTP 200" or result.get("failed"):
+                lines.append(f"• {date_code} · {reason} · attempts: {result.get('attempts', 0)}")
+        for offset in range(0, max(1, len(lines)), 60):
+            detail = "\n".join(lines[offset:offset + 60])
+            send_error(meta, venue, header + ("\n" + detail if detail else ""))
     return any(s["ok"] for s in stats.values())
 
 

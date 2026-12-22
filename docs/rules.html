@@ -111,6 +111,7 @@ details.show[open]>summary:after{content:"▴"}
 .poster-art{position:relative;width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:7px;background:linear-gradient(145deg,#284363,#111e31);display:grid;place-items:center;color:var(--muted);overflow:hidden}
 .poster-art img{width:100%;height:100%;object-fit:cover}
 .poster-date{position:absolute;bottom:0;left:0;right:0;background:#07111be8;padding:5px 3px;text-align:center;color:#fff;font-size:11px;font-weight:700}
+.poster-rating{position:absolute;bottom:0;left:0;right:0;background:#07111bea;padding:5px 3px;text-align:center;color:#fff;font-size:10px;font-weight:700}
 .poster-check{position:absolute;right:12px;top:12px;border-radius:50%;width:26px;height:26px;display:grid;place-items:center;background:#172a43dd;border:1px solid #aabbd0;color:white;font-weight:800}
 .poster-card[aria-pressed="true"] .poster-check{background:#50d6ad;color:#09251d;border-color:#50d6ad}
 .poster-card b{font-size:13px;overflow-wrap:anywhere}.poster-card small{font-size:11px;color:var(--muted)}
@@ -436,6 +437,18 @@ function rawPickerCatalog(snapshot) {
     }
     return {release_tentative:tentative};
   }
+  function currentRating(image) {
+    try {
+      const decoded = decodeURIComponent(image);
+      for (const match of decoded.matchAll(/l-text,ie-([^, /:]+)/g)) {
+        try {
+          const label = atob(match[1].replace(/-/g, "+").replace(/_/g, "/"));
+          if (/\b(votes|likes|ratings)\b/i.test(label)) return label.replace(/\s+/g, " ").trim();
+        } catch {}
+      }
+    } catch {}
+    return "";
+  }
   for (const [status, pages] of [["now_showing", snapshot.current ? [snapshot.current] : []], ["upcoming", snapshot.pages || []]]) {
     const languages = new Set();
     for (const [pageIndex, page] of pages.entries()) {
@@ -466,6 +479,7 @@ function rawPickerCatalog(snapshot) {
           return (field?.components || []).filter(c => c.type === "text" && c.text).map(c => c.text).join(", ").trim();
         };
         result.set(key, {code, title:fields[0], status, languages:langs, poster_url:poster,
+          ...(status === "now_showing" ? {censor:fields[1] || "", rating:currentRating(image)} : {}),
           url:card.ctaUrl, genre:textByStyle("card-muted-text-01"), likes:textByStyle("card-sa-text-01"),
           ...(status === "upcoming" ? {page_index:pageIndex, ...release(image)} : {})});
       }
@@ -954,8 +968,9 @@ function renderPosterGrid(append = false) {
     const date = pickerDateLabel(m);
     const art = m.poster_url ? `<img src="${esc(m.poster_url)}" alt="" loading="lazy" decoding="async">` : esc(m.title.slice(0,2).toUpperCase());
     const dateLabel = date && pickerTab === "upcoming" ? `<span class="poster-date">${esc(date)}${m.release_tentative ? " · tentative" : ""}</span>` : "";
+    const rating = pickerTab === "now_showing" && m.rating ? `<span class="poster-rating">${esc(m.rating.includes("Likes") ? "👍 " + m.rating : "★ " + m.rating)}</span>` : "";
     const description = pickerTab === "upcoming" ? m.genre : (m.languages || []).join(", ");
-    return `<button type="button" class="poster-card" data-pick-index="${index}" aria-pressed="${checked}"><span class="poster-art">${art}${dateLabel}</span><span class="poster-check" aria-hidden="true">${checked ? "✓" : ""}</span><b>${esc(m.title)}</b>${description ? `<small>${esc(description)}</small>` : ""}${pickerTab === "upcoming" && m.likes ? `<small class="poster-likes">👍 ${esc(m.likes)}</small>` : ""}</button>`;
+    return `<button type="button" class="poster-card" data-pick-index="${index}" aria-pressed="${checked}"><span class="poster-art">${art}${dateLabel}${rating}</span><span class="poster-check" aria-hidden="true">${checked ? "✓" : ""}</span><b>${esc(m.title)}</b>${pickerTab === "now_showing" && m.censor ? `<small>${esc(m.censor)}</small>` : ""}${description ? `<small>${esc(description)}</small>` : ""}${pickerTab === "upcoming" && m.likes ? `<small class="poster-likes">👍 ${esc(m.likes)}</small>` : ""}</button>`;
   }).join("");
   if (append) { grid.querySelector(".hint")?.remove(); grid.insertAdjacentHTML("beforeend", cards); }
   else grid.innerHTML = cards || '<p class="hint">No movies found. Try another search or language.</p>';

@@ -494,8 +494,9 @@ function formatCatalogFetchTime(value) {
     hour:"2-digit", minute:"2-digit", hour12:true}).format(new Date(time)) + " IST";
 }
 function renderCatalogFetchTimes() {
-  $("picker-fetched").textContent = "Current · Last fetched: " + formatCatalogFetchTime(catalogFetchedAt.current) +
-    " | Upcoming · Last fetched: " + formatCatalogFetchTime(catalogFetchedAt.upcoming);
+  const current = pickerTab === "now_showing";
+  $("picker-fetched").textContent = (current ? "Current" : "Upcoming") + " · Last fetched: " +
+    formatCatalogFetchTime(current ? catalogFetchedAt.current : catalogFetchedAt.upcoming);
 }
 async function loadMovieCatalog() {
   try {
@@ -930,6 +931,7 @@ function pickerDateLabel(m) {
   return m.release_year || "";
 }
 function renderPosterGrid(append = false) {
+  renderCatalogFetchTimes();
   document.querySelectorAll("[data-picker-tab]").forEach(b => b.setAttribute("aria-pressed", b.dataset.pickerTab === pickerTab));
   const selected = pickerLanguages[pickerTab];
   const missing = pickerTab === "upcoming" ? [...selected].filter(l => !upcomingIndexedLanguages.has(l)) : [];

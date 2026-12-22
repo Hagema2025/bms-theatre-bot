@@ -434,14 +434,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-22T15:41:07+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 104.35,
-     "reopened_at": "2026-12-22T15:21:04+05:30",
+     "reopened_at": "2026-12-22T15:41:07+05:30",
      "sold_out_at": "2026-12-22T15:31:36+05:30",
      "soon_alerted": true,
-     "status": "0",
-     "status_changed_at": "2026-12-22T15:31:36+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-22T15:41:07+05:30"
     }
    },
    "cutoff": "2026-12-22T16:30:00+05:30",
@@ -674,14 +680,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-22T15:41:07+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 111.74,
      "reopened_at": "2026-12-22T15:11:04+05:30",
-     "sold_out_at": "2026-12-22T15:01:24+05:30",
+     "sold_out_at": "2026-12-22T15:41:07+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-22T15:11:04+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-22T15:41:07+05:30"
     }
    },
    "cutoff": "2026-12-22T16:00:00+05:30",
@@ -1353,12 +1365,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-22T15:41:07+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-22T11:40:58+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-22T15:41:07+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -2077,6 +2095,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
+   "removed": true,
+   "removed_at": "2026-12-22T15:41:07+05:30",
    "rescheduled_from": {
     "date": "20261222",
     "session": "18214",
@@ -4235,7 +4255,7 @@
    "genre": "Action,Thriller",
    "language": "Hindi",
    "movie": "King",
-   "poster": "king-et00455480-1797323665",
+   "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
    "start": "2026-12-24T10:15:00+05:30",
    "subs": "",
@@ -4304,12 +4324,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-22T15:41:07+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-22T14:31:34+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-22T15:41:07+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -4328,7 +4354,7 @@
    "genre": "Action,Thriller",
    "language": "Hindi",
    "movie": "King",
-   "poster": "king-et00455480-1797323665",
+   "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
    "start": "2026-12-24T14:15:00+05:30",
    "subs": "",
@@ -4399,7 +4425,7 @@
    "genre": "Action,Thriller",
    "language": "Hindi",
    "movie": "King",
-   "poster": "king-et00455480-1797323665",
+   "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
    "start": "2026-12-24T18:15:00+05:30",
    "subs": "",
@@ -4462,7 +4488,7 @@
    "genre": "Action,Thriller",
    "language": "Hindi",
    "movie": "King",
-   "poster": "king-et00455480-1797323665",
+   "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
    "start": "2026-12-24T22:15:00+05:30",
    "subs": "",
@@ -4498,7 +4524,7 @@
    "genre": "Action,Thriller",
    "language": "Tamil",
    "movie": "King",
-   "poster": "king-et00526666-1797323696",
+   "poster": "king-et00526666-1797933225",
    "screen": "AUDI05",
    "start": "2026-12-24T06:15:00+05:30",
    "subs": "",
@@ -5421,7 +5447,7 @@
    "genre": "Action,Thriller",
    "language": "Tamil",
    "movie": "King",
-   "poster": "king-et00526666-1797323696",
+   "poster": "king-et00526666-1797933225",
    "screen": "AUDI07",
    "start": "2026-12-24T09:10:00+05:30",
    "subs": "",
@@ -5511,7 +5537,7 @@
    "genre": "Action,Thriller",
    "language": "Hindi",
    "movie": "King",
-   "poster": "king-et00455480-1797323665",
+   "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
    "start": "2026-12-25T10:15:00+05:30",
    "subs": "",
@@ -5568,7 +5594,7 @@
    "genre": "Action,Thriller",
    "language": "Hindi",
    "movie": "King",
-   "poster": "king-et00455480-1797323665",
+   "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
    "start": "2026-12-25T14:15:00+05:30",
    "subs": "",
@@ -5631,7 +5657,7 @@
    "genre": "Action,Thriller",
    "language": "Hindi",
    "movie": "King",
-   "poster": "king-et00455480-1797323665",
+   "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
    "start": "2026-12-25T18:15:00+05:30",
    "subs": "",
@@ -5712,7 +5738,7 @@
    "genre": "Action,Thriller",
    "language": "Hindi",
    "movie": "King",
-   "poster": "king-et00455480-1797323665",
+   "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
    "start": "2026-12-25T22:15:00+05:30",
    "subs": "",
@@ -5748,7 +5774,7 @@
    "genre": "Action,Thriller",
    "language": "Hindi",
    "movie": "King",
-   "poster": "king-et00455480-1797323665",
+   "poster": "king-et00455480-1797933186",
    "removed": false,
    "removed_at": "2026-12-19T21:01:30+05:30",
    "restored_at": "2026-12-20T11:31:40+05:30",
@@ -6103,7 +6129,7 @@
    "genre": "Action,Thriller",
    "language": "Hindi",
    "movie": "King",
-   "poster": "king-et00455480-1797323665",
+   "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
    "start": "2026-12-26T10:15:00+05:30",
    "subs": "",
@@ -6148,7 +6174,7 @@
    "genre": "Action,Thriller",
    "language": "Hindi",
    "movie": "King",
-   "poster": "king-et00455480-1797323665",
+   "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
    "start": "2026-12-26T14:15:00+05:30",
    "subs": "",
@@ -6193,7 +6219,7 @@
    "genre": "Action,Thriller",
    "language": "Hindi",
    "movie": "King",
-   "poster": "king-et00455480-1797323665",
+   "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
    "start": "2026-12-26T18:15:00+05:30",
    "subs": "",
@@ -6274,7 +6300,7 @@
    "genre": "Action,Thriller",
    "language": "Hindi",
    "movie": "King",
-   "poster": "king-et00455480-1797323665",
+   "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
    "start": "2026-12-26T22:15:00+05:30",
    "subs": "",
@@ -6580,7 +6606,7 @@
    "genre": "Action,Thriller",
    "language": "Hindi",
    "movie": "King",
-   "poster": "king-et00455480-1797323665",
+   "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
    "start": "2026-12-27T10:15:00+05:30",
    "subs": "",
@@ -6625,7 +6651,7 @@
    "genre": "Action,Thriller",
    "language": "Hindi",
    "movie": "King",
-   "poster": "king-et00455480-1797323665",
+   "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
    "start": "2026-12-27T14:15:00+05:30",
    "subs": "",
@@ -6682,7 +6708,7 @@
    "genre": "Action,Thriller",
    "language": "Hindi",
    "movie": "King",
-   "poster": "king-et00455480-1797323665",
+   "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
    "start": "2026-12-27T18:15:00+05:30",
    "subs": "",
@@ -6718,7 +6744,7 @@
    "genre": "Action,Thriller",
    "language": "Hindi",
    "movie": "King",
-   "poster": "king-et00455480-1797323665",
+   "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
    "start": "2026-12-27T22:15:00+05:30",
    "subs": "",
@@ -6958,5 +6984,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/18288/20261227"
   }
  },
- "_updated": "2026-12-22T15:31:36+05:30"
+ "_updated": "2026-12-22T15:41:07+05:30"
 }

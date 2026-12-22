@@ -248,6 +248,7 @@ details.wk{border-color:rgba(119,169,231,.34)}
         <button type="button" class="chip" data-picker-tab="now_showing" aria-pressed="true">Current</button>
         <button type="button" class="chip" data-picker-tab="upcoming" aria-pressed="false">Upcoming</button>
       </div>
+      <p class="hint" id="picker-fetched" aria-live="polite">Current · Last fetched: loading…<br>Upcoming · Last fetched: loading…</p>
       <input type="text" id="picker-search" placeholder="Search movies" aria-label="Search movies">
       <details class="picker-language-filter" id="picker-language-filter">
         <summary id="picker-language-summary">Languages · All</summary>
@@ -357,6 +358,7 @@ let live = [];                     // every unexpired show (includes ones past t
 let shows = [];                    // live shows still open for tracking, for previews and suggestions
 let threads = {};                  // docs/rule_threads.json: weekly Telegram topics
 let catalogMovies = [];
+let catalogFetchedAt = {};
 let pickerMovies = [], pickerSelection = new Map(), pickerTab = "now_showing", pickerLimit = 60;
 let pickerLanguageOptions = {}, pickerLanguages = {now_showing: new Set(), upcoming: new Set()};
 let upcomingIndexedLanguages = new Set();
@@ -485,6 +487,16 @@ function rawPickerCatalog(snapshot) {
   }
   return {movies:[...result.values()], options};
 }
+function formatCatalogFetchTime(value) {
+  const time = Date.parse(value || "");
+  if (!Number.isFinite(time)) return "Unknown";
+  return new Intl.DateTimeFormat("en-IN", {timeZone:"Asia/Kolkata", day:"2-digit", month:"short", year:"numeric",
+    hour:"2-digit", minute:"2-digit", hour12:true}).format(new Date(time)) + " IST";
+}
+function renderCatalogFetchTimes() {
+  $("picker-fetched").textContent = "Current · Last fetched: " + formatCatalogFetchTime(catalogFetchedAt.current) +
+    " | Upcoming · Last fetched: " + formatCatalogFetchTime(catalogFetchedAt.upcoming);
+}
 async function loadMovieCatalog() {
   try {
     let r = await fetch(`${RAW}/data/docs/movies.json?t=${Date.now()}`, { cache: "no-store" });
@@ -498,6 +510,7 @@ async function loadMovieCatalog() {
     let r = await fetch(`${RAW}/data/catalog-input/chennai-catalog-input.json?t=${Date.now()}`, { cache: "no-store" });
     if (r.ok) {
       const j = await r.json();
+      catalogFetchedAt = {current:j.current_fetched_at, upcoming:j.upcoming_fetched_at};
       const raw = rawPickerCatalog(j);
       if (raw.movies.length) {
         pickerMovies = raw.movies; pickerLanguageOptions = raw.options;
@@ -507,6 +520,7 @@ async function loadMovieCatalog() {
       }
     }
   } catch {}
+  renderCatalogFetchTimes();
   if (draft) renderMovieSelection();
   if ($("poster-picker").open) renderPosterGrid();
   renderList();

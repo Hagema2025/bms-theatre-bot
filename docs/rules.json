@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21T20:12:43.236Z",
+  "updated": "2026-12-22T14:19:27.990Z",
   "rules": [
     {
       "id": "rmw9hsgbj5m8",
@@ -106,6 +106,40 @@
       "to": "",
       "mode": "budget",
       "max_price": 100
+    },
+    {
+      "id": "rmxysglv66tr",
+      "name": "testing",
+      "enabled": true,
+      "venues": [
+        "INTO"
+      ],
+      "movie": "",
+      "movies": [],
+      "movie_sources": {},
+      "autolock": {
+        "enabled": true,
+        "venues": {
+          "INTO": {
+            "enabled": true,
+            "seat_count": 2
+          }
+        }
+      },
+      "languages": [],
+      "days": [
+        2
+      ],
+      "per_day": false,
+      "time": {
+        "from": "",
+        "to": ""
+      },
+      "day_times": {},
+      "from": "",
+      "to": "",
+      "mode": "budget",
+      "max_price": 140
     }
   ]
 }

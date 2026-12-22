@@ -1770,7 +1770,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-22T12:35:00+05:30",
+   "cutoff": "2026-12-22T12:20:00+05:30",
    "dimension": "2D",
    "duration": 133,
    "end": "2026-12-23T00:30:00+05:30",
@@ -1781,15 +1781,20 @@
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
    "screen": "AUDI01",
-   "start": "2026-12-22T12:20:00+05:30",
+   "start": "2026-12-22T12:05:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "12:20 PM",
+   "time": "12:05 PM",
    "time_changes": [
     {
      "at": "2026-12-21T20:41:00+05:30",
      "new": "12:20 PM",
      "old": "12:25 PM"
+    },
+    {
+     "at": "2026-12-22T07:41:19+05:30",
+     "new": "12:05 PM",
+     "old": "12:20 PM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
@@ -3086,6 +3091,8 @@
    "language": "Tamil",
    "movie": "Arivu",
    "poster": "arivu-et00526280-1794569873",
+   "removed": true,
+   "removed_at": "2026-12-22T07:41:19+05:30",
    "screen": "AUDI08",
    "start": "2026-12-23T12:20:00+05:30",
    "subs": "",
@@ -3573,7 +3580,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-23T12:35:00+05:30",
+   "cutoff": "2026-12-23T12:20:00+05:30",
    "dimension": "2D",
    "duration": 133,
    "end": "2026-12-24T00:30:00+05:30",
@@ -3584,15 +3591,20 @@
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
    "screen": "AUDI01",
-   "start": "2026-12-23T12:20:00+05:30",
+   "start": "2026-12-23T12:05:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "12:20 PM",
+   "time": "12:05 PM",
    "time_changes": [
     {
      "at": "2026-12-21T20:41:00+05:30",
      "new": "12:20 PM",
      "old": "12:25 PM"
+    },
+    {
+     "at": "2026-12-22T07:41:19+05:30",
+     "new": "12:05 PM",
+     "old": "12:20 PM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
@@ -3705,6 +3717,42 @@
    "time": "05:10 PM",
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18250/20261223"
+  },
+  "18251": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-22T07:41:19+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-22T07:41:19+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-23T12:25:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-24T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-22T07:41:19+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "AUDI08",
+   "start": "2026-12-23T12:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18251/20261223"
   }
  },
  "20261224": {
@@ -5023,5 +5071,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18189/20261227"
   }
  },
- "_updated": "2026-12-22T06:31:38+05:30"
+ "_updated": "2026-12-22T07:41:19+05:30"
 }

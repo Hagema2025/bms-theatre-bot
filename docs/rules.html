@@ -112,6 +112,7 @@ details.show[open]>summary:after{content:"▴"}
 .poster-art img{width:100%;height:100%;object-fit:cover}
 .poster-date{position:absolute;bottom:0;left:0;right:0;background:#07111be8;padding:5px 3px;text-align:center;color:#fff;font-size:11px;font-weight:700}
 .poster-rating{position:absolute;bottom:0;left:0;right:0;background:#07111bea;padding:5px 3px;text-align:center;color:#fff;font-size:10px;font-weight:700}
+.poster-rerelease{position:absolute;top:4px;left:4px;background:#ffd13c;color:#17120a;border-radius:3px;padding:2px 4px;font-size:9px;font-weight:800}
 .poster-check{position:absolute;right:12px;top:12px;border-radius:50%;width:26px;height:26px;display:grid;place-items:center;background:#172a43dd;border:1px solid #aabbd0;color:white;font-weight:800}
 .poster-card[aria-pressed="true"] .poster-check{background:#50d6ad;color:#09251d;border-color:#50d6ad}
 .poster-card b{font-size:13px;overflow-wrap:anywhere}.poster-card small{font-size:11px;color:var(--muted)}
@@ -479,7 +480,9 @@ function rawPickerCatalog(snapshot) {
           return (field?.components || []).filter(c => c.type === "text" && c.text).map(c => c.text).join(", ").trim();
         };
         result.set(key, {code, title:fields[0], status, languages:langs, poster_url:poster,
-          ...(status === "now_showing" ? {censor:fields[1] || "", rating:currentRating(image)} : {}),
+          ...(status === "now_showing" ? {censor:fields[1] || "", rating:currentRating(image),
+            re_release:/re[-_]release/i.test(image) || /re[-_]release/i.test(String(card.analytics?.tags || "")),
+            bms_order:result.size} : {}),
           url:card.ctaUrl, genre:textByStyle("card-muted-text-01"), likes:textByStyle("card-sa-text-01"),
           ...(status === "upcoming" ? {page_index:pageIndex, ...release(image)} : {})});
       }
@@ -958,6 +961,7 @@ function renderPosterGrid(append = false) {
     langs.map(l => `<button type="button" class="chip" data-pick-lang="${esc(l)}" aria-pressed="${selected.has(l)}">${esc(l)}</button>`).join("") +
     (selected.size ? '<button type="button" class="chip" data-pick-clear>Clear</button>' : "");
   const items = pickerMovies.filter(pickerMatches);
+  if (pickerTab === "now_showing") items.sort((a,b) => (a.bms_order ?? Infinity) - (b.bms_order ?? Infinity));
   // Keep the order and page boundaries supplied by BMS.
   const hasPages = pickerTab === "upcoming" && items.some(m => Number.isInteger(m.page_index));
   const visible = hasPages ? items.filter(m => m.page_index <= pickerPage) : items.slice(0, pickerLimit);
@@ -969,8 +973,9 @@ function renderPosterGrid(append = false) {
     const art = m.poster_url ? `<img src="${esc(m.poster_url)}" alt="" loading="lazy" decoding="async">` : esc(m.title.slice(0,2).toUpperCase());
     const dateLabel = date && pickerTab === "upcoming" ? `<span class="poster-date">${esc(date)}${m.release_tentative ? " · tentative" : ""}</span>` : "";
     const rating = pickerTab === "now_showing" && m.rating ? `<span class="poster-rating">${esc(m.rating.includes("Likes") ? "👍 " + m.rating : "★ " + m.rating)}</span>` : "";
+    const rerelease = pickerTab === "now_showing" && m.re_release ? '<span class="poster-rerelease">RE-RELEASE</span>' : "";
     const description = pickerTab === "upcoming" ? m.genre : (m.languages || []).join(", ");
-    return `<button type="button" class="poster-card" data-pick-index="${index}" aria-pressed="${checked}"><span class="poster-art">${art}${dateLabel}${rating}</span><span class="poster-check" aria-hidden="true">${checked ? "✓" : ""}</span><b>${esc(m.title)}</b>${pickerTab === "now_showing" && m.censor ? `<small>${esc(m.censor)}</small>` : ""}${description ? `<small>${esc(description)}</small>` : ""}${pickerTab === "upcoming" && m.likes ? `<small class="poster-likes">👍 ${esc(m.likes)}</small>` : ""}</button>`;
+    return `<button type="button" class="poster-card" data-pick-index="${index}" aria-pressed="${checked}"><span class="poster-art">${art}${dateLabel}${rating}${rerelease}</span><span class="poster-check" aria-hidden="true">${checked ? "✓" : ""}</span><b>${esc(m.title)}</b>${pickerTab === "now_showing" && m.censor ? `<small>${esc(m.censor)}</small>` : ""}${description ? `<small>${esc(description)}</small>` : ""}${pickerTab === "upcoming" && m.likes ? `<small class="poster-likes">👍 ${esc(m.likes)}</small>` : ""}</button>`;
   }).join("");
   if (append) { grid.querySelector(".hint")?.remove(); grid.insertAdjacentHTML("beforeend", cards); }
   else grid.innerHTML = cards || '<p class="hint">No movies found. Try another search or language.</p>';

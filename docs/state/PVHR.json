@@ -434,14 +434,14 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-17T21:01:13+05:30",
      "price": 94.35,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-17T21:01:13+05:30",
      "price": 223.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -1675,12 +1675,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-23T14:21:07+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 250.98,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-23T14:11:21+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-23T14:21:07+05:30"
     }
    },
    "cutoff": "2026-12-23T19:35:00+05:30",
@@ -4240,12 +4246,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-23T14:21:07+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-23T14:01:26+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-23T14:21:07+05:30"
     }
    },
    "cutoff": "2026-12-25T19:15:00+05:30",
@@ -8900,5 +8912,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/PVHR/48122/20261227"
   }
  },
- "_updated": "2026-12-23T14:11:21+05:30"
+ "_updated": "2026-12-23T14:21:07+05:30"
 }

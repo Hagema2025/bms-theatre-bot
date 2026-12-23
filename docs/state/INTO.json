@@ -2691,12 +2691,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-23T15:41:07+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-23T14:31:38+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-23T15:41:07+05:30"
     }
    },
    "cutoff": "2026-12-24T13:15:00+05:30",
@@ -3152,6 +3158,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
+   "removed": true,
+   "removed_at": "2026-12-23T15:41:07+05:30",
    "screen": "SCREEN 7",
    "start": "2026-12-24T15:45:00+05:30",
    "subs": "ENG subs",
@@ -3188,27 +3196,13 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
+   "removed": true,
+   "removed_at": "2026-12-23T15:41:07+05:30",
    "screen": "SCREEN 7",
    "start": "2026-12-24T22:30:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "10:30 PM",
-   "tracked_by_rules": [
-    {
-     "autolock_ntfy": {
-      "EXECUTIVE": {
-       "seat_count": 3,
-       "sent_at": "2026-12-23T14:01:26+05:30"
-      }
-     },
-     "cats": {
-      "EXECUTIVE": "2026-12-23T14:01:26+05:30"
-     },
-     "rule": "Christmas kondatam",
-     "rule_id": "rmxxlgl2i7vn",
-     "tracked_at": "2026-12-23T14:01:26+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/INTO/94681/20261224"
   },
@@ -3417,12 +3411,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-23T15:41:07+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 59.43,
+     "sold_out_at": "2026-12-23T15:41:07+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-23T15:11:00+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-23T15:41:07+05:30"
     }
    },
    "cutoff": "2026-12-25T00:15:00+05:30",
@@ -5006,14 +5007,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-23T15:41:07+05:30",
+       "s",
+       "0",
+       "2"
       ]
      ],
      "price": 59.43,
-     "reopened_at": "2026-12-23T15:11:00+05:30",
+     "reopened_at": "2026-12-23T15:41:07+05:30",
      "sold_out_at": "2026-12-23T15:31:44+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-23T15:31:44+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-23T15:41:07+05:30"
     }
    },
    "cutoff": "2026-12-25T13:25:00+05:30",
@@ -6752,9 +6759,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T15:01:21+05:30",
+     "history": [
+      [
+       "2026-12-23T15:41:07+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-23T15:41:07+05:30"
     }
    },
    "cutoff": "2026-12-26T13:25:00+05:30",
@@ -8715,9 +8731,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T15:01:21+05:30",
+     "history": [
+      [
+       "2026-12-23T15:41:07+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 59.43,
+     "sold_out_at": "2026-12-23T15:41:07+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-23T15:41:07+05:30"
     }
    },
    "cutoff": "2026-12-27T09:45:00+05:30",
@@ -9813,5 +9839,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/94798/20261227"
   }
  },
- "_updated": "2026-12-23T15:31:44+05:30"
+ "_updated": "2026-12-23T15:41:07+05:30"
 }

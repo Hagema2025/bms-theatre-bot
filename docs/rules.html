@@ -883,7 +883,33 @@ function renderAutoLock() {
         const v = venues[code] || {};
         return `<div class="mode auto-venue-row"><label><input type="checkbox" data-auto-venue="${code}" ${v.enabled ? "checked" : ""}> ${esc(THEATRES[code] || code)}</label>
           <label>Seats <input type="number" min="1" max="100" data-auto-count="${code}" value="${esc(v.seat_count || 2)}" ${v.enabled ? "" : "disabled"} style="width:65px"></label></div>`;
-      }).join("") : "");
+      }).join("") + ((draft.movies || []).length ? `<p class="hint">Customize individual movies to override these theatre settings.</p>` +
+        draft.movies.map((title, i) => {
+          const override = settings.movies?.[title];
+          return `<div class="picker-review-group"><label class="mode"><input type="checkbox" data-auto-custom="${i}" ${override ? "checked" : ""}><span>Customize ${esc(title)}</span></label>` +
+            (override ? `<label class="mode"><input type="checkbox" data-auto-movie="${i}" ${override.enabled !== false ? "checked" : ""}><span>AutoLock enabled for this movie</span></label>` +
+              (override.enabled !== false ? `<label class="mode">Seat count for this movie
+                <select data-auto-seat-mode="${i}"><option value="theatre" ${override.seat_mode !== "movie" ? "selected" : ""}>By theatre</option><option value="movie" ${override.seat_mode === "movie" ? "selected" : ""}>Same count across theatres</option></select></label>
+                ${override.seat_mode === "movie" ? `<label>Seats for this movie <input type="number" min="1" max="100" data-auto-movie-count="${i}" value="${esc(override.seat_count || 2)}"></label>` : ""}` + targets.map(code => {
+                const v = override.venues?.[code] || venues[code] || {};
+                return `<div class="mode auto-venue-row"><label><input type="checkbox" data-movie-venue="${i}:${code}" ${v.enabled ? "checked" : ""}> ${esc(THEATRES[code] || code)}</label><label ${override.seat_mode === "movie" ? "hidden" : ""}>Seats <input type="number" min="1" max="100" style="width:65px" data-movie-count="${i}:${code}" value="${esc(v.seat_count || 2)}" ${v.enabled ? "" : "disabled"}></label></div>`;
+              }).join("") : "") : "") + `</div>`;
+        }).join("") : "") : "") + '<div id="auto-live-preview" class="picker-review-group" aria-live="polite"></div>';
+  renderAutoPreview();
+}
+function renderAutoPreview() {
+  const el = $("auto-live-preview"); if (!el || !draft) return;
+  const settings = draft.autolock || {};
+  const targets = draft.venues.length ? draft.venues : Object.keys(THEATRES);
+  const titles = (draft.movies || []).length ? draft.movies : ["All matching movies"];
+  el.innerHTML = '<strong>AutoLock preview</strong>' + titles.map((title, i) => {
+    const override = settings.movies?.[title];
+    const venues = {...(settings.venues || {}), ...(override?.venues || {})};
+    const active = settings.enabled && override?.enabled !== false
+      ? targets.filter(code => venues[code]?.enabled).map(code => esc(THEATRES[code] || code) + " × " + esc(override?.seat_mode === "movie" ? override.seat_count : venues[code].seat_count)) : [];
+    const reset = override ? `<button type="button" class="chip" data-auto-reset="${i}">Reset to default</button>` : "";
+    return `<div><b>${esc(title)}</b> · ${override ? "Custom" : "Default"}<br><small>${active.join(" · ") || "AutoLock off"}</small> ${reset}</div>`;
+  }).join("");
 }
 function renderMovieSelection() {
   if (!draft || !$("movie-selected")) return;
@@ -1004,9 +1030,12 @@ $("poster-picker").addEventListener("click", e => {
   if (e.target.closest("#picker-more")) { advancePicker(); return; }
   if (e.target.closest("#picker-close, #picker-cancel")) { $("poster-picker").close(); return; }
   if (e.target.closest("#picker-save") && draft) {
+    readInputs();
     draft.movies = [...pickerSelection.values()].map(x => x.title);
     draft.movie_sources = Object.fromEntries([...pickerSelection.values()].map(x => [x.title, x.status]));
-    $("poster-picker").close(); renderMovieSelection(); preview();
+    for (const title of Object.keys(draft.autolock?.movies || {}))
+      if (!draft.movies.includes(title)) delete draft.autolock.movies[title];
+    $("poster-picker").close(); renderMovieSelection(); renderAutoLock(); preview();
   }
 });
 $("picker-search").addEventListener("input", () => { resetPickerLimit(); $("picker-scroll").scrollTop = 0; renderPosterGrid(); });
@@ -1060,12 +1089,32 @@ function readInputs() {
       const count = document.querySelector('[data-auto-count="' + code + '"]');
       venues[code] = {enabled:input.checked, seat_count:Number(count?.value || 2)};
     });
-    draft.autolock = {enabled:$("auto-enabled").checked, venues};
+    const movies = {...(draft.autolock?.movies || {})};
+    document.querySelectorAll("[data-auto-custom]").forEach(input => {
+      const i = input.dataset.autoCustom, title = (draft.movies || [])[i];
+      if (!title) return;
+      if (!input.checked) { delete movies[title]; return; }
+      const old = movies[title] || {};
+      const movieVenues = {...(old.venues || {})};
+      document.querySelectorAll("[data-movie-venue]").forEach(v => {
+        const [index, code] = v.dataset.movieVenue.split(":");
+        if (index !== i) return;
+        const count = document.querySelector('[data-movie-count="' + i + ':' + code + '"]');
+        movieVenues[code] = {enabled:v.checked, seat_count:Number(count?.value || 2)};
+      });
+      const seatMode = document.querySelector('[data-auto-seat-mode="' + i + '"]')?.value || old.seat_mode || "theatre";
+      const seatCount = Number(document.querySelector('[data-auto-movie-count="' + i + '"]')?.value || old.seat_count || 2);
+      movies[title] = {enabled:document.querySelector('[data-auto-movie="' + i + '"]')?.checked ?? old.enabled ?? true,
+        seat_mode:seatMode, seat_count:seatCount,
+        venues:Object.keys(movieVenues).length ? movieVenues : JSON.parse(JSON.stringify(venues))};
+    });
+    draft.autolock = {enabled:$("auto-enabled").checked, venues, movies};
   }
 }
 function preview() {
   if (!draft) return;
   readInputs();
+  renderAutoPreview();
   const el = $("ed-preview"); if (!el) return;
   const probe = { ...draft, enabled: true };
   const m = matchesOf(probe);
@@ -1078,8 +1127,13 @@ function validate() {
   if (d.mode === "budget" && !(d.max_price > 0)) return "Enter a maximum price in ₹.";
   if (d.autolock?.enabled) {
     const targets = d.venues.length ? d.venues : Object.keys(THEATRES);
-    const active = targets.map(v => d.autolock.venues?.[v]).filter(v => v?.enabled);
+    const defaults = d.autolock.venues || {};
+    const configurations = [defaults, ...Object.values(d.autolock.movies || {}).filter(m => m.enabled !== false)
+      .map(m => ({...defaults, ...(m.venues || {})}))];
+    const active = configurations.flatMap(v => targets.map(code => v[code]).filter(v => v?.enabled));
     if (!active.length) return "Enable at least one theatre for AutoLock, or turn AutoLock off.";
+    if (Object.values(d.autolock.movies || {}).some(m => m.seat_mode === "movie" && (!Number.isInteger(m.seat_count) || m.seat_count < 1 || m.seat_count > 100)))
+      return "Movie seat count must be between 1 and 100.";
     if (active.some(v => !Number.isInteger(v.seat_count) || v.seat_count < 1 || v.seat_count > 100))
       return "AutoLock seat count must be between 1 and 100.";
   }
@@ -1197,14 +1251,22 @@ document.addEventListener("click", e => {
   if (t.id === "ed-close" || t.id === "ed-cancel") { draft = null; $("ed").hidden = true; return; }
   if (t.id === "ed-save") return saveDraft();
   if (t.id === "open-poster-picker") return openPosterPicker();
+  if (draft && t.dataset.autoReset !== undefined) {
+    readInputs();
+    const title = (draft.movies || [])[Number(t.dataset.autoReset)];
+    if (draft.autolock?.movies && title) delete draft.autolock.movies[title];
+    renderAutoLock(); preview(); return;
+  }
   if (draft && (t.hasAttribute("data-auto-all") || t.hasAttribute("data-auto-none"))) {
     document.querySelectorAll("[data-auto-venue]").forEach(input => input.checked = t.hasAttribute("data-auto-all"));
     readInputs(); renderAutoLock(); preview(); return;
   }
   if (draft && t.dataset.removeMovie !== undefined) {
+    readInputs();
     const [removed] = (draft.movies || []).splice(Number(t.dataset.removeMovie), 1);
     if (draft.movie_sources && removed) delete draft.movie_sources[removed];
-    renderMovieSelection(); preview(); return;
+    if (draft.autolock?.movies && removed) delete draft.autolock.movies[removed];
+    renderMovieSelection(); renderAutoLock(); preview(); return;
   }
   if (t.id === "io") { $("io-text").value = JSON.stringify(config(), null, 2); $("io-err").textContent = ""; $("io-ov").hidden = false; return; }
   if (t.id === "io-close") { $("io-ov").hidden = true; return; }
@@ -1246,7 +1308,7 @@ document.addEventListener("click", e => {
   }
 });
 document.addEventListener("change", e => {
-  if (draft && (e.target.id === "auto-enabled" || e.target.matches("[data-auto-venue]"))) {
+  if (draft && (e.target.id === "auto-enabled" || e.target.matches("[data-auto-venue], [data-auto-custom], [data-auto-movie], [data-movie-venue], [data-auto-seat-mode]"))) {
     readInputs(); renderAutoLock(); preview(); return;
   }
   if (e.target.dataset.toggle !== undefined) { rules[+e.target.dataset.toggle].enabled = e.target.checked; renderList(); return; }

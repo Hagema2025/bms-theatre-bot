@@ -50,6 +50,20 @@ def migrate_autolock_records(state):
                         mark.setdefault("autolock_ntfy", {}).setdefault(category, record)
 
 
+def movie_settings(settings, title):
+    """Resolve a selected movie's overrides against the rule defaults."""
+    overrides = settings.get("movies") or {}
+    name = str(title or "").strip().casefold()
+    exact = [v for k, v in overrides.items() if k.strip().casefold() == name]
+    matches = exact or [v for k, v in overrides.items() if k.strip() and k.strip().casefold() in name]
+    if len(matches) > 1:
+        return {"enabled": False}
+    override = matches[0] if len(matches) == 1 else {}
+    if not isinstance(override, dict):
+        override = {}
+    return override
+
+
 def send_autolock(state, rules_by_id, observed_categories, now, deliver=send_message, hits=()):
     """One successful notification per rule, show and seat category."""
     migrate_autolock_records(state)
@@ -76,11 +90,14 @@ def send_autolock(state, rules_by_id, observed_categories, now, deliver=send_mes
                     if not rule:
                         continue
                     settings = rule.get("autolock") or {}
-                    venue_settings = (settings.get("venues") or {}).get(venue) or {}
-                    if not settings.get("enabled") or not venue_settings.get("enabled"):
+                    override = movie_settings(settings, show.get("movie"))
+                    movie_enabled, movie_venues = override.get("enabled", True), override.get("venues") or {}
+                    venue_settings = movie_venues.get(venue, (settings.get("venues") or {}).get(venue)) or {}
+                    if not settings.get("enabled") or not movie_enabled or not venue_settings.get("enabled"):
                         continue
                     try:
-                        count = int(venue_settings.get("seat_count", 2))
+                        count = int(override.get("seat_count", 2) if override.get("seat_mode") == "movie"
+                                    else venue_settings.get("seat_count", 2))
                         if not 1 <= count <= 100:
                             continue
                     except (TypeError, ValueError):

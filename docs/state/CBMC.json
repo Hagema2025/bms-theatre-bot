@@ -2852,13 +2852,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-23T15:31:44+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-23T12:11:08+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-23T12:11:08+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-23T15:31:44+05:30"
     }
    },
    "cutoff": "2026-12-24T21:55:00+05:30",
@@ -3356,6 +3362,8 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
+   "removed": true,
+   "removed_at": "2026-12-23T15:31:44+05:30",
    "screen": "AUDI07",
    "start": "2026-12-24T22:40:00+05:30",
    "subs": "ENG subs",
@@ -4171,6 +4179,42 @@
    "time": "12:50 PM",
    "trailer": "https://www.youtube.com/watch?v=xxscwO4JyFQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519984/CBMC/18302/20261224"
+  },
+  "18303": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-23T15:31:44+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-23T15:31:44+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-24T22:55:00+05:30",
+   "dimension": "2D",
+   "duration": 197,
+   "end": "2026-12-25T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2026-12-23T15:31:44+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "AUDI07",
+   "start": "2026-12-24T22:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18303/20261224"
   }
  },
  "20261225": {
@@ -5726,5 +5770,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/18288/20261227"
   }
  },
- "_updated": "2026-12-23T15:21:05+05:30"
+ "_updated": "2026-12-23T15:31:44+05:30"
 }

@@ -3783,6 +3783,78 @@
    "time": "11:15 PM",
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/INTO/94803/20261224"
+  },
+  "94805": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-23T16:31:45+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-23T16:31:45+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-24T13:05:00+05:30",
+   "dimension": "2D",
+   "duration": 142,
+   "end": "2026-12-25T00:30:00+05:30",
+   "event_code": "ET00523871",
+   "first_seen": "2026-12-23T16:31:45+05:30",
+   "genre": "Drama,Family",
+   "language": "Tamil",
+   "movie": "Thagappan",
+   "poster": "thagappan-et00523871-1797940008",
+   "screen": "SCREEN 6",
+   "start": "2026-12-24T12:20:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "12:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/INTO/94805/20261224"
+  },
+  "94806": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-23T16:31:45+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-23T16:31:45+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-24T16:10:00+05:30",
+   "dimension": "2D",
+   "duration": 197,
+   "end": "2026-12-25T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2026-12-23T16:31:45+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "SCREEN 6",
+   "start": "2026-12-24T15:25:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "03:25 PM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/INTO/94806/20261224"
   }
  },
  "20261225": {
@@ -4529,9 +4601,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T14:41:06+05:30",
+     "history": [
+      [
+       "2026-12-23T16:31:45+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-23T16:31:45+05:30"
     }
    },
    "cutoff": "2026-12-25T23:15:00+05:30",
@@ -5199,14 +5280,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-23T16:31:45+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-23T15:41:07+05:30",
-     "sold_out_at": "2026-12-23T15:31:44+05:30",
+     "sold_out_at": "2026-12-23T16:31:45+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-23T15:51:06+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-23T16:31:45+05:30"
     }
    },
    "cutoff": "2026-12-25T13:25:00+05:30",
@@ -10065,5 +10152,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/94798/20261227"
   }
  },
- "_updated": "2026-12-23T16:21:01+05:30"
+ "_updated": "2026-12-23T16:31:45+05:30"
 }

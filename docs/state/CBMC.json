@@ -492,7 +492,7 @@
       ]
      ],
      "price": 233.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-22T18:31:38+05:30"
     },
@@ -946,7 +946,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-17T07:31:31+05:30",
      "price": 210.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -6537,8 +6537,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
-   "removed": false,
-   "removed_at": "2026-12-19T21:01:30+05:30",
+   "removed": true,
+   "removed_at": "2026-12-23T17:31:43+05:30",
    "restored_at": "2026-12-23T17:11:08+05:30",
    "screen": "AUDI05",
    "start": "2026-12-26T06:15:00+05:30",
@@ -6783,21 +6783,13 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526287-1796383609",
+   "removed": true,
+   "removed_at": "2026-12-23T17:31:43+05:30",
    "screen": "AUDI03",
    "start": "2026-12-26T07:00:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "07:00 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
-    }
-   ],
    "trailer": "https://m.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/18277/20261226"
   },
@@ -7059,21 +7051,13 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-23T17:31:43+05:30",
    "screen": "AUDI01",
    "start": "2026-12-26T06:05:00+05:30",
    "subs": "",
    "tags": [],
    "time": "06:05 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18345/20261226"
   },
@@ -7095,7 +7079,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-26T09:25:00+05:30",
+   "cutoff": "2026-12-26T09:35:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2026-12-27T00:30:00+05:30",
@@ -7106,10 +7090,17 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "AUDI01",
-   "start": "2026-12-26T09:10:00+05:30",
+   "start": "2026-12-26T09:20:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "09:10 AM",
+   "time": "09:20 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "09:20 AM",
+     "old": "09:10 AM"
+    }
+   ],
    "tracked_by_rules": [
     {
      "cats": {
@@ -7141,7 +7132,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-26T13:00:00+05:30",
+   "cutoff": "2026-12-26T12:55:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2026-12-27T00:30:00+05:30",
@@ -7152,10 +7143,17 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "AUDI01",
-   "start": "2026-12-26T12:45:00+05:30",
+   "start": "2026-12-26T12:40:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "12:45 PM",
+   "time": "12:40 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "12:40 PM",
+     "old": "12:45 PM"
+    }
+   ],
    "tracked_by_rules": [
     {
      "cats": {
@@ -7187,7 +7185,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-26T16:20:00+05:30",
+   "cutoff": "2026-12-26T16:15:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2026-12-27T00:30:00+05:30",
@@ -7198,10 +7196,17 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "AUDI01",
-   "start": "2026-12-26T16:05:00+05:30",
+   "start": "2026-12-26T16:00:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "04:05 PM",
+   "time": "04:00 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "04:00 PM",
+     "old": "04:05 PM"
+    }
+   ],
    "tracked_by_rules": [
     {
      "cats": {
@@ -7233,7 +7238,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-26T19:40:00+05:30",
+   "cutoff": "2026-12-26T19:35:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2026-12-27T00:30:00+05:30",
@@ -7244,10 +7249,17 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "AUDI01",
-   "start": "2026-12-26T19:25:00+05:30",
+   "start": "2026-12-26T19:20:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "07:25 PM",
+   "time": "07:20 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "07:20 PM",
+     "old": "07:25 PM"
+    }
+   ],
    "tracked_by_rules": [
     {
      "cats": {
@@ -7279,7 +7291,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-26T23:00:00+05:30",
+   "cutoff": "2026-12-26T22:55:00+05:30",
    "dimension": "2D",
    "duration": 142,
    "end": "2026-12-27T00:30:00+05:30",
@@ -7290,10 +7302,17 @@
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
    "screen": "AUDI01",
-   "start": "2026-12-26T22:45:00+05:30",
+   "start": "2026-12-26T22:40:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:45 PM",
+   "time": "10:40 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "10:40 PM",
+     "old": "10:45 PM"
+    }
+   ],
    "tracked_by_rules": [
     {
      "cats": {
@@ -7335,6 +7354,8 @@
    "language": "Telugu",
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
+   "removed": true,
+   "removed_at": "2026-12-23T17:31:43+05:30",
    "screen": "AUDI02",
    "start": "2026-12-26T06:15:00+05:30",
    "subs": "",
@@ -7361,7 +7382,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-26T09:45:00+05:30",
+   "cutoff": "2026-12-26T09:25:00+05:30",
    "dimension": "2D",
    "duration": 142,
    "end": "2026-12-27T00:30:00+05:30",
@@ -7372,10 +7393,17 @@
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
    "screen": "AUDI02",
-   "start": "2026-12-26T09:30:00+05:30",
+   "start": "2026-12-26T09:10:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "09:30 AM",
+   "time": "09:10 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "09:10 AM",
+     "old": "09:30 AM"
+    }
+   ],
    "tracked_by_rules": [
     {
      "cats": {
@@ -7407,7 +7435,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-26T12:45:00+05:30",
+   "cutoff": "2026-12-26T12:25:00+05:30",
    "dimension": "2D",
    "duration": 160,
    "end": "2026-12-27T00:30:00+05:30",
@@ -7418,10 +7446,17 @@
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
    "screen": "AUDI02",
-   "start": "2026-12-26T12:30:00+05:30",
+   "start": "2026-12-26T12:10:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "12:30 PM",
+   "time": "12:10 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "12:10 PM",
+     "old": "12:30 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=xxscwO4JyFQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519984/CBMC/18353/20261226"
   },
@@ -7443,7 +7478,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-26T16:00:00+05:30",
+   "cutoff": "2026-12-26T15:40:00+05:30",
    "dimension": "2D",
    "duration": 142,
    "end": "2026-12-27T00:30:00+05:30",
@@ -7454,10 +7489,17 @@
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
    "screen": "AUDI02",
-   "start": "2026-12-26T15:45:00+05:30",
+   "start": "2026-12-26T15:25:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "03:45 PM",
+   "time": "03:25 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "03:25 PM",
+     "old": "03:45 PM"
+    }
+   ],
    "tracked_by_rules": [
     {
      "cats": {
@@ -7489,7 +7531,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-26T19:00:00+05:30",
+   "cutoff": "2026-12-26T18:40:00+05:30",
    "dimension": "2D",
    "duration": 160,
    "end": "2026-12-27T00:30:00+05:30",
@@ -7500,10 +7542,17 @@
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
    "screen": "AUDI02",
-   "start": "2026-12-26T18:45:00+05:30",
+   "start": "2026-12-26T18:25:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "06:45 PM",
+   "time": "06:25 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "06:25 PM",
+     "old": "06:45 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=xxscwO4JyFQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519984/CBMC/18355/20261226"
   },
@@ -7525,7 +7574,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-26T22:15:00+05:30",
+   "cutoff": "2026-12-26T21:55:00+05:30",
    "dimension": "2D",
    "duration": 197,
    "end": "2026-12-27T00:30:00+05:30",
@@ -7536,10 +7585,17 @@
    "movie": "King",
    "poster": "king-et00455480-1797933186",
    "screen": "AUDI02",
-   "start": "2026-12-26T22:00:00+05:30",
+   "start": "2026-12-26T21:40:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:00 PM",
+   "time": "09:40 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "09:40 PM",
+     "old": "10:00 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18356/20261226"
   },
@@ -7571,21 +7627,13 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
+   "removed": true,
+   "removed_at": "2026-12-23T17:31:43+05:30",
    "screen": "AUDI04",
    "start": "2026-12-26T07:00:00+05:30",
    "subs": "",
    "tags": [],
    "time": "07:00 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/CBMC/18357/20261226"
   },
@@ -7791,21 +7839,13 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-23T17:31:43+05:30",
    "screen": "AUDI06",
    "start": "2026-12-26T07:00:00+05:30",
    "subs": "",
    "tags": [],
    "time": "07:00 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18362/20261226"
   },
@@ -8057,21 +8097,13 @@
    "language": "Tamil",
    "movie": "King",
    "poster": "king-et00526666-1797933225",
+   "removed": true,
+   "removed_at": "2026-12-23T17:31:43+05:30",
    "screen": "AUDI07",
    "start": "2026-12-26T07:05:00+05:30",
    "subs": "",
    "tags": [],
    "time": "07:05 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526666/CBMC/18368/20261226"
   },
@@ -8333,21 +8365,13 @@
    "language": "Malayalam",
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
+   "removed": true,
+   "removed_at": "2026-12-23T17:31:43+05:30",
    "screen": "AUDI08",
    "start": "2026-12-26T08:30:00+05:30",
    "subs": "",
    "tags": [],
    "time": "08:30 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=OE0tIlx6smE",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/CBMC/18374/20261226"
   },
@@ -8565,8 +8589,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
-   "removed": false,
-   "removed_at": "2026-12-19T21:01:30+05:30",
+   "removed": true,
+   "removed_at": "2026-12-23T17:31:43+05:30",
    "restored_at": "2026-12-23T17:11:08+05:30",
    "screen": "AUDI05",
    "start": "2026-12-27T06:15:00+05:30",
@@ -8796,21 +8820,13 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526287-1796383609",
+   "removed": true,
+   "removed_at": "2026-12-23T17:31:43+05:30",
    "screen": "AUDI03",
    "start": "2026-12-27T07:00:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "07:00 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
-    }
-   ],
    "trailer": "https://m.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/18283/20261227"
   },
@@ -9072,21 +9088,13 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-23T17:31:43+05:30",
    "screen": "AUDI01",
    "start": "2026-12-27T06:05:00+05:30",
    "subs": "",
    "tags": [],
    "time": "06:05 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18380/20261227"
   },
@@ -9108,7 +9116,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-27T09:25:00+05:30",
+   "cutoff": "2026-12-27T09:35:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2026-12-28T00:30:00+05:30",
@@ -9119,10 +9127,17 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "AUDI01",
-   "start": "2026-12-27T09:10:00+05:30",
+   "start": "2026-12-27T09:20:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "09:10 AM",
+   "time": "09:20 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "09:20 AM",
+     "old": "09:10 AM"
+    }
+   ],
    "tracked_by_rules": [
     {
      "cats": {
@@ -9154,7 +9169,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-27T13:00:00+05:30",
+   "cutoff": "2026-12-27T12:55:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2026-12-28T00:30:00+05:30",
@@ -9165,10 +9180,17 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "AUDI01",
-   "start": "2026-12-27T12:45:00+05:30",
+   "start": "2026-12-27T12:40:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "12:45 PM",
+   "time": "12:40 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "12:40 PM",
+     "old": "12:45 PM"
+    }
+   ],
    "tracked_by_rules": [
     {
      "cats": {
@@ -9200,7 +9222,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-27T16:20:00+05:30",
+   "cutoff": "2026-12-27T16:15:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2026-12-28T00:30:00+05:30",
@@ -9211,10 +9233,17 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "AUDI01",
-   "start": "2026-12-27T16:05:00+05:30",
+   "start": "2026-12-27T16:00:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "04:05 PM",
+   "time": "04:00 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "04:00 PM",
+     "old": "04:05 PM"
+    }
+   ],
    "tracked_by_rules": [
     {
      "cats": {
@@ -9246,7 +9275,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-27T19:40:00+05:30",
+   "cutoff": "2026-12-27T19:35:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2026-12-28T00:30:00+05:30",
@@ -9257,10 +9286,17 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "AUDI01",
-   "start": "2026-12-27T19:25:00+05:30",
+   "start": "2026-12-27T19:20:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "07:25 PM",
+   "time": "07:20 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "07:20 PM",
+     "old": "07:25 PM"
+    }
+   ],
    "tracked_by_rules": [
     {
      "cats": {
@@ -9292,7 +9328,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-27T23:00:00+05:30",
+   "cutoff": "2026-12-27T22:55:00+05:30",
    "dimension": "2D",
    "duration": 142,
    "end": "2026-12-28T00:30:00+05:30",
@@ -9303,10 +9339,17 @@
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
    "screen": "AUDI01",
-   "start": "2026-12-27T22:45:00+05:30",
+   "start": "2026-12-27T22:40:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:45 PM",
+   "time": "10:40 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "10:40 PM",
+     "old": "10:45 PM"
+    }
+   ],
    "tracked_by_rules": [
     {
      "cats": {
@@ -9348,6 +9391,8 @@
    "language": "Telugu",
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
+   "removed": true,
+   "removed_at": "2026-12-23T17:31:43+05:30",
    "screen": "AUDI02",
    "start": "2026-12-27T06:15:00+05:30",
    "subs": "",
@@ -9374,7 +9419,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-27T09:45:00+05:30",
+   "cutoff": "2026-12-27T09:25:00+05:30",
    "dimension": "2D",
    "duration": 142,
    "end": "2026-12-28T00:30:00+05:30",
@@ -9385,10 +9430,17 @@
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
    "screen": "AUDI02",
-   "start": "2026-12-27T09:30:00+05:30",
+   "start": "2026-12-27T09:10:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "09:30 AM",
+   "time": "09:10 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "09:10 AM",
+     "old": "09:30 AM"
+    }
+   ],
    "tracked_by_rules": [
     {
      "cats": {
@@ -9420,7 +9472,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-27T12:45:00+05:30",
+   "cutoff": "2026-12-27T12:25:00+05:30",
    "dimension": "2D",
    "duration": 160,
    "end": "2026-12-28T00:30:00+05:30",
@@ -9431,10 +9483,17 @@
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
    "screen": "AUDI02",
-   "start": "2026-12-27T12:30:00+05:30",
+   "start": "2026-12-27T12:10:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "12:30 PM",
+   "time": "12:10 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "12:10 PM",
+     "old": "12:30 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=xxscwO4JyFQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519984/CBMC/18388/20261227"
   },
@@ -9456,7 +9515,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-27T16:00:00+05:30",
+   "cutoff": "2026-12-27T15:40:00+05:30",
    "dimension": "2D",
    "duration": 142,
    "end": "2026-12-28T00:30:00+05:30",
@@ -9467,10 +9526,17 @@
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
    "screen": "AUDI02",
-   "start": "2026-12-27T15:45:00+05:30",
+   "start": "2026-12-27T15:25:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "03:45 PM",
+   "time": "03:25 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "03:25 PM",
+     "old": "03:45 PM"
+    }
+   ],
    "tracked_by_rules": [
     {
      "cats": {
@@ -9502,7 +9568,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-27T19:00:00+05:30",
+   "cutoff": "2026-12-27T18:40:00+05:30",
    "dimension": "2D",
    "duration": 160,
    "end": "2026-12-28T00:30:00+05:30",
@@ -9513,10 +9579,17 @@
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
    "screen": "AUDI02",
-   "start": "2026-12-27T18:45:00+05:30",
+   "start": "2026-12-27T18:25:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "06:45 PM",
+   "time": "06:25 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "06:25 PM",
+     "old": "06:45 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=xxscwO4JyFQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519984/CBMC/18390/20261227"
   },
@@ -9538,7 +9611,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-27T22:15:00+05:30",
+   "cutoff": "2026-12-27T21:55:00+05:30",
    "dimension": "2D",
    "duration": 197,
    "end": "2026-12-28T00:30:00+05:30",
@@ -9549,10 +9622,17 @@
    "movie": "King",
    "poster": "king-et00455480-1797933186",
    "screen": "AUDI02",
-   "start": "2026-12-27T22:00:00+05:30",
+   "start": "2026-12-27T21:40:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:00 PM",
+   "time": "09:40 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T17:31:43+05:30",
+     "new": "09:40 PM",
+     "old": "10:00 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18391/20261227"
   },
@@ -9584,21 +9664,13 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
+   "removed": true,
+   "removed_at": "2026-12-23T17:31:43+05:30",
    "screen": "AUDI04",
    "start": "2026-12-27T07:00:00+05:30",
    "subs": "",
    "tags": [],
    "time": "07:00 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/CBMC/18392/20261227"
   },
@@ -9850,21 +9922,13 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-23T17:31:43+05:30",
    "screen": "AUDI06",
    "start": "2026-12-27T07:00:00+05:30",
    "subs": "",
    "tags": [],
    "time": "07:00 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18398/20261227"
   },
@@ -10116,21 +10180,13 @@
    "language": "Tamil",
    "movie": "King",
    "poster": "king-et00526666-1797933225",
+   "removed": true,
+   "removed_at": "2026-12-23T17:31:43+05:30",
    "screen": "AUDI07",
    "start": "2026-12-27T07:05:00+05:30",
    "subs": "",
    "tags": [],
    "time": "07:05 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526666/CBMC/18404/20261227"
   },
@@ -10392,21 +10448,13 @@
    "language": "Malayalam",
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
+   "removed": true,
+   "removed_at": "2026-12-23T17:31:43+05:30",
    "screen": "AUDI08",
    "start": "2026-12-27T08:30:00+05:30",
    "subs": "",
    "tags": [],
    "time": "08:30 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=OE0tIlx6smE",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/CBMC/18410/20261227"
   },
@@ -10595,5 +10643,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/CBMC/18414/20261227"
   }
  },
- "_updated": "2026-12-23T17:21:00+05:30"
+ "_updated": "2026-12-23T17:31:43+05:30"
 }

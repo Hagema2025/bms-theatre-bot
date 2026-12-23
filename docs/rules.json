@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23T12:06:58.158Z",
+  "updated": "2026-12-23T12:34:20.674Z",
   "rules": [
     {
       "id": "rmw9hsgbj5m8",
@@ -48,78 +48,6 @@
       "to": "",
       "mode": "budget",
       "max_price": 130
-    },
-    {
-      "id": "rmy023o31w72",
-      "name": "Autolock_ntfy on",
-      "enabled": true,
-      "venues": [
-        "INTO"
-      ],
-      "movie": "Love Bite",
-      "movies": [
-        "Love Bite",
-        "Thagappan",
-        "Irandu Vaanam",
-        "13 (Tamil)"
-      ],
-      "movie_sources": {
-        "Love Bite": "now_showing",
-        "Thagappan": "now_showing",
-        "Irandu Vaanam": "upcoming",
-        "13 (Tamil)": "upcoming"
-      },
-      "autolock": {
-        "enabled": false,
-        "venues": {
-          "INTO": {
-            "enabled": true,
-            "seat_count": 3
-          }
-        },
-        "movies": {
-          "Love Bite": {
-            "enabled": true,
-            "venues": {
-              "INTO": {
-                "enabled": true,
-                "seat_count": 1
-              }
-            },
-            "seat_mode": "movie",
-            "seat_count": 1
-          },
-          "13 (Tamil)": {
-            "enabled": true,
-            "venues": {
-              "INTO": {
-                "enabled": true,
-                "seat_count": 3
-              }
-            },
-            "seat_mode": "movie",
-            "seat_count": 1
-          }
-        }
-      },
-      "languages": [
-        "Tamil"
-      ],
-      "days": [
-        0,
-        5,
-        6
-      ],
-      "per_day": false,
-      "time": {
-        "from": "",
-        "to": ""
-      },
-      "day_times": {},
-      "from": "",
-      "to": "",
-      "mode": "budget",
-      "max_price": 100
     }
   ]
 }

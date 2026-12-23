@@ -629,8 +629,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
-   "removed": false,
-   "removed_at": "2026-12-17T18:51:03+05:30",
+   "removed": true,
+   "removed_at": "2026-12-23T23:11:30+05:30",
    "restored_at": "2026-12-18T14:31:35+05:30",
    "screen": "AUDI04",
    "start": "2026-12-23T22:45:00+05:30",
@@ -1123,6 +1123,8 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
+   "removed": true,
+   "removed_at": "2026-12-23T23:11:30+05:30",
    "screen": "AUDI05",
    "start": "2026-12-23T22:45:00+05:30",
    "subs": "ENG subs",
@@ -1311,12 +1313,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-23T23:11:30+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-23T22:51:06+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-23T23:11:30+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1731,6 +1739,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-23T23:11:30+05:30",
    "screen": "AUDI07",
    "start": "2026-12-23T22:45:00+05:30",
    "subs": "",
@@ -3534,12 +3544,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-23T23:11:30+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 210.98,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-23T22:41:14+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-23T23:11:30+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -4501,14 +4517,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-23T23:11:30+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
-     "reopened_at": "2026-12-23T22:21:02+05:30",
+     "reopened_at": "2026-12-23T23:11:30+05:30",
      "sold_out_at": "2026-12-23T22:51:06+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-23T22:51:06+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-23T23:11:30+05:30"
     }
    },
    "cutoff": "2026-12-24T12:45:00+05:30",
@@ -11760,5 +11782,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/CBMC/18414/20261227"
   }
  },
- "_updated": "2026-12-23T23:01:23+05:30"
+ "_updated": "2026-12-23T23:11:30+05:30"
 }

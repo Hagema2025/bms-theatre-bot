@@ -407,9 +407,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-17T00:01:14+05:30",
+     "history": [
+      [
+       "2026-12-23T15:21:05+05:30",
+       "s",
+       "0",
+       "1"
+      ]
+     ],
      "price": 104.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-23T15:21:05+05:30",
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-23T15:21:05+05:30"
     }
    },
    "cutoff": "2026-12-23T16:30:00+05:30",
@@ -853,9 +863,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-17T07:31:31+05:30",
+     "history": [
+      [
+       "2026-12-23T15:21:05+05:30",
+       "s",
+       "0",
+       "1"
+      ]
+     ],
      "price": 61.74,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-23T15:21:05+05:30",
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-23T15:21:05+05:30"
     }
    },
    "cutoff": "2026-12-23T16:30:00+05:30",
@@ -3919,6 +3939,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
+   "removed": true,
+   "removed_at": "2026-12-23T15:21:05+05:30",
    "screen": "AUDI02",
    "start": "2026-12-24T13:00:00+05:30",
    "subs": "",
@@ -4017,7 +4039,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-24T10:10:00+05:30",
+   "cutoff": "2026-12-24T10:05:00+05:30",
    "dimension": "2D",
    "duration": 142,
    "end": "2026-12-25T00:30:00+05:30",
@@ -4028,10 +4050,17 @@
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
    "screen": "AUDI02",
-   "start": "2026-12-24T09:55:00+05:30",
+   "start": "2026-12-24T09:50:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "09:55 AM",
+   "time": "09:50 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T15:21:05+05:30",
+     "new": "09:50 AM",
+     "old": "09:55 AM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18299/20261224"
   },
@@ -4106,6 +4135,42 @@
    "time": "09:15 PM",
    "trailer": "https://www.youtube.com/watch?v=c1YVm3jHwGI",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/CBMC/18301/20261224"
+  },
+  "18302": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-23T15:21:05+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-23T15:21:05+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-24T13:05:00+05:30",
+   "dimension": "2D",
+   "duration": 160,
+   "end": "2026-12-25T00:30:00+05:30",
+   "event_code": "ET00519984",
+   "first_seen": "2026-12-23T15:21:05+05:30",
+   "genre": "Action,Drama",
+   "language": "Telugu",
+   "movie": "Dada",
+   "poster": "dada-et00519984-1790747776",
+   "screen": "AUDI02",
+   "start": "2026-12-24T12:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:50 PM",
+   "trailer": "https://www.youtube.com/watch?v=xxscwO4JyFQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519984/CBMC/18302/20261224"
   }
  },
  "20261225": {
@@ -5661,5 +5726,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/18288/20261227"
   }
  },
- "_updated": "2026-12-23T15:11:00+05:30"
+ "_updated": "2026-12-23T15:21:05+05:30"
 }

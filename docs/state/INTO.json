@@ -636,7 +636,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-17T11:20:58+05:30",
      "price": 223.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -1277,12 +1277,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-23T15:21:05+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-23T12:21:09+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-23T15:21:05+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -2748,12 +2754,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-23T15:21:05+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-23T15:11:00+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-23T15:21:05+05:30"
     }
    },
    "cutoff": "2026-12-24T17:25:00+05:30",
@@ -3156,6 +3168,42 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/INTO/94681/20261224"
+  },
+  "94682": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-23T15:21:05+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-23T15:21:05+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-24T10:00:00+05:30",
+   "dimension": "2D",
+   "duration": 133,
+   "end": "2026-12-25T00:30:00+05:30",
+   "event_code": "ET00482656",
+   "first_seen": "2026-12-23T15:21:05+05:30",
+   "genre": "Comedy,Family,Musical",
+   "language": "Tamil",
+   "movie": "Moonwalk",
+   "poster": "moonwalk-2026-et00482656-1768929181",
+   "screen": "SCREEN 8",
+   "start": "2026-12-24T09:15:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "09:15 AM",
+   "trailer": "https://www.youtube.com/watch?v=c1YVm3jHwGI",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/INTO/94682/20261224"
   },
   "94683": {
    "censor": "UA16+",
@@ -4089,6 +4137,42 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/94696/20261225"
+  },
+  "94697": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-23T15:21:05+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-23T15:21:05+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-25T10:00:00+05:30",
+   "dimension": "2D",
+   "duration": 160,
+   "end": "2026-12-26T00:30:00+05:30",
+   "event_code": "ET00519984",
+   "first_seen": "2026-12-23T15:21:05+05:30",
+   "genre": "Action,Drama",
+   "language": "Telugu",
+   "movie": "Dada",
+   "poster": "dada-et00519984-1790747776",
+   "screen": "SCREEN 3",
+   "start": "2026-12-25T09:15:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "09:15 AM",
+   "trailer": "https://www.youtube.com/watch?v=xxscwO4JyFQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519984/INTO/94697/20261225"
   },
   "94698": {
    "censor": "UA16+",
@@ -5147,9 +5231,18 @@
     "CLUB": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T14:50:59+05:30",
+     "history": [
+      [
+       "2026-12-23T15:21:05+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-23T15:21:05+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -9656,5 +9749,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/94798/20261227"
   }
  },
- "_updated": "2026-12-23T15:11:00+05:30"
+ "_updated": "2026-12-23T15:21:05+05:30"
 }

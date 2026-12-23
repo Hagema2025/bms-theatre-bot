@@ -349,12 +349,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-23T17:41:06+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-23T17:11:08+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-23T17:41:06+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -503,14 +509,14 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-17T21:01:13+05:30",
      "price": 94.35,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-17T21:01:13+05:30",
      "price": 223.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -3698,9 +3704,18 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T13:31:39+05:30",
+     "history": [
+      [
+       "2026-12-23T17:41:06+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-23T17:41:06+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -3843,13 +3858,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-23T17:41:06+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
+     "reopened_at": "2026-12-23T17:41:06+05:30",
      "sold_out_at": "2026-12-23T17:31:43+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-23T17:31:43+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-23T17:41:06+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -10885,5 +10907,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/PVHR/48281/20261227"
   }
  },
- "_updated": "2026-12-23T17:31:43+05:30"
+ "_updated": "2026-12-23T17:41:06+05:30"
 }

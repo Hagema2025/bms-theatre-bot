@@ -2913,7 +2913,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-26T13:55:00+05:30",
+   "cutoff": "2026-12-26T14:30:00+05:30",
    "dimension": "2D",
    "duration": 143,
    "end": "2026-12-27T00:30:00+05:30",
@@ -2924,12 +2924,19 @@
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
    "screen": "SCREEN 2",
-   "start": "2026-12-26T13:10:00+05:30",
+   "start": "2026-12-26T13:45:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY ATMOS"
    ],
-   "time": "01:10 PM",
+   "time": "01:45 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T21:41:04+05:30",
+     "new": "01:45 PM",
+     "old": "01:10 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/TVHP/27678/20261226"
   },
@@ -2944,7 +2951,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-26T17:00:00+05:30",
+   "cutoff": "2026-12-26T17:45:00+05:30",
    "dimension": "2D",
    "duration": 143,
    "end": "2026-12-27T00:30:00+05:30",
@@ -2955,12 +2962,19 @@
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
    "screen": "SCREEN 2",
-   "start": "2026-12-26T16:15:00+05:30",
+   "start": "2026-12-26T17:00:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY ATMOS"
    ],
-   "time": "04:15 PM",
+   "time": "05:00 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T21:41:04+05:30",
+     "new": "05:00 PM",
+     "old": "04:15 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/TVHP/27679/20261226"
   },
@@ -2975,7 +2989,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-26T20:15:00+05:30",
+   "cutoff": "2026-12-26T20:45:00+05:30",
    "dimension": "2D",
    "duration": 143,
    "end": "2026-12-27T00:30:00+05:30",
@@ -2986,12 +3000,19 @@
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
    "screen": "SCREEN 2",
-   "start": "2026-12-26T19:30:00+05:30",
+   "start": "2026-12-26T20:00:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY ATMOS"
    ],
-   "time": "07:30 PM",
+   "time": "08:00 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-23T21:41:04+05:30",
+     "new": "08:00 PM",
+     "old": "07:30 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/TVHP/27680/20261226"
   },
@@ -3649,8 +3670,8 @@
    "language": "Tamil",
    "movie": "King",
    "poster": "king-et00526666-1797933225",
-   "removed": false,
-   "removed_at": "2026-12-21T14:41:00+05:30",
+   "removed": true,
+   "removed_at": "2026-12-23T21:41:04+05:30",
    "restored_at": "2026-12-23T21:31:37+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-27T21:45:00+05:30",
@@ -3668,7 +3689,38 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526666/TVHP/27618/20261227"
+  },
+  "27716": {
+   "censor": "UA16+",
+   "classes": {
+    "ELITE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-23T21:41:04+05:30",
+     "price": 202.84,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-27T22:30:00+05:30",
+   "dimension": "2D",
+   "duration": 197,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2026-12-23T21:41:04+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "SCREEN 4",
+   "start": "2026-12-27T21:45:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "09:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/TVHP/27716/20261227"
   }
  },
- "_updated": "2026-12-23T21:31:37+05:30"
+ "_updated": "2026-12-23T21:41:04+05:30"
 }

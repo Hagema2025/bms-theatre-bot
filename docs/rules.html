@@ -137,6 +137,17 @@ input[type=text],input[type=number],input[type=date],input[type=time],select{wid
 .auto-venue-row label{display:flex;align-items:center;gap:6px}
 .auto-venue-row input[type=checkbox]{width:18px;height:18px}
 .auto-venue-row input[type=number]{width:68px}
+.auto-venue-row [hidden]{display:none!important}
+.auto-movie-panel{width:100%;border:1px solid var(--line);border-radius:12px;padding:10px;margin:5px 0}
+.auto-movie-panel summary{cursor:pointer;font-weight:700;overflow-wrap:anywhere}
+.auto-movie-panel .mode{margin-top:8px}
+.auto-movie-panel select{max-width:100%;min-width:0}
+.auto-common-count{display:flex;align-items:center;gap:8px;margin:8px 0}
+.auto-common-count input{width:70px}
+.auto-theatre-choice{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.auto-theatre-choice label{display:flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:9px;padding:7px;font-size:12px}
+#auto-live-preview{display:grid;gap:8px;margin-top:10px;overflow-wrap:anywhere}
+@media(max-width:560px){.auto-movie-panel{padding:9px}.auto-venue-row{flex-wrap:wrap}.auto-movie-panel .mode{flex-direction:column;align-items:stretch}.auto-movie-panel .mode:has(input[type=checkbox]){flex-direction:row;align-items:center}.auto-theatre-choice label{min-height:36px}}
 .movie-guide{margin-top:9px;color:var(--muted);font-size:12px}
 .movie-guide summary{cursor:pointer;font-weight:700}
 .movie-guide ul{padding-left:19px;margin:8px 0;display:grid;gap:5px}
@@ -875,6 +886,7 @@ function openEditor(r, isNew) {
 }
 function renderAutoLock() {
   const el = $("autolock-settings"); if (!el || !draft) return;
+  const openMovies = new Set([...el.querySelectorAll(".auto-movie-panel[open]")].map(p => p.dataset.moviePanel));
   const settings = draft.autolock || {}, venues = settings.venues || {};
   const targets = draft.venues.length ? draft.venues : Object.keys(THEATRES);
   el.innerHTML = `<label class="mode"><input type="checkbox" id="auto-enabled" ${settings.enabled ? "checked" : ""}><span><b>Enable AutoLock messages</b><small>Messages may trigger your external seat-locking service.</small></span></label>` +
@@ -886,14 +898,15 @@ function renderAutoLock() {
       }).join("") + ((draft.movies || []).length ? `<p class="hint">Customize individual movies to override these theatre settings.</p>` +
         draft.movies.map((title, i) => {
           const override = settings.movies?.[title];
-          return `<div class="picker-review-group"><label class="mode"><input type="checkbox" data-auto-custom="${i}" ${override ? "checked" : ""}><span>Customize ${esc(title)}</span></label>` +
+          return `<details class="auto-movie-panel" data-movie-panel="${i}" ${openMovies.has(String(i)) ? "open" : ""}><summary>${esc(title)} · ${override ? "Custom" : "Default"}</summary><label class="mode"><input type="checkbox" data-auto-custom="${i}" ${override ? "checked" : ""}><span>Customize this movie</span></label>` +
             (override ? `<label class="mode"><input type="checkbox" data-auto-movie="${i}" ${override.enabled !== false ? "checked" : ""}><span>AutoLock enabled for this movie</span></label>` +
               (override.enabled !== false ? `<label class="mode">Seat count for this movie
                 <select data-auto-seat-mode="${i}"><option value="theatre" ${override.seat_mode !== "movie" ? "selected" : ""}>By theatre</option><option value="movie" ${override.seat_mode === "movie" ? "selected" : ""}>Same count across theatres</option></select></label>
-                ${override.seat_mode === "movie" ? `<label>Seats for this movie <input type="number" min="1" max="100" data-auto-movie-count="${i}" value="${esc(override.seat_count || 2)}"></label>` : ""}` + targets.map(code => {
+                ${override.seat_mode === "movie" ? `<label class="auto-common-count">Seats for this movie <input type="number" min="1" max="100" data-auto-movie-count="${i}" value="${esc(override.seat_count || 2)}"></label>` : ""}` + targets.map(code => {
                 const v = override.venues?.[code] || venues[code] || {};
-                return `<div class="mode auto-venue-row"><label><input type="checkbox" data-movie-venue="${i}:${code}" ${v.enabled ? "checked" : ""}> ${esc(THEATRES[code] || code)}</label><label ${override.seat_mode === "movie" ? "hidden" : ""}>Seats <input type="number" min="1" max="100" style="width:65px" data-movie-count="${i}:${code}" value="${esc(v.seat_count || 2)}" ${v.enabled ? "" : "disabled"}></label></div>`;
-              }).join("") : "") : "") + `</div>`;
+                const choice = `<label><input type="checkbox" data-movie-venue="${i}:${code}" ${v.enabled ? "checked" : ""}> ${esc(THEATRES[code] || code)}</label>`;
+                return override.seat_mode === "movie" ? choice : `<div class="mode auto-venue-row">${choice}<label>Seats <input type="number" min="1" max="100" style="width:65px" data-movie-count="${i}:${code}" value="${esc(v.seat_count || 2)}" ${v.enabled ? "" : "disabled"}></label></div>`;
+              }).join("").replace(/^/, override.seat_mode === "movie" ? '<div class="auto-theatre-choice">' : "") + (override.seat_mode === "movie" ? "</div>" : "") : "") : "") + `</details>`;
         }).join("") : "") : "") + '<div id="auto-live-preview" class="picker-review-group" aria-live="polite"></div>';
   renderAutoPreview();
 }
@@ -1100,7 +1113,7 @@ function readInputs() {
         const [index, code] = v.dataset.movieVenue.split(":");
         if (index !== i) return;
         const count = document.querySelector('[data-movie-count="' + i + ':' + code + '"]');
-        movieVenues[code] = {enabled:v.checked, seat_count:Number(count?.value || 2)};
+        movieVenues[code] = {enabled:v.checked, seat_count:Number(count?.value || old.venues?.[code]?.seat_count || venues[code]?.seat_count || 2)};
       });
       const seatMode = document.querySelector('[data-auto-seat-mode="' + i + '"]')?.value || old.seat_mode || "theatre";
       const seatCount = Number(document.querySelector('[data-auto-movie-count="' + i + '"]')?.value || old.seat_count || 2);

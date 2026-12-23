@@ -79,14 +79,14 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-17T11:10:53+05:30",
      "price": 101.74,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-17T11:10:53+05:30",
      "price": 250.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -355,12 +355,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-23T18:01:25+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-23T17:41:06+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-23T18:01:25+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -3910,6 +3916,42 @@
    "time": "10:05 PM",
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526666/PVHR/48161/20261224"
+  },
+  "48285": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-23T18:01:25+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-23T18:01:25+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-24T23:15:00+05:30",
+   "dimension": "2D",
+   "duration": 197,
+   "end": "2026-12-25T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2026-12-23T18:01:25+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "AUDI 02",
+   "start": "2026-12-24T22:30:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "10:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/PVHR/48285/20261224"
   }
  },
  "20261225": {
@@ -10931,5 +10973,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/PVHR/48281/20261227"
   }
  },
- "_updated": "2026-12-23T17:51:04+05:30"
+ "_updated": "2026-12-23T18:01:25+05:30"
 }

@@ -216,13 +216,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-23T18:01:25+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 61.74,
      "reopened_at": "2026-12-20T09:01:14+05:30",
-     "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-20T09:01:14+05:30"
+     "soon_alerted": true,
+     "status": "2",
+     "status_changed_at": "2026-12-23T18:01:25+05:30"
     }
    },
    "cutoff": "2026-12-23T20:15:00+05:30",
@@ -1696,13 +1702,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-23T18:01:25+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-23T17:21:00+05:30",
+     "sold_out_at": "2026-12-23T18:01:25+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-23T17:21:00+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-23T18:01:25+05:30"
     }
    },
    "cutoff": "2026-12-23T18:25:00+05:30",
@@ -7428,7 +7441,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-26T09:25:00+05:30",
+   "cutoff": "2026-12-26T09:30:00+05:30",
    "dimension": "2D",
    "duration": 142,
    "end": "2026-12-27T00:30:00+05:30",
@@ -7439,15 +7452,20 @@
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
    "screen": "AUDI02",
-   "start": "2026-12-26T09:10:00+05:30",
+   "start": "2026-12-26T09:15:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "09:10 AM",
+   "time": "09:15 AM",
    "time_changes": [
     {
      "at": "2026-12-23T17:31:43+05:30",
      "new": "09:10 AM",
      "old": "09:30 AM"
+    },
+    {
+     "at": "2026-12-23T18:01:25+05:30",
+     "new": "09:15 AM",
+     "old": "09:10 AM"
     }
    ],
    "tracked_by_rules": [
@@ -7481,7 +7499,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-26T12:25:00+05:30",
+   "cutoff": "2026-12-26T12:30:00+05:30",
    "dimension": "2D",
    "duration": 160,
    "end": "2026-12-27T00:30:00+05:30",
@@ -7492,15 +7510,20 @@
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
    "screen": "AUDI02",
-   "start": "2026-12-26T12:10:00+05:30",
+   "start": "2026-12-26T12:15:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "12:10 PM",
+   "time": "12:15 PM",
    "time_changes": [
     {
      "at": "2026-12-23T17:31:43+05:30",
      "new": "12:10 PM",
      "old": "12:30 PM"
+    },
+    {
+     "at": "2026-12-23T18:01:25+05:30",
+     "new": "12:15 PM",
+     "old": "12:10 PM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=xxscwO4JyFQ",
@@ -7524,7 +7547,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-26T15:40:00+05:30",
+   "cutoff": "2026-12-26T15:45:00+05:30",
    "dimension": "2D",
    "duration": 142,
    "end": "2026-12-27T00:30:00+05:30",
@@ -7535,15 +7558,20 @@
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
    "screen": "AUDI02",
-   "start": "2026-12-26T15:25:00+05:30",
+   "start": "2026-12-26T15:30:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "03:25 PM",
+   "time": "03:30 PM",
    "time_changes": [
     {
      "at": "2026-12-23T17:31:43+05:30",
      "new": "03:25 PM",
      "old": "03:45 PM"
+    },
+    {
+     "at": "2026-12-23T18:01:25+05:30",
+     "new": "03:30 PM",
+     "old": "03:25 PM"
     }
    ],
    "tracked_by_rules": [
@@ -7577,7 +7605,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-26T18:40:00+05:30",
+   "cutoff": "2026-12-26T18:45:00+05:30",
    "dimension": "2D",
    "duration": 160,
    "end": "2026-12-27T00:30:00+05:30",
@@ -7588,15 +7616,20 @@
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
    "screen": "AUDI02",
-   "start": "2026-12-26T18:25:00+05:30",
+   "start": "2026-12-26T18:30:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "06:25 PM",
+   "time": "06:30 PM",
    "time_changes": [
     {
      "at": "2026-12-23T17:31:43+05:30",
      "new": "06:25 PM",
      "old": "06:45 PM"
+    },
+    {
+     "at": "2026-12-23T18:01:25+05:30",
+     "new": "06:30 PM",
+     "old": "06:25 PM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=xxscwO4JyFQ",
@@ -7620,7 +7653,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-26T21:55:00+05:30",
+   "cutoff": "2026-12-26T22:00:00+05:30",
    "dimension": "2D",
    "duration": 197,
    "end": "2026-12-27T00:30:00+05:30",
@@ -7631,15 +7664,20 @@
    "movie": "King",
    "poster": "king-et00455480-1797933186",
    "screen": "AUDI02",
-   "start": "2026-12-26T21:40:00+05:30",
+   "start": "2026-12-26T21:45:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "09:40 PM",
+   "time": "09:45 PM",
    "time_changes": [
     {
      "at": "2026-12-23T17:31:43+05:30",
      "new": "09:40 PM",
      "old": "10:00 PM"
+    },
+    {
+     "at": "2026-12-23T18:01:25+05:30",
+     "new": "09:45 PM",
+     "old": "09:40 PM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
@@ -8633,21 +8671,13 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526287-1796383609",
+   "removed": true,
+   "removed_at": "2026-12-23T18:01:25+05:30",
    "screen": "AUDI03",
    "start": "2026-12-26T07:00:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "07:00 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:41:06+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:41:06+05:30"
-    }
-   ],
    "trailer": "https://m.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/18415/20261226"
   },
@@ -9093,24 +9123,14 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526287-1796383609",
-   "removed": false,
-   "removed_at": "2026-12-23T17:31:43+05:30",
+   "removed": true,
+   "removed_at": "2026-12-23T18:01:25+05:30",
    "restored_at": "2026-12-23T17:41:06+05:30",
    "screen": "AUDI03",
    "start": "2026-12-27T07:00:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "07:00 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:41:06+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:41:06+05:30"
-    }
-   ],
    "trailer": "https://m.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/18283/20261227"
   },
@@ -9703,7 +9723,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-27T09:25:00+05:30",
+   "cutoff": "2026-12-27T09:30:00+05:30",
    "dimension": "2D",
    "duration": 142,
    "end": "2026-12-28T00:30:00+05:30",
@@ -9714,15 +9734,20 @@
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
    "screen": "AUDI02",
-   "start": "2026-12-27T09:10:00+05:30",
+   "start": "2026-12-27T09:15:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "09:10 AM",
+   "time": "09:15 AM",
    "time_changes": [
     {
      "at": "2026-12-23T17:31:43+05:30",
      "new": "09:10 AM",
      "old": "09:30 AM"
+    },
+    {
+     "at": "2026-12-23T18:01:25+05:30",
+     "new": "09:15 AM",
+     "old": "09:10 AM"
     }
    ],
    "tracked_by_rules": [
@@ -9756,7 +9781,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-27T12:25:00+05:30",
+   "cutoff": "2026-12-27T12:30:00+05:30",
    "dimension": "2D",
    "duration": 160,
    "end": "2026-12-28T00:30:00+05:30",
@@ -9767,15 +9792,20 @@
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
    "screen": "AUDI02",
-   "start": "2026-12-27T12:10:00+05:30",
+   "start": "2026-12-27T12:15:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "12:10 PM",
+   "time": "12:15 PM",
    "time_changes": [
     {
      "at": "2026-12-23T17:31:43+05:30",
      "new": "12:10 PM",
      "old": "12:30 PM"
+    },
+    {
+     "at": "2026-12-23T18:01:25+05:30",
+     "new": "12:15 PM",
+     "old": "12:10 PM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=xxscwO4JyFQ",
@@ -9799,7 +9829,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-27T15:40:00+05:30",
+   "cutoff": "2026-12-27T15:45:00+05:30",
    "dimension": "2D",
    "duration": 142,
    "end": "2026-12-28T00:30:00+05:30",
@@ -9810,15 +9840,20 @@
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
    "screen": "AUDI02",
-   "start": "2026-12-27T15:25:00+05:30",
+   "start": "2026-12-27T15:30:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "03:25 PM",
+   "time": "03:30 PM",
    "time_changes": [
     {
      "at": "2026-12-23T17:31:43+05:30",
      "new": "03:25 PM",
      "old": "03:45 PM"
+    },
+    {
+     "at": "2026-12-23T18:01:25+05:30",
+     "new": "03:30 PM",
+     "old": "03:25 PM"
     }
    ],
    "tracked_by_rules": [
@@ -9852,7 +9887,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-27T18:40:00+05:30",
+   "cutoff": "2026-12-27T18:45:00+05:30",
    "dimension": "2D",
    "duration": 160,
    "end": "2026-12-28T00:30:00+05:30",
@@ -9863,15 +9898,20 @@
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
    "screen": "AUDI02",
-   "start": "2026-12-27T18:25:00+05:30",
+   "start": "2026-12-27T18:30:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "06:25 PM",
+   "time": "06:30 PM",
    "time_changes": [
     {
      "at": "2026-12-23T17:31:43+05:30",
      "new": "06:25 PM",
      "old": "06:45 PM"
+    },
+    {
+     "at": "2026-12-23T18:01:25+05:30",
+     "new": "06:30 PM",
+     "old": "06:25 PM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=xxscwO4JyFQ",
@@ -9895,7 +9935,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-27T21:55:00+05:30",
+   "cutoff": "2026-12-27T22:00:00+05:30",
    "dimension": "2D",
    "duration": 197,
    "end": "2026-12-28T00:30:00+05:30",
@@ -9906,15 +9946,20 @@
    "movie": "King",
    "poster": "king-et00455480-1797933186",
    "screen": "AUDI02",
-   "start": "2026-12-27T21:40:00+05:30",
+   "start": "2026-12-27T21:45:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "09:40 PM",
+   "time": "09:45 PM",
    "time_changes": [
     {
      "at": "2026-12-23T17:31:43+05:30",
      "new": "09:40 PM",
      "old": "10:00 PM"
+    },
+    {
+     "at": "2026-12-23T18:01:25+05:30",
+     "new": "09:45 PM",
+     "old": "09:40 PM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
@@ -10135,21 +10180,13 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
+   "removed": true,
+   "removed_at": "2026-12-23T18:01:25+05:30",
    "screen": "AUDI04",
    "start": "2026-12-27T19:35:00+05:30",
    "subs": "",
    "tags": [],
    "time": "07:35 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/18396/20261227"
   },
@@ -10960,5 +10997,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/CBMC/18414/20261227"
   }
  },
- "_updated": "2026-12-23T17:51:04+05:30"
+ "_updated": "2026-12-23T18:01:25+05:30"
 }

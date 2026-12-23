@@ -3617,6 +3617,42 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=OE0tIlx6smE",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/INTO/94691/20261224"
+  },
+  "94800": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-23T16:01:41+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-23T16:01:41+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-24T12:20:00+05:30",
+   "dimension": "2D",
+   "duration": 197,
+   "end": "2026-12-25T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2026-12-23T16:01:41+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "SCREEN 7",
+   "start": "2026-12-24T11:35:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "11:35 AM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/INTO/94800/20261224"
   }
  },
  "20261225": {
@@ -5254,9 +5290,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T14:50:59+05:30",
+     "history": [
+      [
+       "2026-12-23T16:01:41+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-23T16:01:41+05:30"
     }
    },
    "cutoff": "2026-12-25T09:45:00+05:30",
@@ -8281,12 +8326,18 @@
        "s",
        "3",
        "1"
+      ],
+      [
+       "2026-12-23T16:01:41+05:30",
+       "s",
+       "1",
+       "3"
       ]
      ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-23T15:31:44+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-23T16:01:41+05:30"
     }
    },
    "cutoff": "2026-12-27T23:35:00+05:30",
@@ -9878,5 +9929,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/94798/20261227"
   }
  },
- "_updated": "2026-12-23T15:51:06+05:30"
+ "_updated": "2026-12-23T16:01:41+05:30"
 }

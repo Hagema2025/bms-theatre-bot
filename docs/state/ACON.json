@@ -162,9 +162,18 @@
     "DIAMOND": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-17T00:01:14+05:30",
+     "history": [
+      [
+       "2026-12-23T23:01:23+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.0,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-23T23:01:23+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -624,6 +633,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526287-1796383609",
+   "removed": true,
+   "removed_at": "2026-12-23T23:01:23+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-23T22:40:00+05:30",
    "subs": "",
@@ -4546,5 +4557,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/ACON/49558/20261227"
   }
  },
- "_updated": "2026-12-23T22:51:06+05:30"
+ "_updated": "2026-12-23T23:01:23+05:30"
 }

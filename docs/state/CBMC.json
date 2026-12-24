@@ -1321,13 +1321,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-24T15:51:02+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-24T15:21:04+05:30",
+     "sold_out_at": "2026-12-24T15:51:02+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-24T15:21:04+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-24T15:51:02+05:30"
     }
    },
    "cutoff": "2026-12-24T16:35:00+05:30",
@@ -1534,14 +1541,20 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-24T15:51:02+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 104.35,
      "reopened_at": "2026-12-24T14:20:57+05:30",
      "sold_out_at": "2026-12-24T07:41:02+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-24T15:31:45+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-24T15:51:02+05:30"
     }
    },
    "cutoff": "2026-12-24T16:25:00+05:30",
@@ -2268,6 +2281,8 @@
    "language": "Tamil",
    "movie": "Moonwalk",
    "poster": "moonwalk-2026-et00482656-1768929181",
+   "removed": true,
+   "removed_at": "2026-12-24T15:51:02+05:30",
    "screen": "AUDI01",
    "start": "2026-12-24T15:25:00+05:30",
    "subs": "",
@@ -2825,14 +2840,20 @@
        "s",
        "3",
        "0"
+      ],
+      [
+       "2026-12-24T15:51:02+05:30",
+       "s",
+       "0",
+       "2"
       ]
      ],
      "price": 54.35,
-     "reopened_at": "2026-12-24T14:31:36+05:30",
+     "reopened_at": "2026-12-24T15:51:02+05:30",
      "sold_out_at": "2026-12-24T15:31:45+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-24T15:31:45+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-24T15:51:02+05:30"
     }
    },
    "cutoff": "2026-12-24T21:30:00+05:30",
@@ -5349,9 +5370,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T17:11:08+05:30",
+     "history": [
+      [
+       "2026-12-24T15:51:02+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-24T15:51:02+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -5795,9 +5825,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-22T11:51:26+05:30",
+     "history": [
+      [
+       "2026-12-24T15:51:02+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 210.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-24T15:51:02+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -9986,5 +10025,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/CBMC/18414/20261227"
   }
  },
- "_updated": "2026-12-24T15:41:01+05:30"
+ "_updated": "2026-12-24T15:51:02+05:30"
 }

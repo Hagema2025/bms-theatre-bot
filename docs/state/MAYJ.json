@@ -1719,6 +1719,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
+   "removed": true,
+   "removed_at": "2026-12-24T19:11:03+05:30",
    "screen": "SCREEN 7",
    "start": "2026-12-24T18:50:00+05:30",
    "subs": "",
@@ -1880,6 +1882,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
+   "removed": true,
+   "removed_at": "2026-12-24T19:11:03+05:30",
    "screen": "SCREEN 8",
    "start": "2026-12-24T18:50:00+05:30",
    "subs": "",
@@ -2709,9 +2713,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T08:51:03+05:30",
+     "history": [
+      [
+       "2026-12-24T19:11:03+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-24T19:11:03+05:30"
     }
    },
    "cutoff": "2026-12-24T19:40:00+05:30",
@@ -14538,5 +14551,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-24T19:01:22+05:30"
+ "_updated": "2026-12-24T19:11:03+05:30"
 }

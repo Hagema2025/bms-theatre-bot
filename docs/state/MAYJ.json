@@ -70,9 +70,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-19T06:21:15+05:30",
+     "history": [
+      [
+       "2026-12-24T17:20:59+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 202.5,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-24T17:20:59+05:30"
     }
    },
    "cutoff": "2026-12-24T18:10:00+05:30",
@@ -2149,6 +2158,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00439706-1796383342",
+   "removed": true,
+   "removed_at": "2026-12-24T17:20:59+05:30",
    "screen": "SCREEN 14",
    "start": "2026-12-24T16:55:00+05:30",
    "subs": "",
@@ -4162,8 +4173,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
-   "removed": false,
-   "removed_at": "2026-12-19T18:31:31+05:30",
+   "removed": true,
+   "removed_at": "2026-12-24T17:20:59+05:30",
    "restored_at": "2026-12-22T11:40:58+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-25T16:00:00+05:30",
@@ -5941,8 +5952,9 @@
    "language": "Tamil",
    "movie": "Makkal Kaavalan",
    "poster": "makkal-kaavalan-et00519986-1796282982",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-24T17:01:19+05:30",
+   "restored_at": "2026-12-24T17:20:59+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-25T22:30:00+05:30",
    "subs": "",
@@ -13601,5 +13613,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-24T17:11:04+05:30"
+ "_updated": "2026-12-24T17:20:59+05:30"
 }

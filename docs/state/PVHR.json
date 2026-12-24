@@ -1610,14 +1610,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-24T18:41:00+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-24T15:41:01+05:30",
-     "sold_out_at": "2026-12-24T15:31:45+05:30",
+     "sold_out_at": "2026-12-24T18:41:00+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-24T18:31:41+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-24T18:41:00+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -2613,12 +2619,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-24T18:41:00+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-24T18:11:14+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-24T18:41:00+05:30"
     }
    },
    "cutoff": "2026-12-24T19:45:00+05:30",
@@ -4290,12 +4302,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-24T18:41:00+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-24T18:31:41+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-24T18:41:00+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -5114,9 +5132,18 @@
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T13:31:39+05:30",
+     "history": [
+      [
+       "2026-12-24T18:41:00+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 250.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-24T18:41:00+05:30"
     }
    },
    "cutoff": "2026-12-25T20:10:00+05:30",
@@ -6705,6 +6732,42 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526666/PVHR/48203/20261225"
+  },
+  "48291": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-24T18:41:00+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-24T18:41:00+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-25T12:30:00+05:30",
+   "dimension": "2D",
+   "duration": 164,
+   "end": "2026-12-26T00:30:00+05:30",
+   "event_code": "ET00526620",
+   "first_seen": "2026-12-24T18:41:00+05:30",
+   "genre": "Comedy,Family,Romantic",
+   "language": "Telugu",
+   "movie": "Reality",
+   "poster": "reality-et00526620-1797247990",
+   "screen": "AUDI 07",
+   "start": "2026-12-25T11:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "11:45 AM",
+   "trailer": "https://www.youtube.com/watch?v=X5hr2cT26ZA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526620/PVHR/48291/20261225"
   }
  },
  "20261226": {
@@ -9209,9 +9272,18 @@
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T13:31:39+05:30",
+     "history": [
+      [
+       "2026-12-24T18:41:00+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-24T18:41:00+05:30"
     }
    },
    "cutoff": "2026-12-26T20:45:00+05:30",
@@ -11404,5 +11476,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/PVHR/48281/20261227"
   }
  },
- "_updated": "2026-12-24T18:31:41+05:30"
+ "_updated": "2026-12-24T18:41:00+05:30"
 }

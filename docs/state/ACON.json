@@ -7,7 +7,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-21T21:51:02+05:30",
      "price": 183.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "PEARL": {
@@ -19,13 +19,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-24T17:01:19+05:30",
+       "s",
+       "3",
+       "1"
       ]
      ],
      "price": 54.0,
      "reopened_at": "2026-12-24T16:21:02+05:30",
-     "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-24T16:21:02+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-24T17:01:19+05:30"
     }
    },
    "cutoff": "2026-12-24T19:15:00+05:30",
@@ -325,6 +331,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
+   "removed": true,
+   "removed_at": "2026-12-24T17:01:19+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-24T16:35:00+05:30",
    "subs": "",
@@ -3807,5 +3815,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/ACON/49558/20261227"
   }
  },
- "_updated": "2026-12-24T16:31:38+05:30"
+ "_updated": "2026-12-24T17:01:19+05:30"
 }

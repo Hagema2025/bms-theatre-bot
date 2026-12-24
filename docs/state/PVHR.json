@@ -2046,9 +2046,18 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T13:31:39+05:30",
+     "history": [
+      [
+       "2026-12-24T20:31:37+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 94.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-24T20:31:37+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -2726,14 +2735,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-24T20:31:37+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-24T20:01:24+05:30",
      "sold_out_at": "2026-12-23T20:51:04+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-24T20:20:58+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-24T20:31:37+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -2990,7 +3005,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T18:01:25+05:30",
      "price": 59.43,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "PRIME": {
@@ -3101,7 +3116,7 @@
       ]
      ],
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-24T07:51:05+05:30"
     }
@@ -4788,12 +4803,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-24T20:31:37+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-24T19:41:06+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-24T20:31:37+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -6170,12 +6191,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-24T20:31:37+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-24T20:20:58+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-24T20:31:37+05:30"
     }
    },
    "cutoff": "2026-12-25T19:50:00+05:30",
@@ -12129,7 +12156,43 @@
    "time": "06:10 PM",
    "trailer": "https://www.youtube.com/watch?v=X5hr2cT26ZA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526620/PVHR/48300/20261227"
+  },
+  "48301": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-24T20:31:37+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-24T20:31:37+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-27T22:20:00+05:30",
+   "dimension": "2D",
+   "duration": 197,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2026-12-24T20:31:37+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "AUDI 07",
+   "start": "2026-12-27T21:35:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "09:35 PM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/PVHR/48301/20261227"
   }
  },
- "_updated": "2026-12-24T20:20:58+05:30"
+ "_updated": "2026-12-24T20:31:37+05:30"
 }

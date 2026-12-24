@@ -313,14 +313,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-24T18:01:38+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 202.49,
      "reopened_at": "2026-12-24T17:31:37+05:30",
-     "sold_out_at": "2026-12-21T20:21:04+05:30",
+     "sold_out_at": "2026-12-24T18:01:38+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-24T17:31:37+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-24T18:01:38+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1027,13 +1033,19 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-24T18:01:38+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 61.74,
      "reopened_at": "2026-12-23T12:11:08+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-24T12:41:05+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-24T18:01:38+05:30"
     }
    },
    "cutoff": "2026-12-24T20:00:00+05:30",
@@ -3087,14 +3099,20 @@
        "s",
        "2",
        "0"
+      ],
+      [
+       "2026-12-24T18:01:38+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 59.43,
-     "reopened_at": "2026-12-24T14:31:36+05:30",
+     "reopened_at": "2026-12-24T18:01:38+05:30",
      "sold_out_at": "2026-12-24T17:41:02+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-24T17:41:02+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-24T18:01:38+05:30"
     }
    },
    "cutoff": "2026-12-24T22:55:00+05:30",
@@ -7832,24 +7850,14 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526287-1796383609",
-   "removed": false,
-   "removed_at": "2026-12-24T16:21:02+05:30",
+   "removed": true,
+   "removed_at": "2026-12-24T18:01:38+05:30",
    "restored_at": "2026-12-24T16:31:38+05:30",
    "screen": "AUDI03",
    "start": "2026-12-26T07:00:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "07:00 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-24T16:31:38+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-24T16:31:38+05:30"
-    }
-   ],
    "trailer": "https://m.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/18415/20261226"
   },
@@ -7919,24 +7927,14 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
-   "removed": false,
-   "removed_at": "2026-12-24T16:21:02+05:30",
+   "removed": true,
+   "removed_at": "2026-12-24T18:01:38+05:30",
    "restored_at": "2026-12-24T16:31:38+05:30",
    "screen": "AUDI06",
    "start": "2026-12-26T07:00:00+05:30",
    "subs": "",
    "tags": [],
    "time": "07:00 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-24T16:31:38+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-24T16:31:38+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18417/20261226"
   },
@@ -7968,8 +7966,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
-   "removed": false,
-   "removed_at": "2026-12-24T16:21:02+05:30",
+   "removed": true,
+   "removed_at": "2026-12-24T18:01:38+05:30",
    "restored_at": "2026-12-24T16:31:38+05:30",
    "screen": "AUDI07",
    "start": "2026-12-26T07:05:00+05:30",
@@ -9451,24 +9449,14 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
-   "removed": false,
-   "removed_at": "2026-12-24T16:21:02+05:30",
+   "removed": true,
+   "removed_at": "2026-12-24T18:01:38+05:30",
    "restored_at": "2026-12-24T16:31:38+05:30",
    "screen": "AUDI06",
    "start": "2026-12-27T07:00:00+05:30",
    "subs": "",
    "tags": [],
    "time": "07:00 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-24T16:31:38+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-24T16:31:38+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18398/20261227"
   },
@@ -10221,21 +10209,13 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526287-1796383609",
+   "removed": true,
+   "removed_at": "2026-12-24T18:01:38+05:30",
    "screen": "AUDI03",
    "start": "2026-12-27T07:00:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "07:00 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-24T16:31:38+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-24T16:31:38+05:30"
-    }
-   ],
    "trailer": "https://m.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/18420/20261227"
   },
@@ -10267,6 +10247,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
+   "removed": true,
+   "removed_at": "2026-12-24T18:01:38+05:30",
    "screen": "AUDI07",
    "start": "2026-12-27T07:05:00+05:30",
    "subs": "",
@@ -10276,5 +10258,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18421/20261227"
   }
  },
- "_updated": "2026-12-24T17:51:04+05:30"
+ "_updated": "2026-12-24T18:01:38+05:30"
 }

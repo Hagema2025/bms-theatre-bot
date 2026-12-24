@@ -401,7 +401,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-22T18:01:24+05:30",
      "price": 200.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "PEARL": {
@@ -849,7 +849,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-22T18:01:24+05:30",
      "price": 240.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "PEARL 3D": {
@@ -1833,9 +1833,18 @@
     "DIAMOND 3D": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-22T18:01:24+05:30",
+     "history": [
+      [
+       "2026-12-24T21:21:04+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 213.0,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-24T21:21:04+05:30"
     },
     "PEARL 3D": {
      "first_seen_status": "0",
@@ -3890,5 +3899,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/ACON/49558/20261227"
   }
  },
- "_updated": "2026-12-24T21:01:45+05:30"
+ "_updated": "2026-12-24T21:21:04+05:30"
 }

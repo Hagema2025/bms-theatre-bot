@@ -2185,12 +2185,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-24T21:21:04+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-24T21:01:45+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-24T21:21:04+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -2522,7 +2528,7 @@
       ]
      ],
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-24T21:01:45+05:30"
     },
@@ -2916,7 +2922,7 @@
       ]
      ],
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-24T20:20:58+05:30"
     },
@@ -6076,6 +6082,144 @@
    ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94726/20261225"
+  },
+  "94807": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-24T21:21:04+05:30",
+     "price": 250.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-24T21:21:04+05:30",
+     "price": 101.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-25T07:15:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2026-12-26T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-24T21:21:04+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "SCREEN 2",
+   "start": "2026-12-25T06:30:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "06:30 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-24T21:21:04+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-24T21:21:04+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/INTO/94807/20261225"
+  },
+  "94808": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-24T21:21:04+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-24T21:21:04+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-25T06:45:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2026-12-26T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-24T21:21:04+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 3",
+   "start": "2026-12-25T06:00:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "06:00 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-24T21:21:04+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-24T21:21:04+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/INTO/94808/20261225"
+  },
+  "94809": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-24T21:21:04+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-24T21:21:04+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-25T06:50:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-26T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-24T21:21:04+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "LASER 4",
+   "start": "2026-12-25T06:05:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:05 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-24T21:21:04+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-24T21:21:04+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94809/20261225"
   }
  },
  "20261226": {
@@ -6886,12 +7030,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-24T21:21:04+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-24T20:01:24+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-24T21:21:04+05:30"
     }
    },
    "cutoff": "2026-12-26T16:30:00+05:30",
@@ -10804,5 +10954,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/94798/20261227"
   }
  },
- "_updated": "2026-12-24T21:11:04+05:30"
+ "_updated": "2026-12-24T21:21:04+05:30"
 }

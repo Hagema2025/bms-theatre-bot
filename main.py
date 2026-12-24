@@ -61,6 +61,7 @@ import html
 import json
 import logging
 import os
+import secrets
 import sys
 import time
 from datetime import datetime, timedelta
@@ -93,6 +94,17 @@ TARGET_THEATRES = {
     "CBMC": "Cinepolis: BSR Mall, OMR",
     "MAYJ": "MAYAJAAL Multiplex: ECR",
     "ACON": "AGS Cinemas OMR: Navalur (Vivira Mall)",
+}
+
+# Canonical BMS cinema-page slugs, used as the Referer for the matching venue/date API call.
+BMS_VENUE_SLUGS = {
+    "INTO": "inox-the-marina-mall-omr",
+    "PVHR": "pvr-heritage-rsl-ecr-chennai",
+    "MCSK": "miraj-cinemas-sekaran-mall-perrumbakkam",
+    "TVHP": "the-vijay-park-multiplex-injambakkam-ecr-4k-atmos",
+    "CBMC": "cinepolis-bsr-mall-omr-thoraipakkam",
+    "MAYJ": "mayajaal-multiplex-ecr-chennai",
+    "ACON": "ags-cinemas-omr-navlur",
 }
 
 # Tracking group per theatre, e.g. TELEGRAM_CHAT_INTO=-1009876543210
@@ -154,7 +166,6 @@ SEAT_LAYOUT_URL = "https://in.bookmyshow.com/movies/chennai/seat-layout/{event}/
 
 # Headers the BMS website sends with its API calls (User-Agent comes from curl_cffi's impersonation)
 BMS_HEADERS = {
-    "Referer":              "https://in.bookmyshow.com/",
     "Origin":               "https://in.bookmyshow.com",
     "Accept":               "application/json, text/plain, */*",
     "Accept-Language":      "en-IN,en;q=0.9",
@@ -567,11 +578,23 @@ def announce_time_changes(state, tracking, changes):
 def fetch_showtimes(session, venue, date_code, diagnostic=None):
     url = SHOWTIMES_URL.format(date=date_code, venue=venue)
     diagnostic = diagnostic if diagnostic is not None else {}
+    venue_slug = BMS_VENUE_SLUGS.get(venue)
+    if venue_slug:
+        referer = (
+            f"https://in.bookmyshow.com/cinemas/CHEN/{venue_slug}/"
+            f"buytickets/{venue}/{date_code}"
+        )
+    else:
+        referer = "https://in.bookmyshow.com/"
+    # Match the web client's transient BMS ID shape. Keep one ID for the request's
+    # retries, but generate a fresh value for the next venue/date request.
+    bms_id = f"1.{secrets.randbelow(900_000_000) + 100_000_000}.{time.time_ns() // 1_000_000}"
     for attempt in (1, 2):
         diagnostic["attempts"] = attempt
         t0 = time.monotonic()
         try:
-            r = session.get(url, headers=BMS_HEADERS, timeout=12)
+            headers = {**BMS_HEADERS, "Referer": referer, "x-bms-id": bms_id}
+            r = session.get(url, headers=headers, timeout=12)
             ms = int((time.monotonic() - t0) * 1000)
             if r.status_code == 200:
                 logging.info(f"{venue} {date_code}: HTTP 200 in {ms}ms (try {attempt})")

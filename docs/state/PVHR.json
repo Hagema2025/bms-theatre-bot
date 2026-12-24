@@ -8062,9 +8062,18 @@
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T13:41:06+05:30",
+     "history": [
+      [
+       "2026-12-24T19:31:35+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-24T19:31:35+05:30"
     }
    },
    "cutoff": "2026-12-26T20:05:00+05:30",
@@ -8216,12 +8225,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-24T19:31:35+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-24T18:11:14+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-24T19:31:35+05:30"
     }
    },
    "cutoff": "2026-12-26T23:30:00+05:30",
@@ -11818,7 +11833,89 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/PVHR/48281/20261227"
+  },
+  "48298": {
+   "censor": "UA 7+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-24T19:31:35+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-24T19:31:35+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-27T09:30:00+05:30",
+   "dimension": "2D",
+   "duration": 138,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00526469",
+   "first_seen": "2026-12-24T19:31:35+05:30",
+   "genre": "Action,Adventure,Fantasy",
+   "language": "Tamil",
+   "movie": "Avira",
+   "poster": "avira-et00526469-1795779168",
+   "screen": "AUDI 07",
+   "start": "2026-12-27T08:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "08:45 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-24T19:31:35+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-24T19:31:35+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526469/PVHR/48298/20261227"
+  },
+  "48299": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-24T19:31:35+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-24T19:31:35+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-27T12:30:00+05:30",
+   "dimension": "2D",
+   "duration": 164,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00526620",
+   "first_seen": "2026-12-24T19:31:35+05:30",
+   "genre": "Comedy,Family,Romantic",
+   "language": "Telugu",
+   "movie": "Reality",
+   "poster": "reality-et00526620-1797247990",
+   "screen": "AUDI 07",
+   "start": "2026-12-27T11:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "11:45 AM",
+   "trailer": "https://www.youtube.com/watch?v=X5hr2cT26ZA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526620/PVHR/48299/20261227"
   }
  },
- "_updated": "2026-12-24T19:21:02+05:30"
+ "_updated": "2026-12-24T19:31:35+05:30"
 }

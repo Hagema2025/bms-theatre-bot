@@ -1349,7 +1349,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-25T10:00:00+05:30",
+   "cutoff": "2026-12-25T10:15:00+05:30",
    "dimension": "2D",
    "duration": 142,
    "end": "2026-12-26T00:30:00+05:30",
@@ -1360,17 +1360,22 @@
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
    "screen": "SCREEN 3",
-   "start": "2026-12-25T09:15:00+05:30",
+   "start": "2026-12-25T09:30:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY ATMOS"
    ],
-   "time": "09:15 AM",
+   "time": "09:30 AM",
    "time_changes": [
     {
      "at": "2026-12-23T16:01:41+05:30",
      "new": "09:15 AM",
      "old": "09:00 AM"
+    },
+    {
+     "at": "2026-12-24T14:01:20+05:30",
+     "new": "09:30 AM",
+     "old": "09:15 AM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
@@ -1480,6 +1485,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
+   "removed": true,
+   "removed_at": "2026-12-24T14:01:20+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-25T18:45:00+05:30",
    "subs": "",
@@ -2148,8 +2155,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
-   "removed": false,
-   "removed_at": "2026-12-23T16:01:41+05:30",
+   "removed": true,
+   "removed_at": "2026-12-24T14:01:20+05:30",
    "restored_at": "2026-12-23T21:31:37+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-26T09:00:00+05:30",
@@ -2274,7 +2281,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-26T10:45:00+05:30",
+   "cutoff": "2026-12-26T11:00:00+05:30",
    "dimension": "2D",
    "duration": 143,
    "end": "2026-12-27T00:30:00+05:30",
@@ -2288,12 +2295,19 @@
    "removed_at": "2026-12-24T11:10:57+05:30",
    "restored_at": "2026-12-24T13:51:01+05:30",
    "screen": "SCREEN 2",
-   "start": "2026-12-26T10:00:00+05:30",
+   "start": "2026-12-26T10:15:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY ATMOS"
    ],
-   "time": "10:00 AM",
+   "time": "10:15 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-24T14:01:20+05:30",
+     "new": "10:15 AM",
+     "old": "10:00 AM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/TVHP/27677/20261226"
   },
@@ -2308,7 +2322,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-26T14:05:00+05:30",
+   "cutoff": "2026-12-26T14:00:00+05:30",
    "dimension": "2D",
    "duration": 143,
    "end": "2026-12-27T00:30:00+05:30",
@@ -2322,12 +2336,12 @@
    "removed_at": "2026-12-24T11:10:57+05:30",
    "restored_at": "2026-12-24T13:51:01+05:30",
    "screen": "SCREEN 2",
-   "start": "2026-12-26T13:20:00+05:30",
+   "start": "2026-12-26T13:15:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY ATMOS"
    ],
-   "time": "01:20 PM",
+   "time": "01:15 PM",
    "time_changes": [
     {
      "at": "2026-12-23T21:41:04+05:30",
@@ -2338,6 +2352,11 @@
      "at": "2026-12-24T13:51:01+05:30",
      "new": "01:20 PM",
      "old": "01:45 PM"
+    },
+    {
+     "at": "2026-12-24T14:01:20+05:30",
+     "new": "01:15 PM",
+     "old": "01:20 PM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
@@ -2364,8 +2383,13 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
-   "removed": false,
-   "removed_at": "2026-12-24T11:10:57+05:30",
+   "removed": true,
+   "removed_at": "2026-12-24T14:01:20+05:30",
+   "rescheduled_to": {
+    "date": "20261226",
+    "session": "27718",
+    "time": "07:55 PM"
+   },
    "restored_at": "2026-12-24T13:51:01+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-26T16:35:00+05:30",
@@ -2410,8 +2434,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
-   "removed": false,
-   "removed_at": "2026-12-24T11:10:57+05:30",
+   "removed": true,
+   "removed_at": "2026-12-24T14:01:20+05:30",
    "restored_at": "2026-12-24T13:51:01+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-26T19:45:00+05:30",
@@ -2446,7 +2470,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-26T19:55:00+05:30",
+   "cutoff": "2026-12-26T17:00:00+05:30",
    "dimension": "2D",
    "duration": 179,
    "end": "2026-12-27T00:30:00+05:30",
@@ -2459,18 +2483,23 @@
    "removed": false,
    "removed_at": "2026-12-24T11:10:57+05:30",
    "restored_at": "2026-12-24T13:51:01+05:30",
-   "screen": "SCREEN 1",
-   "start": "2026-12-26T19:10:00+05:30",
+   "screen": "SCREEN 2",
+   "start": "2026-12-26T16:15:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY ATMOS"
    ],
-   "time": "07:10 PM",
+   "time": "04:15 PM",
    "time_changes": [
     {
      "at": "2026-12-24T13:51:01+05:30",
      "new": "07:10 PM",
      "old": "10:30 PM"
+    },
+    {
+     "at": "2026-12-24T14:01:20+05:30",
+     "new": "04:15 PM",
+     "old": "07:10 PM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=OE0tIlx6smE",
@@ -2628,7 +2657,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-26T09:45:00+05:30",
+   "cutoff": "2026-12-26T10:35:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2026-12-27T00:30:00+05:30",
@@ -2641,13 +2670,20 @@
    "removed": false,
    "removed_at": "2026-12-24T11:10:57+05:30",
    "restored_at": "2026-12-24T13:51:01+05:30",
-   "screen": "SCREEN 1",
-   "start": "2026-12-26T09:00:00+05:30",
+   "screen": "SCREEN 4",
+   "start": "2026-12-26T09:50:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY ATMOS"
    ],
-   "time": "09:00 AM",
+   "time": "09:50 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-24T14:01:20+05:30",
+     "new": "09:50 AM",
+     "old": "09:00 AM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/TVHP/27692/20261226"
   },
@@ -2672,8 +2708,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
-   "removed": false,
-   "removed_at": "2026-12-24T11:10:57+05:30",
+   "removed": true,
+   "removed_at": "2026-12-24T14:01:20+05:30",
    "restored_at": "2026-12-24T13:51:01+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-26T12:20:00+05:30",
@@ -2713,8 +2749,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
-   "removed": false,
-   "removed_at": "2026-12-24T11:10:57+05:30",
+   "removed": true,
+   "removed_at": "2026-12-24T14:01:20+05:30",
    "restored_at": "2026-12-24T13:51:01+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-26T15:50:00+05:30",
@@ -2754,6 +2790,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
+   "removed": true,
+   "removed_at": "2026-12-24T14:01:20+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-26T21:45:00+05:30",
    "subs": "",
@@ -2886,6 +2924,42 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=c1YVm3jHwGI",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/TVHP/27699/20261226"
+  },
+  "27718": {
+   "censor": "UA16+",
+   "classes": {
+    "ELITE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-24T14:01:20+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-26T20:40:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-27T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-24T14:01:20+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "rescheduled_from": {
+    "date": "20261226",
+    "session": "27679",
+    "time": "04:35 PM"
+   },
+   "screen": "SCREEN 2",
+   "start": "2026-12-26T19:55:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "07:55 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/TVHP/27718/20261226"
   }
  },
  "20261227": {
@@ -3414,5 +3488,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/TVHP/27716/20261227"
   }
  },
- "_updated": "2026-12-24T13:51:01+05:30"
+ "_updated": "2026-12-24T14:01:20+05:30"
 }

@@ -1060,9 +1060,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-20T11:31:40+05:30",
+     "history": [
+      [
+       "2026-12-24T17:41:02+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 210.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-24T17:41:02+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1922,6 +1931,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-24T17:41:02+05:30",
    "screen": "AUDI06",
    "start": "2026-12-24T17:15:00+05:30",
    "subs": "",
@@ -3064,13 +3075,20 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-24T17:41:02+05:30",
+       "s",
+       "2",
+       "0"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-24T14:31:36+05:30",
+     "sold_out_at": "2026-12-24T17:41:02+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-24T16:40:58+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-24T17:41:02+05:30"
     }
    },
    "cutoff": "2026-12-24T22:55:00+05:30",
@@ -10252,5 +10270,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18421/20261227"
   }
  },
- "_updated": "2026-12-24T17:31:37+05:30"
+ "_updated": "2026-12-24T17:41:02+05:30"
 }

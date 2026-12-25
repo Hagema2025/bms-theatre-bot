@@ -1005,6 +1005,8 @@
    "language": "Malayalam",
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
+   "removed": true,
+   "removed_at": "2026-12-25T22:11:05+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-25T21:45:00+05:30",
    "subs": "",
@@ -1386,6 +1388,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-25T22:11:05+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-25T21:45:00+05:30",
    "subs": "",
@@ -3003,9 +3007,18 @@
     "ELITE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-25T20:41:12+05:30",
+     "history": [
+      [
+       "2026-12-25T22:11:05+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-25T22:11:05+05:30"
     }
    },
    "cutoff": "2026-12-26T13:45:00+05:30",
@@ -5113,5 +5126,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/TVHP/27784/20261230"
   }
  },
- "_updated": "2026-12-25T22:01:24+05:30"
+ "_updated": "2026-12-25T22:11:05+05:30"
 }

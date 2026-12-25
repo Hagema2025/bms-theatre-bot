@@ -278,8 +278,8 @@
    "language": "Malayalam",
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
-   "removed": false,
-   "removed_at": "2026-12-19T18:31:31+05:30",
+   "removed": true,
+   "removed_at": "2026-12-25T11:21:20+05:30",
    "restored_at": "2026-12-20T12:31:35+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-25T11:00:00+05:30",
@@ -1054,12 +1054,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-25T11:21:20+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-24T23:11:01+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-25T11:21:20+05:30"
     }
    },
    "cutoff": "2026-12-25T15:10:00+05:30",
@@ -1095,9 +1101,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-22T14:41:07+05:30",
+     "history": [
+      [
+       "2026-12-25T11:21:20+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-25T11:21:20+05:30"
     }
    },
    "cutoff": "2026-12-25T18:10:00+05:30",
@@ -1249,7 +1264,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-25T09:11:03+05:30"
     }
@@ -2226,6 +2241,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
+   "removed": true,
+   "removed_at": "2026-12-25T11:21:20+05:30",
    "screen": "SCREEN 9",
    "start": "2026-12-25T11:00:00+05:30",
    "subs": "",
@@ -2415,9 +2432,18 @@
     "FIRST CLASS 3D": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-20T12:40:58+05:30",
+     "history": [
+      [
+       "2026-12-25T11:21:20+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 219.2,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-25T11:21:20+05:30"
     }
    },
    "cutoff": "2026-12-25T15:50:00+05:30",
@@ -2783,14 +2809,20 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-25T11:21:20+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 183.8,
      "reopened_at": "2026-12-23T16:31:45+05:30",
      "sold_out_at": "2026-12-23T16:21:01+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-23T16:31:45+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-25T11:21:20+05:30"
     }
    },
    "cutoff": "2026-12-25T14:00:00+05:30",
@@ -2911,6 +2943,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-25T11:21:20+05:30",
    "screen": "SCREEN 10",
    "start": "2026-12-25T11:00:00+05:30",
    "subs": "",
@@ -2967,9 +3001,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T15:21:05+05:30",
+     "history": [
+      [
+       "2026-12-25T11:21:20+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-25T11:21:20+05:30"
     }
    },
    "cutoff": "2026-12-25T17:30:00+05:30",
@@ -11640,5 +11683,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-25T11:11:03+05:30"
+ "_updated": "2026-12-25T11:21:20+05:30"
 }

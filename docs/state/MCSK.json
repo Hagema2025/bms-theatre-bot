@@ -266,7 +266,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T00:41:00+05:30",
      "price": 223.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "3D SPECIAL": {
@@ -1677,13 +1677,20 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-25T21:01:20+05:30",
+       "s",
+       "2",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-25T18:41:04+05:30",
+     "sold_out_at": "2026-12-25T21:01:20+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-25T20:41:12+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-25T21:01:20+05:30"
     }
    },
    "cutoff": "2026-12-26T13:55:00+05:30",
@@ -5146,5 +5153,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/MCSK/17978/20261230"
   }
  },
- "_updated": "2026-12-25T20:51:03+05:30"
+ "_updated": "2026-12-25T21:01:20+05:30"
 }

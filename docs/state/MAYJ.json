@@ -3172,6 +3172,8 @@
    "language": "Telugu",
    "movie": "Reality",
    "poster": "reality-et00526620-1797247990",
+   "removed": true,
+   "removed_at": "2026-12-25T21:01:20+05:30",
    "screen": "SCREEN 16",
    "start": "2026-12-25T20:40:00+05:30",
    "subs": "",
@@ -4650,12 +4652,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-25T21:01:20+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-25T19:41:25+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-25T21:01:20+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -4742,12 +4750,25 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-25T21:01:20+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-25T20:01:25+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-25T21:01:20+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-25T21:01:20+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2026-12-26T00:09:00+05:30",
@@ -4767,6 +4788,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "11:59 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2026-12-25T21:01:20+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-25T21:01:20+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245218/20261225"
   },
@@ -4791,7 +4822,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-25T19:11:03+05:30"
     },
@@ -13705,5 +13736,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-25T20:51:03+05:30"
+ "_updated": "2026-12-25T21:01:20+05:30"
 }

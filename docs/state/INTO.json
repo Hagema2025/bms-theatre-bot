@@ -2371,14 +2371,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-26T02:01:23+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
-     "reopened_at": "2026-12-25T10:21:01+05:30",
+     "reopened_at": "2026-12-26T02:01:23+05:30",
      "sold_out_at": "2026-12-25T10:41:03+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-25T10:41:03+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T02:01:23+05:30"
     }
    },
    "cutoff": "2026-12-26T15:55:00+05:30",
@@ -3351,12 +3357,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T02:01:23+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-20T11:10:59+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T02:01:23+05:30"
     }
    },
    "cutoff": "2026-12-27T11:05:00+05:30",
@@ -6592,24 +6604,16 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
+   "removed": true,
+   "removed_at": "2026-12-26T02:01:23+05:30",
    "screen": "SCREEN 8",
    "start": "2026-12-27T06:15:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "06:15 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-12-25T15:31:35+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-25T15:31:35+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/INTO/94817/20261227"
   }
  },
- "_updated": "2026-12-26T01:21:02+05:30"
+ "_updated": "2026-12-26T02:01:23+05:30"
 }

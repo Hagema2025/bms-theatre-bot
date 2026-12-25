@@ -263,12 +263,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-25T13:51:00+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-25T10:41:03+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-25T13:51:00+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -1068,6 +1074,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526312-1796383645",
+   "removed": true,
+   "removed_at": "2026-12-25T13:51:00+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-25T13:25:00+05:30",
    "subs": "",
@@ -1075,16 +1083,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "01:25 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "PEARL 3D": "2026-12-22T18:01:24+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-22T18:01:24+05:30"
-    }
-   ],
    "trailer": "https://m.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526312/ACON/49520/20261225"
   },
@@ -2455,13 +2453,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-25T13:51:00+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.0,
      "reopened_at": "2026-12-25T00:31:57+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-25T00:31:57+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-25T13:51:00+05:30"
     }
    },
    "cutoff": "2026-12-27T13:25:00+05:30",
@@ -3389,5 +3393,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/ACON/49558/20261227"
   }
  },
- "_updated": "2026-12-25T13:41:17+05:30"
+ "_updated": "2026-12-25T13:51:00+05:30"
 }

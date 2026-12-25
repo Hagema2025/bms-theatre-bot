@@ -252,14 +252,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-25T17:31:35+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 202.49,
      "reopened_at": "2026-12-25T16:51:00+05:30",
-     "sold_out_at": "2026-12-25T16:21:06+05:30",
+     "sold_out_at": "2026-12-25T17:31:35+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-25T16:51:00+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-25T17:31:35+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -754,7 +760,7 @@
       ]
      ],
      "price": 270.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-25T16:01:20+05:30"
     },
@@ -762,7 +768,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T14:31:38+05:30",
      "price": 121.74,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -1149,12 +1155,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-25T17:31:35+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 223.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-25T13:51:00+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-25T17:31:35+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -2262,12 +2274,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-25T17:31:35+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 94.35,
+     "sold_out_at": "2026-12-25T17:31:35+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-25T05:21:01+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-25T17:31:35+05:30"
     }
    },
    "cutoff": "2026-12-25T19:45:00+05:30",
@@ -6906,6 +6925,52 @@
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/INTO/94793/20261226"
   },
+  "94810": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-25T17:31:35+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-25T17:31:35+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-26T06:50:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2026-12-27T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-25T17:31:35+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "LASER 4",
+   "start": "2026-12-26T06:05:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:05 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-25T17:31:35+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-25T17:31:35+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/94810/20261226"
+  },
   "94811": {
    "censor": "UA13+",
    "classes": {
@@ -6919,9 +6984,19 @@
     "EXECUTIVE": {
      "first_seen_status": "2",
      "first_seen_time": "2026-12-25T17:11:03+05:30",
+     "history": [
+      [
+       "2026-12-25T17:31:35+05:30",
+       "s",
+       "2",
+       "0"
+      ]
+     ],
      "price": 54.35,
+     "sold_out_at": "2026-12-25T17:31:35+05:30",
      "soon_alerted": false,
-     "status": "2"
+     "status": "0",
+     "status_changed_at": "2026-12-25T17:31:35+05:30"
     }
    },
    "cutoff": "2026-12-26T06:45:00+05:30",
@@ -9911,6 +9986,52 @@
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/INTO/94813/20261227"
   },
+  "94814": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-25T17:31:35+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "2",
+     "first_seen_time": "2026-12-25T17:31:35+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "2"
+    }
+   },
+   "cutoff": "2026-12-27T06:45:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-25T17:31:35+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 3",
+   "start": "2026-12-27T06:00:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "06:00 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-25T17:31:35+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-25T17:31:35+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/INTO/94814/20261227"
+  },
   "94815": {
    "censor": "UA16+",
    "classes": {
@@ -9924,9 +10045,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-25T17:11:03+05:30",
+     "history": [
+      [
+       "2026-12-25T17:31:35+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-25T17:31:35+05:30"
     }
    },
    "cutoff": "2026-12-27T06:50:00+05:30",
@@ -10013,5 +10143,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/INTO/94817/20261227"
   }
  },
- "_updated": "2026-12-25T17:11:03+05:30"
+ "_updated": "2026-12-25T17:31:35+05:30"
 }

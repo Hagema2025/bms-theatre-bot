@@ -336,7 +336,7 @@
       ]
      ],
      "price": 183.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-25T18:41:04+05:30"
     },
@@ -1442,13 +1442,20 @@
        "s",
        "3",
        "1"
+      ],
+      [
+       "2026-12-25T20:01:25+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.0,
      "reopened_at": "2026-12-25T19:11:03+05:30",
+     "sold_out_at": "2026-12-25T20:01:25+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-25T19:21:04+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-25T20:01:25+05:30"
     }
    },
    "cutoff": "2026-12-25T23:50:00+05:30",
@@ -6663,5 +6670,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/ACON/49637/20261231"
   }
  },
- "_updated": "2026-12-25T19:41:25+05:30"
+ "_updated": "2026-12-25T20:01:25+05:30"
 }

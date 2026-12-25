@@ -764,14 +764,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-25T18:11:03+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.0,
-     "reopened_at": "2026-12-25T17:01:36+05:30",
+     "reopened_at": "2026-12-25T18:11:03+05:30",
      "sold_out_at": "2026-12-25T17:41:02+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-25T17:41:02+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-25T18:11:03+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -2488,9 +2494,18 @@
     "DIAMOND": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-25T14:10:58+05:30",
+     "history": [
+      [
+       "2026-12-25T18:11:03+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-25T18:11:03+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -3713,5 +3728,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/ACON/49558/20261227"
   }
  },
- "_updated": "2026-12-25T17:51:03+05:30"
+ "_updated": "2026-12-25T18:11:03+05:30"
 }

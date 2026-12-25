@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23T17:08:11.400Z",
+  "updated": "2026-12-25T22:04:08.570Z",
   "rules": [
     {
       "id": "rmw9hsgbj5m8",
@@ -48,6 +48,105 @@
       "to": "",
       "mode": "budget",
       "max_price": 130
+    },
+    {
+      "id": "rmy3jaqn9b3u",
+      "name": "Autolock_ntfy on",
+      "enabled": true,
+      "venues": [
+        "INTO"
+      ],
+      "movie": "Jumanji: Open World",
+      "movies": [
+        "Jumanji: Open World",
+        "Asareeri",
+        "Vidiyum Kaathiru"
+      ],
+      "movie_sources": {
+        "Jumanji: Open World": "now_showing",
+        "Asareeri": "upcoming",
+        "Vidiyum Kaathiru": "upcoming"
+      },
+      "autolock": {
+        "enabled": true,
+        "venues": {
+          "INTO": {
+            "enabled": true,
+            "seat_count": 2
+          }
+        },
+        "movies": {
+          "Jumanji: Open World": {
+            "enabled": true,
+            "venues": {
+              "INTO": {
+                "enabled": true,
+                "seat_count": 2
+              }
+            },
+            "seat_mode": "movie",
+            "seat_count": 2
+          },
+          "Asareeri": {
+            "enabled": true,
+            "venues": {
+              "INTO": {
+                "enabled": true,
+                "seat_count": 2
+              }
+            },
+            "seat_mode": "movie",
+            "seat_count": 2
+          },
+          "Vidiyum Kaathiru": {
+            "enabled": true,
+            "venues": {
+              "INTO": {
+                "enabled": true,
+                "seat_count": 2
+              }
+            },
+            "seat_mode": "movie",
+            "seat_count": 2
+          }
+        }
+      },
+      "languages": [
+        "Tamil"
+      ],
+      "days": [
+        0,
+        4,
+        5,
+        6
+      ],
+      "per_day": true,
+      "time": {
+        "from": "",
+        "to": ""
+      },
+      "day_times": {
+        "0": {
+          "from": "",
+          "to": ""
+        },
+        "4": {
+          "from": "19:33",
+          "to": ""
+        },
+        "5": {
+          "from": "",
+          "to": ""
+        },
+        "6": {
+          "from": "",
+          "to": ""
+        }
+      },
+      "from": "",
+      "to": "",
+      "mode": "budget",
+      "max_price": 100
     }
   ]
 }

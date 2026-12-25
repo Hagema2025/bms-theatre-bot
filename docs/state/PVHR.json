@@ -1445,7 +1445,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3",
      "status_changed_at": "2026-12-24T19:01:22+05:30"
     }
@@ -1797,14 +1797,14 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T13:31:39+05:30",
      "price": 101.74,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T13:31:39+05:30",
      "price": 250.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -3072,12 +3072,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-25T07:01:22+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-25T05:31:45+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-25T07:01:22+05:30"
     }
    },
    "cutoff": "2026-12-25T19:50:00+05:30",
@@ -3499,7 +3505,7 @@
       ]
      ],
      "price": 54.35,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-25T06:20:59+05:30"
     },
@@ -3507,7 +3513,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T13:31:39+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -7459,12 +7465,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-25T07:01:22+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-25T06:51:02+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-25T07:01:22+05:30"
     }
    },
    "cutoff": "2026-12-26T20:45:00+05:30",
@@ -10151,5 +10163,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/PVHR/48305/20261227"
   }
  },
- "_updated": "2026-12-25T06:51:02+05:30"
+ "_updated": "2026-12-25T07:01:22+05:30"
 }

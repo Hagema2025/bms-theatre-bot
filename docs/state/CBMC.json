@@ -970,7 +970,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T17:11:08+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -1695,21 +1695,13 @@
    "language": "Tamil",
    "movie": "King",
    "poster": "king-et00526666-1797933225",
+   "removed": true,
+   "removed_at": "2026-12-25T07:31:41+05:30",
    "screen": "AUDI07",
    "start": "2026-12-25T07:05:00+05:30",
    "subs": "",
    "tags": [],
    "time": "07:05 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526666/CBMC/18321/20261225"
   },
@@ -7584,5 +7576,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18421/20261227"
   }
  },
- "_updated": "2026-12-25T07:10:59+05:30"
+ "_updated": "2026-12-25T07:31:41+05:30"
 }

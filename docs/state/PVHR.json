@@ -1548,9 +1548,18 @@
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T13:31:39+05:30",
+     "history": [
+      [
+       "2026-12-25T15:31:35+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-25T15:31:35+05:30"
     }
    },
    "cutoff": "2026-12-25T23:45:00+05:30",
@@ -2819,12 +2828,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-25T15:31:35+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 250.98,
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-25T15:01:21+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-25T15:31:35+05:30"
     }
    },
    "cutoff": "2026-12-25T16:10:00+05:30",
@@ -3502,12 +3517,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-25T15:31:35+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 223.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-25T15:20:59+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-25T15:31:35+05:30"
     }
    },
    "cutoff": "2026-12-25T16:25:00+05:30",
@@ -7863,12 +7884,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-25T15:31:35+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 250.98,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-25T15:20:59+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-25T15:31:35+05:30"
     }
    },
    "cutoff": "2026-12-26T16:10:00+05:30",
@@ -8350,12 +8377,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-25T15:31:35+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 250.98,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-25T15:20:59+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-25T15:31:35+05:30"
     }
    },
    "cutoff": "2026-12-26T16:40:00+05:30",
@@ -9518,14 +9551,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-25T15:31:35+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 59.43,
-     "reopened_at": "2026-12-25T15:01:21+05:30",
+     "reopened_at": "2026-12-25T15:31:35+05:30",
      "sold_out_at": "2026-12-25T15:20:59+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-25T15:20:59+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-25T15:31:35+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -9715,6 +9754,98 @@
    "time": "06:50 AM",
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/PVHR/48321/20261226"
+  },
+  "48323": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-25T15:31:35+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-25T15:31:35+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-26T07:40:00+05:30",
+   "dimension": "2D",
+   "duration": 142,
+   "end": "2026-12-27T00:30:00+05:30",
+   "event_code": "ET00523871",
+   "first_seen": "2026-12-25T15:31:35+05:30",
+   "genre": "Drama,Family",
+   "language": "Tamil",
+   "movie": "Thagappan",
+   "poster": "thagappan-et00523871-1797940008",
+   "screen": "AUDI 09",
+   "start": "2026-12-26T06:55:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "06:55 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-25T15:31:35+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-25T15:31:35+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/PVHR/48323/20261226"
+  },
+  "48324": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-25T15:31:35+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-25T15:31:35+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-26T07:35:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2026-12-27T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-25T15:31:35+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI 03",
+   "start": "2026-12-26T06:50:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "06:50 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-25T15:31:35+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-25T15:31:35+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/PVHR/48324/20261226"
   }
  },
  "20261227": {
@@ -10357,12 +10488,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-25T15:31:35+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-25T15:20:59+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-25T15:31:35+05:30"
     }
    },
    "cutoff": "2026-12-27T15:35:00+05:30",
@@ -12330,5 +12467,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/PVHR/48305/20261227"
   }
  },
- "_updated": "2026-12-25T15:20:59+05:30"
+ "_updated": "2026-12-25T15:31:35+05:30"
 }

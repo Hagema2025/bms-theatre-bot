@@ -1128,12 +1128,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-25T17:51:03+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-25T15:20:59+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-25T17:51:03+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1327,9 +1333,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T17:11:08+05:30",
+     "history": [
+      [
+       "2026-12-25T17:51:03+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-25T17:51:03+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -1476,9 +1491,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-23T17:11:08+05:30",
+     "history": [
+      [
+       "2026-12-25T17:51:03+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 59.43,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-25T17:51:03+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-25T17:51:03+05:30"
     }
    },
    "cutoff": "2026-12-25T19:00:00+05:30",
@@ -6555,9 +6580,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-25T15:01:21+05:30",
+     "history": [
+      [
+       "2026-12-25T17:51:03+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-25T17:51:03+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -6640,6 +6674,52 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18543/20261226"
+  },
+  "18545": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-25T17:51:03+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-25T17:51:03+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-26T07:55:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2026-12-27T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-25T17:51:03+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI07",
+   "start": "2026-12-26T07:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:40 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-25T17:51:03+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-25T17:51:03+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18545/20261226"
   }
  },
  "20261227": {
@@ -9069,6 +9149,52 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18544/20261227"
+  },
+  "18546": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-25T17:51:03+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-25T17:51:03+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-27T07:55:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-25T17:51:03+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI07",
+   "start": "2026-12-27T07:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:40 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-25T17:51:03+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-25T17:51:03+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18546/20261227"
   }
  },
  "20261228": {
@@ -9738,7 +9864,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-28T22:35:00+05:30",
+   "cutoff": "2026-12-28T23:15:00+05:30",
    "dimension": "2D",
    "duration": 143,
    "end": "2026-12-29T00:30:00+05:30",
@@ -9748,11 +9874,18 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
-   "screen": "AUDI06",
-   "start": "2026-12-28T22:20:00+05:30",
+   "screen": "AUDI07",
+   "start": "2026-12-28T23:00:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:20 PM",
+   "time": "11:00 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-25T17:51:03+05:30",
+     "new": "11:00 PM",
+     "old": "10:20 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18451/20261228"
   },
@@ -9784,6 +9917,13 @@
    "language": "Tamil",
    "movie": "Moonwalk",
    "poster": "moonwalk-2026-et00482656-1768929181",
+   "removed": true,
+   "removed_at": "2026-12-25T17:51:03+05:30",
+   "rescheduled_to": {
+    "date": "20261228",
+    "session": "18550",
+    "time": "11:30 AM"
+   },
    "screen": "AUDI07",
    "start": "2026-12-28T11:30:00+05:30",
    "subs": "",
@@ -10297,6 +10437,83 @@
    "time": "04:40 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18472/20261228"
+  },
+  "18549": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-25T17:51:03+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-25T17:51:03+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-28T22:35:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2026-12-29T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-25T17:51:03+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI06",
+   "start": "2026-12-28T22:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18549/20261228"
+  },
+  "18550": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-25T17:51:03+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-25T17:51:03+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-28T11:45:00+05:30",
+   "dimension": "2D",
+   "duration": 133,
+   "end": "2026-12-29T00:30:00+05:30",
+   "event_code": "ET00482656",
+   "first_seen": "2026-12-25T17:51:03+05:30",
+   "genre": "Comedy,Family,Musical",
+   "language": "Tamil",
+   "movie": "Moonwalk",
+   "poster": "moonwalk-2026-et00482656-1768929181",
+   "rescheduled_from": {
+    "date": "20261228",
+    "session": "18453",
+    "time": "11:30 AM"
+   },
+   "screen": "AUDI07",
+   "start": "2026-12-28T11:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "11:30 AM",
+   "trailer": "https://www.youtube.com/watch?v=c1YVm3jHwGI",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/CBMC/18550/20261228"
   }
  },
  "20261229": {
@@ -11182,7 +11399,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-29T22:35:00+05:30",
+   "cutoff": "2026-12-29T23:15:00+05:30",
    "dimension": "2D",
    "duration": 143,
    "end": "2026-12-30T00:30:00+05:30",
@@ -11192,11 +11409,18 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
-   "screen": "AUDI06",
-   "start": "2026-12-29T22:20:00+05:30",
+   "screen": "AUDI07",
+   "start": "2026-12-29T23:00:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:20 PM",
+   "time": "11:00 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-25T17:51:03+05:30",
+     "new": "11:00 PM",
+     "old": "10:20 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18497/20261229"
   },
@@ -11525,6 +11749,42 @@
    "time": "10:45 PM",
    "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/18506/20261229"
+  },
+  "18548": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-25T17:51:03+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-25T17:51:03+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-29T22:35:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2026-12-30T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-25T17:51:03+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI06",
+   "start": "2026-12-29T22:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18548/20261229"
   }
  },
  "20261230": {
@@ -12410,7 +12670,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-30T22:35:00+05:30",
+   "cutoff": "2026-12-30T23:15:00+05:30",
    "dimension": "2D",
    "duration": 143,
    "end": "2026-12-31T00:30:00+05:30",
@@ -12420,11 +12680,18 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
-   "screen": "AUDI06",
-   "start": "2026-12-30T22:20:00+05:30",
+   "screen": "AUDI07",
+   "start": "2026-12-30T23:00:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:20 PM",
+   "time": "11:00 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-25T17:51:03+05:30",
+     "new": "11:00 PM",
+     "old": "10:20 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18531/20261230"
   },
@@ -12753,7 +13020,43 @@
    "time": "10:45 PM",
    "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/18540/20261230"
+  },
+  "18547": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-25T17:51:03+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-25T17:51:03+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-30T22:35:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2026-12-31T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-25T17:51:03+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI06",
+   "start": "2026-12-30T22:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18547/20261230"
   }
  },
- "_updated": "2026-12-25T17:41:02+05:30"
+ "_updated": "2026-12-25T17:51:03+05:30"
 }

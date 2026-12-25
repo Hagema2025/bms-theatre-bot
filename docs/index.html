@@ -267,6 +267,7 @@ header:after{content:"";position:absolute;left:18px;right:18px;bottom:0;height:3
   <button type="button" class="filter-trigger" id="filter-open">⚙ Filters</button>
   <button type="button" class="filter-trigger sort-trigger" id="sort-open">Time ↑</button>
   <button type="button" class="closed-toggle" id="closed-toggle" aria-pressed="false">🕘 Closed</button>
+  <button type="button" class="closed-toggle" id="finished-toggle" aria-pressed="false">📚 Finished</button>
   <button type="button" class="closed-toggle" id="removed-toggle" aria-pressed="false">🚫 Removed</button>
   <button type="button" class="filter-clear-quick" id="filter-clear-quick" hidden>✕ Clear</button>
 </div>
@@ -411,7 +412,8 @@ S.sort = (() => {
 
 S.showClosed = store.get("showClosed", false);
 S.showRemoved = store.get("showRemoved", false);
-const visible = s => live(s) && (s.removed ? S.showRemoved : (S.showClosed || !closed(s)));
+S.showFinished = store.get("showFinished", false);
+const visible = s => live(s) && (s.removed ? S.showRemoved : (finished(s) ? S.showFinished : (S.showClosed || !closed(s))));
 
 const venuesOf = v => [v];
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -784,6 +786,10 @@ function saveCategorySelection() {
 
 // ── Helpers ───────────────────────────────────────────────
 const live = show => Date.parse(show.end) > Date.now();
+const finished = show => {
+  const start = Date.parse(show.start), duration = Number(show.duration);
+  return Number.isFinite(start) && duration > 0 && Date.now() >= start + duration * 60000;
+};
 const closed = show => Date.now() > Date.parse(show.start) + CUTOFF_MIN * 60000;
 const fmtDur = m => m ? `${Math.floor(m / 60)}h ${m % 60}m` : "";
 const rulesOf = s => Array.isArray(s.tracked_by_rules) ? s.tracked_by_rules : [];
@@ -797,7 +803,7 @@ function dateLabel(code) {
   const t = new Date(); t.setHours(0, 0, 0, 0);
   const diff = Math.round((d - t) / 86400000);
   const base = d.toLocaleDateString("en-IN", { day: "numeric", month: "short" });
-  const day = diff === 0 ? "Today" : diff === 1 ? "Tomorrow" : d.toLocaleDateString("en-IN", { weekday: "short" });
+  const day = diff === 0 ? "Today" : diff === 1 ? "Tomorrow" : diff === -1 ? "Yesterday" : d.toLocaleDateString("en-IN", { weekday: "short" });
   return { day, base };
 }
 
@@ -812,13 +818,13 @@ function setHtml(el, html) {
 function showsInView() {
   const out = [];
   for (const v of venuesOf(S.venue)) {
-    const day = (S.state[v] || {})[S.date] || {};
+    const day = ((S.state[v] || {})[S.date]) || {};
     for (const [id, s] of Object.entries(day)) out.push({ v, id, s, key: `${v}_${S.date}_${id}` });
   }
   return out;
 }
 
-const canSelectShow = ({ v, id, s }) => !s.removed && !isTracked(v, S.date, id) && !closed(s) && !pending(v, S.date, id);
+const canSelectShow = ({ v, id, s }) => live(s) && !finished(s) && !s.removed && !isTracked(v, S.date, id) && !closed(s) && !pending(v, S.date, id);
 
 function selectableKeys() {
   return showsInView().filter(({ s }) => live(s) && matchesFilters(s)).filter(canSelectShow).map(x => x.key);
@@ -836,14 +842,17 @@ function datesFor(v) {
   const set = new Set();
   for (const x of venuesOf(v)) {
     const st = S.state[x] || {};
-Object.keys(st).filter(d => /^\d{8}$/.test(d) && Object.values(st[d]).some(visible)).forEach(d => set.add(d));
+    Object.keys(st).filter(d => /^\d{8}$/.test(d) && Object.values(st[d] || {}).some(visible)).forEach(d => set.add(d));
   }
   return [...set].sort();
 }
 
 function renderDates() {
   const dates = datesFor(S.venue);
-  if (!dates.includes(S.date)) S.date = dates[0] || null;
+  if (!dates.includes(S.date)) {
+    const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date()).replaceAll("-", "");
+    S.date = dates.find(d => d >= today) || dates[dates.length - 1] || null;
+  }
   setHtml($("dates"), dates.map(d => {
     const l = dateLabel(d);
     return `<button class="chip" data-d="${d}" aria-pressed="${d === S.date}">${l.day}<small>${l.base}</small></button>`;
@@ -858,6 +867,7 @@ function button(v, d, id, show) {
   const action = pending(v, d, id);
 
   if (show.removed) return `<button class="btn off" disabled>🚫 Removed from BMS</button>`;
+  if (finished(show)) return `<button class="btn off" disabled>📚 Finished show · View only</button>`;
 
   if (action) {
     const intent = store.get("pend", {})[key]?.intent;
@@ -1167,7 +1177,8 @@ function tileHtml(it) {
   + (s.removed ? `<span class="tb rm">Removed from BMS</span>` : "")
   + (s.rescheduled_from ? `<span class="tb auto">Possible moved from ${esc(dateLabel(s.rescheduled_from.date).day)} ${esc(dateLabel(s.rescheduled_from.date).base)} · ${esc(s.rescheduled_from.time)}</span>` : "")
   + (s.time_changes && s.time_changes.length ? `<span class="tb syn">Time changed</span>` : "")
-  + (closed(s) ? `<span class="tb cl">Closed</span>` : "");
+  + (finished(s) ? `<span class="tb cl">Finished · saved</span>` : "")
+  + (!finished(s) && closed(s) ? `<span class="tb cl">Closed</span>` : "");
   return `<div class="${cls}" data-open="${key}" role="button" tabindex="0">
     <div class="t1">${box}<span class="tile-time">${esc(s.time)}</span>${subBadge(s)}</div>
     ${s.screen || fmt ? `<div class="t2">${s.screen ? `<span class="tile-screen">${esc(s.screen)}</span>` : ""}${fmt ? `<span class="tile-fmt">${fmt}</span>` : ""}</div>` : ""}
@@ -1229,6 +1240,9 @@ function movieHtml(m) {
 
 function renderList() {
 $("closed-toggle").setAttribute("aria-pressed", S.showClosed);
+  const finishedCount = showsInView().filter(({ s }) => finished(s)).length;
+  $("finished-toggle").setAttribute("aria-pressed", S.showFinished);
+  $("finished-toggle").textContent = `📚 Finished${finishedCount ? ` (${finishedCount})` : ""}`;
   const removedCount = showsInView().filter(({ s }) => s.removed && live(s)).length;
   $("removed-toggle").setAttribute("aria-pressed", S.showRemoved);
   $("removed-toggle").textContent = `🚫 Removed${removedCount ? ` (${removedCount})` : ""}`;
@@ -1298,7 +1312,7 @@ function renderDetail() {
   if (!detailKey) return;
   const [v, d, id] = detailKey.split("_");
   const s = ((S.state[v] || {})[d] || {})[id];
-  if (!s || (s.removed && !S.showRemoved) || !live(s)) { closeDetail(); return; }
+  if (!s || (s.removed && !S.showRemoved) || !live(s) || (finished(s) && !S.showFinished)) { closeDetail(); return; }
 
   const dur = fmtDur(s.duration);
   const meta = [THEATRES[v], s.language, s.dimension, s.screen].filter(Boolean).map(esc).join(" · ");
@@ -1316,6 +1330,7 @@ function renderDetail() {
 
   $("detail-title").textContent = s.movie || "Show";
   setHtml($("detail-body"), `
+    ${finished(s) ? `<div class="removed-banner">📚 Finished show · showing the last saved category prices and status history.</div>` : ""}
     ${s.removed ? `<div class="removed-banner">🚫 This show was removed from BookMyShow${s.removed_at ? ` · ${esc(fmtWhen(s.removed_at))}` : ""}.${s.rescheduled_to ? ` Possible schedule change: now listed ${esc(dateLabel(s.rescheduled_to.date).day)} ${esc(dateLabel(s.rescheduled_to.date).base)} at ${esc(s.rescheduled_to.time || "a different time")}.` : " A replacement show could not be confirmed."} Seat status below is from before it was removed.</div>` : ""}
     ${s.rescheduled_from ? `<div class="removed-banner">↪ Possibly moved from ${esc(dateLabel(s.rescheduled_from.date).day)} ${esc(dateLabel(s.rescheduled_from.date).base)} at ${esc(s.rescheduled_from.time || "an earlier time")}.</div>` : ""}
     ${(s.time_changes||[]).length ? `<div class="removed-banner">⏰ Showtime updated: ${(s.time_changes||[]).slice(-3).map(c=>`${esc(c.old)} → ${esc(c.new)}${c.at?` · ${esc(fmtWhen(c.at))}`:""}`).join(" · ")}</div>` : ""}
@@ -1413,6 +1428,14 @@ document.addEventListener("click", async e => {
   renderList();
   return;
 }
+  if (t.id === "finished-toggle") {
+    S.showFinished = !S.showFinished;
+    store.set("showFinished", S.showFinished);
+    renderDates();
+    renderFilters();
+    renderList();
+    return;
+  }
   if (t.id === "removed-toggle") {
     S.showRemoved = !S.showRemoved;
     store.set("showRemoved", S.showRemoved);

@@ -221,12 +221,12 @@ def format_date(date_code):
 
 
 def entry_end(show, date_code):
-    """When this stored show expires (showtime + grace). Falls back to the end of its date."""
+    """When this stored show expires at its week's Monday 12:30 AM boundary."""
     end = parse_iso(show.get("end"))
     if end:
         return end
     try:
-        return datetime.strptime(date_code, "%Y%m%d").replace(tzinfo=IST) + timedelta(days=1)
+        return week_cleanup_at(date_code)
     except (TypeError, ValueError):
         return datetime(2000, 1, 1, tzinfo=IST)
 
@@ -715,7 +715,7 @@ def register_shows(vstate, venue, data, now):
         entry["url"]        = SEAT_LAYOUT_URL.format(event=child.get("EventCode"), venue=venue,
                                                      session=session_id, date=date_code)
         entry["start"]      = start.isoformat(timespec="seconds")
-        entry["end"]        = day_end(date_code).isoformat(timespec="seconds")
+        entry["end"]        = week_cleanup_at(date_code).isoformat(timespec="seconds")
         entry["cutoff"]     = cutoff.isoformat(timespec="seconds") if cutoff else ""
         entry["duration"]   = int(duration) if str(duration).isdigit() else 0   # movie length in minutes
         entry["tags"]       = show_tags(show)
@@ -1045,10 +1045,11 @@ def cleanup_ended(state, tracking, now):
                     shows.pop(sid)
             if not shows:
                 dates.pop(date_code)
-def day_end(date_code):
-    """Next day 12:30 AM IST for a show's date."""
+def week_cleanup_at(date_code):
+    """Following Monday at 12:30 AM IST for any Monday-Sunday show date."""
     d = datetime.strptime(date_code, "%Y%m%d").replace(tzinfo=IST)
-    return d + timedelta(days=1) + KEEP_AFTER_MIDNIGHT
+    days_to_next_monday = 7 - d.weekday()
+    return d + timedelta(days=days_to_next_monday) + KEEP_AFTER_MIDNIGHT
 
 
 def alerts_over(show, now):
@@ -1057,12 +1058,12 @@ def alerts_over(show, now):
     return bool(start) and start + SHOW_GRACE < now
 
 
-def apply_day_end(state):
-    """Every show lives until next day 12:30 AM. Also fixes shows saved with the old end."""
+def apply_week_end(state):
+    """Retain each Monday-Sunday show week until the following Monday at 12:30 AM IST."""
     for dates in state.values():
         for date_code, shows in dates.items():
             try:
-                end = day_end(date_code).isoformat(timespec="seconds")
+                end = week_cleanup_at(date_code).isoformat(timespec="seconds")
             except ValueError:
                 continue
             for s in shows.values():
@@ -1640,7 +1641,7 @@ def main():
             send_error(meta, venue, f"🔥 BMS bot crashed: {type(e).__name__}: {str(e)[:300]}")
 
     try:
-        apply_day_end(state)
+        apply_week_end(state)
         cleanup_ended(state, tracking, now)   # drop finished shows, delete their topics
     except Exception:
         logging.exception("Cleanup failed")

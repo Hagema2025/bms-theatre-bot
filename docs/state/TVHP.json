@@ -690,12 +690,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-25T12:01:24+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.0,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-25T10:41:03+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-25T12:01:24+05:30"
     }
    },
    "cutoff": "2026-12-25T13:45:00+05:30",
@@ -995,7 +1001,7 @@
       ]
      ],
      "price": 183.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-25T11:31:36+05:30"
     }
@@ -1242,12 +1248,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-25T12:01:24+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-25T11:50:59+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-25T12:01:24+05:30"
     }
    },
    "cutoff": "2026-12-25T19:15:00+05:30",
@@ -1900,8 +1912,13 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
-   "removed": false,
-   "removed_at": "2026-12-24T11:10:57+05:30",
+   "removed": true,
+   "removed_at": "2026-12-25T12:01:24+05:30",
+   "rescheduled_to": {
+    "date": "20261226",
+    "session": "27742",
+    "time": "06:25 PM"
+   },
    "restored_at": "2026-12-24T13:51:01+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-26T15:45:00+05:30",
@@ -2248,8 +2265,8 @@
    "language": "Tamil",
    "movie": "Moonwalk",
    "poster": "moonwalk-2026-et00482656-1768929181",
-   "removed": false,
-   "removed_at": "2026-12-24T11:10:57+05:30",
+   "removed": true,
+   "removed_at": "2026-12-25T12:01:24+05:30",
    "restored_at": "2026-12-24T13:51:01+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-26T12:50:00+05:30",
@@ -2334,6 +2351,73 @@
    "time": "03:20 PM",
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/TVHP/27737/20261226"
+  },
+  "27740": {
+   "censor": "UA13+",
+   "classes": {
+    "ELITE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-25T12:01:24+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-26T13:40:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2026-12-27T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-25T12:01:24+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 3",
+   "start": "2026-12-26T12:55:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "12:55 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/TVHP/27740/20261226"
+  },
+  "27742": {
+   "censor": "UA13+",
+   "classes": {
+    "ELITE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-25T12:01:24+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-26T19:10:00+05:30",
+   "dimension": "2D",
+   "duration": 142,
+   "end": "2026-12-27T00:30:00+05:30",
+   "event_code": "ET00523871",
+   "first_seen": "2026-12-25T12:01:24+05:30",
+   "genre": "Drama,Family",
+   "language": "Tamil",
+   "movie": "Thagappan",
+   "poster": "thagappan-et00523871-1797940008",
+   "rescheduled_from": {
+    "date": "20261226",
+    "session": "27684",
+    "time": "03:45 PM"
+   },
+   "screen": "SCREEN 1",
+   "start": "2026-12-26T18:25:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "06:25 PM",
+   "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/TVHP/27742/20261226"
   }
  },
  "20261227": {
@@ -2862,5 +2946,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/TVHP/27716/20261227"
   }
  },
- "_updated": "2026-12-25T11:50:59+05:30"
+ "_updated": "2026-12-25T12:01:24+05:30"
 }

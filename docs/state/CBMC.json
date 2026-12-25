@@ -841,7 +841,7 @@
       ]
      ],
      "price": 210.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-25T19:11:03+05:30"
     },
@@ -2152,7 +2152,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-25T17:31:35+05:30"
     },
@@ -5527,12 +5527,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-25T21:21:17+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-25T21:01:20+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-25T21:21:17+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -7937,8 +7943,9 @@
    "language": "Telugu",
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-25T13:31:40+05:30",
+   "restored_at": "2026-12-25T21:21:17+05:30",
    "screen": "AUDI02",
    "start": "2026-12-27T12:15:00+05:30",
    "subs": "",
@@ -13284,5 +13291,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18547/20261230"
   }
  },
- "_updated": "2026-12-25T21:11:03+05:30"
+ "_updated": "2026-12-25T21:21:17+05:30"
 }

@@ -831,10 +831,14 @@ def rule_date_matches(rule, venue, date_code):
     return not ((d_from and date_code < d_from) or (d_to and date_code > d_to))
 
 
-def scan(session, state, now, rules=None, observed_categories=None):
+def scan(session, state, now, rules=None, observed_categories=None, meta=None):
     """Check near-term dates plus available dates needed by enabled rules.
     Returns (hits, stats, changes). stats is {venue: {"ok": n, "failed": n}}."""
     rules = rules or []
+    meta = meta if isinstance(meta, dict) else {}
+    cached_dates = meta.setdefault("bookable_dates", {})
+    if not isinstance(cached_dates, dict):
+        cached_dates = meta["bookable_dates"] = {}
     hits, keys, changes = [], set(), []
     stats = {venue: {"ok": 0, "failed": 0, "dates": {}} for venue in TARGET_THEATRES}
     seen, present_shows, scanned = set(), set(), set()
@@ -862,6 +866,22 @@ def scan(session, state, now, rules=None, observed_categories=None):
 
             if data is None:
                 stats[venue]["failed"] += 1
+                if date_code == today and not expanded_dates:
+                    known = cached_dates.get(venue, [])
+                    known = sorted({str(d) for d in known
+                                    if re.fullmatch(r"\d{8}", str(d)) and str(d) > today})
+                    near_term = set(known[:max(0, MAX_DATES - 1)])
+                    rule_dates = {d for d in known
+                                  if any(rule_date_matches(rule, venue, d) for rule in rules)}
+                    fallback = [d for d in known if d in near_term or d in rule_dates]
+                    expanded_dates = True
+                    if fallback:
+                        dates.extend(fallback)
+                        logging.warning(f"{venue} {today}: today's request failed; trying "
+                                        f"{len(fallback)} cached bookable date(s)")
+                    else:
+                        logging.warning(f"{venue} {today}: today's request failed; no cached "
+                                        "bookable dates available")
                 continue
             if not isinstance(data, dict) or not isinstance(data.get("ShowDetails"), list):
                 diagnostic["reason"] = "Unexpected response format"
@@ -888,6 +908,8 @@ def scan(session, state, now, rules=None, observed_categories=None):
                 available = sorted({str(d.get("DateCode")) for d in data.get("ShowDatesArray") or []
                                     if d.get("DateCode") and not d.get("isDisabled")
                                     and str(d.get("DateCode")) > today})
+                if isinstance(data.get("ShowDatesArray"), list):
+                    cached_dates[venue] = available
                 near_term = set(available[:max(0, MAX_DATES - 1)])
                 rule_dates = {d for d in available
                               if any(rule_date_matches(rule, venue, d) for rule in rules)}
@@ -1613,7 +1635,8 @@ def main():
         session = bms_req.Session(impersonate="chrome")
         try:
             observed_categories = set()
-            hits, stats, changes = scan(session, state, now, list(rules_by_id.values()), observed_categories)
+            hits, stats, changes = scan(session, state, now, list(rules_by_id.values()),
+                                        observed_categories, meta)
         finally:
             session.close()
         ok     = sum(s["ok"] for s in stats.values())

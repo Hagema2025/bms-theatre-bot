@@ -90,6 +90,12 @@ def send_autolock(state, rules_by_id, observed_categories, now, deliver=send_mes
                     if not rule:
                         continue
                     settings = rule.get("autolock") or {}
+                    title = str(show.get("movie") or "").strip().casefold()
+                    selected_terms = [str(x).strip().casefold() for x in (rule.get("movies") or []) if str(x).strip()]
+                    selected_movie = any(term in title for term in selected_terms)
+                    any_movie = settings.get("any_movie") or {}
+                    if not selected_movie and any_movie.get("enabled") is False:
+                        continue
                     override = movie_settings(settings, show.get("movie"))
                     movie_enabled, movie_venues = override.get("enabled", True), override.get("venues") or {}
                     venue_settings = movie_venues.get(venue, (settings.get("venues") or {}).get(venue)) or {}

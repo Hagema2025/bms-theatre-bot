@@ -343,7 +343,7 @@ window.tgReady();
 let toastT;
 function toast(m, ms = 4500) { const t = $("toast"); t.textContent = m; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => t.hidden = true, ms); }
 const uid = () => "r" + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
-const blank = () => ({ id: uid(), name: "", enabled: true, venues: [], movie: "", languages: [], days: [], per_day: false, time: { from: "", to: "" }, day_times: {}, from: "", to: "", mode: "all", max_price: null });
+const blank = () => ({ id: uid(), name: "", enabled: true, venues: [], movie: "", movies: [], languages: [], days: [], per_day: false, time: { from: "", to: "" }, day_times: {}, from: "", to: "", mode: "all", max_price: null });
 
 const normRule = r => {
   const o = { ...blank(), ...r, mode: r.mode === "budget" ? "budget" : "all" };
@@ -891,6 +891,7 @@ function renderAutoLock() {
   const targets = draft.venues.length ? draft.venues : Object.keys(THEATRES);
   el.innerHTML = `<label class="mode"><input type="checkbox" id="auto-enabled" ${settings.enabled ? "checked" : ""}><span><b>Enable AutoLock messages</b><small>Messages may trigger your external seat-locking service.</small></span></label>` +
     (settings.enabled ? `<div class="chips"><button type="button" class="chip" data-auto-all>Enable all listed theatres</button><button type="button" class="chip" data-auto-none>Disable all</button></div>` +
+      `<label class="mode"><input type="checkbox" id="auto-any-movie" ${settings.any_movie?.enabled !== false ? "checked" : ""}><span><b>Any movie (except selected movies)</b><small>Use the theatre defaults below for matching titles without a selected movie card.</small></span></label>` +
       targets.map(code => {
         const v = venues[code] || {};
         return `<div class="mode auto-venue-row"><label><input type="checkbox" data-auto-venue="${code}" ${v.enabled ? "checked" : ""}> ${esc(THEATRES[code] || code)}</label>
@@ -914,8 +915,8 @@ function renderAutoPreview() {
   const el = $("auto-live-preview"); if (!el || !draft) return;
   const settings = draft.autolock || {};
   const targets = draft.venues.length ? draft.venues : Object.keys(THEATRES);
-  const titles = (draft.movies || []).length ? draft.movies : ["All matching movies"];
-  el.innerHTML = '<strong>AutoLock preview</strong>' + titles.map((title, i) => {
+  const titles = draft.movies || [];
+  const movieRows = titles.map((title, i) => {
     const override = settings.movies?.[title];
     const venues = {...(settings.venues || {}), ...(override?.venues || {})};
     const active = settings.enabled && override?.enabled !== false
@@ -923,6 +924,12 @@ function renderAutoPreview() {
     const reset = override ? `<button type="button" class="chip" data-auto-reset="${i}">Reset to default</button>` : "";
     return `<div><b>${esc(title)}</b> · ${override ? "Custom" : "Default"}<br><small>${active.join(" · ") || "AutoLock off"}</small> ${reset}</div>`;
   }).join("");
+  const anyMovieActive = settings.enabled && settings.any_movie?.enabled !== false
+    ? targets.filter(code => settings.venues?.[code]?.enabled)
+      .map(code => esc(THEATRES[code] || code) + " × " + esc(settings.venues[code].seat_count || 2)).join(" · ")
+    : "";
+  el.innerHTML = '<strong>AutoLock preview</strong>' + movieRows +
+    `<div><b>Any movie (except selected movies)</b> · ${settings.any_movie?.enabled === false ? "Off" : "Theatre defaults"}<br><small>${anyMovieActive || "AutoLock off"}</small></div>`;
 }
 function renderMovieSelection() {
   if (!draft || !$("movie-selected")) return;
@@ -1121,7 +1128,10 @@ function readInputs() {
         seat_mode:seatMode, seat_count:seatCount,
         venues:Object.keys(movieVenues).length ? movieVenues : JSON.parse(JSON.stringify(venues))};
     });
-    draft.autolock = {enabled:$("auto-enabled").checked, venues, movies};
+    const anyMovie = {...(draft.autolock?.any_movie || {})};
+    if ($("auto-any-movie")) anyMovie.enabled = $("auto-any-movie").checked;
+    else if (anyMovie.enabled === undefined) anyMovie.enabled = true;
+    draft.autolock = {enabled:$("auto-enabled").checked, venues, movies, any_movie:anyMovie};
   }
 }
 function preview() {
@@ -1198,6 +1208,11 @@ async function saveRules() {
     if (rules.some(rule => (rule.movies || []).length) && data.rule_schema !== 2) {
       useFreshSha(data.commit_sha);
       toast("Older rules API detected. GitHub may contain only the fallback movie name. Deploy the updated bot API, then save again.", 10000);
+      return;
+    }
+    if (rules.some(rule => rule.autolock?.any_movie?.enabled === false) && data.rule_schema !== 3) {
+      useFreshSha(data.commit_sha);
+      toast("Rules API does not confirm support for the Any movie AutoLock setting. Update the rules API before saving it.", 10000);
       return;
     }
     saved = JSON.stringify(rules); store.set("rules_saved", { rules, updated: cfg.updated }); persist();
@@ -1321,7 +1336,7 @@ document.addEventListener("click", e => {
   }
 });
 document.addEventListener("change", e => {
-  if (draft && (e.target.id === "auto-enabled" || e.target.matches("[data-auto-venue], [data-auto-custom], [data-auto-movie], [data-movie-venue], [data-auto-seat-mode]"))) {
+  if (draft && (e.target.id === "auto-enabled" || e.target.id === "auto-any-movie" || e.target.matches("[data-auto-venue], [data-auto-custom], [data-auto-movie], [data-movie-venue], [data-auto-seat-mode]"))) {
     readInputs(); renderAutoLock(); preview(); return;
   }
   if (e.target.dataset.toggle !== undefined) { rules[+e.target.dataset.toggle].enabled = e.target.checked; renderList(); return; }

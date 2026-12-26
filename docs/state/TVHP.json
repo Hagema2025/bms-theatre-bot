@@ -1601,12 +1601,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-26T19:01:21+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.0,
+     "sold_out_at": "2026-12-26T19:01:21+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-26T13:11:14+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-26T19:01:21+05:30"
     }
    },
    "cutoff": "2026-12-26T23:50:00+05:30",
@@ -2784,9 +2791,18 @@
     "ELITE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T01:11:05+05:30",
+     "history": [
+      [
+       "2026-12-26T19:01:21+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T19:01:21+05:30"
     }
    },
    "cutoff": "2026-12-27T23:30:00+05:30",
@@ -2860,6 +2876,37 @@
    "time": "08:00 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/TVHP/27790/20261227"
+  },
+  "27791": {
+   "censor": "UA13+",
+   "classes": {
+    "ELITE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T19:01:21+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-27T17:25:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-26T19:01:21+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 1",
+   "start": "2026-12-27T16:40:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "04:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/TVHP/27791/20261227"
   },
   "27793": {
    "censor": "UA13+",
@@ -4616,5 +4663,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/TVHP/27784/20261230"
   }
  },
- "_updated": "2026-12-26T18:31:36+05:30"
+ "_updated": "2026-12-26T19:01:21+05:30"
 }

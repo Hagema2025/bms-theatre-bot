@@ -190,12 +190,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T17:11:04+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 202.49,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-21T13:01:17+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T17:11:04+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -236,13 +242,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T17:11:04+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-23T19:01:30+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-26T15:21:04+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T17:11:04+05:30"
     }
    },
    "cutoff": "2026-12-26T18:30:00+05:30",
@@ -677,21 +689,13 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526287-1796383609",
+   "removed": true,
+   "removed_at": "2026-12-26T17:11:04+05:30",
    "screen": "AUDI03",
    "start": "2026-12-26T16:45:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "04:45 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-22T11:51:26+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-22T11:51:26+05:30"
-    }
-   ],
    "trailer": "https://m.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/18280/20261226"
   },
@@ -1655,9 +1659,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-23T17:11:08+05:30",
+     "history": [
+      [
+       "2026-12-26T17:11:04+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 59.43,
+     "reopened_at": "2026-12-26T17:11:04+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2026-12-26T17:11:04+05:30"
     }
    },
    "cutoff": "2026-12-26T22:00:00+05:30",
@@ -2454,9 +2468,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-23T17:11:08+05:30",
+     "history": [
+      [
+       "2026-12-26T17:11:04+05:30",
+       "s",
+       "0",
+       "2"
+      ]
+     ],
      "price": 54.35,
+     "reopened_at": "2026-12-26T17:11:04+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "2",
+     "status_changed_at": "2026-12-26T17:11:04+05:30"
     }
    },
    "cutoff": "2026-12-26T23:30:00+05:30",
@@ -2807,21 +2831,13 @@
    "language": "English",
    "movie": "Dune: Part Three",
    "poster": "dune-part-three-et00491771-1796981405",
+   "removed": true,
+   "removed_at": "2026-12-26T17:11:04+05:30",
    "screen": "AUDI07",
    "start": "2026-12-26T16:50:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "04:50 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
-    }
-   ],
    "trailer": "",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/CBMC/18371/20261226"
   },
@@ -3231,7 +3247,7 @@
       ]
      ],
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-26T14:11:02+05:30"
     },
@@ -3278,7 +3294,7 @@
      ],
      "price": 59.43,
      "reopened_at": "2026-12-26T11:01:23+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-26T16:41:11+05:30"
     }
@@ -3333,9 +3349,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-23T17:11:08+05:30",
+     "history": [
+      [
+       "2026-12-26T17:11:04+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
+     "reopened_at": "2026-12-26T17:11:04+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2026-12-26T17:11:04+05:30"
     }
    },
    "cutoff": "2026-12-26T22:50:00+05:30",
@@ -7135,9 +7161,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-25T14:51:02+05:30",
+     "history": [
+      [
+       "2026-12-26T17:11:04+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T17:11:04+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -7255,7 +7290,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-28T21:45:00+05:30",
+   "cutoff": "2026-12-28T21:50:00+05:30",
    "dimension": "2D",
    "duration": 197,
    "end": "2027-01-04T00:30:00+05:30",
@@ -7266,10 +7301,17 @@
    "movie": "King",
    "poster": "king-et00455480-1797933186",
    "screen": "AUDI02",
-   "start": "2026-12-28T21:30:00+05:30",
+   "start": "2026-12-28T21:35:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "09:30 PM",
+   "time": "09:35 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-26T17:11:04+05:30",
+     "new": "09:35 PM",
+     "old": "09:30 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18429/20261228"
   },
@@ -7435,7 +7477,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-28T13:05:00+05:30",
+   "cutoff": "2026-12-28T13:00:00+05:30",
    "dimension": "3D",
    "duration": 151,
    "end": "2027-01-04T00:30:00+05:30",
@@ -7446,10 +7488,17 @@
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
    "screen": "AUDI04",
-   "start": "2026-12-28T12:50:00+05:30",
+   "start": "2026-12-28T12:45:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "12:50 PM",
+   "time": "12:45 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-26T17:11:04+05:30",
+     "new": "12:45 PM",
+     "old": "12:50 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/CBMC/18436/20261228"
   },
@@ -7723,7 +7772,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-28T23:15:00+05:30",
+   "cutoff": "2026-12-28T23:00:00+05:30",
    "dimension": "2D",
    "duration": 143,
    "end": "2027-01-04T00:30:00+05:30",
@@ -7733,16 +7782,21 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
-   "screen": "AUDI07",
-   "start": "2026-12-28T23:00:00+05:30",
+   "screen": "AUDI08",
+   "start": "2026-12-28T22:45:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "11:00 PM",
+   "time": "10:45 PM",
    "time_changes": [
     {
      "at": "2026-12-25T17:51:03+05:30",
      "new": "11:00 PM",
      "old": "10:20 PM"
+    },
+    {
+     "at": "2026-12-26T17:11:04+05:30",
+     "new": "10:45 PM",
+     "old": "11:00 PM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
@@ -7967,6 +8021,8 @@
    "language": "Tamil",
    "movie": "Makkal Kaavalan",
    "poster": "makkal-kaavalan-et00519986-1796282982",
+   "removed": true,
+   "removed_at": "2026-12-26T17:11:04+05:30",
    "screen": "AUDI08",
    "start": "2026-12-28T22:45:00+05:30",
    "subs": "",
@@ -8039,6 +8095,13 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
+   "removed": true,
+   "removed_at": "2026-12-26T17:11:04+05:30",
+   "rescheduled_to": {
+    "date": "20261229",
+    "session": "18566",
+    "time": "08:10 PM"
+   },
    "screen": "AUDI07",
    "start": "2026-12-28T20:10:00+05:30",
    "subs": "",
@@ -8120,6 +8183,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-26T17:11:04+05:30",
    "screen": "AUDI05",
    "start": "2026-12-28T11:00:00+05:30",
    "subs": "",
@@ -8182,7 +8247,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-28T14:40:00+05:30",
+   "cutoff": "2026-12-28T14:35:00+05:30",
    "dimension": "2D",
    "duration": 133,
    "end": "2027-01-04T00:30:00+05:30",
@@ -8193,10 +8258,17 @@
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
    "screen": "AUDI07",
-   "start": "2026-12-28T14:25:00+05:30",
+   "start": "2026-12-28T14:20:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "02:25 PM",
+   "time": "02:20 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-26T17:11:04+05:30",
+     "new": "02:20 PM",
+     "old": "02:25 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/CBMC/18468/20261228"
   },
@@ -8218,7 +8290,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-28T17:30:00+05:30",
+   "cutoff": "2026-12-28T17:25:00+05:30",
    "dimension": "2D",
    "duration": 133,
    "end": "2027-01-04T00:30:00+05:30",
@@ -8229,10 +8301,17 @@
    "movie": "Moonwalk",
    "poster": "moonwalk-2026-et00482656-1768929181",
    "screen": "AUDI07",
-   "start": "2026-12-28T17:15:00+05:30",
+   "start": "2026-12-28T17:10:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "05:15 PM",
+   "time": "05:10 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-26T17:11:04+05:30",
+     "new": "05:10 PM",
+     "old": "05:15 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=c1YVm3jHwGI",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/CBMC/18469/20261228"
   },
@@ -8464,7 +8543,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-28T11:35:00+05:30",
+   "cutoff": "2026-12-28T11:30:00+05:30",
    "dimension": "2D",
    "duration": 142,
    "end": "2027-01-04T00:30:00+05:30",
@@ -8475,19 +8554,60 @@
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
    "screen": "AUDI07",
-   "start": "2026-12-28T11:20:00+05:30",
+   "start": "2026-12-28T11:15:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "11:20 AM",
+   "time": "11:15 AM",
    "time_changes": [
     {
      "at": "2026-12-26T16:41:11+05:30",
      "new": "11:20 AM",
      "old": "11:25 AM"
+    },
+    {
+     "at": "2026-12-26T17:11:04+05:30",
+     "new": "11:15 AM",
+     "old": "11:20 AM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18557/20261228"
+  },
+  "18571": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T17:11:04+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-26T17:11:04+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-28T11:00:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-26T17:11:04+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI05",
+   "start": "2026-12-28T10:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:45 AM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18571/20261228"
   }
  },
  "20261229": {
@@ -8827,7 +8947,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-29T21:45:00+05:30",
+   "cutoff": "2026-12-29T21:50:00+05:30",
    "dimension": "2D",
    "duration": 197,
    "end": "2027-01-04T00:30:00+05:30",
@@ -8838,10 +8958,17 @@
    "movie": "King",
    "poster": "king-et00455480-1797933186",
    "screen": "AUDI02",
-   "start": "2026-12-29T21:30:00+05:30",
+   "start": "2026-12-29T21:35:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "09:30 PM",
+   "time": "09:35 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-26T17:11:04+05:30",
+     "new": "09:35 PM",
+     "old": "09:30 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18481/20261229"
   },
@@ -9007,7 +9134,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-29T13:05:00+05:30",
+   "cutoff": "2026-12-29T13:00:00+05:30",
    "dimension": "3D",
    "duration": 151,
    "end": "2027-01-04T00:30:00+05:30",
@@ -9018,10 +9145,17 @@
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
    "screen": "AUDI04",
-   "start": "2026-12-29T12:50:00+05:30",
+   "start": "2026-12-29T12:45:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "12:50 PM",
+   "time": "12:45 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-26T17:11:04+05:30",
+     "new": "12:45 PM",
+     "old": "12:50 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/CBMC/18486/20261229"
   },
@@ -9161,6 +9295,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-26T17:11:04+05:30",
    "screen": "AUDI05",
    "start": "2026-12-29T11:00:00+05:30",
    "subs": "",
@@ -9494,6 +9630,8 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
+   "removed": true,
+   "removed_at": "2026-12-26T17:11:04+05:30",
    "screen": "AUDI07",
    "start": "2026-12-29T14:25:00+05:30",
    "subs": "",
@@ -9566,6 +9704,8 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
+   "removed": true,
+   "removed_at": "2026-12-26T17:11:04+05:30",
    "screen": "AUDI07",
    "start": "2026-12-29T20:10:00+05:30",
    "subs": "",
@@ -9748,6 +9888,8 @@
    "language": "Tamil",
    "movie": "Makkal Kaavalan",
    "poster": "makkal-kaavalan-et00519986-1796282982",
+   "removed": true,
+   "removed_at": "2026-12-26T17:11:04+05:30",
    "screen": "AUDI08",
    "start": "2026-12-29T22:45:00+05:30",
    "subs": "",
@@ -9846,7 +9988,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-29T11:35:00+05:30",
+   "cutoff": "2026-12-29T11:15:00+05:30",
    "dimension": "2D",
    "duration": 142,
    "end": "2027-01-04T00:30:00+05:30",
@@ -9857,19 +9999,137 @@
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
    "screen": "AUDI07",
-   "start": "2026-12-29T11:20:00+05:30",
+   "start": "2026-12-29T11:00:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "11:20 AM",
+   "time": "11:00 AM",
    "time_changes": [
     {
      "at": "2026-12-26T16:41:11+05:30",
      "new": "11:20 AM",
      "old": "11:25 AM"
+    },
+    {
+     "at": "2026-12-26T17:11:04+05:30",
+     "new": "11:00 AM",
+     "old": "11:20 AM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18558/20261229"
+  },
+  "18566": {
+   "censor": "U",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T17:11:04+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-26T17:11:04+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-29T20:25:00+05:30",
+   "dimension": "2D",
+   "duration": 133,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00509728",
+   "first_seen": "2026-12-26T17:11:04+05:30",
+   "genre": "Action,Comedy,Romantic",
+   "language": "Tamil",
+   "movie": "Mr Bhaarath",
+   "poster": "mr-bhaarath-et00509728-1785328350",
+   "rescheduled_from": {
+    "date": "20261228",
+    "session": "18462",
+    "time": "08:10 PM"
+   },
+   "screen": "AUDI07",
+   "start": "2026-12-29T20:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "08:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=FYC3FA3v11E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/CBMC/18566/20261229"
+  },
+  "18567": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T17:11:04+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-26T17:11:04+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-29T11:00:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-26T17:11:04+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI05",
+   "start": "2026-12-29T10:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:45 AM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18567/20261229"
+  },
+  "18568": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T17:11:04+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-26T17:11:04+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-29T14:15:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-26T17:11:04+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI07",
+   "start": "2026-12-29T14:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "02:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18568/20261229"
   }
  },
  "20261230": {
@@ -10209,7 +10469,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-30T21:45:00+05:30",
+   "cutoff": "2026-12-30T21:50:00+05:30",
    "dimension": "2D",
    "duration": 197,
    "end": "2027-01-04T00:30:00+05:30",
@@ -10220,10 +10480,17 @@
    "movie": "King",
    "poster": "king-et00455480-1797933186",
    "screen": "AUDI02",
-   "start": "2026-12-30T21:30:00+05:30",
+   "start": "2026-12-30T21:35:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "09:30 PM",
+   "time": "09:35 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-26T17:11:04+05:30",
+     "new": "09:35 PM",
+     "old": "09:30 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18515/20261230"
   },
@@ -10389,7 +10656,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-30T13:05:00+05:30",
+   "cutoff": "2026-12-30T13:00:00+05:30",
    "dimension": "3D",
    "duration": 151,
    "end": "2027-01-04T00:30:00+05:30",
@@ -10400,10 +10667,17 @@
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
    "screen": "AUDI04",
-   "start": "2026-12-30T12:50:00+05:30",
+   "start": "2026-12-30T12:45:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "12:50 PM",
+   "time": "12:45 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-26T17:11:04+05:30",
+     "new": "12:45 PM",
+     "old": "12:50 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/CBMC/18520/20261230"
   },
@@ -10543,6 +10817,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-26T17:11:04+05:30",
    "screen": "AUDI05",
    "start": "2026-12-30T11:00:00+05:30",
    "subs": "",
@@ -10876,6 +11152,8 @@
    "language": "Tamil",
    "movie": "Mr Bhaarath",
    "poster": "mr-bhaarath-et00509728-1785328350",
+   "removed": true,
+   "removed_at": "2026-12-26T17:11:04+05:30",
    "screen": "AUDI07",
    "start": "2026-12-30T14:25:00+05:30",
    "subs": "",
@@ -11130,6 +11408,8 @@
    "language": "Tamil",
    "movie": "Makkal Kaavalan",
    "poster": "makkal-kaavalan-et00519986-1796282982",
+   "removed": true,
+   "removed_at": "2026-12-26T17:11:04+05:30",
    "screen": "AUDI08",
    "start": "2026-12-30T22:45:00+05:30",
    "subs": "",
@@ -11228,7 +11508,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-30T11:35:00+05:30",
+   "cutoff": "2026-12-30T11:15:00+05:30",
    "dimension": "2D",
    "duration": 142,
    "end": "2027-01-04T00:30:00+05:30",
@@ -11239,20 +11519,97 @@
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
    "screen": "AUDI07",
-   "start": "2026-12-30T11:20:00+05:30",
+   "start": "2026-12-30T11:00:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "11:20 AM",
+   "time": "11:00 AM",
    "time_changes": [
     {
      "at": "2026-12-26T16:41:11+05:30",
      "new": "11:20 AM",
      "old": "11:25 AM"
+    },
+    {
+     "at": "2026-12-26T17:11:04+05:30",
+     "new": "11:00 AM",
+     "old": "11:20 AM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18559/20261230"
+  },
+  "18569": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T17:11:04+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-26T17:11:04+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-30T11:00:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-26T17:11:04+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI05",
+   "start": "2026-12-30T10:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:45 AM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18569/20261230"
+  },
+  "18570": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T17:11:04+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-26T17:11:04+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-30T14:15:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-26T17:11:04+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI07",
+   "start": "2026-12-30T14:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "02:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18570/20261230"
   }
  },
- "_updated": "2026-12-26T17:01:36+05:30"
+ "_updated": "2026-12-26T17:11:04+05:30"
 }

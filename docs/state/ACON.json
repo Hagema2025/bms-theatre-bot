@@ -186,7 +186,7 @@
       ]
      ],
      "price": 183.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-26T13:40:59+05:30"
     },
@@ -907,13 +907,19 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-26T14:11:02+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.0,
      "reopened_at": "2026-12-26T13:31:37+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T14:01:24+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T14:11:02+05:30"
     }
    },
    "cutoff": "2026-12-26T23:30:00+05:30",
@@ -1493,13 +1499,20 @@
        "s",
        "3",
        "1"
+      ],
+      [
+       "2026-12-26T14:11:02+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.0,
      "reopened_at": "2026-12-26T13:31:37+05:30",
+     "sold_out_at": "2026-12-26T14:11:02+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-26T14:01:24+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-26T14:11:02+05:30"
     }
    },
    "cutoff": "2026-12-26T23:45:00+05:30",
@@ -2326,12 +2339,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T14:11:02+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T02:01:23+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T14:11:02+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -5994,5 +6013,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/ACON/49637/20261231"
   }
  },
- "_updated": "2026-12-26T14:01:24+05:30"
+ "_updated": "2026-12-26T14:11:02+05:30"
 }

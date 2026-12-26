@@ -118,6 +118,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
+   "removed": true,
+   "removed_at": "2026-12-26T22:21:03+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-26T22:00:00+05:30",
    "subs": "ENG subs",
@@ -409,8 +411,8 @@
    "language": "Malayalam",
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
-   "removed": false,
-   "removed_at": "2026-12-19T18:31:31+05:30",
+   "removed": true,
+   "removed_at": "2026-12-26T22:21:03+05:30",
    "restored_at": "2026-12-20T12:31:35+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-26T22:00:00+05:30",
@@ -5350,6 +5352,13 @@
      "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-26T21:51:06+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T22:21:03+05:30",
+     "price": 59.44,
+     "soon_alerted": true,
+     "status": "3"
     }
    },
    "cutoff": "2026-12-27T00:09:00+05:30",
@@ -5396,6 +5405,13 @@
      "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-26T22:11:00+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T22:21:03+05:30",
+     "price": 57.98,
+     "soon_alerted": true,
+     "status": "3"
     }
    },
    "cutoff": "2026-12-27T00:00:00+05:30",
@@ -5415,6 +5431,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "11:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2026-12-26T22:21:03+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-26T22:21:03+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/MAYJ/245232/20261226"
   },
@@ -17094,5 +17120,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-26T22:11:00+05:30"
+ "_updated": "2026-12-26T22:21:03+05:30"
 }

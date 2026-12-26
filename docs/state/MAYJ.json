@@ -1360,6 +1360,8 @@
    "language": "Hindi",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526347-1796383863",
+   "removed": true,
+   "removed_at": "2026-12-26T11:11:05+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-26T10:50:00+05:30",
    "subs": "",
@@ -3104,6 +3106,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-26T11:11:05+05:30",
    "screen": "SCREEN 10",
    "start": "2026-12-26T23:50:00+05:30",
    "subs": "",
@@ -3120,9 +3124,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-24T17:41:02+05:30",
+     "history": [
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     }
    },
    "cutoff": "2026-12-26T16:10:00+05:30",
@@ -3589,12 +3602,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T07:31:39+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -4290,12 +4309,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T07:50:59+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -7201,9 +7226,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T15:11:00+05:30",
+     "history": [
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     }
    },
    "cutoff": "2026-12-27T14:00:00+05:30",
@@ -9937,5 +9971,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-26T11:01:23+05:30"
+ "_updated": "2026-12-26T11:11:05+05:30"
 }

@@ -209,13 +209,19 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-23T19:01:30+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-26T10:41:17+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     }
    },
    "cutoff": "2026-12-26T18:30:00+05:30",
@@ -324,14 +330,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-26T09:40:58+05:30",
-     "sold_out_at": "2026-12-26T09:31:40+05:30",
+     "sold_out_at": "2026-12-26T11:11:05+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-26T09:40:58+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     }
    },
    "cutoff": "2026-12-26T22:30:00+05:30",
@@ -623,9 +635,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-22T11:51:26+05:30",
+     "history": [
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 61.74,
+     "reopened_at": "2026-12-26T11:11:05+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     }
    },
    "cutoff": "2026-12-26T20:15:00+05:30",
@@ -865,9 +887,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-23T17:11:08+05:30",
+     "history": [
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "0",
+       "1"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-26T11:11:05+05:30",
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     }
    },
    "cutoff": "2026-12-26T12:55:00+05:30",
@@ -1347,13 +1379,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-26T11:01:23+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-26T11:01:23+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     }
    },
    "cutoff": "2026-12-26T15:45:00+05:30",
@@ -1617,7 +1655,7 @@
       ]
      ],
      "price": 260.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-25T19:41:25+05:30"
     },
@@ -1630,13 +1668,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 111.74,
      "reopened_at": "2026-12-25T10:21:01+05:30",
-     "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-25T10:21:01+05:30"
+     "soon_alerted": true,
+     "status": "2",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     }
    },
    "cutoff": "2026-12-26T13:20:00+05:30",
@@ -1689,9 +1733,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-23T17:11:08+05:30",
+     "history": [
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 104.35,
+     "reopened_at": "2026-12-26T11:11:05+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     }
    },
    "cutoff": "2026-12-26T16:35:00+05:30",
@@ -1746,19 +1800,35 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-25T21:31:37+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-23T17:11:08+05:30",
+     "history": [
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "0",
+       "1"
+      ]
+     ],
      "price": 59.43,
+     "reopened_at": "2026-12-26T11:11:05+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "1",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     }
    },
    "cutoff": "2026-12-26T23:05:00+05:30",
@@ -1907,7 +1977,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-26T08:50:58+05:30"
     },
@@ -1920,13 +1990,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-26T11:01:23+05:30",
-     "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-26T11:01:23+05:30"
+     "soon_alerted": true,
+     "status": "2",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     }
    },
    "cutoff": "2026-12-26T13:25:00+05:30",
@@ -2074,9 +2150,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-23T17:11:08+05:30",
+     "history": [
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 59.43,
+     "reopened_at": "2026-12-26T11:11:05+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     }
    },
    "cutoff": "2026-12-26T19:35:00+05:30",
@@ -2350,12 +2436,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 210.98,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-26T10:41:17+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -2449,13 +2541,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "3",
+       "1"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-26T11:01:23+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-26T11:01:23+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     }
    },
    "cutoff": "2026-12-26T20:20:00+05:30",
@@ -2514,21 +2612,13 @@
    "language": "Tamil",
    "movie": "Moonwalk",
    "poster": "moonwalk-2026-et00482656-1768929181",
+   "removed": true,
+   "removed_at": "2026-12-26T11:11:05+05:30",
    "screen": "AUDI07",
    "start": "2026-12-26T23:05:00+05:30",
    "subs": "",
    "tags": [],
    "time": "11:05 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=c1YVm3jHwGI",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/CBMC/18373/20261226"
   },
@@ -3176,13 +3266,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "3",
+       "1"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-26T11:01:23+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-26T11:01:23+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     }
    },
    "cutoff": "2026-12-26T12:25:00+05:30",
@@ -3344,9 +3440,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-25T17:21:01+05:30",
+     "history": [
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
+     "reopened_at": "2026-12-26T11:11:05+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     }
    },
    "cutoff": "2026-12-26T22:55:00+05:30",
@@ -3454,6 +3560,52 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18545/20261226"
+  },
+  "18556": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T11:11:05+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-26T11:11:05+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-26T23:20:00+05:30",
+   "dimension": "2D",
+   "duration": 142,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00523871",
+   "first_seen": "2026-12-26T11:11:05+05:30",
+   "genre": "Drama,Family",
+   "language": "Tamil",
+   "movie": "Thagappan",
+   "poster": "thagappan-et00523871-1797940008",
+   "screen": "AUDI07",
+   "start": "2026-12-26T23:05:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "11:05 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-26T11:11:05+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-26T11:11:05+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18556/20261226"
   }
  },
  "20261227": {
@@ -5593,9 +5745,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T17:11:08+05:30",
+     "history": [
+      [
+       "2026-12-26T11:11:05+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T11:11:05+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -10152,5 +10313,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18553/20261230"
   }
  },
- "_updated": "2026-12-26T11:01:23+05:30"
+ "_updated": "2026-12-26T11:11:05+05:30"
 }

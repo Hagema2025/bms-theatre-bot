@@ -367,6 +367,8 @@
    "language": "Malayalam",
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
+   "removed": true,
+   "removed_at": "2026-12-26T18:41:08+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-26T18:20:00+05:30",
    "subs": "ENG subs",
@@ -1174,12 +1176,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T18:41:08+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T12:11:04+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T18:41:08+05:30"
     }
    },
    "cutoff": "2026-12-26T21:10:00+05:30",
@@ -4134,7 +4142,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-26T17:50:58+05:30"
     }
@@ -4746,14 +4754,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-26T18:41:08+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
      "reopened_at": "2026-12-26T17:11:04+05:30",
-     "sold_out_at": "2026-12-26T16:41:11+05:30",
+     "sold_out_at": "2026-12-26T18:41:08+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-26T17:11:04+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-26T18:41:08+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -16627,5 +16641,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-26T18:31:36+05:30"
+ "_updated": "2026-12-26T18:41:08+05:30"
 }

@@ -244,9 +244,10 @@ function ruleMatches(r, d, s) {
   const selectedMatch = selected.some(term => ci(s.movie, term));
   const termMatch = terms.some(term => ci(s.movie, term));
   if (mode === "selected" && !selectedMatch) return false;
-  if (mode === "all_except_selected" && selectedMatch) return false;
+  // In broad modes, added titles are still part of the rule. Their AutoLock
+  // settings may override the general matching-movie profile.
   if (mode === "contains" && !termMatch) return false;
-  if (mode === "contains_except_selected" && (!termMatch || selectedMatch)) return false;
+  if (mode === "contains_except_selected" && !termMatch && !selectedMatch) return false;
   if (mode === "selected_or_contains" && !selectedMatch && !termMatch) return false;
   if (r.languages && r.languages.length && !r.languages.some(l => l.toLowerCase() === String(s.language || "").toLowerCase())) return false;
   const dow = new Date(+d.slice(0, 4), +d.slice(4, 6) - 1, +d.slice(6)).getDay();

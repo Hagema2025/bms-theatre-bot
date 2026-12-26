@@ -601,9 +601,10 @@ function ruleMatches(r, x) {
   const movieMode = r.movie_match_mode || (selected.length && terms.length ? "selected_or_contains"
     : selected.length ? "selected" : terms.length ? "contains" : "any");
   if (movieMode === "selected" && !selectedMatch) return false;
-  if (movieMode === "all_except_selected" && selectedMatch) return false;
+  // Broad modes still include picked titles; their per-title AutoLock settings
+  // can override the matching-movie defaults without creating a second rule hit.
   if (movieMode === "contains" && !containsMatch) return false;
-  if (movieMode === "contains_except_selected" && (!containsMatch || selectedMatch)) return false;
+  if (movieMode === "contains_except_selected" && !containsMatch && !selectedMatch) return false;
   if (movieMode === "selected_or_contains" && !selectedMatch && !containsMatch) return false;
   if (r.languages.length && !r.languages.some(l => l.toLowerCase() === String(s.language || "").toLowerCase())) return false;
   const dow = new Date(+x.d.slice(0, 4), +x.d.slice(4, 6) - 1, +x.d.slice(6)).getDay();
@@ -628,9 +629,9 @@ function describe(r) {
   const movieMode = r.movie_match_mode || (selected.length && terms.length ? "selected_or_contains" : selected.length ? "selected" : terms.length ? "contains" : "any");
   const movieText = movieMode === "any" ? "any movie"
     : movieMode === "selected" ? `only ${esc(j(selected, 3))}`
-    : movieMode === "all_except_selected" ? `all except ${esc(j(selected, 3))}`
+    : movieMode === "all_except_selected" ? `all movies; picked titles can override AutoLock`
     : movieMode === "contains" ? `title contains ${esc(j(terms, 3))}`
-    : movieMode === "contains_except_selected" ? `title contains ${esc(j(terms, 3))}, except ${esc(j(selected, 3))}`
+    : movieMode === "contains_except_selected" ? `title contains ${esc(j(terms, 3))} or is a picked title`
     : `selected or title contains ${esc(j([...selected, ...terms], 3))}`;
   const parts = [
     `<b>${r.venues.length ? esc(j(r.venues.map(v => THEATRES[v] || v), 2)) : "Any theatre"}</b>`,
@@ -873,10 +874,6 @@ function openEditor(r, isNew) {
     <div class="f"><label for="f-name">Rule name *</label><p class="hint">Required. Used as the Telegram thread name, so keep it unique.</p><input type="text" id="f-name" maxlength="100" value="${esc(d.name)}" placeholder="Example: Leo Tamil weekend evenings"></div>
     <div class="f"><span class="lbl">Theatres</span><p class="hint">Leave all unselected to cover every theatre.</p>
       <div class="chips">${Object.entries(THEATRES).map(([c, n]) => chip("venues", c, n, d.venues.includes(c))).join("")}</div></div>
-    <div class="f"><span class="lbl">AutoLock NTFY</span>
-      <p class="hint">Send available seat categories to your AutoLock NTFY topic. Choose theatres and seat counts below.</p>
-      <div id="autolock-settings"></div>
-    </div>
     <div class="f"><span class="lbl">Movies</span><p class="hint">Choose posters from current or upcoming movies, then set how other titles should match.</p>
       <button type="button" class="btn ghost" id="open-poster-picker">＋ Add movies</button>
       <div id="movie-selected" class="picker-review" style="margin:10px 0"></div>
@@ -884,10 +881,14 @@ function openEditor(r, isNew) {
       <details class="movie-guide"><summary>How movie matching works</summary>
         <ul>
           <li><b>No movie cards selected</b> · Choose Any movies or match titles containing any entered term.</li>
-          <li><b>Movie cards selected</b> · Choose only those titles, all other titles, or matching terms excluding the selected titles.</li>
-          <li><b>AutoLock</b> · Runs only for shows admitted by the selected movie mode. Picked movie overrides apply when that mode includes the picked title.</li>
+          <li><b>Movie cards selected</b> · Choose only those titles, all movies, or titles matching any entered term plus the picked titles.</li>
+          <li><b>AutoLock</b> · Each show gets one match per rule. Picked titles use their per-movie settings when set, otherwise they use the general theatre defaults.</li>
         </ul>
       </details></div>
+    <div class="f"><span class="lbl">AutoLock NTFY</span>
+      <p class="hint">Choose AutoLock theatres, seat counts, and date/time windows for the movie matching options above.</p>
+      <div id="autolock-settings"></div>
+    </div>
     <div class="f"><span class="lbl">Languages</span><p class="hint">Leave all unselected to track every language.</p><div class="chips">${langs.map(l => chip("languages", l, l, d.languages.includes(l))).join("")}</div></div>
     <div class="f"><span class="lbl">Days of the week</span><p class="hint">Leave all unselected for every day.</p>
       <div class="chips" style="margin-bottom:8px"><button type="button" class="chip" data-dpreset="weekdays">Weekdays</button><button type="button" class="chip" data-dpreset="weekends">Weekends</button><button type="button" class="chip" data-dpreset="every">Every day</button></div>
@@ -924,7 +925,7 @@ function renderAutoLock() {
   const hasOtherMatches = matchMode !== "selected";
   const matching = settings.matching || {};
   const matchingCustom = matching.customized === true || (matching.customized !== false && (matching.seat_mode || matching.seat_count || matching.venues));
-  const matchingTitle = ({any:"Any movie", contains:"Movies matching title terms", all_except_selected:"Movies except added titles", contains_except_selected:"Term matches except added titles", selected_or_contains:"Unselected term matches"})[matchMode] || "Other matching movies";
+  const matchingTitle = ({any:"Any movie", contains:"Movies matching title terms", all_except_selected:"Other movies · general AutoLock settings", contains_except_selected:"Term matches · general AutoLock settings", selected_or_contains:"Other term matches · general AutoLock settings"})[matchMode] || "Other matching movies";
   el.innerHTML = `<label class="mode"><input type="checkbox" id="auto-enabled" ${settings.enabled ? "checked" : ""}><span><b>Enable AutoLock messages</b><small>Messages may trigger your external seat-locking service.</small></span></label>` +
     (settings.enabled ? `<div class="chips"><button type="button" class="chip" data-auto-all>Enable all listed theatres</button><button type="button" class="chip" data-auto-none>Disable all</button></div>` +
       targets.map(code => {
@@ -972,7 +973,7 @@ function renderAutoPreview() {
   const movieRows = titles.map((title, i) => {
     const override = settings.movies?.[title];
     const selected = (draft.movies || []).some(t => titleKey(t) === titleKey(title));
-    const excluded = selected && ["all_except_selected", "contains_except_selected"].includes(draft.movie_match_mode);
+  const excluded = false;
     const fallback = selected ? {} : (settings.matching || {});
     const effective = override || fallback;
     const venues = {...(settings.venues || {}), ...(effective?.venues || {})};
@@ -983,9 +984,9 @@ function renderAutoPreview() {
     return `<div><b>${esc(title)}</b> · ${excluded ? "Excluded by movie matching" : override ? "Per-movie settings" : selected ? "Theatre defaults" : effective?.enabled === false ? "Disabled for matching movies" : "Matching-movie settings"}<br><small>${active.join(" · ") || (excluded ? "Not eligible for this rule" : "AutoLock off")}</small>${schedule} ${reset}</div>`;
   }).join("");
   const mode = draft.movie_match_mode || "any";
-  const modeLabel = ({any:"Every matching movie", contains:"Titles containing the listed terms",
-    selected:"Added movies only", all_except_selected:"All movies except added movies",
-    contains_except_selected:"Matching titles except added movies", selected_or_contains:"Added movies or matching terms"})[mode] || "Matching movies";
+  const modeLabel = ({any:"Every matching movie", contains:"Titles containing any listed term",
+    selected:"Added movies only", all_except_selected:"All movies (picked titles use their settings)",
+    contains_except_selected:"Titles matching any term or a picked title", selected_or_contains:"Added movies or matching terms"})[mode] || "Matching movies";
   const matching = settings.matching || {};
   const effectiveVenues = {...(settings.venues || {}), ...(matching.venues || {})};
   const defaults = settings.enabled && matching.enabled !== false ? targets.filter(code => effectiveVenues[code]?.enabled)
@@ -1020,8 +1021,8 @@ function renderMovieMatchControls() {
   draft.movie_match_mode = mode;
   const options = hasSelected ? [
     ["selected", "Nothing except added movies"],
-    ["all_except_selected", "All movies except added movies"],
-    ["contains_except_selected", "Movie name containing terms, except added movies"]
+    ["all_except_selected", "All movies (added titles can override AutoLock)"],
+    ["contains_except_selected", "Movie name containing terms or added titles"]
   ] : [["any", "Any movies"], ["contains", "Movie name containing terms"]];
   if (mode === "selected_or_contains") options.push(["selected_or_contains", "Added movies or matching terms (existing rule)"]);
   el.innerHTML = `<label for="movie-match-mode">Movie matching</label><select id="movie-match-mode">${options.map(([value,label]) => `<option value="${value}" ${mode === value ? "selected" : ""}>${label}</option>`).join("")}</select>` +

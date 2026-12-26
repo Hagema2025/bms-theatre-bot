@@ -1208,11 +1208,11 @@ def rule_matches(rule, venue, date_code, show):
     term_match = any(term in title for term in terms)
     if mode == "selected" and not selected_match:
         return False
-    if mode == "all_except_selected" and selected_match:
-        return False
+    # Added titles remain eligible in the broad movie modes. They are a
+    # single match within this rule and may use their own AutoLock override.
     if mode == "contains" and not term_match:
         return False
-    if mode == "contains_except_selected" and (not term_match or selected_match):
+    if mode == "contains_except_selected" and not (term_match or selected_match):
         return False
     if mode == "selected_or_contains" and not (selected_match or term_match):
         return False

@@ -164,7 +164,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-19T06:40:55+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -240,6 +240,8 @@
    "language": "Tamil",
    "movie": "King",
    "poster": "king-et00526666-1797933225",
+   "removed": true,
+   "removed_at": "2026-12-26T12:31:38+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-26T22:30:00+05:30",
    "subs": "",
@@ -1245,12 +1247,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T12:31:38+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-26T01:21:02+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T12:31:38+05:30"
     }
    },
    "cutoff": "2026-12-26T13:30:00+05:30",
@@ -1557,6 +1565,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
+   "removed": true,
+   "removed_at": "2026-12-26T12:31:38+05:30",
    "screen": "SCREEN 7",
    "start": "2026-12-26T12:20:00+05:30",
    "subs": "",
@@ -2363,6 +2373,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
+   "removed": true,
+   "removed_at": "2026-12-26T12:31:38+05:30",
    "screen": "SCREEN 8",
    "start": "2026-12-26T12:20:00+05:30",
    "subs": "",
@@ -2604,9 +2616,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T13:01:27+05:30",
+     "history": [
+      [
+       "2026-12-26T12:31:38+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T12:31:38+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -4007,12 +4028,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-26T12:31:38+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-26T12:31:38+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-26T08:41:03+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-26T12:31:38+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -4171,6 +4199,13 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-26T12:31:38+05:30",
+   "rescheduled_to": {
+    "date": "20261226",
+    "session": "245233",
+    "time": "10:30 PM"
+   },
    "screen": "SCREEN 3",
    "start": "2026-12-26T12:20:00+05:30",
    "subs": "",
@@ -4178,16 +4213,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "12:20 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "SECOND CLASS": "2026-12-26T09:31:40+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-26T09:31:40+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245210/20261226"
   },
@@ -4749,6 +4774,59 @@
    "time": "11:50 PM",
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/MAYJ/245232/20261226"
+  },
+  "245233": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T12:31:38+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T12:31:38+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-26T22:40:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-26T12:31:38+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "rescheduled_from": {
+    "date": "20261226",
+    "session": "245210",
+    "time": "12:20 PM"
+   },
+   "screen": "SCREEN 2",
+   "start": "2026-12-26T22:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2026-12-26T12:31:38+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-26T12:31:38+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245233/20261226"
   }
  },
  "20261227": {
@@ -5925,6 +6003,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-26T12:31:38+05:30",
    "screen": "SCREEN 5",
    "start": "2026-12-27T10:00:00+05:30",
    "subs": "",
@@ -6049,6 +6129,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-26T12:31:38+05:30",
    "screen": "SCREEN 5",
    "start": "2026-12-27T23:30:00+05:30",
    "subs": "",
@@ -6208,6 +6290,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
+   "removed": true,
+   "removed_at": "2026-12-26T12:31:38+05:30",
    "screen": "SCREEN 7",
    "start": "2026-12-27T09:00:00+05:30",
    "subs": "",
@@ -6625,6 +6709,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00508620-1796383944",
+   "removed": true,
+   "removed_at": "2026-12-26T12:31:38+05:30",
    "screen": "SCREEN 13",
    "start": "2026-12-27T20:10:00+05:30",
    "subs": "",
@@ -7129,6 +7215,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
+   "removed": true,
+   "removed_at": "2026-12-26T12:31:38+05:30",
    "screen": "SCREEN 8",
    "start": "2026-12-27T22:30:00+05:30",
    "subs": "",
@@ -8397,9 +8485,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-25T12:51:04+05:30",
+     "history": [
+      [
+       "2026-12-26T12:31:38+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T12:31:38+05:30"
     }
    },
    "cutoff": "2026-12-27T12:30:00+05:30",
@@ -10167,5 +10264,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-26T12:21:04+05:30"
+ "_updated": "2026-12-26T12:31:38+05:30"
 }

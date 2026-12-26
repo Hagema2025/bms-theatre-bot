@@ -1232,7 +1232,7 @@ function readInputs() {
       const movieVenues = {...(old.venues || {})};
       document.querySelectorAll("[data-movie-venue]").forEach(v => {
         const [index, code] = v.dataset.movieVenue.split(":");
-        if (index !== i) return;
+        if (Number(index) !== i) return;
         const count = document.querySelector('[data-movie-count="' + i + ':' + code + '"]');
         movieVenues[code] = {enabled:v.checked, seat_count:Number(count?.value || old.venues?.[code]?.seat_count || venues[code]?.seat_count || 2)};
       });

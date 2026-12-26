@@ -477,6 +477,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
+   "removed": true,
+   "removed_at": "2026-12-26T14:41:00+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-26T14:15:00+05:30",
    "subs": "",
@@ -484,16 +486,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "02:15 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "PEARL": "2026-12-22T18:01:24+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-22T18:01:24+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/ACON/49522/20261226"
   },
@@ -1054,7 +1046,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-22T18:01:24+05:30",
      "price": 240.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "PEARL 3D": {
@@ -2875,13 +2867,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T14:41:00+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.0,
      "reopened_at": "2026-12-26T13:31:37+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T14:21:01+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T14:41:00+05:30"
     }
    },
    "cutoff": "2026-12-27T10:55:00+05:30",
@@ -6031,5 +6029,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/ACON/49637/20261231"
   }
  },
- "_updated": "2026-12-26T14:21:01+05:30"
+ "_updated": "2026-12-26T14:41:00+05:30"
 }

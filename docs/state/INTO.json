@@ -741,12 +741,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-26T12:11:04+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T11:51:00+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T12:11:04+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -1215,14 +1221,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-26T12:11:04+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
-     "reopened_at": "2026-12-25T20:41:12+05:30",
+     "reopened_at": "2026-12-26T12:11:04+05:30",
      "sold_out_at": "2026-12-25T21:21:17+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-25T21:21:17+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T12:11:04+05:30"
     }
    },
    "cutoff": "2026-12-26T16:30:00+05:30",
@@ -2207,9 +2219,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T15:01:21+05:30",
+     "history": [
+      [
+       "2026-12-26T12:11:04+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 59.43,
+     "sold_out_at": "2026-12-26T12:11:04+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-26T12:11:04+05:30"
     }
    },
    "cutoff": "2026-12-26T23:45:00+05:30",
@@ -2409,14 +2431,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-26T12:11:04+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-26T11:21:03+05:30",
-     "sold_out_at": "2026-12-25T09:21:05+05:30",
+     "sold_out_at": "2026-12-26T12:11:04+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-26T11:51:00+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-26T12:11:04+05:30"
     }
    },
    "cutoff": "2026-12-26T12:45:00+05:30",
@@ -6709,12 +6737,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-26T12:11:04+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T11:51:00+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T12:11:04+05:30"
     }
    },
    "cutoff": "2026-12-27T16:35:00+05:30",
@@ -7770,9 +7804,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T11:31:30+05:30",
+     "history": [
+      [
+       "2026-12-26T12:11:04+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 94.35,
+     "sold_out_at": "2026-12-26T12:11:04+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-26T12:11:04+05:30"
     }
    },
    "cutoff": "2026-12-28T19:55:00+05:30",
@@ -8022,9 +8066,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T12:01:20+05:30",
+     "history": [
+      [
+       "2026-12-26T12:11:04+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 94.35,
+     "sold_out_at": "2026-12-26T12:11:04+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-26T12:11:04+05:30"
     }
    },
    "cutoff": "2026-12-28T16:25:00+05:30",
@@ -8289,6 +8343,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-26T12:11:04+05:30",
    "screen": "SCREEN 7",
    "start": "2026-12-28T09:00:00+05:30",
    "subs": "ENG subs",
@@ -8469,6 +8525,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-26T12:11:04+05:30",
    "screen": "SCREEN 8",
    "start": "2026-12-28T06:05:00+05:30",
    "subs": "ENG subs",
@@ -8562,9 +8620,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T12:01:20+05:30",
+     "history": [
+      [
+       "2026-12-26T12:11:04+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 59.43,
+     "sold_out_at": "2026-12-26T12:11:04+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-26T12:11:04+05:30"
     }
    },
    "cutoff": "2026-12-28T16:15:00+05:30",
@@ -8634,9 +8702,19 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T12:01:20+05:30",
+     "history": [
+      [
+       "2026-12-26T12:11:04+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 66.74,
+     "sold_out_at": "2026-12-26T12:11:04+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-26T12:11:04+05:30"
     }
    },
    "cutoff": "2026-12-28T22:55:00+05:30",
@@ -9559,6 +9637,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-26T12:11:04+05:30",
    "screen": "SCREEN 7",
    "start": "2026-12-29T09:00:00+05:30",
    "subs": "ENG subs",
@@ -9710,7 +9790,187 @@
    "time": "10:30 PM",
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/INTO/94892/20261229"
+  },
+  "94900": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T12:11:04+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T12:11:04+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-29T10:00:00+05:30",
+   "dimension": "2D",
+   "duration": 133,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00482656",
+   "first_seen": "2026-12-26T12:11:04+05:30",
+   "genre": "Comedy,Family,Musical",
+   "language": "Tamil",
+   "movie": "Moonwalk",
+   "poster": "moonwalk-2026-et00482656-1768929181",
+   "screen": "SCREEN 8",
+   "start": "2026-12-29T09:15:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "09:15 AM",
+   "trailer": "https://www.youtube.com/watch?v=c1YVm3jHwGI",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/INTO/94900/20261229"
+  },
+  "94901": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T12:11:04+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T12:11:04+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-29T13:00:00+05:30",
+   "dimension": "2D",
+   "duration": 133,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00482656",
+   "first_seen": "2026-12-26T12:11:04+05:30",
+   "genre": "Comedy,Family,Musical",
+   "language": "Tamil",
+   "movie": "Moonwalk",
+   "poster": "moonwalk-2026-et00482656-1768929181",
+   "screen": "SCREEN 8",
+   "start": "2026-12-29T12:15:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "12:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=c1YVm3jHwGI",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/INTO/94901/20261229"
+  },
+  "94902": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T12:11:04+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T12:11:04+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-29T16:15:00+05:30",
+   "dimension": "2D",
+   "duration": 172,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00502500",
+   "first_seen": "2026-12-26T12:11:04+05:30",
+   "genre": "Drama,Musical",
+   "language": "Hindi",
+   "movie": "Eetha",
+   "poster": "eetha-et00502500-1796366075",
+   "screen": "SCREEN 8",
+   "start": "2026-12-29T15:30:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "03:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=nCa4BGy3MJ8",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00502500/INTO/94902/20261229"
+  },
+  "94903": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T12:11:04+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T12:11:04+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-29T19:55:00+05:30",
+   "dimension": "2D",
+   "duration": 133,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00482656",
+   "first_seen": "2026-12-26T12:11:04+05:30",
+   "genre": "Comedy,Family,Musical",
+   "language": "Tamil",
+   "movie": "Moonwalk",
+   "poster": "moonwalk-2026-et00482656-1768929181",
+   "screen": "SCREEN 8",
+   "start": "2026-12-29T19:10:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "07:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=c1YVm3jHwGI",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/INTO/94903/20261229"
+  },
+  "94904": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T12:11:04+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T12:11:04+05:30",
+     "price": 66.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-29T22:55:00+05:30",
+   "dimension": "2D",
+   "duration": 150,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00491771",
+   "first_seen": "2026-12-26T12:11:04+05:30",
+   "genre": "Action,Adventure,Drama,Sci-Fi",
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "poster": "dune-part-three-et00491771-1796981405",
+   "screen": "SCREEN 8",
+   "start": "2026-12-29T22:10:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "10:10 PM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/94904/20261229"
   }
  },
- "_updated": "2026-12-26T12:01:20+05:30"
+ "_updated": "2026-12-26T12:11:04+05:30"
 }

@@ -2716,9 +2716,18 @@
     "FIRST CLASS 3D": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-20T12:40:58+05:30",
+     "history": [
+      [
+       "2026-12-26T22:31:40+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 219.2,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T22:31:40+05:30"
     }
    },
    "cutoff": "2026-12-26T22:40:00+05:30",
@@ -5356,9 +5365,19 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T22:21:03+05:30",
+     "history": [
+      [
+       "2026-12-26T22:31:40+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 59.44,
+     "sold_out_at": "2026-12-26T22:31:40+05:30",
      "soon_alerted": true,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-26T22:31:40+05:30"
     }
    },
    "cutoff": "2026-12-27T00:09:00+05:30",
@@ -5409,9 +5428,19 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T22:21:03+05:30",
+     "history": [
+      [
+       "2026-12-26T22:31:40+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 57.98,
+     "sold_out_at": "2026-12-26T22:31:40+05:30",
      "soon_alerted": true,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-26T22:31:40+05:30"
     }
    },
    "cutoff": "2026-12-27T00:00:00+05:30",
@@ -5431,16 +5460,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "11:50 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "SECOND CLASS": "2026-12-26T22:21:03+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-26T22:21:03+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/MAYJ/245232/20261226"
   },
@@ -17120,5 +17139,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-26T22:21:03+05:30"
+ "_updated": "2026-12-26T22:31:40+05:30"
 }

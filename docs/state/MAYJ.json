@@ -1829,7 +1829,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-20T12:21:18+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -2584,12 +2584,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T11:31:30+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T10:41:17+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T11:31:30+05:30"
     }
    },
    "cutoff": "2026-12-27T00:00:00+05:30",
@@ -2748,13 +2754,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-26T11:31:30+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.8,
+     "reopened_at": "2026-12-26T11:31:30+05:30",
      "sold_out_at": "2026-12-26T11:21:03+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-26T11:21:03+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T11:31:30+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -2771,12 +2784,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-26T11:31:30+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 57.98,
+     "sold_out_at": "2026-12-26T11:31:30+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-26T10:41:17+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-26T11:31:30+05:30"
     }
    },
    "cutoff": "2026-12-26T14:00:00+05:30",
@@ -2843,12 +2863,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T11:31:30+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T10:01:23+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T11:31:30+05:30"
     }
    },
    "cutoff": "2026-12-26T17:20:00+05:30",
@@ -2893,12 +2919,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T11:31:30+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-25T23:11:05+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T11:31:30+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -4347,12 +4379,18 @@
        "s",
        "3",
        "1"
+      ],
+      [
+       "2026-12-26T11:31:30+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-26T11:21:03+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-26T11:31:30+05:30"
     }
    },
    "cutoff": "2026-12-26T20:25:00+05:30",
@@ -4410,12 +4448,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-26T11:31:30+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 57.98,
+     "sold_out_at": "2026-12-26T11:31:30+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-26T10:51:01+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-26T11:31:30+05:30"
     }
    },
    "cutoff": "2026-12-27T00:05:00+05:30",
@@ -4590,6 +4635,37 @@
    "time": "11:59 PM",
    "trailer": "https://www.youtube.com/watch?v=X5hr2cT26ZA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526620/MAYJ/245224/20261226"
+  },
+  "245232": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T11:31:30+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-27T00:00:00+05:30",
+   "dimension": "2D",
+   "duration": 142,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00523871",
+   "first_seen": "2026-12-26T11:31:30+05:30",
+   "genre": "Drama,Family",
+   "language": "Tamil",
+   "movie": "Thagappan",
+   "poster": "thagappan-et00523871-1797940008",
+   "screen": "SCREEN 10",
+   "start": "2026-12-26T23:50:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "11:50 PM",
+   "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/MAYJ/245232/20261226"
   }
  },
  "20261227": {
@@ -7263,12 +7339,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-26T11:31:30+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-26T11:21:03+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-26T11:31:30+05:30"
     }
    },
    "cutoff": "2026-12-27T14:00:00+05:30",
@@ -10002,5 +10084,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-26T11:21:03+05:30"
+ "_updated": "2026-12-26T11:31:30+05:30"
 }

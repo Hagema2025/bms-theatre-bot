@@ -1089,9 +1089,18 @@
     "ELITE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-25T11:50:59+05:30",
+     "history": [
+      [
+       "2026-12-26T11:31:30+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T11:31:30+05:30"
     }
    },
    "cutoff": "2026-12-26T16:05:00+05:30",
@@ -1681,12 +1690,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-26T11:31:30+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T11:21:03+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T11:31:30+05:30"
     }
    },
    "cutoff": "2026-12-26T19:05:00+05:30",
@@ -2139,9 +2154,18 @@
     "ELITE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-25T12:11:16+05:30",
+     "history": [
+      [
+       "2026-12-26T11:31:30+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T11:31:30+05:30"
     }
    },
    "cutoff": "2026-12-27T10:55:00+05:30",
@@ -2607,6 +2631,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-26T11:31:30+05:30",
    "screen": "SCREEN 5",
    "start": "2026-12-27T12:45:00+05:30",
    "subs": "",
@@ -4019,5 +4045,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/TVHP/27784/20261230"
   }
  },
- "_updated": "2026-12-26T11:21:03+05:30"
+ "_updated": "2026-12-26T11:31:30+05:30"
 }

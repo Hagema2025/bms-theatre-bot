@@ -5121,6 +5121,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-26T20:41:07+05:30",
    "screen": "SCREEN 14",
    "start": "2026-12-26T20:15:00+05:30",
    "subs": "",
@@ -5128,16 +5130,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "08:15 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "SECOND CLASS": "2026-12-26T09:31:40+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-26T09:31:40+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245220/20261226"
   },
@@ -10124,9 +10116,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T18:51:02+05:30",
+     "history": [
+      [
+       "2026-12-26T20:41:07+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T20:41:07+05:30"
     }
    },
    "cutoff": "2026-12-27T09:10:00+05:30",
@@ -17016,5 +17017,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-26T20:31:39+05:30"
+ "_updated": "2026-12-26T20:41:07+05:30"
 }

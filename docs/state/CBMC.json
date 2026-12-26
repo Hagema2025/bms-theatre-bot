@@ -1757,13 +1757,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T20:41:07+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-26T17:11:04+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-26T20:31:39+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-26T20:41:07+05:30"
     }
    },
    "cutoff": "2026-12-26T22:00:00+05:30",
@@ -3491,7 +3497,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-26T17:21:00+05:30"
     },
@@ -8954,6 +8960,42 @@
    "time": "10:45 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18571/20261228"
+  },
+  "18579": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T20:41:07+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-26T20:41:07+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-28T20:15:00+05:30",
+   "dimension": "2D",
+   "duration": 142,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00523871",
+   "first_seen": "2026-12-26T20:41:07+05:30",
+   "genre": "Drama,Family",
+   "language": "Tamil",
+   "movie": "Thagappan",
+   "poster": "thagappan-et00523871-1797940008",
+   "screen": "AUDI07",
+   "start": "2026-12-28T20:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "08:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18579/20261228"
   }
  },
  "20261229": {
@@ -11957,5 +11999,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18570/20261230"
   }
  },
- "_updated": "2026-12-26T20:31:39+05:30"
+ "_updated": "2026-12-26T20:41:07+05:30"
 }

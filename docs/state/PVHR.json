@@ -574,12 +574,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-26T08:50:58+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T08:01:21+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T08:50:58+05:30"
     }
    },
    "cutoff": "2026-12-26T19:15:00+05:30",
@@ -3429,9 +3435,18 @@
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T13:41:06+05:30",
+     "history": [
+      [
+       "2026-12-26T08:50:58+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 250.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T08:50:58+05:30"
     }
    },
    "cutoff": "2026-12-26T13:15:00+05:30",
@@ -5461,8 +5476,9 @@
    "language": "Malayalam",
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-26T08:01:21+05:30",
+   "restored_at": "2026-12-26T08:50:58+05:30",
    "screen": "AUDI 06",
    "start": "2026-12-26T08:20:00+05:30",
    "subs": "ENG subs",
@@ -8011,13 +8027,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-26T08:50:58+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
+     "reopened_at": "2026-12-26T08:50:58+05:30",
      "sold_out_at": "2026-12-26T08:41:03+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-26T08:41:03+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T08:50:58+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -8387,9 +8410,18 @@
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T14:41:06+05:30",
+     "history": [
+      [
+       "2026-12-26T08:50:58+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T08:50:58+05:30"
     }
    },
    "cutoff": "2026-12-27T11:45:00+05:30",
@@ -12279,5 +12311,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/48453/20261230"
   }
  },
- "_updated": "2026-12-26T08:41:03+05:30"
+ "_updated": "2026-12-26T08:50:58+05:30"
 }

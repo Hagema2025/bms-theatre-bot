@@ -1340,7 +1340,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-20T12:21:18+05:30",
      "price": 237.9,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -2829,9 +2829,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T15:21:05+05:30",
+     "history": [
+      [
+       "2026-12-26T08:50:58+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T08:50:58+05:30"
     }
    },
    "cutoff": "2026-12-26T14:20:00+05:30",
@@ -3061,6 +3070,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-26T08:50:58+05:30",
    "screen": "SCREEN 16",
    "start": "2026-12-26T23:59:00+05:30",
    "subs": "",
@@ -3987,6 +3998,37 @@
    "time": "10:00 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245223/20261226"
+  },
+  "245224": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T08:50:58+05:30",
+     "price": 202.5,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-27T00:09:00+05:30",
+   "dimension": "2D",
+   "duration": 164,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00526620",
+   "first_seen": "2026-12-26T08:50:58+05:30",
+   "genre": "Comedy,Family,Romantic",
+   "language": "Telugu",
+   "movie": "Reality",
+   "poster": "reality-et00526620-1797247990",
+   "screen": "SCREEN 16",
+   "start": "2026-12-26T23:59:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "11:59 PM",
+   "trailer": "https://www.youtube.com/watch?v=X5hr2cT26ZA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526620/MAYJ/245224/20261226"
   }
  },
  "20261227": {
@@ -6522,8 +6564,9 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-23T15:01:21+05:30",
+   "restored_at": "2026-12-26T08:50:58+05:30",
    "screen": "SCREEN 12",
    "start": "2026-12-27T23:50:00+05:30",
    "subs": "",
@@ -7253,6 +7296,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00508620-1796383944",
+   "removed": true,
+   "removed_at": "2026-12-26T08:50:58+05:30",
    "screen": "SCREEN 13",
    "start": "2026-12-27T23:30:00+05:30",
    "subs": "",
@@ -7284,6 +7329,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00508620-1796383944",
+   "removed": true,
+   "removed_at": "2026-12-26T08:50:58+05:30",
    "screen": "SCREEN 14",
    "start": "2026-12-27T23:55:00+05:30",
    "subs": "",
@@ -7441,6 +7488,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-26T08:50:58+05:30",
    "screen": "SCREEN 16",
    "start": "2026-12-27T20:40:00+05:30",
    "subs": "",
@@ -7636,6 +7685,37 @@
    "time": "11:59 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245216/20261227"
+  },
+  "245225": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T08:50:58+05:30",
+     "price": 202.5,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-27T20:50:00+05:30",
+   "dimension": "2D",
+   "duration": 164,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00526620",
+   "first_seen": "2026-12-26T08:50:58+05:30",
+   "genre": "Comedy,Family,Romantic",
+   "language": "Telugu",
+   "movie": "Reality",
+   "poster": "reality-et00526620-1797247990",
+   "screen": "SCREEN 16",
+   "start": "2026-12-27T20:40:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "08:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=X5hr2cT26ZA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526620/MAYJ/245225/20261227"
   }
  },
  "20261231": {
@@ -9134,5 +9214,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-26T08:41:03+05:30"
+ "_updated": "2026-12-26T08:50:58+05:30"
 }

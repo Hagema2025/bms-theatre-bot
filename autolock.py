@@ -5,6 +5,7 @@ import re
 from datetime import datetime
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
+from zoneinfo import ZoneInfo
 
 
 def send_message(show, categories, seat_count):
@@ -50,18 +51,46 @@ def migrate_autolock_records(state):
                         mark.setdefault("autolock_ntfy", {}).setdefault(category, record)
 
 
-def movie_settings(settings, title):
-    """Resolve a selected movie's overrides against the rule defaults."""
+def movie_settings(settings, title, selected_titles=()):
+    """Resolve title overrides, then the general matched-movie profile."""
     overrides = settings.get("movies") or {}
     name = str(title or "").strip().casefold()
     exact = [v for k, v in overrides.items() if k.strip().casefold() == name]
     matches = exact or [v for k, v in overrides.items() if k.strip() and k.strip().casefold() in name]
     if len(matches) > 1:
         return {"enabled": False}
-    override = matches[0] if len(matches) == 1 else {}
+    if len(matches) == 1:
+        override = matches[0]
+    else:
+        is_selected = any(str(k).strip() and str(k).strip().casefold() in name for k in selected_titles)
+        override = {} if is_selected else (settings.get("matching") or {})
     if not isinstance(override, dict):
         override = {}
     return override
+
+
+def schedule_allows(settings, start):
+    """Apply optional per-movie AutoLock date/time entries in India time."""
+    if not settings.get("windows_enabled"):
+        return True
+    windows = settings.get("windows") or []
+    if not windows:
+        return False
+    local = start.astimezone(ZoneInfo("Asia/Kolkata"))
+    date, minute = local.date().isoformat(), local.hour * 60 + local.minute
+    for window in windows:
+        if not isinstance(window, dict) or window.get("date") != date:
+            continue
+        try:
+            begin_time = datetime.strptime(window.get("from") or "", "%H:%M")
+            end_time = datetime.strptime(window.get("to") or "", "%H:%M")
+            begin = begin_time.hour * 60 + begin_time.minute
+            end = end_time.hour * 60 + end_time.minute
+        except (TypeError, ValueError):
+            continue
+        if begin <= minute <= end:
+            return True
+    return False
 
 
 def send_autolock(state, rules_by_id, observed_categories, now, deliver=send_message, hits=()):
@@ -81,7 +110,8 @@ def send_autolock(state, rules_by_id, observed_categories, now, deliver=send_mes
                 if show.get("removed"):
                     continue
                 try:
-                    if datetime.fromisoformat(show.get("start") or "") <= now:
+                    show_start = datetime.fromisoformat(show.get("start") or "")
+                    if show_start <= now:
                         continue
                 except (TypeError, ValueError):
                     continue
@@ -90,13 +120,9 @@ def send_autolock(state, rules_by_id, observed_categories, now, deliver=send_mes
                     if not rule:
                         continue
                     settings = rule.get("autolock") or {}
-                    title = str(show.get("movie") or "").strip().casefold()
-                    selected_terms = [str(x).strip().casefold() for x in (rule.get("movies") or []) if str(x).strip()]
-                    selected_movie = any(term in title for term in selected_terms)
-                    any_movie = settings.get("any_movie") or {}
-                    if not selected_movie and any_movie.get("enabled") is False:
+                    override = movie_settings(settings, show.get("movie"), rule.get("movies") or [])
+                    if not schedule_allows(override, show_start):
                         continue
-                    override = movie_settings(settings, show.get("movie"))
                     movie_enabled, movie_venues = override.get("enabled", True), override.get("venues") or {}
                     venue_settings = movie_venues.get(venue, (settings.get("venues") or {}).get(venue)) or {}
                     if not settings.get("enabled") or not movie_enabled or not venue_settings.get("enabled"):

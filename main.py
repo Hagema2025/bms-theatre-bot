@@ -1196,11 +1196,25 @@ def rule_matches(rule, venue, date_code, show):
     if venues and venue not in venues:
         return False
 
-    movie = str(rule.get("movie") or "").strip().lower()
-    terms = [str(x).strip().lower() for x in (rule.get("movies") or []) if str(x).strip()]
-    if movie:
-        terms.append(movie)
-    if terms and not any(term in str(show.get("movie") or "").lower() for term in terms):
+    title = str(show.get("movie") or "").casefold()
+    selected = [str(x).strip().casefold() for x in (rule.get("movies") or []) if str(x).strip()]
+    terms = [str(x).strip().casefold() for x in (rule.get("movie_terms") or []) if str(x).strip()]
+    if not terms and rule.get("movie"):
+        terms = [str(rule.get("movie")).strip().casefold()]
+    mode = rule.get("movie_match_mode")
+    if not mode:
+        mode = "selected_or_contains" if selected and terms else "selected" if selected else "contains" if terms else "any"
+    selected_match = any(term in title for term in selected)
+    term_match = any(term in title for term in terms)
+    if mode == "selected" and not selected_match:
+        return False
+    if mode == "all_except_selected" and selected_match:
+        return False
+    if mode == "contains" and not term_match:
+        return False
+    if mode == "contains_except_selected" and (not term_match or selected_match):
+        return False
+    if mode == "selected_or_contains" and not (selected_match or term_match):
         return False
 
     langs = [str(x).lower() for x in (rule.get("languages") or [])]

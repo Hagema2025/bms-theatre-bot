@@ -142,12 +142,13 @@ input[type=text],input[type=number],input[type=date],input[type=time],select{wid
 .auto-movie-panel summary{cursor:pointer;font-weight:700;overflow-wrap:anywhere}
 .auto-movie-panel .mode{margin-top:8px}
 .auto-movie-panel select{max-width:100%;min-width:0}
+.auto-window-list{display:grid;gap:7px;margin:8px 0}.auto-window-list input{min-width:0;max-width:100%}.auto-window-list .auto-venue-row{justify-content:flex-start}
 .auto-common-count{display:flex;align-items:center;gap:8px;margin:8px 0}
 .auto-common-count input{width:70px}
 .auto-theatre-choice{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
 .auto-theatre-choice label{display:flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:9px;padding:7px;font-size:12px}
 #auto-live-preview{display:grid;gap:8px;margin-top:10px;overflow-wrap:anywhere}
-@media(max-width:560px){.auto-movie-panel{padding:9px}.auto-venue-row{flex-wrap:wrap}.auto-movie-panel .mode{flex-direction:column;align-items:stretch}.auto-movie-panel .mode:has(input[type=checkbox]){flex-direction:row;align-items:center}.auto-theatre-choice label{min-height:36px}}
+@media(max-width:560px){.auto-movie-panel{padding:9px}.auto-venue-row{flex-wrap:wrap}.auto-movie-panel .mode{flex-direction:column;align-items:stretch}.auto-movie-panel .mode:has(input[type=checkbox]){flex-direction:row;align-items:center}.auto-theatre-choice label{min-height:36px}.auto-window-list .auto-venue-row label{flex:1 1 100px}}
 .movie-guide{margin-top:9px;color:var(--muted);font-size:12px}
 .movie-guide summary{cursor:pointer;font-weight:700}
 .movie-guide ul{padding-left:19px;margin:8px 0;display:grid;gap:5px}
@@ -343,10 +344,15 @@ window.tgReady();
 let toastT;
 function toast(m, ms = 4500) { const t = $("toast"); t.textContent = m; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => t.hidden = true, ms); }
 const uid = () => "r" + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
-const blank = () => ({ id: uid(), name: "", enabled: true, venues: [], movie: "", movies: [], languages: [], days: [], per_day: false, time: { from: "", to: "" }, day_times: {}, from: "", to: "", mode: "all", max_price: null });
+const blank = () => ({ id: uid(), name: "", enabled: true, venues: [], movie: "", movies: [], movie_match_mode: "any", movie_terms: [], languages: [], days: [], per_day: false, time: { from: "", to: "" }, day_times: {}, from: "", to: "", mode: "all", max_price: null });
 
 const normRule = r => {
   const o = { ...blank(), ...r, mode: r.mode === "budget" ? "budget" : "all" };
+  const legacyMovie = String(r.movie || "").trim();
+  o.movie_terms = Array.isArray(r.movie_terms) ? r.movie_terms.map(x => String(x).trim()).filter(Boolean)
+    : legacyMovie && !(r.movies || []).includes(legacyMovie) ? [legacyMovie] : [];
+  if (!r.movie_match_mode) o.movie_match_mode = (o.movies.length && o.movie_terms.length) ? "selected_or_contains"
+    : o.movies.length ? "selected" : o.movie_terms.length ? "contains" : "any";
   if (Array.isArray(o.movies) && o.movies.some(m => m === o.movie)) o.movie = "";
   delete o.categories; delete o.times; delete o.dimensions; delete o.screen; return o;
 };
@@ -383,7 +389,8 @@ let draft = null, editingNew = false, pendingSave = false;
 let openSecs = (() => { const o = store.get("rules_open", {}); return Array.isArray(o) ? {} : o; })();   // key -> open?
 // Older APIs retain only `movie`. Keep a restrictive fallback for selected titles.
 const config = () => ({ version: 1, updated: new Date().toISOString(), rules: rules.map(r => ({
-  ...r, movie: r.movie || (r.movies || [])[0] || ""
+  ...r, movie: ["contains", "contains_except_selected", "selected_or_contains"].includes(r.movie_match_mode)
+    ? (r.movie_terms || [])[0] || "" : (r.movies || [])[0] || ""
 })) });
 function persist() {
   store.set("rules_draft", { rules });
@@ -587,8 +594,17 @@ const winText = w => !w || (!w.from && !w.to) ? "" : w.from && w.to ? `${t12(w.f
 function ruleMatches(r, x) {
   const s = x.s, ci = (a, b) => String(a || "").toLowerCase().includes(String(b).toLowerCase());
   if (r.venues.length && !r.venues.includes(x.v)) return false;
-  const movieTerms = [...(r.movies || []), r.movie].filter(Boolean);
-  if (movieTerms.length && !movieTerms.some(m => ci(s.movie, m))) return false;
+  const selected = (r.movies || []).filter(Boolean);
+  const terms = (r.movie_terms || (r.movie ? [r.movie] : [])).filter(Boolean);
+  const selectedMatch = selected.some(m => ci(s.movie, m));
+  const containsMatch = terms.some(m => ci(s.movie, m));
+  const movieMode = r.movie_match_mode || (selected.length && terms.length ? "selected_or_contains"
+    : selected.length ? "selected" : terms.length ? "contains" : "any");
+  if (movieMode === "selected" && !selectedMatch) return false;
+  if (movieMode === "all_except_selected" && selectedMatch) return false;
+  if (movieMode === "contains" && !containsMatch) return false;
+  if (movieMode === "contains_except_selected" && (!containsMatch || selectedMatch)) return false;
+  if (movieMode === "selected_or_contains" && !selectedMatch && !containsMatch) return false;
   if (r.languages.length && !r.languages.some(l => l.toLowerCase() === String(s.language || "").toLowerCase())) return false;
   const dow = new Date(+x.d.slice(0, 4), +x.d.slice(4, 6) - 1, +x.d.slice(6)).getDay();
   if (r.days.length && !r.days.includes(dow)) return false;
@@ -608,9 +624,17 @@ const matchesOf = r => shows.filter(x => ruleMatches(r, x) && trackedCats(r, x.s
 // ── List ──────────────────────────────────────────────────
 function describe(r) {
   const j = (a, m) => a.length ? a.slice(0, m).join(", ") + (a.length > m ? ` +${a.length - m}` : "") : "";
+  const selected = r.movies || [], terms = r.movie_terms || (r.movie ? [r.movie] : []);
+  const movieMode = r.movie_match_mode || (selected.length && terms.length ? "selected_or_contains" : selected.length ? "selected" : terms.length ? "contains" : "any");
+  const movieText = movieMode === "any" ? "any movie"
+    : movieMode === "selected" ? `only ${esc(j(selected, 3))}`
+    : movieMode === "all_except_selected" ? `all except ${esc(j(selected, 3))}`
+    : movieMode === "contains" ? `title contains ${esc(j(terms, 3))}`
+    : movieMode === "contains_except_selected" ? `title contains ${esc(j(terms, 3))}, except ${esc(j(selected, 3))}`
+    : `selected or title contains ${esc(j([...selected, ...terms], 3))}`;
   const parts = [
     `<b>${r.venues.length ? esc(j(r.venues.map(v => THEATRES[v] || v), 2)) : "Any theatre"}</b>`,
-    [...(r.movies || []), r.movie].filter(Boolean).length ? `movies ${esc([...(r.movies || []), r.movie].filter(Boolean).join(", "))}` : "any movie",
+    movieText,
     r.languages.length ? esc(j(r.languages, 3)) : "any language",
   ];
   const dd = DAY_ORDER.filter(x => r.days.includes(x));
@@ -853,17 +877,15 @@ function openEditor(r, isNew) {
       <p class="hint">Send available seat categories to your AutoLock NTFY topic. Choose theatres and seat counts below.</p>
       <div id="autolock-settings"></div>
     </div>
-    <div class="f"><span class="lbl">Movies</span><p class="hint">Choose posters from current or upcoming movies. Leave empty for any movie.</p>
+    <div class="f"><span class="lbl">Movies</span><p class="hint">Choose posters from current or upcoming movies, then set how other titles should match.</p>
       <button type="button" class="btn ghost" id="open-poster-picker">＋ Add movies</button>
       <div id="movie-selected" class="picker-review" style="margin:10px 0"></div>
-      <label for="f-movie">Other movie name contains</label>
-      <input type="text" id="f-movie" value="${esc(d.movie)}" placeholder="Example: Leo">
+      <div id="movie-match-controls"></div>
       <details class="movie-guide"><summary>How movie matching works</summary>
         <ul>
-          <li><b>Nothing selected, field empty</b> · All movies</li>
-          <li><b>Avengers and Dune selected, field empty</b> · Avengers or Dune</li>
-          <li><b>Nothing selected, field says Leo</b> · Any title containing Leo</li>
-          <li><b>Avengers and Dune selected, field says Leo</b> · Avengers, Dune, or any title containing Leo</li>
+          <li><b>No movie cards selected</b> · Choose Any movies or match titles containing any entered term.</li>
+          <li><b>Movie cards selected</b> · Choose only those titles, all other titles, or matching terms excluding the selected titles.</li>
+          <li><b>AutoLock</b> · Runs only for shows admitted by the selected movie mode. Picked movie overrides apply when that mode includes the picked title.</li>
         </ul>
       </details></div>
     <div class="f"><span class="lbl">Languages</span><p class="hint">Leave all unselected to track every language.</p><div class="chips">${langs.map(l => chip("languages", l, l, d.languages.includes(l))).join("")}</div></div>
@@ -881,33 +903,63 @@ function openEditor(r, isNew) {
     <p class="err" id="ed-err"></p>
     <div class="f hint" id="ed-preview"></div>
     <div class="sticky"><button class="btn ghost" id="ed-cancel">Cancel</button><button class="btn" id="ed-save">${isNew ? "Add rule" : "Update rule"}</button></div>`;
-  renderMovieSelection(); modeUI(); renderTime(); renderAutoLock(); preview();
+  renderMovieSelection(); renderMovieMatchControls(); modeUI(); renderTime(); renderAutoLock(); preview();
   $("ed").hidden = false;
+}
+function autoWindowRows(scope, entries = []) {
+  const rows = (entries || []).map((entry, i) => `<div class="mode auto-venue-row" data-auto-window-row="${scope}:${i}">
+    <label>Date <input type="date" data-auto-window-date="${scope}:${i}" value="${esc(entry.date || "")}"></label>
+    <label>From <input type="time" data-auto-window-from="${scope}:${i}" value="${esc(entry.from || "")}"></label>
+    <label>To <input type="time" data-auto-window-to="${scope}:${i}" value="${esc(entry.to || "")}"></label>
+    <button type="button" class="chip" data-auto-window-remove="${scope}:${i}">Remove</button></div>`).join("");
+  return `<div class="auto-window-list">${rows || '<small class="hint">No date/time windows added.</small>'}</div><button type="button" class="chip" data-auto-window-add="${scope}">Add date and time window</button>`;
 }
 function renderAutoLock() {
   const el = $("autolock-settings"); if (!el || !draft) return;
   const openMovies = new Set([...el.querySelectorAll(".auto-movie-panel[open]")].map(p => p.dataset.moviePanel));
+  const matchingOpen = !!el.querySelector(".auto-matching-panel[open]");
   const settings = draft.autolock || {}, venues = settings.venues || {};
   const targets = draft.venues.length ? draft.venues : Object.keys(THEATRES);
+  const matchMode = draft.movie_match_mode || "any";
+  const hasOtherMatches = matchMode !== "selected";
+  const matching = settings.matching || {};
+  const matchingCustom = matching.customized === true || (matching.customized !== false && (matching.seat_mode || matching.seat_count || matching.venues));
+  const matchingTitle = ({any:"Any movie", contains:"Movies matching title terms", all_except_selected:"Movies except added titles", contains_except_selected:"Term matches except added titles", selected_or_contains:"Unselected term matches"})[matchMode] || "Other matching movies";
   el.innerHTML = `<label class="mode"><input type="checkbox" id="auto-enabled" ${settings.enabled ? "checked" : ""}><span><b>Enable AutoLock messages</b><small>Messages may trigger your external seat-locking service.</small></span></label>` +
     (settings.enabled ? `<div class="chips"><button type="button" class="chip" data-auto-all>Enable all listed theatres</button><button type="button" class="chip" data-auto-none>Disable all</button></div>` +
-      `<label class="mode"><input type="checkbox" id="auto-any-movie" ${settings.any_movie?.enabled !== false ? "checked" : ""}><span><b>Any movie (except selected movies)</b><small>Use the theatre defaults below for matching titles without a selected movie card.</small></span></label>` +
       targets.map(code => {
         const v = venues[code] || {};
         return `<div class="mode auto-venue-row"><label><input type="checkbox" data-auto-venue="${code}" ${v.enabled ? "checked" : ""}> ${esc(THEATRES[code] || code)}</label>
           <label>Seats <input type="number" min="1" max="100" data-auto-count="${code}" value="${esc(v.seat_count || 2)}" ${v.enabled ? "" : "disabled"} style="width:65px"></label></div>`;
-      }).join("") + ((draft.movies || []).length ? `<p class="hint">Customize individual movies to override these theatre settings.</p>` +
+      }).join("") + (hasOtherMatches ? `<details class="auto-movie-panel auto-matching-panel" ${matchingOpen ? "open" : ""}><summary>${esc(matchingTitle)} · ${matchingCustom ? "Custom settings" : "Theatre defaults"}</summary>` +
+        `<p class="hint">Applies to every show admitted by this rule’s movie matching option, except any added title with its own override.</p>` +
+        `<label class="mode"><input type="checkbox" data-auto-matching-enabled ${matching.enabled !== false ? "checked" : ""}><span>AutoLock enabled for these matching movies</span></label>` +
+        `<label class="mode"><input type="checkbox" data-auto-matching-custom ${matchingCustom ? "checked" : ""}><span>Customize seat settings for these matching movies</span></label>` +
+        `<label class="mode"><input type="checkbox" data-auto-windows-enabled="matching" ${matching.windows_enabled ? "checked" : ""}><span>Limit AutoLock to selected dates and times</span></label>` +
+        (matching.windows_enabled ? autoWindowRows("matching", matching.windows) : "") +
+        (matchingCustom ? `<label class="mode">Seat count
+            <select data-auto-matching-seat-mode><option value="theatre" ${matching.seat_mode !== "movie" ? "selected" : ""}>Set by theatre</option><option value="movie" ${matching.seat_mode === "movie" ? "selected" : ""}>Same count across theatres</option></select></label>
+            ${matching.seat_mode === "movie" ? `<label class="auto-common-count">Seats per matching movie <input type="number" min="1" max="100" data-auto-matching-common-count value="${esc(matching.seat_count || 2)}"></label>` : ""}` + targets.map(code => {
+              const v = matching.venues?.[code] || venues[code] || {};
+              const choice = `<label><input type="checkbox" data-auto-matching-venue="${code}" ${v.enabled ? "checked" : ""}> ${esc(THEATRES[code] || code)}</label>`;
+              return matching.seat_mode === "movie" ? choice : `<div class="mode auto-venue-row">${choice}<label>Seats <input type="number" min="1" max="100" style="width:65px" data-auto-matching-count="${code}" value="${esc(v.seat_count || 2)}" ${v.enabled ? "" : "disabled"}></label></div>`;
+            }).join("").replace(/^/, matching.seat_mode === "movie" ? '<div class="auto-theatre-choice">' : "") + (matching.seat_mode === "movie" ? "</div>" : "") : "") + `</details>` : "") + ((draft.movies || []).length ? `<p class="hint">Customize individual added movies to override these settings.</p>` +
         draft.movies.map((title, i) => {
           const override = settings.movies?.[title];
-          return `<details class="auto-movie-panel" data-movie-panel="${i}" ${openMovies.has(String(i)) ? "open" : ""}><summary>${esc(title)} · ${override ? "Custom" : "Default"}</summary><label class="mode"><input type="checkbox" data-auto-custom="${i}" ${override ? "checked" : ""}><span>Customize this movie</span></label>` +
-            (override ? `<label class="mode"><input type="checkbox" data-auto-movie="${i}" ${override.enabled !== false ? "checked" : ""}><span>AutoLock enabled for this movie</span></label>` +
-              (override.enabled !== false ? `<label class="mode">Seat count for this movie
+          const customized = !!override && (override.customized === true ||
+            (override.customized !== false && (override.seat_mode || override.seat_count || override.venues)));
+          return `<details class="auto-movie-panel" data-movie-panel="${i}" ${openMovies.has(String(i)) ? "open" : ""}><summary>${esc(title)} · ${customized ? "Custom settings" : "Theatre defaults"}</summary>` +
+            `<label class="mode"><input type="checkbox" data-auto-movie="${i}" ${override?.enabled !== false ? "checked" : ""}><span>AutoLock enabled for this movie</span></label>` +
+            `<label class="mode"><input type="checkbox" data-auto-custom="${i}" ${customized ? "checked" : ""}><span>Customize seat settings for this movie</span></label>` +
+            `<label class="mode"><input type="checkbox" data-auto-windows-enabled="movie:${i}" ${override?.windows_enabled ? "checked" : ""}><span>Limit AutoLock to selected dates and times</span></label>` +
+            (override?.windows_enabled ? autoWindowRows(`movie:${i}`, override.windows) : "") +
+            (customized ? `<label class="mode">Seat count for this movie
                 <select data-auto-seat-mode="${i}"><option value="theatre" ${override.seat_mode !== "movie" ? "selected" : ""}>By theatre</option><option value="movie" ${override.seat_mode === "movie" ? "selected" : ""}>Same count across theatres</option></select></label>
                 ${override.seat_mode === "movie" ? `<label class="auto-common-count">Seats for this movie <input type="number" min="1" max="100" data-auto-movie-count="${i}" value="${esc(override.seat_count || 2)}"></label>` : ""}` + targets.map(code => {
                 const v = override.venues?.[code] || venues[code] || {};
                 const choice = `<label><input type="checkbox" data-movie-venue="${i}:${code}" ${v.enabled ? "checked" : ""}> ${esc(THEATRES[code] || code)}</label>`;
                 return override.seat_mode === "movie" ? choice : `<div class="mode auto-venue-row">${choice}<label>Seats <input type="number" min="1" max="100" style="width:65px" data-movie-count="${i}:${code}" value="${esc(v.seat_count || 2)}" ${v.enabled ? "" : "disabled"}></label></div>`;
-              }).join("").replace(/^/, override.seat_mode === "movie" ? '<div class="auto-theatre-choice">' : "") + (override.seat_mode === "movie" ? "</div>" : "") : "") : "") + `</details>`;
+              }).join("").replace(/^/, override.seat_mode === "movie" ? '<div class="auto-theatre-choice">' : "") + (override.seat_mode === "movie" ? "</div>" : "") : "") + `</details>`;
         }).join("") : "") : "") + '<div id="auto-live-preview" class="picker-review-group" aria-live="polite"></div>';
   renderAutoPreview();
 }
@@ -916,20 +968,32 @@ function renderAutoPreview() {
   const settings = draft.autolock || {};
   const targets = draft.venues.length ? draft.venues : Object.keys(THEATRES);
   const titles = draft.movies || [];
+  const scheduleText = profile => (profile?.windows || []).map(w => `${esc(w.date || "Date?")} ${esc(w.from || "--:--")}–${esc(w.to || "--:--")}`).join(" · ");
   const movieRows = titles.map((title, i) => {
     const override = settings.movies?.[title];
-    const venues = {...(settings.venues || {}), ...(override?.venues || {})};
-    const active = settings.enabled && override?.enabled !== false
-      ? targets.filter(code => venues[code]?.enabled).map(code => esc(THEATRES[code] || code) + " × " + esc(override?.seat_mode === "movie" ? override.seat_count : venues[code].seat_count)) : [];
+    const selected = (draft.movies || []).some(t => titleKey(t) === titleKey(title));
+    const excluded = selected && ["all_except_selected", "contains_except_selected"].includes(draft.movie_match_mode);
+    const fallback = selected ? {} : (settings.matching || {});
+    const effective = override || fallback;
+    const venues = {...(settings.venues || {}), ...(effective?.venues || {})};
+    const active = settings.enabled && !excluded && effective?.enabled !== false
+      ? targets.filter(code => venues[code]?.enabled).map(code => esc(THEATRES[code] || code) + " × " + esc(effective?.seat_mode === "movie" ? effective.seat_count : venues[code].seat_count)) : [];
     const reset = override ? `<button type="button" class="chip" data-auto-reset="${i}">Reset to default</button>` : "";
-    return `<div><b>${esc(title)}</b> · ${override ? "Custom" : "Default"}<br><small>${active.join(" · ") || "AutoLock off"}</small> ${reset}</div>`;
+    const schedule = effective?.windows_enabled ? `<br><small>Allowed dates/times: ${scheduleText(effective) || "No windows set"}</small>` : "";
+    return `<div><b>${esc(title)}</b> · ${excluded ? "Excluded by movie matching" : override ? "Per-movie settings" : selected ? "Theatre defaults" : effective?.enabled === false ? "Disabled for matching movies" : "Matching-movie settings"}<br><small>${active.join(" · ") || (excluded ? "Not eligible for this rule" : "AutoLock off")}</small>${schedule} ${reset}</div>`;
   }).join("");
-  const anyMovieActive = settings.enabled && settings.any_movie?.enabled !== false
-    ? targets.filter(code => settings.venues?.[code]?.enabled)
-      .map(code => esc(THEATRES[code] || code) + " × " + esc(settings.venues[code].seat_count || 2)).join(" · ")
-    : "";
-  el.innerHTML = '<strong>AutoLock preview</strong>' + movieRows +
-    `<div><b>Any movie (except selected movies)</b> · ${settings.any_movie?.enabled === false ? "Off" : "Theatre defaults"}<br><small>${anyMovieActive || "AutoLock off"}</small></div>`;
+  const mode = draft.movie_match_mode || "any";
+  const modeLabel = ({any:"Every matching movie", contains:"Titles containing the listed terms",
+    selected:"Added movies only", all_except_selected:"All movies except added movies",
+    contains_except_selected:"Matching titles except added movies", selected_or_contains:"Added movies or matching terms"})[mode] || "Matching movies";
+  const matching = settings.matching || {};
+  const effectiveVenues = {...(settings.venues || {}), ...(matching.venues || {})};
+  const defaults = settings.enabled && matching.enabled !== false ? targets.filter(code => effectiveVenues[code]?.enabled)
+    .map(code => esc(THEATRES[code] || code) + " × " + esc(matching.seat_mode === "movie" ? matching.seat_count : effectiveVenues[code].seat_count || 2)).join(" · ") : "";
+  const matchingRow = mode === "selected"
+    ? `<div><b>${modeLabel}</b> · Added titles use their per-movie rows above; no other titles match.</div>`
+    : `<div><b>${modeLabel}</b> · Matching-movie AutoLock ${matching.customized ? "custom settings" : "theatre defaults"}<br><small>${defaults || "AutoLock off"}</small>${matching.windows_enabled ? `<br><small>Allowed dates/times: ${scheduleText(matching) || "No windows set"}</small>` : ""}</div>`;
+  el.innerHTML = '<strong>AutoLock preview</strong>' + movieRows + matchingRow;
 }
 function renderMovieSelection() {
   if (!draft || !$("movie-selected")) return;
@@ -944,6 +1008,33 @@ function renderMovieSelection() {
       return `<button type="button" class="chip review-movie" data-remove-movie="${i}" aria-label="Remove ${esc(m)}">${poster ? `<img class="review-thumb" src="${esc(poster)}" alt="" loading="lazy">` : ""}✓ ${esc(m)} ×</button>`;
     }).join("")}</div>` : "";
   }).join("") || '<span class="hint">No movies selected.</span>';
+}
+function renderMovieMatchControls() {
+  const el = $("movie-match-controls"); if (!el || !draft) return;
+  const hasSelected = (draft.movies || []).length > 0;
+  const terms = draft.movie_terms || [];
+  let mode = draft.movie_match_mode || (hasSelected ? "selected" : terms.length ? "contains" : "any");
+  if (hasSelected && ["any", "contains"].includes(mode)) mode = "selected";
+  if (!hasSelected && ["selected", "all_except_selected", "contains_except_selected", "selected_or_contains"].includes(mode))
+    mode = terms.length ? "contains" : "any";
+  draft.movie_match_mode = mode;
+  const options = hasSelected ? [
+    ["selected", "Nothing except added movies"],
+    ["all_except_selected", "All movies except added movies"],
+    ["contains_except_selected", "Movie name containing terms, except added movies"]
+  ] : [["any", "Any movies"], ["contains", "Movie name containing terms"]];
+  if (mode === "selected_or_contains") options.push(["selected_or_contains", "Added movies or matching terms (existing rule)"]);
+  el.innerHTML = `<label for="movie-match-mode">Movie matching</label><select id="movie-match-mode">${options.map(([value,label]) => `<option value="${value}" ${mode === value ? "selected" : ""}>${label}</option>`).join("")}</select>` +
+    (["contains", "contains_except_selected", "selected_or_contains"].includes(mode)
+      ? `<label for="movie-term-input">Title contains (add one or more words or phrases)</label><div class="two"><input type="text" id="movie-term-input" placeholder="Example: Leo"><button type="button" class="btn ghost" data-add-movie-term>Add term</button></div><div class="chips" style="margin-top:8px">${terms.map((term,i) => `<button type="button" class="chip" data-remove-movie-term="${i}">${esc(term)} ×</button>`).join("") || '<span class="hint">No terms added.</span>'}</div>`
+      : "");
+}
+function addMovieTerm() {
+  const input = $("movie-term-input"), term = input?.value.trim();
+  if (!term) return;
+  if (!(draft.movie_terms || []).some(x => x.toLocaleLowerCase() === term.toLocaleLowerCase()))
+    draft.movie_terms = [...(draft.movie_terms || []), term];
+  renderMovieMatchControls(); preview();
 }
 function ruleMovieReview(rule) {
   const titles = rule.movies || [];
@@ -1051,11 +1142,13 @@ $("poster-picker").addEventListener("click", e => {
   if (e.target.closest("#picker-close, #picker-cancel")) { $("poster-picker").close(); return; }
   if (e.target.closest("#picker-save") && draft) {
     readInputs();
+    const hadSelected = (draft.movies || []).length > 0;
     draft.movies = [...pickerSelection.values()].map(x => x.title);
     draft.movie_sources = Object.fromEntries([...pickerSelection.values()].map(x => [x.title, x.status]));
+    if (!hadSelected && draft.movies.length) draft.movie_match_mode = "selected";
     for (const title of Object.keys(draft.autolock?.movies || {}))
       if (!draft.movies.includes(title)) delete draft.autolock.movies[title];
-    $("poster-picker").close(); renderMovieSelection(); renderAutoLock(); preview();
+    $("poster-picker").close(); renderMovieSelection(); renderMovieMatchControls(); renderAutoLock(); preview();
   }
 });
 $("picker-search").addEventListener("input", () => { resetPickerLimit(); $("picker-scroll").scrollTop = 0; renderPosterGrid(); });
@@ -1095,10 +1188,21 @@ function modeUI() {
   const m = document.querySelector('input[name="mode"]:checked')?.value || "all";
   $("m-budget").hidden = m !== "budget";
 }
+function readAutoWindows(scope) {
+  const entries = [];
+  document.querySelectorAll(`[data-auto-window-date^="${scope}:"]`).forEach(dateInput => {
+    const key = dateInput.dataset.autoWindowDate;
+    entries.push({date:dateInput.value, from:document.querySelector(`[data-auto-window-from="${key}"]`)?.value || "",
+      to:document.querySelector(`[data-auto-window-to="${key}"]`)?.value || ""});
+  });
+  return entries;
+}
 // Pull text inputs into the draft
 function readInputs() {
   const g = id => $(id) ? $(id).value.trim() : "";
-  draft.name = g("f-name"); draft.movie = g("f-movie");
+  draft.name = g("f-name");
+  if ($("movie-match-mode")) draft.movie_match_mode = $("movie-match-mode").value;
+  draft.movie_terms = [...new Set((draft.movie_terms || []).map(x => String(x).trim()).filter(Boolean))];
   draft.from = g("f-from"); draft.to = g("f-to");
   draft.mode = document.querySelector('input[name="mode"]:checked')?.value || "all";
   draft.max_price = draft.mode === "budget" ? Math.round(Number(g("f-price"))) || null : null;
@@ -1110,11 +1214,19 @@ function readInputs() {
       venues[code] = {enabled:input.checked, seat_count:Number(count?.value || 2)};
     });
     const movies = {...(draft.autolock?.movies || {})};
-    document.querySelectorAll("[data-auto-custom]").forEach(input => {
-      const i = input.dataset.autoCustom, title = (draft.movies || [])[i];
-      if (!title) return;
-      if (!input.checked) { delete movies[title]; return; }
+    (draft.movies || []).forEach((title, i) => {
+      const customInput = document.querySelector('[data-auto-custom="' + i + '"]');
+      const enabledInput = document.querySelector('[data-auto-movie="' + i + '"]');
+      const windowsInput = document.querySelector('[data-auto-windows-enabled="movie:' + i + '"]');
+      const windowsEnabled = windowsInput?.checked ?? movies[title]?.windows_enabled ?? false;
+      const windows = windowsInput ? readAutoWindows("movie:" + i) : (movies[title]?.windows || []);
       const old = movies[title] || {};
+      if (!customInput?.checked) {
+        if (enabledInput?.checked === false || windowsEnabled) movies[title] = {enabled:enabledInput?.checked ?? old.enabled ?? true,
+          windows_enabled:windowsEnabled, windows};
+        else delete movies[title];
+        return;
+      }
       const movieVenues = {...(old.venues || {})};
       document.querySelectorAll("[data-movie-venue]").forEach(v => {
         const [index, code] = v.dataset.movieVenue.split(":");
@@ -1124,14 +1236,34 @@ function readInputs() {
       });
       const seatMode = document.querySelector('[data-auto-seat-mode="' + i + '"]')?.value || old.seat_mode || "theatre";
       const seatCount = Number(document.querySelector('[data-auto-movie-count="' + i + '"]')?.value || old.seat_count || 2);
-      movies[title] = {enabled:document.querySelector('[data-auto-movie="' + i + '"]')?.checked ?? old.enabled ?? true,
+      movies[title] = {enabled:enabledInput?.checked ?? old.enabled ?? true, customized:true,
+        windows_enabled:windowsEnabled, windows,
         seat_mode:seatMode, seat_count:seatCount,
         venues:Object.keys(movieVenues).length ? movieVenues : JSON.parse(JSON.stringify(venues))};
     });
-    const anyMovie = {...(draft.autolock?.any_movie || {})};
-    if ($("auto-any-movie")) anyMovie.enabled = $("auto-any-movie").checked;
-    else if (anyMovie.enabled === undefined) anyMovie.enabled = true;
-    draft.autolock = {enabled:$("auto-enabled").checked, venues, movies, any_movie:anyMovie};
+    let matching = {...(draft.autolock?.matching || {})};
+    const matchingEnabled = document.querySelector("[data-auto-matching-enabled]");
+    const matchingCustom = document.querySelector("[data-auto-matching-custom]");
+    if (matchingEnabled) {
+      const windowsEnabled = document.querySelector('[data-auto-windows-enabled="matching"]')?.checked ?? matching.windows_enabled ?? false;
+      const windows = document.querySelector('[data-auto-windows-enabled="matching"]') ? readAutoWindows("matching") : (matching.windows || []);
+      if (!matchingCustom?.checked && matchingEnabled.checked && !windowsEnabled) matching = {};
+      else if (!matchingCustom?.checked && matchingEnabled.checked) matching = {windows_enabled:windowsEnabled, windows};
+      else if (!matchingCustom?.checked) matching = {enabled:false, windows_enabled:windowsEnabled, windows};
+      else {
+        const matchingVenues = {...(matching.venues || {})};
+        document.querySelectorAll("[data-auto-matching-venue]").forEach(input => {
+          const code = input.dataset.autoMatchingVenue;
+          const count = document.querySelector('[data-auto-matching-count="' + code + '"]');
+          matchingVenues[code] = {enabled:input.checked, seat_count:Number(count?.value || matchingVenues[code]?.seat_count || venues[code]?.seat_count || 2)};
+        });
+        const seatMode = document.querySelector("[data-auto-matching-seat-mode]")?.value || matching.seat_mode || "theatre";
+        matching = {enabled:matchingEnabled.checked, customized:true, windows_enabled:windowsEnabled, windows, seat_mode:seatMode,
+          seat_count:Number(document.querySelector("[data-auto-matching-common-count]")?.value || matching.seat_count || 2),
+          venues:Object.keys(matchingVenues).length ? matchingVenues : JSON.parse(JSON.stringify(venues))};
+      }
+    }
+    draft.autolock = {enabled:$("auto-enabled").checked, venues, movies, matching};
   }
 }
 function preview() {
@@ -1147,16 +1279,30 @@ function validate() {
   const d = draft;
   if (!d.name) return "Enter a rule name. It becomes the Telegram thread name.";
   if (rules.some(r => r.id !== d.id && (r.name || "").trim().toLowerCase() === d.name.toLowerCase())) return "Another rule already uses this name.";
+  if (["selected", "all_except_selected", "contains_except_selected"].includes(d.movie_match_mode) && !(d.movies || []).length)
+    return "Add at least one movie for this movie matching option.";
+  if (["contains", "contains_except_selected"].includes(d.movie_match_mode) && !(d.movie_terms || []).length)
+    return "Add at least one title word or phrase for this movie matching option.";
   if (d.mode === "budget" && !(d.max_price > 0)) return "Enter a maximum price in ₹.";
   if (d.autolock?.enabled) {
     const targets = d.venues.length ? d.venues : Object.keys(THEATRES);
     const defaults = d.autolock.venues || {};
-    const configurations = [defaults, ...Object.values(d.autolock.movies || {}).filter(m => m.enabled !== false)
+    const configurations = [defaults, ...(d.autolock.matching?.enabled !== false ? [{...defaults, ...(d.autolock.matching?.venues || {})}] : []), ...Object.values(d.autolock.movies || {}).filter(m => m.enabled !== false)
       .map(m => ({...defaults, ...(m.venues || {})}))];
     const active = configurations.flatMap(v => targets.map(code => v[code]).filter(v => v?.enabled));
     if (!active.length) return "Enable at least one theatre for AutoLock, or turn AutoLock off.";
     if (Object.values(d.autolock.movies || {}).some(m => m.seat_mode === "movie" && (!Number.isInteger(m.seat_count) || m.seat_count < 1 || m.seat_count > 100)))
       return "Movie seat count must be between 1 and 100.";
+    if (d.autolock.matching?.customized && d.autolock.matching.seat_mode === "movie" && (!Number.isInteger(d.autolock.matching.seat_count) || d.autolock.matching.seat_count < 1 || d.autolock.matching.seat_count > 100))
+      return "Matching-movie seat count must be between 1 and 100.";
+    if (d.autolock.matching?.customized && Object.values(d.autolock.matching.venues || {}).some(v => !Number.isInteger(v.seat_count) || v.seat_count < 1 || v.seat_count > 100))
+      return "Matching-movie theatre seat counts must be between 1 and 100.";
+    const schedules = [d.autolock.matching, ...Object.values(d.autolock.movies || {})].filter(x => x?.windows_enabled);
+    for (const schedule of schedules) {
+      if (!schedule.windows?.length) return "Add at least one date and time window, or turn off that schedule limit.";
+      if (schedule.windows.some(w => !/^\d{4}-\d{2}-\d{2}$/.test(w.date || "") || !w.from || !w.to || w.from > w.to))
+        return "Each AutoLock schedule entry needs a date, a start time, and an end time after the start.";
+    }
     if (active.some(v => !Number.isInteger(v.seat_count) || v.seat_count < 1 || v.seat_count > 100))
       return "AutoLock seat count must be between 1 and 100.";
   }
@@ -1205,14 +1351,25 @@ async function saveRules() {
     if (!r.ok) { let m = ""; try { m = (await r.json()).error; } catch {} throw new Error(m || `Server returned ${r.status}.`); }
     const data = await r.json().catch(() => ({}));
     if (data.success === false || data.ok === false) throw new Error(data.error || data.message || "Save failed.");
-    if (rules.some(rule => (rule.movies || []).length) && data.rule_schema !== 2) {
+    if (rules.some(rule => (rule.movies || []).length) && ![2, 3].includes(data.rule_schema)) {
       useFreshSha(data.commit_sha);
       toast("Older rules API detected. GitHub may contain only the fallback movie name. Deploy the updated bot API, then save again.", 10000);
       return;
     }
-    if (rules.some(rule => rule.autolock?.any_movie?.enabled === false) && data.rule_schema !== 3) {
+    if (rules.some(rule => ["all_except_selected", "contains_except_selected"].includes(rule.movie_match_mode)
+      || (rule.movie_match_mode === "contains" && (rule.movie_terms || []).length > 1)) && data.rule_schema !== 3) {
       useFreshSha(data.commit_sha);
-      toast("Rules API does not confirm support for the Any movie AutoLock setting. Update the rules API before saving it.", 10000);
+      toast("Rules API does not yet support these movie matching options. Update the rules API to schema 3, then save again.", 10000);
+      return;
+    }
+    if (rules.some(rule => rule.autolock?.matching) && data.rule_schema !== 3) {
+      useFreshSha(data.commit_sha);
+      toast("Rules API does not yet confirm support for matching-movie AutoLock settings. Update the rules API to schema 3, then save again.", 10000);
+      return;
+    }
+    if (rules.some(rule => [rule.autolock?.matching, ...Object.values(rule.autolock?.movies || {})].some(x => x?.windows_enabled)) && data.rule_schema !== 3) {
+      useFreshSha(data.commit_sha);
+      toast("Rules API does not yet confirm support for AutoLock date/time windows. Update the rules API to schema 3, then save again.", 10000);
       return;
     }
     saved = JSON.stringify(rules); store.set("rules_saved", { rules, updated: cfg.updated }); persist();
@@ -1289,12 +1446,40 @@ document.addEventListener("click", e => {
     document.querySelectorAll("[data-auto-venue]").forEach(input => input.checked = t.hasAttribute("data-auto-all"));
     readInputs(); renderAutoLock(); preview(); return;
   }
+  if (draft && t.dataset.autoWindowAdd !== undefined) {
+    readInputs();
+    const scope = t.dataset.autoWindowAdd;
+    if (scope === "matching") draft.autolock.matching = {...(draft.autolock.matching || {}), windows_enabled:true,
+      windows:[...(draft.autolock.matching?.windows || []), {date:"", from:"", to:""}]};
+    else {
+      const i = Number(scope.split(":")[1]), title = draft.movies?.[i];
+      if (title) draft.autolock.movies[title] = {...(draft.autolock.movies[title] || {}), windows_enabled:true,
+        windows:[...(draft.autolock.movies[title]?.windows || []), {date:"", from:"", to:""}]};
+    }
+    renderAutoLock(); preview(); return;
+  }
+  if (draft && t.dataset.autoWindowRemove !== undefined) {
+    readInputs();
+    const parts = t.dataset.autoWindowRemove.split(":"), index = Number(parts.pop()), scope = parts.join(":");
+    if (scope === "matching") draft.autolock.matching.windows.splice(index, 1);
+    else {
+      const i = Number(scope.split(":")[1]), title = draft.movies?.[i];
+      if (title) draft.autolock.movies[title].windows.splice(index, 1);
+    }
+    renderAutoLock(); preview(); return;
+  }
   if (draft && t.dataset.removeMovie !== undefined) {
     readInputs();
     const [removed] = (draft.movies || []).splice(Number(t.dataset.removeMovie), 1);
     if (draft.movie_sources && removed) delete draft.movie_sources[removed];
     if (draft.autolock?.movies && removed) delete draft.autolock.movies[removed];
-    renderMovieSelection(); renderAutoLock(); preview(); return;
+    renderMovieSelection(); renderMovieMatchControls(); renderAutoLock(); preview(); return;
+  }
+  if (draft && t.hasAttribute("data-add-movie-term")) { addMovieTerm(); return; }
+  if (draft && t.dataset.removeMovieTerm !== undefined) {
+    readInputs();
+    draft.movie_terms.splice(Number(t.dataset.removeMovieTerm), 1);
+    renderMovieMatchControls(); preview(); return;
   }
   if (t.id === "io") { $("io-text").value = JSON.stringify(config(), null, 2); $("io-err").textContent = ""; $("io-ov").hidden = false; return; }
   if (t.id === "io-close") { $("io-ov").hidden = true; return; }
@@ -1336,7 +1521,10 @@ document.addEventListener("click", e => {
   }
 });
 document.addEventListener("change", e => {
-  if (draft && (e.target.id === "auto-enabled" || e.target.id === "auto-any-movie" || e.target.matches("[data-auto-venue], [data-auto-custom], [data-auto-movie], [data-movie-venue], [data-auto-seat-mode]"))) {
+  if (draft && e.target.id === "movie-match-mode") {
+    readInputs(); renderMovieMatchControls(); renderAutoLock(); preview(); return;
+  }
+  if (draft && (e.target.id === "auto-enabled" || e.target.matches("[data-auto-venue], [data-auto-custom], [data-auto-movie], [data-movie-venue], [data-auto-seat-mode], [data-auto-matching-enabled], [data-auto-matching-custom], [data-auto-matching-venue], [data-auto-matching-seat-mode], [data-auto-windows-enabled]"))) {
     readInputs(); renderAutoLock(); preview(); return;
   }
   if (e.target.dataset.toggle !== undefined) { rules[+e.target.dataset.toggle].enabled = e.target.checked; renderList(); return; }
@@ -1353,6 +1541,7 @@ document.addEventListener("input", e => {
 document.addEventListener("keydown", e => {
   if ($("poster-picker").open) return;
   if (e.key === "Escape") { draft = null; $("ed").hidden = true; $("io-ov").hidden = true; $("mt-ov").hidden = true; }
+  if (draft && e.key === "Enter" && e.target.id === "movie-term-input") { e.preventDefault(); addMovieTerm(); return; }
   if (e.key === "Enter" && e.target.id === "pin") login();
 });
 window.addEventListener("beforeunload", e => { if (JSON.stringify(rules) !== saved) { e.preventDefault(); e.returnValue = ""; } });

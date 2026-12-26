@@ -4126,7 +4126,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-27T10:30:00+05:30",
+   "cutoff": "2026-12-27T10:35:00+05:30",
    "dimension": "2D",
    "duration": 197,
    "end": "2026-12-28T00:30:00+05:30",
@@ -4137,10 +4137,17 @@
    "movie": "King",
    "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
-   "start": "2026-12-27T10:15:00+05:30",
+   "start": "2026-12-27T10:20:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:15 AM",
+   "time": "10:20 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-26T17:01:36+05:30",
+     "new": "10:20 AM",
+     "old": "10:15 AM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18186/20261227"
   },
@@ -4844,12 +4851,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-26T17:01:36+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-26T17:01:36+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-25T21:31:37+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-26T17:01:36+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -6939,7 +6953,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-27T07:10:00+05:30",
+   "cutoff": "2026-12-27T07:15:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2026-12-28T00:30:00+05:30",
@@ -6950,10 +6964,17 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "AUDI05",
-   "start": "2026-12-27T06:55:00+05:30",
+   "start": "2026-12-27T07:00:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "06:55 AM",
+   "time": "07:00 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-26T17:01:36+05:30",
+     "new": "07:00 AM",
+     "old": "06:55 AM"
+    }
+   ],
    "tracked_by_rules": [
     {
      "cats": {
@@ -6985,7 +7006,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-27T06:45:00+05:30",
+   "cutoff": "2026-12-27T06:55:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2026-12-28T00:30:00+05:30",
@@ -6996,10 +7017,17 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "AUDI06",
-   "start": "2026-12-27T06:30:00+05:30",
+   "start": "2026-12-27T06:40:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "06:30 AM",
+   "time": "06:40 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-26T17:01:36+05:30",
+     "new": "06:40 AM",
+     "old": "06:30 AM"
+    }
+   ],
    "tracked_by_rules": [
     {
      "cats": {
@@ -11226,5 +11254,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18559/20261230"
   }
  },
- "_updated": "2026-12-26T16:41:11+05:30"
+ "_updated": "2026-12-26T17:01:36+05:30"
 }

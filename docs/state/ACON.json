@@ -1580,12 +1580,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-26T15:51:04+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.0,
+     "sold_out_at": "2026-12-26T15:51:04+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-26T14:21:01+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-26T15:51:04+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -2743,6 +2750,13 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
+   "removed": true,
+   "removed_at": "2026-12-26T15:51:04+05:30",
+   "rescheduled_to": {
+    "date": "20261227",
+    "session": "49647",
+    "time": "11:45 PM"
+   },
    "screen": "SCREEN 2",
    "start": "2026-12-27T10:15:00+05:30",
    "subs": "",
@@ -2750,16 +2764,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "10:15 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "PEARL": "2026-12-23T13:41:06+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T13:41:06+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/ACON/49558/20261227"
   },
@@ -3227,6 +3231,107 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49646/20261227"
+  },
+  "49647": {
+   "censor": "UA13+",
+   "classes": {
+    "DIAMOND": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T15:51:04+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PEARL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-26T15:51:04+05:30",
+     "price": 54.0,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-28T00:00:00+05:30",
+   "dimension": "2D",
+   "duration": 142,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00523871",
+   "first_seen": "2026-12-26T15:51:04+05:30",
+   "genre": "Drama,Family",
+   "language": "Tamil",
+   "movie": "Thagappan",
+   "poster": "thagappan-et00523871-1797940008",
+   "rescheduled_from": {
+    "date": "20261227",
+    "session": "49558",
+    "time": "10:15 AM"
+   },
+   "screen": "SCREEN 1",
+   "start": "2026-12-27T23:45:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "11:45 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "PEARL": "2026-12-26T15:51:04+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-26T15:51:04+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/ACON/49647/20261227"
+  },
+  "49648": {
+   "censor": "UA13+",
+   "classes": {
+    "DIAMOND": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T15:51:04+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PEARL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-26T15:51:04+05:30",
+     "price": 54.0,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-27T10:15:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-26T15:51:04+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 2",
+   "start": "2026-12-27T10:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:00 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "PEARL": "2026-12-26T15:51:04+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-26T15:51:04+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49648/20261227"
   }
  },
  "20261228": {
@@ -6119,5 +6224,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/ACON/49637/20261231"
   }
  },
- "_updated": "2026-12-26T15:41:01+05:30"
+ "_updated": "2026-12-26T15:51:04+05:30"
 }

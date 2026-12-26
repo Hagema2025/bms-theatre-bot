@@ -568,12 +568,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-26T08:01:21+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-26T07:50:59+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-26T08:01:21+05:30"
     }
    },
    "cutoff": "2026-12-26T19:15:00+05:30",
@@ -1229,7 +1235,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T13:41:06+05:30",
      "price": 54.35,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "PRIME": {
@@ -1250,7 +1256,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3",
      "status_changed_at": "2026-12-25T20:11:02+05:30"
     }
@@ -3619,12 +3625,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T08:01:21+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 250.98,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T06:51:04+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-26T08:01:21+05:30"
     }
    },
    "cutoff": "2026-12-26T16:40:00+05:30",
@@ -5427,21 +5439,13 @@
    "language": "Malayalam",
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
+   "removed": true,
+   "removed_at": "2026-12-26T08:01:21+05:30",
    "screen": "AUDI 06",
    "start": "2026-12-26T08:20:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "08:20 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "CLASSIC": "2026-12-24T20:51:01+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-24T20:51:01+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=OE0tIlx6smE",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/PVHR/48306/20261226"
   },
@@ -5979,12 +5983,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-26T08:01:21+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-26T07:10:59+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-26T08:01:21+05:30"
     }
    },
    "cutoff": "2026-12-27T10:55:00+05:30",
@@ -6541,12 +6551,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-26T08:01:21+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-26T05:31:45+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-26T08:01:21+05:30"
     }
    },
    "cutoff": "2026-12-27T12:40:00+05:30",
@@ -12210,5 +12226,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/48453/20261230"
   }
  },
- "_updated": "2026-12-26T07:50:59+05:30"
+ "_updated": "2026-12-26T08:01:21+05:30"
 }

@@ -4326,21 +4326,13 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
+   "removed": true,
+   "removed_at": "2026-12-26T23:31:36+05:30",
    "screen": "AUDI07",
    "start": "2026-12-26T23:05:00+05:30",
    "subs": "",
    "tags": [],
    "time": "11:05 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-26T11:11:05+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-26T11:11:05+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18556/20261226"
   }
@@ -6244,9 +6236,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-23T17:11:08+05:30",
+     "history": [
+      [
+       "2026-12-26T23:31:36+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
+     "reopened_at": "2026-12-26T23:31:36+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2026-12-26T23:31:36+05:30"
     }
    },
    "cutoff": "2026-12-27T13:25:00+05:30",
@@ -7530,19 +7532,36 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-26T23:31:36+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-26T23:31:36+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-26T20:20:57+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-26T23:31:36+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-26T16:41:11+05:30",
+     "history": [
+      [
+       "2026-12-26T23:31:36+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
+     "reopened_at": "2026-12-26T23:31:36+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2026-12-26T23:31:36+05:30"
     }
    },
    "cutoff": "2026-12-27T07:15:00+05:30",
@@ -12596,5 +12615,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18581/20261230"
   }
  },
- "_updated": "2026-12-26T23:21:18+05:30"
+ "_updated": "2026-12-26T23:31:36+05:30"
 }

@@ -143,6 +143,7 @@ input[type=text],input[type=number],input[type=date],input[type=time],select{wid
 .auto-movie-panel .mode{margin-top:8px}
 .auto-movie-panel select{max-width:100%;min-width:0}
 .auto-window-list{display:grid;gap:8px;margin:8px 0}.auto-window-list .auto-venue-row{display:grid;grid-template-columns:minmax(130px,1.4fr) minmax(95px,1fr) minmax(95px,1fr) auto;align-items:end;gap:8px;padding:9px}.auto-window-list .auto-venue-row label{display:flex;flex-direction:column;align-items:stretch;gap:4px;min-width:0;font-size:12px}.auto-window-list input[type=date],.auto-window-list input[type=time]{display:block;width:100%;min-width:0;max-width:100%;padding:9px 7px;font-size:13px}.auto-window-list .chip{white-space:nowrap;min-height:38px}
+.autolock-scope-title{margin:12px 0 5px;font-size:12px;font-weight:800;color:#e8edf5}
 .auto-common-count{display:flex;align-items:center;gap:8px;margin:8px 0}
 .auto-common-count input{width:70px}
 .auto-theatre-choice{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
@@ -927,7 +928,7 @@ function renderAutoLock() {
   const matchingCustom = matching.customized === true || (matching.customized !== false && (matching.seat_mode || matching.seat_count || matching.venues));
   const matchingTitle = ({any:"Any movie", contains:"Movies matching title terms", all_except_selected:"Other movies · general AutoLock settings", contains_except_selected:"Term matches · general AutoLock settings", selected_or_contains:"Other term matches · general AutoLock settings"})[matchMode] || "Other matching movies";
   el.innerHTML = `<label class="mode"><input type="checkbox" id="auto-enabled" ${settings.enabled ? "checked" : ""}><span><b>Enable AutoLock messages</b><small>Messages may trigger your external seat-locking service.</small></span></label>` +
-    (settings.enabled ? `<div class="chips"><button type="button" class="chip" data-auto-all>Enable all listed theatres</button><button type="button" class="chip" data-auto-none>Disable all</button></div>` +
+    (settings.enabled ? `<div class="autolock-scope-title">Default theatre setup</div><div class="chips"><button type="button" class="chip" data-auto-all="base">Enable all theatres</button><button type="button" class="chip" data-auto-none="base">Disable all</button></div>` +
       targets.map(code => {
         const v = venues[code] || {};
         return `<div class="mode auto-venue-row"><label><input type="checkbox" data-auto-venue="${code}" ${v.enabled ? "checked" : ""}> ${esc(THEATRES[code] || code)}</label>
@@ -940,7 +941,7 @@ function renderAutoLock() {
         (matching.windows_enabled ? autoWindowRows("matching", matching.windows) : "") +
         (matchingCustom ? `<label class="mode">Seat count
             <select data-auto-matching-seat-mode><option value="theatre" ${matching.seat_mode !== "movie" ? "selected" : ""}>Set by theatre</option><option value="movie" ${matching.seat_mode === "movie" ? "selected" : ""}>Same count across theatres</option></select></label>
-            ${matching.seat_mode === "movie" ? `<label class="auto-common-count">Seats per matching movie <input type="number" min="1" max="100" data-auto-matching-common-count value="${esc(matching.seat_count || 2)}"></label>` : ""}` + targets.map(code => {
+            ${matching.seat_mode === "movie" ? `<label class="auto-common-count">Seats per matching movie <input type="number" min="1" max="100" data-auto-matching-common-count value="${esc(matching.seat_count || 2)}"></label>` : ""}` + `<div class="autolock-scope-title">Theatres for matching movies</div><div class="chips"><button type="button" class="chip" data-auto-all="matching">Enable all</button><button type="button" class="chip" data-auto-none="matching">Disable all</button></div>` + targets.map(code => {
               const v = matching.venues?.[code] || venues[code] || {};
               const choice = `<label><input type="checkbox" data-auto-matching-venue="${code}" ${v.enabled ? "checked" : ""}> ${esc(THEATRES[code] || code)}</label>`;
               return matching.seat_mode === "movie" ? choice : `<div class="mode auto-venue-row">${choice}<label>Seats <input type="number" min="1" max="100" style="width:65px" data-auto-matching-count="${code}" value="${esc(v.seat_count || 2)}" ${v.enabled ? "" : "disabled"}></label></div>`;
@@ -956,7 +957,7 @@ function renderAutoLock() {
             (override?.windows_enabled ? autoWindowRows(`movie:${i}`, override.windows) : "") +
             (customized ? `<label class="mode">Seat count for this movie
                 <select data-auto-seat-mode="${i}"><option value="theatre" ${override.seat_mode !== "movie" ? "selected" : ""}>By theatre</option><option value="movie" ${override.seat_mode === "movie" ? "selected" : ""}>Same count across theatres</option></select></label>
-                ${override.seat_mode === "movie" ? `<label class="auto-common-count">Seats for this movie <input type="number" min="1" max="100" data-auto-movie-count="${i}" value="${esc(override.seat_count || 2)}"></label>` : ""}` + targets.map(code => {
+                ${override.seat_mode === "movie" ? `<label class="auto-common-count">Seats for this movie <input type="number" min="1" max="100" data-auto-movie-count="${i}" value="${esc(override.seat_count || 2)}"></label>` : ""}` + `<div class="autolock-scope-title">Theatres for ${esc(title)}</div><div class="chips"><button type="button" class="chip" data-auto-all="movie:${i}">Enable all</button><button type="button" class="chip" data-auto-none="movie:${i}">Disable all</button></div>` + targets.map(code => {
                 const v = override.venues?.[code] || venues[code] || {};
                 const choice = `<label><input type="checkbox" data-movie-venue="${i}:${code}" ${v.enabled ? "checked" : ""}> ${esc(THEATRES[code] || code)}</label>`;
                 return override.seat_mode === "movie" ? choice : `<div class="mode auto-venue-row">${choice}<label>Seats <input type="number" min="1" max="100" style="width:65px" data-movie-count="${i}:${code}" value="${esc(v.seat_count || 2)}" ${v.enabled ? "" : "disabled"}></label></div>`;
@@ -1443,8 +1444,12 @@ document.addEventListener("click", e => {
     if (draft.autolock?.movies && title) delete draft.autolock.movies[title];
     renderAutoLock(); preview(); return;
   }
-  if (draft && (t.hasAttribute("data-auto-all") || t.hasAttribute("data-auto-none"))) {
-    document.querySelectorAll("[data-auto-venue]").forEach(input => input.checked = t.hasAttribute("data-auto-all"));
+  if (draft && (t.dataset.autoAll !== undefined || t.dataset.autoNone !== undefined)) {
+    const scope = t.dataset.autoAll ?? t.dataset.autoNone, enabled = t.dataset.autoAll !== undefined;
+    let selector = "[data-auto-venue]";
+    if (scope === "matching") selector = "[data-auto-matching-venue]";
+    else if (scope.startsWith("movie:")) selector = `[data-movie-venue^="${scope.split(":")[1]}:"]`;
+    document.querySelectorAll(selector).forEach(input => input.checked = enabled);
     readInputs(); renderAutoLock(); preview(); return;
   }
   if (draft && t.dataset.autoWindowAdd !== undefined) {

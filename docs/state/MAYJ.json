@@ -2560,9 +2560,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T09:31:40+05:30",
+     "history": [
+      [
+       "2026-12-26T10:11:07+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T10:11:07+05:30"
     }
    },
    "cutoff": "2026-12-27T00:00:00+05:30",
@@ -3984,12 +3993,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T10:11:07+05:30",
+       "s",
+       "2",
+       "0"
       ]
      ],
      "price": 57.98,
+     "sold_out_at": "2026-12-26T10:11:07+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T10:01:23+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-26T10:11:07+05:30"
     }
    },
    "cutoff": "2026-12-26T15:50:00+05:30",
@@ -4271,6 +4287,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-26T10:11:07+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-26T09:50:00+05:30",
    "subs": "",
@@ -4315,12 +4333,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-26T10:11:07+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 57.98,
+     "sold_out_at": "2026-12-26T10:11:07+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-26T10:01:23+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-26T10:11:07+05:30"
     }
    },
    "cutoff": "2026-12-26T10:10:00+05:30",
@@ -9780,5 +9805,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-26T10:01:23+05:30"
+ "_updated": "2026-12-26T10:11:07+05:30"
 }

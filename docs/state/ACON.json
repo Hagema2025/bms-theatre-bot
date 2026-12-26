@@ -1369,13 +1369,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-26T11:51:00+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.0,
      "reopened_at": "2026-12-26T10:41:17+05:30",
+     "sold_out_at": "2026-12-26T11:51:00+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-26T11:01:23+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-26T11:51:00+05:30"
     }
    },
    "cutoff": "2026-12-26T17:10:00+05:30",
@@ -2668,9 +2675,18 @@
     "DIAMOND": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T10:21:01+05:30",
+     "history": [
+      [
+       "2026-12-26T11:51:00+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T11:51:00+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -5206,6 +5222,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "07:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "PEARL": "2026-12-26T11:51:00+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-26T11:51:00+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49623/20261231"
   },
@@ -5244,6 +5270,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "10:45 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "PEARL": "2026-12-26T11:51:00+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-26T11:51:00+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49624/20261231"
   },
@@ -5358,6 +5394,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "07:00 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "PEARL": "2026-12-26T11:51:00+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-26T11:51:00+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/ACON/49627/20261231"
   },
@@ -5510,6 +5556,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "07:55 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "PEARL 3D": "2026-12-26T11:51:00+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-26T11:51:00+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/ACON/49631/20261231"
   },
@@ -5548,6 +5604,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "11:05 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "PEARL 3D": "2026-12-26T11:51:00+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-26T11:51:00+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526306/ACON/49632/20261231"
   },
@@ -5700,6 +5766,16 @@
     "4K DOLBY ATMOS"
    ],
    "time": "07:45 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "PEARL": "2026-12-26T11:51:00+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-26T11:51:00+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/ACON/49636/20261231"
   },
@@ -5738,9 +5814,19 @@
     "4K DOLBY ATMOS"
    ],
    "time": "10:40 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "PEARL": "2026-12-26T11:51:00+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-26T11:51:00+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/ACON/49637/20261231"
   }
  },
- "_updated": "2026-12-26T11:31:30+05:30"
+ "_updated": "2026-12-26T11:51:00+05:30"
 }

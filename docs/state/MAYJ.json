@@ -2529,7 +2529,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-20T12:31:35+05:30",
      "price": 202.5,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -4433,6 +4433,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-26T21:01:25+05:30",
    "screen": "SCREEN 16",
    "start": "2026-12-26T20:40:00+05:30",
    "subs": "",
@@ -4440,16 +4442,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "08:40 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "SECOND CLASS": "2026-12-26T20:01:35+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-26T20:01:35+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/245200/20261226"
   },
@@ -9259,9 +9251,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-25T12:31:38+05:30",
+     "history": [
+      [
+       "2026-12-26T21:01:25+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T21:01:25+05:30"
     }
    },
    "cutoff": "2026-12-27T21:00:00+05:30",
@@ -9724,12 +9725,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T21:01:25+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T13:31:37+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T21:01:25+05:30"
     }
    },
    "cutoff": "2026-12-27T19:00:00+05:30",
@@ -10076,12 +10083,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T21:01:25+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T20:51:02+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-26T21:01:25+05:30"
     }
    },
    "cutoff": "2026-12-27T20:40:00+05:30",
@@ -17042,5 +17055,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-26T20:51:02+05:30"
+ "_updated": "2026-12-26T21:01:25+05:30"
 }

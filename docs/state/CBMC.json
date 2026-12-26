@@ -1751,13 +1751,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-26T20:31:39+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-26T17:11:04+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-26T17:11:04+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-26T20:31:39+05:30"
     }
    },
    "cutoff": "2026-12-26T22:00:00+05:30",
@@ -3065,21 +3071,13 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-26T20:31:39+05:30",
    "screen": "AUDI07",
    "start": "2026-12-26T20:05:00+05:30",
    "subs": "",
    "tags": [],
    "time": "08:05 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18372/20261226"
   },
@@ -5617,6 +5615,8 @@
    "language": "Telugu",
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
+   "removed": true,
+   "removed_at": "2026-12-26T20:31:39+05:30",
    "screen": "AUDI02",
    "start": "2026-12-27T18:30:00+05:30",
    "subs": "",
@@ -7279,12 +7279,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T20:31:39+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T18:51:02+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T20:31:39+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -7328,6 +7334,52 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18562/20261227"
+  },
+  "18576": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T20:31:39+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-26T20:31:39+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-27T18:45:00+05:30",
+   "dimension": "2D",
+   "duration": 142,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00523871",
+   "first_seen": "2026-12-26T20:31:39+05:30",
+   "genre": "Drama,Family",
+   "language": "Tamil",
+   "movie": "Thagappan",
+   "poster": "thagappan-et00523871-1797940008",
+   "screen": "AUDI02",
+   "start": "2026-12-27T18:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-26T20:31:39+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-26T20:31:39+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18576/20261227"
   }
  },
  "20261228": {
@@ -11905,5 +11957,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18570/20261230"
   }
  },
- "_updated": "2026-12-26T20:20:57+05:30"
+ "_updated": "2026-12-26T20:31:39+05:30"
 }

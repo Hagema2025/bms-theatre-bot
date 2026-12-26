@@ -2188,6 +2188,8 @@
    "language": "Telugu",
    "movie": "Reality",
    "poster": "reality-et00526620-1797247990",
+   "removed": true,
+   "removed_at": "2026-12-26T23:10:59+05:30",
    "screen": "AUDI04",
    "start": "2026-12-26T22:50:00+05:30",
    "subs": "",
@@ -6281,12 +6283,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T23:10:59+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T12:01:20+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T23:10:59+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -6851,12 +6859,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T23:10:59+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T23:01:22+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-26T23:10:59+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -9323,9 +9337,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T17:11:04+05:30",
+     "history": [
+      [
+       "2026-12-26T23:10:59+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T23:10:59+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -12567,5 +12590,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18581/20261230"
   }
  },
- "_updated": "2026-12-26T23:01:22+05:30"
+ "_updated": "2026-12-26T23:10:59+05:30"
 }

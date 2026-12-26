@@ -993,13 +993,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-26T16:01:23+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.0,
+     "reopened_at": "2026-12-26T16:01:23+05:30",
      "sold_out_at": "2026-12-26T15:41:01+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-26T15:41:01+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T16:01:23+05:30"
     }
    },
    "cutoff": "2026-12-26T20:30:00+05:30",
@@ -3070,6 +3077,37 @@
    "time": "11:50 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/TVHP/27800/20261227"
+  },
+  "27801": {
+   "censor": "UA13+",
+   "classes": {
+    "ELITE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T16:01:23+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-27T22:10:00+05:30",
+   "dimension": "2D",
+   "duration": 142,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00523871",
+   "first_seen": "2026-12-26T16:01:23+05:30",
+   "genre": "Drama,Family",
+   "language": "Tamil",
+   "movie": "Thagappan",
+   "poster": "thagappan-et00523871-1797940008",
+   "screen": "SCREEN 4",
+   "start": "2026-12-27T21:25:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "09:25 PM",
+   "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/TVHP/27801/20261227"
   }
  },
  "20261228": {
@@ -4479,5 +4517,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/TVHP/27784/20261230"
   }
  },
- "_updated": "2026-12-26T15:41:01+05:30"
+ "_updated": "2026-12-26T16:01:23+05:30"
 }

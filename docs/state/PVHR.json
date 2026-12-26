@@ -1319,12 +1319,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-26T16:01:23+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-26T15:41:01+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-26T16:01:23+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -5976,9 +5982,18 @@
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-24T19:01:22+05:30",
+     "history": [
+      [
+       "2026-12-26T16:01:23+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T16:01:23+05:30"
     }
    },
    "cutoff": "2026-12-26T22:20:00+05:30",
@@ -8942,14 +8957,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-26T16:01:23+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-26T12:50:59+05:30",
-     "sold_out_at": "2026-12-26T09:10:59+05:30",
+     "sold_out_at": "2026-12-26T16:01:23+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-26T12:50:59+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-26T16:01:23+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -8966,12 +8987,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-26T16:01:23+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-26T15:51:04+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-26T16:01:23+05:30"
     }
    },
    "cutoff": "2026-12-27T09:45:00+05:30",
@@ -10701,6 +10728,294 @@
    "time": "10:30 PM",
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/PVHR/48360/20261228"
+  },
+  "48371": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T16:01:23+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T16:01:23+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-28T12:30:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-26T16:01:23+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "AUDI 08",
+   "start": "2026-12-28T11:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "11:45 AM",
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/48371/20261228"
+  },
+  "48372": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T16:01:23+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T16:01:23+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-28T15:55:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-26T16:01:23+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "AUDI 08",
+   "start": "2026-12-28T15:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/48372/20261228"
+  },
+  "48373": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T16:01:23+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T16:01:23+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-28T19:20:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-26T16:01:23+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "AUDI 08",
+   "start": "2026-12-28T18:35:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:35 PM",
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/48373/20261228"
+  },
+  "48374": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T16:01:23+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T16:01:23+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-28T22:45:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2026-12-26T16:01:23+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "AUDI 08",
+   "start": "2026-12-28T22:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/48374/20261228"
+  },
+  "48375": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T16:01:23+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T16:01:23+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-28T10:45:00+05:30",
+   "dimension": "2D",
+   "duration": 197,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2026-12-26T16:01:23+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "AUDI 03",
+   "start": "2026-12-28T10:00:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "10:00 AM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/PVHR/48375/20261228"
+  },
+  "48376": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T16:01:23+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T16:01:23+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-28T14:55:00+05:30",
+   "dimension": "2D",
+   "duration": 197,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2026-12-26T16:01:23+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "AUDI 03",
+   "start": "2026-12-28T14:10:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "02:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/PVHR/48376/20261228"
+  },
+  "48377": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T16:01:23+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T16:01:23+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-28T19:05:00+05:30",
+   "dimension": "2D",
+   "duration": 197,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2026-12-26T16:01:23+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "AUDI 03",
+   "start": "2026-12-28T18:20:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "06:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/PVHR/48377/20261228"
+  },
+  "48378": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T16:01:23+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T16:01:23+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-28T23:15:00+05:30",
+   "dimension": "2D",
+   "duration": 197,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2026-12-26T16:01:23+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "AUDI 03",
+   "start": "2026-12-28T22:30:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "10:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/PVHR/48378/20261228"
   },
   "48406": {
    "censor": "UA16+",
@@ -13947,5 +14262,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/48453/20261230"
   }
  },
- "_updated": "2026-12-26T15:51:04+05:30"
+ "_updated": "2026-12-26T16:01:23+05:30"
 }

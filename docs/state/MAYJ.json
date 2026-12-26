@@ -73,7 +73,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-19T06:40:55+05:30",
      "price": 202.5,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -1115,7 +1115,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-26T11:41:03+05:30"
     }
@@ -1323,12 +1323,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T16:01:23+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-26T12:21:04+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T16:01:23+05:30"
     }
    },
    "cutoff": "2026-12-26T16:50:00+05:30",
@@ -1628,6 +1634,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526289-1796383622",
+   "removed": true,
+   "removed_at": "2026-12-26T16:01:23+05:30",
    "screen": "SCREEN 7",
    "start": "2026-12-26T15:40:00+05:30",
    "subs": "",
@@ -2469,6 +2477,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
+   "removed": true,
+   "removed_at": "2026-12-26T16:01:23+05:30",
    "screen": "SCREEN 8",
    "start": "2026-12-26T15:40:00+05:30",
    "subs": "",
@@ -3957,9 +3967,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T15:11:00+05:30",
+     "history": [
+      [
+       "2026-12-26T16:01:23+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2026-12-26T16:01:23+05:30"
     }
    },
    "cutoff": "2026-12-27T00:09:00+05:30",
@@ -4434,6 +4453,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-26T16:01:23+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-26T15:40:00+05:30",
    "subs": "",
@@ -4441,16 +4462,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "03:40 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "SECOND CLASS": "2026-12-26T09:31:40+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-26T09:31:40+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245211/20261226"
   },
@@ -9359,9 +9370,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T12:50:59+05:30",
+     "history": [
+      [
+       "2026-12-26T16:01:23+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-26T16:01:23+05:30"
     }
    },
    "cutoff": "2026-12-27T10:10:00+05:30",
@@ -16344,5 +16364,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-26T15:51:04+05:30"
+ "_updated": "2026-12-26T16:01:23+05:30"
 }

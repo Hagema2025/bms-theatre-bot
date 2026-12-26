@@ -1830,7 +1830,7 @@
       ]
      ],
      "price": 233.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-26T12:11:04+05:30"
     },
@@ -1871,7 +1871,7 @@
      ],
      "price": 104.35,
      "reopened_at": "2026-12-26T11:11:05+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-26T13:11:14+05:30"
     }
@@ -2236,7 +2236,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-26T00:51:01+05:30"
     },
@@ -2653,21 +2653,13 @@
    "language": "Tamil",
    "movie": "Moonwalk",
    "poster": "moonwalk-2026-et00482656-1768929181",
+   "removed": true,
+   "removed_at": "2026-12-26T14:21:01+05:30",
    "screen": "AUDI07",
    "start": "2026-12-26T13:55:00+05:30",
    "subs": "",
    "tags": [],
    "time": "01:55 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=c1YVm3jHwGI",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/CBMC/18370/20261226"
   },
@@ -3868,13 +3860,24 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-26T14:11:02+05:30",
+   "restored_at": "2026-12-26T14:21:01+05:30",
    "screen": "AUDI01",
    "start": "2026-12-26T22:40:00+05:30",
    "subs": "",
    "tags": [],
    "time": "10:40 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-26T14:21:01+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-26T14:21:01+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18543/20261226"
   },
@@ -4838,14 +4841,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-26T14:21:01+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
      "reopened_at": "2026-12-26T13:31:37+05:30",
-     "sold_out_at": "2026-12-26T13:21:17+05:30",
+     "sold_out_at": "2026-12-26T14:21:01+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-26T13:31:37+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-26T14:21:01+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -10984,5 +10993,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18559/20261230"
   }
  },
- "_updated": "2026-12-26T14:11:02+05:30"
+ "_updated": "2026-12-26T14:21:01+05:30"
 }

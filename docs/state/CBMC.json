@@ -735,12 +735,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-26T18:31:36+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 210.98,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-26T18:21:02+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T18:31:36+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -775,13 +781,19 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-26T18:31:36+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 61.74,
      "reopened_at": "2026-12-26T11:11:05+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-26T18:21:02+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-26T18:31:36+05:30"
     }
    },
    "cutoff": "2026-12-26T20:15:00+05:30",
@@ -2942,12 +2954,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-26T18:31:36+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-26T18:31:36+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-26T09:21:00+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-26T18:31:36+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -4158,13 +4177,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-26T18:31:36+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-26T18:21:02+05:30",
+     "sold_out_at": "2026-12-26T18:31:36+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-26T18:21:02+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-26T18:31:36+05:30"
     }
    },
    "cutoff": "2026-12-26T23:20:00+05:30",
@@ -8620,8 +8646,8 @@
    "language": "Tamil",
    "movie": "Moonwalk",
    "poster": "moonwalk-2026-et00482656-1768929181",
-   "removed": false,
-   "removed_at": "2026-12-26T11:31:30+05:30",
+   "removed": true,
+   "removed_at": "2026-12-26T18:31:36+05:30",
    "rescheduled_from": {
     "date": "20261228",
     "session": "18453",
@@ -8716,8 +8742,9 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-26T18:11:12+05:30",
+   "restored_at": "2026-12-26T18:31:36+05:30",
    "screen": "AUDI07",
    "start": "2026-12-28T11:15:00+05:30",
    "subs": "",
@@ -11776,5 +11803,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18570/20261230"
   }
  },
- "_updated": "2026-12-26T18:21:02+05:30"
+ "_updated": "2026-12-26T18:31:36+05:30"
 }

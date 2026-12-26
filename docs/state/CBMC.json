@@ -4237,12 +4237,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-26T20:51:02+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T19:31:34+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-26T20:51:02+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -5671,6 +5677,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
+   "removed": true,
+   "removed_at": "2026-12-26T20:51:02+05:30",
    "screen": "AUDI02",
    "start": "2026-12-27T21:45:00+05:30",
    "subs": "",
@@ -7187,21 +7195,13 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
+   "removed": true,
+   "removed_at": "2026-12-26T20:51:02+05:30",
    "screen": "AUDI07",
    "start": "2026-12-27T23:05:00+05:30",
    "subs": "",
    "tags": [],
    "time": "11:05 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-26T11:31:30+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-26T11:31:30+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18560/20261227"
   },
@@ -7386,6 +7386,52 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18576/20261227"
+  },
+  "18584": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T20:51:02+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-26T20:51:02+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-27T21:45:00+05:30",
+   "dimension": "2D",
+   "duration": 142,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00523871",
+   "first_seen": "2026-12-26T20:51:02+05:30",
+   "genre": "Drama,Family",
+   "language": "Tamil",
+   "movie": "Thagappan",
+   "poster": "thagappan-et00523871-1797940008",
+   "screen": "AUDI02",
+   "start": "2026-12-27T21:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-26T20:51:02+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-26T20:51:02+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18584/20261227"
   }
  },
  "20261228": {
@@ -9227,7 +9273,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-29T11:35:00+05:30",
+   "cutoff": "2026-12-29T11:45:00+05:30",
    "dimension": "2D",
    "duration": 197,
    "end": "2027-01-04T00:30:00+05:30",
@@ -9238,10 +9284,17 @@
    "movie": "King",
    "poster": "king-et00455480-1797933186",
    "screen": "AUDI02",
-   "start": "2026-12-29T11:20:00+05:30",
+   "start": "2026-12-29T11:30:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "11:20 AM",
+   "time": "11:30 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-26T20:51:02+05:30",
+     "new": "11:30 AM",
+     "old": "11:20 AM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18478/20261229"
   },
@@ -9263,7 +9316,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-29T15:30:00+05:30",
+   "cutoff": "2026-12-29T15:35:00+05:30",
    "dimension": "2D",
    "duration": 142,
    "end": "2027-01-04T00:30:00+05:30",
@@ -9274,10 +9327,17 @@
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
    "screen": "AUDI02",
-   "start": "2026-12-29T15:15:00+05:30",
+   "start": "2026-12-29T15:20:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "03:15 PM",
+   "time": "03:20 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-26T20:51:02+05:30",
+     "new": "03:20 PM",
+     "old": "03:15 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18479/20261229"
   },
@@ -9309,6 +9369,8 @@
    "language": "Telugu",
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
+   "removed": true,
+   "removed_at": "2026-12-26T20:51:02+05:30",
    "screen": "AUDI02",
    "start": "2026-12-29T18:15:00+05:30",
    "subs": "",
@@ -10518,6 +10580,78 @@
    "time": "02:00 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18568/20261229"
+  },
+  "18582": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T20:51:02+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-26T20:51:02+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-29T23:00:00+05:30",
+   "dimension": "2D",
+   "duration": 160,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00519984",
+   "first_seen": "2026-12-26T20:51:02+05:30",
+   "genre": "Action,Drama",
+   "language": "Telugu",
+   "movie": "Dada",
+   "poster": "dada-et00519984-1790747776",
+   "screen": "AUDI08",
+   "start": "2026-12-29T22:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=xxscwO4JyFQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519984/CBMC/18582/20261229"
+  },
+  "18583": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T20:51:02+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-26T20:51:02+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-29T18:35:00+05:30",
+   "dimension": "2D",
+   "duration": 142,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00523871",
+   "first_seen": "2026-12-26T20:51:02+05:30",
+   "genre": "Drama,Family",
+   "language": "Tamil",
+   "movie": "Thagappan",
+   "poster": "thagappan-et00523871-1797940008",
+   "screen": "AUDI02",
+   "start": "2026-12-29T18:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18583/20261229"
   }
  },
  "20261230": {
@@ -10749,7 +10883,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-30T11:35:00+05:30",
+   "cutoff": "2026-12-30T11:45:00+05:30",
    "dimension": "2D",
    "duration": 197,
    "end": "2027-01-04T00:30:00+05:30",
@@ -10760,10 +10894,17 @@
    "movie": "King",
    "poster": "king-et00455480-1797933186",
    "screen": "AUDI02",
-   "start": "2026-12-30T11:20:00+05:30",
+   "start": "2026-12-30T11:30:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "11:20 AM",
+   "time": "11:30 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-26T20:51:02+05:30",
+     "new": "11:30 AM",
+     "old": "11:20 AM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18512/20261230"
   },
@@ -10785,7 +10926,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-30T15:30:00+05:30",
+   "cutoff": "2026-12-30T15:35:00+05:30",
    "dimension": "2D",
    "duration": 142,
    "end": "2027-01-04T00:30:00+05:30",
@@ -10796,10 +10937,17 @@
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
    "screen": "AUDI02",
-   "start": "2026-12-30T15:15:00+05:30",
+   "start": "2026-12-30T15:20:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "03:15 PM",
+   "time": "03:20 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-26T20:51:02+05:30",
+     "new": "03:20 PM",
+     "old": "03:15 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18513/20261230"
   },
@@ -10831,6 +10979,8 @@
    "language": "Telugu",
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
+   "removed": true,
+   "removed_at": "2026-12-26T20:51:02+05:30",
    "screen": "AUDI02",
    "start": "2026-12-30T18:15:00+05:30",
    "subs": "",
@@ -11997,7 +12147,79 @@
    "time": "02:00 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18570/20261230"
+  },
+  "18580": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T20:51:02+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-26T20:51:02+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-30T23:00:00+05:30",
+   "dimension": "2D",
+   "duration": 160,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00519984",
+   "first_seen": "2026-12-26T20:51:02+05:30",
+   "genre": "Action,Drama",
+   "language": "Telugu",
+   "movie": "Dada",
+   "poster": "dada-et00519984-1790747776",
+   "screen": "AUDI08",
+   "start": "2026-12-30T22:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=xxscwO4JyFQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519984/CBMC/18580/20261230"
+  },
+  "18581": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-26T20:51:02+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-26T20:51:02+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-30T18:35:00+05:30",
+   "dimension": "2D",
+   "duration": 142,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00523871",
+   "first_seen": "2026-12-26T20:51:02+05:30",
+   "genre": "Drama,Family",
+   "language": "Tamil",
+   "movie": "Thagappan",
+   "poster": "thagappan-et00523871-1797940008",
+   "screen": "AUDI02",
+   "start": "2026-12-30T18:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18581/20261230"
   }
  },
- "_updated": "2026-12-26T20:41:07+05:30"
+ "_updated": "2026-12-26T20:51:02+05:30"
 }

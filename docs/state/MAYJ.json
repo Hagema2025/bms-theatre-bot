@@ -7181,6 +7181,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-27T13:41:01+05:30",
    "screen": "SCREEN 5",
    "start": "2026-12-27T13:20:00+05:30",
    "subs": "",
@@ -7498,7 +7500,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-20T12:21:18+05:30",
      "price": 246.4,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -8152,9 +8154,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-20T12:31:35+05:30",
+     "history": [
+      [
+       "2026-12-27T13:41:01+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 202.5,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-27T13:41:01+05:30"
     }
    },
    "cutoff": "2026-12-27T15:10:00+05:30",
@@ -8316,7 +8327,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-20T12:40:58+05:30",
      "price": 219.2,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -8810,9 +8821,18 @@
     "SECOND CLASS": {
      "first_seen_status": "2",
      "first_seen_time": "2026-12-27T13:31:36+05:30",
+     "history": [
+      [
+       "2026-12-27T13:41:01+05:30",
+       "s",
+       "2",
+       "1"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "2"
+     "status": "1",
+     "status_changed_at": "2026-12-27T13:41:01+05:30"
     }
    },
    "cutoff": "2026-12-27T17:20:00+05:30",
@@ -9612,9 +9632,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-27T13:31:36+05:30",
+     "history": [
+      [
+       "2026-12-27T13:41:01+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-27T13:41:01+05:30"
     }
    },
    "cutoff": "2026-12-27T21:00:00+05:30",
@@ -10068,9 +10097,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T09:10:59+05:30",
+     "history": [
+      [
+       "2026-12-27T13:41:01+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-27T13:41:01+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -10195,9 +10233,18 @@
     "SECOND CLASS": {
      "first_seen_status": "1",
      "first_seen_time": "2026-12-27T13:31:36+05:30",
+     "history": [
+      [
+       "2026-12-27T13:41:01+05:30",
+       "s",
+       "1",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "1"
+     "status": "2",
+     "status_changed_at": "2026-12-27T13:41:01+05:30"
     }
    },
    "cutoff": "2026-12-27T19:00:00+05:30",
@@ -10264,9 +10311,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-27T13:31:36+05:30",
+     "history": [
+      [
+       "2026-12-27T13:41:01+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-27T13:41:01+05:30"
     }
    },
    "cutoff": "2026-12-27T22:40:00+05:30",
@@ -18244,5 +18300,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-27T13:31:36+05:30"
+ "_updated": "2026-12-27T13:41:01+05:30"
 }

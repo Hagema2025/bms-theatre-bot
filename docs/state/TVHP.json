@@ -3337,12 +3337,19 @@
        "s",
        "3",
        "1"
+      ],
+      [
+       "2026-12-27T21:21:01+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 59.94,
+     "sold_out_at": "2026-12-27T21:21:01+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-27T20:51:02+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-27T21:21:01+05:30"
     },
     "ELITE": {
      "first_seen_status": "3",
@@ -4257,7 +4264,7 @@
       ]
      ],
      "price": 59.94,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-27T20:51:02+05:30"
     },
@@ -4689,12 +4696,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-27T21:21:01+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-27T09:01:24+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-27T21:21:01+05:30"
     }
    },
    "cutoff": "2026-12-28T19:45:00+05:30",
@@ -4741,12 +4754,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-27T21:21:01+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-27T21:01:23+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-27T21:21:01+05:30"
     }
    },
    "cutoff": "2026-12-28T23:10:00+05:30",
@@ -6219,5 +6238,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/TVHP/27809/20261230"
   }
  },
- "_updated": "2026-12-27T21:11:00+05:30"
+ "_updated": "2026-12-27T21:21:01+05:30"
 }

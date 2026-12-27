@@ -8794,13 +8794,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-27T20:31:37+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 57.98,
+     "reopened_at": "2026-12-27T20:31:37+05:30",
      "sold_out_at": "2026-12-27T20:21:01+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-27T20:21:01+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-27T20:31:37+05:30"
     }
    },
    "cutoff": "2026-12-28T00:00:00+05:30",
@@ -10613,12 +10620,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-27T20:31:37+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-27T20:31:37+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-27T18:20:59+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-27T20:31:37+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -10920,7 +10934,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-27T14:01:23+05:30"
     },
@@ -11474,6 +11488,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-27T20:31:37+05:30",
    "screen": "SCREEN 13",
    "start": "2026-12-27T20:10:00+05:30",
    "subs": "",
@@ -11481,16 +11497,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "08:10 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "SECOND CLASS": "2026-12-27T13:31:36+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-27T13:31:36+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245239/20261227"
   },
@@ -11807,12 +11813,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-27T20:31:37+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-27T20:31:37+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-27T13:31:36+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-27T20:31:37+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -12063,12 +12076,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-27T20:31:37+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-27T20:31:37+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-27T17:01:25+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-27T20:31:37+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -12218,7 +12238,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-27T18:20:59+05:30"
     },
@@ -20453,5 +20473,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-27T20:21:01+05:30"
+ "_updated": "2026-12-27T20:31:37+05:30"
 }

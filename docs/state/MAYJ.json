@@ -7319,12 +7319,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-27T18:01:23+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-27T15:31:35+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-27T18:01:23+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -9715,7 +9721,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-24T17:41:02+05:30",
      "price": 202.5,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -11093,12 +11099,19 @@
        "s",
        "3",
        "1"
+      ],
+      [
+       "2026-12-27T18:01:23+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 57.98,
+     "sold_out_at": "2026-12-27T18:01:23+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-27T17:31:38+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-27T18:01:23+05:30"
     }
    },
    "cutoff": "2026-12-27T23:10:00+05:30",
@@ -11793,12 +11806,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-27T18:01:23+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 57.98,
+     "sold_out_at": "2026-12-27T18:01:23+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-27T17:31:38+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-27T18:01:23+05:30"
     }
    },
    "cutoff": "2026-12-27T22:40:00+05:30",
@@ -11870,6 +11890,37 @@
    "time": "11:58 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245433/20261227"
+  },
+  "245434": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-27T18:01:23+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-27T22:40:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-27T18:01:23+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 15",
+   "start": "2026-12-27T22:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245434/20261227"
   }
  },
  "20261228": {
@@ -13564,8 +13615,9 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-27T12:31:38+05:30",
+   "restored_at": "2026-12-27T18:01:23+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-28T11:45:00+05:30",
    "subs": "",
@@ -13597,8 +13649,9 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-27T12:31:38+05:30",
+   "restored_at": "2026-12-27T18:01:23+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-28T14:45:00+05:30",
    "subs": "",
@@ -13630,8 +13683,9 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-27T12:31:38+05:30",
+   "restored_at": "2026-12-27T18:01:23+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-28T17:45:00+05:30",
    "subs": "",
@@ -13663,8 +13717,9 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-27T12:31:38+05:30",
+   "restored_at": "2026-12-27T18:01:23+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-28T20:45:00+05:30",
    "subs": "",
@@ -13806,6 +13861,68 @@
    "time": "08:45 PM",
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/MAYJ/245422/20261228"
+  },
+  "245435": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-27T18:01:23+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-28T23:55:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-27T18:01:23+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 4",
+   "start": "2026-12-28T23:45:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "11:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245435/20261228"
+  },
+  "245436": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-27T18:01:23+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-29T00:09:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-27T18:01:23+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 1",
+   "start": "2026-12-28T23:59:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "11:59 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245436/20261228"
   }
  },
  "20261229": {
@@ -15500,8 +15617,9 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-27T12:31:38+05:30",
+   "restored_at": "2026-12-27T18:01:23+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-29T11:45:00+05:30",
    "subs": "",
@@ -15533,8 +15651,9 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-27T12:31:38+05:30",
+   "restored_at": "2026-12-27T18:01:23+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-29T14:45:00+05:30",
    "subs": "",
@@ -15566,8 +15685,9 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-27T12:31:38+05:30",
+   "restored_at": "2026-12-27T18:01:23+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-29T17:45:00+05:30",
    "subs": "",
@@ -15599,8 +15719,9 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-27T12:31:38+05:30",
+   "restored_at": "2026-12-27T18:01:23+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-29T20:45:00+05:30",
    "subs": "",
@@ -17436,8 +17557,9 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-27T12:31:38+05:30",
+   "restored_at": "2026-12-27T18:01:23+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-30T11:45:00+05:30",
    "subs": "",
@@ -17469,8 +17591,9 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-27T12:31:38+05:30",
+   "restored_at": "2026-12-27T18:01:23+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-30T14:45:00+05:30",
    "subs": "",
@@ -17502,8 +17625,9 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-27T12:31:38+05:30",
+   "restored_at": "2026-12-27T18:01:23+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-30T17:45:00+05:30",
    "subs": "",
@@ -17535,8 +17659,9 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-27T12:31:38+05:30",
+   "restored_at": "2026-12-27T18:01:23+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-30T20:45:00+05:30",
    "subs": "",
@@ -19176,5 +19301,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-27T17:51:02+05:30"
+ "_updated": "2026-12-27T18:01:23+05:30"
 }

@@ -6049,6 +6049,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
+   "removed": true,
+   "removed_at": "2026-12-27T14:41:08+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-27T22:00:00+05:30",
    "subs": "ENG subs",
@@ -6182,6 +6184,8 @@
    "language": "Tamil",
    "movie": "King",
    "poster": "king-et00526666-1797933225",
+   "removed": true,
+   "removed_at": "2026-12-27T14:41:08+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-27T22:30:00+05:30",
    "subs": "",
@@ -7234,7 +7238,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-27T13:20:59+05:30"
     }
@@ -8932,9 +8936,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-27T13:31:36+05:30",
+     "history": [
+      [
+       "2026-12-27T14:41:08+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-27T14:41:08+05:30"
     }
    },
    "cutoff": "2026-12-27T20:40:00+05:30",
@@ -10893,9 +10906,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-27T13:31:36+05:30",
+     "history": [
+      [
+       "2026-12-27T14:41:08+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-27T14:41:08+05:30"
     }
    },
    "cutoff": "2026-12-27T20:40:00+05:30",
@@ -10941,9 +10963,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-27T13:31:36+05:30",
+     "history": [
+      [
+       "2026-12-27T14:41:08+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-27T14:41:08+05:30"
     }
    },
    "cutoff": "2026-12-28T00:00:00+05:30",
@@ -11120,9 +11151,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-27T13:31:36+05:30",
+     "history": [
+      [
+       "2026-12-27T14:41:08+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-27T14:41:08+05:30"
     }
    },
    "cutoff": "2026-12-27T20:25:00+05:30",
@@ -18418,5 +18458,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-27T14:31:53+05:30"
+ "_updated": "2026-12-27T14:41:08+05:30"
 }

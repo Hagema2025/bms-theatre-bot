@@ -2555,9 +2555,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T00:41:00+05:30",
+     "history": [
+      [
+       "2026-12-27T21:31:34+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-27T21:31:34+05:30"
     },
     "SPECIAL": {
      "first_seen_status": "3",
@@ -3231,13 +3240,20 @@
        "s",
        "3",
        "1"
+      ],
+      [
+       "2026-12-27T21:31:34+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-27T18:51:03+05:30",
+     "sold_out_at": "2026-12-27T21:31:34+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-27T20:01:24+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-27T21:31:34+05:30"
     }
    },
    "cutoff": "2026-12-28T22:45:00+05:30",
@@ -3620,9 +3636,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-27T19:01:21+05:30",
+     "history": [
+      [
+       "2026-12-27T21:31:34+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-27T21:31:34+05:30"
     },
     "SPECIAL": {
      "first_seen_status": "0",
@@ -4935,5 +4960,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MCSK/17981/20261230"
   }
  },
- "_updated": "2026-12-27T21:01:23+05:30"
+ "_updated": "2026-12-27T21:31:34+05:30"
 }

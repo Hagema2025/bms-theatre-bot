@@ -6114,13 +6114,19 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-27T07:41:21+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 104.35,
      "reopened_at": "2026-12-26T23:41:02+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-27T07:21:09+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-27T07:41:21+05:30"
     }
    },
    "cutoff": "2026-12-27T16:35:00+05:30",
@@ -6441,13 +6447,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-27T07:41:21+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-26T23:31:36+05:30",
+     "sold_out_at": "2026-12-27T07:41:21+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-27T07:01:25+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-27T07:41:21+05:30"
     }
    },
    "cutoff": "2026-12-27T13:25:00+05:30",
@@ -7087,9 +7100,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-23T17:11:08+05:30",
+     "history": [
+      [
+       "2026-12-27T07:41:21+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 59.43,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-27T07:41:21+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-27T07:41:21+05:30"
     }
    },
    "cutoff": "2026-12-27T08:45:00+05:30",
@@ -10791,7 +10814,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-29T18:10:00+05:30",
+   "cutoff": "2026-12-29T18:05:00+05:30",
    "dimension": "2D",
    "duration": 197,
    "end": "2027-01-04T00:30:00+05:30",
@@ -10802,10 +10825,17 @@
    "movie": "King",
    "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
-   "start": "2026-12-29T17:55:00+05:30",
+   "start": "2026-12-29T17:50:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "05:55 PM",
+   "time": "05:50 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-27T07:41:21+05:30",
+     "new": "05:50 PM",
+     "old": "05:55 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18492/20261229"
   },
@@ -10827,7 +10857,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-29T22:05:00+05:30",
+   "cutoff": "2026-12-29T21:55:00+05:30",
    "dimension": "2D",
    "duration": 179,
    "end": "2027-01-04T00:30:00+05:30",
@@ -10838,10 +10868,17 @@
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
    "screen": "AUDI05",
-   "start": "2026-12-29T21:50:00+05:30",
+   "start": "2026-12-29T21:40:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "09:50 PM",
+   "time": "09:40 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-27T07:41:21+05:30",
+     "new": "09:40 PM",
+     "old": "09:50 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=OE0tIlx6smE",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/CBMC/18493/20261229"
   },
@@ -12401,7 +12438,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-30T18:10:00+05:30",
+   "cutoff": "2026-12-30T18:05:00+05:30",
    "dimension": "2D",
    "duration": 197,
    "end": "2027-01-04T00:30:00+05:30",
@@ -12412,10 +12449,17 @@
    "movie": "King",
    "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
-   "start": "2026-12-30T17:55:00+05:30",
+   "start": "2026-12-30T17:50:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "05:55 PM",
+   "time": "05:50 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-27T07:41:21+05:30",
+     "new": "05:50 PM",
+     "old": "05:55 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18526/20261230"
   },
@@ -13203,5 +13247,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18581/20261230"
   }
  },
- "_updated": "2026-12-27T07:31:36+05:30"
+ "_updated": "2026-12-27T07:41:21+05:30"
 }

@@ -7289,6 +7289,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-27T17:01:25+05:30",
    "screen": "SCREEN 5",
    "start": "2026-12-27T16:40:00+05:30",
    "subs": "",
@@ -7296,16 +7298,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "04:40 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "SECOND CLASS": "2026-12-27T16:01:23+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-27T16:01:23+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/244873/20261227"
   },
@@ -11151,7 +11143,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-27T16:21:04+05:30"
     }
@@ -11286,9 +11278,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T16:41:11+05:30",
+     "history": [
+      [
+       "2026-12-27T17:01:25+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-27T17:01:25+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -11657,12 +11658,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-27T17:01:25+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-27T15:31:35+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-27T17:01:25+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -19005,5 +19012,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-27T16:51:04+05:30"
+ "_updated": "2026-12-27T17:01:25+05:30"
 }

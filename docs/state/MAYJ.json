@@ -8753,12 +8753,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-27T19:50:59+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-27T16:01:23+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-27T19:50:59+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -8769,12 +8775,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-27T19:50:59+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-27T18:41:03+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-27T19:50:59+05:30"
     }
    },
    "cutoff": "2026-12-28T00:00:00+05:30",
@@ -10700,12 +10712,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-27T19:50:59+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 57.98,
+     "sold_out_at": "2026-12-27T19:50:59+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-27T19:20:59+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-27T19:50:59+05:30"
     }
    },
    "cutoff": "2026-12-28T00:05:00+05:30",
@@ -12111,9 +12130,19 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-27T19:20:59+05:30",
+     "history": [
+      [
+       "2026-12-27T19:50:59+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 57.98,
+     "sold_out_at": "2026-12-27T19:50:59+05:30",
      "soon_alerted": false,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-27T19:50:59+05:30"
     }
    },
    "cutoff": "2026-12-28T00:08:00+05:30",
@@ -20396,5 +20425,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-27T19:41:23+05:30"
+ "_updated": "2026-12-27T19:50:59+05:30"
 }

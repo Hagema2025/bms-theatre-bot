@@ -6303,8 +6303,8 @@
    "language": "Malayalam",
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
-   "removed": false,
-   "removed_at": "2026-12-19T18:31:31+05:30",
+   "removed": true,
+   "removed_at": "2026-12-27T08:41:03+05:30",
    "restored_at": "2026-12-20T12:31:35+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-27T22:00:00+05:30",
@@ -9718,12 +9718,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-27T08:41:03+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-27T08:41:03+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-26T18:11:12+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-27T08:41:03+05:30"
     }
    },
    "cutoff": "2026-12-27T12:30:00+05:30",
@@ -10392,6 +10399,68 @@
    "time": "09:00 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245416/20261227"
+  },
+  "245417": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-27T08:41:03+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-27T22:10:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-27T08:41:03+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 4",
+   "start": "2026-12-27T22:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245417/20261227"
+  },
+  "245418": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-27T08:41:03+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-27T20:25:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2026-12-28T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-27T08:41:03+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 14",
+   "start": "2026-12-27T20:15:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "08:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245418/20261227"
   }
  },
  "20261228": {
@@ -17260,5 +17329,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-27T08:31:39+05:30"
+ "_updated": "2026-12-27T08:41:03+05:30"
 }

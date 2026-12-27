@@ -2084,6 +2084,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-27T19:20:59+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-27T19:00:00+05:30",
    "subs": "",
@@ -2091,16 +2093,6 @@
     "4K DOLBY ATMOS"
    ],
    "time": "07:00 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "PEARL": "2026-12-21T21:51:02+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-21T21:51:02+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/ACON/49489/20261227"
   },
@@ -2110,9 +2102,18 @@
     "DIAMOND": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-21T21:51:02+05:30",
+     "history": [
+      [
+       "2026-12-27T19:20:59+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-27T19:20:59+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -6969,5 +6970,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/ACON/49637/20261231"
   }
  },
- "_updated": "2026-12-27T19:11:03+05:30"
+ "_updated": "2026-12-27T19:20:59+05:30"
 }

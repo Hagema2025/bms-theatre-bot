@@ -10681,12 +10681,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-27T19:20:59+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-27T18:51:03+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-27T19:20:59+05:30"
     }
    },
    "cutoff": "2026-12-28T00:05:00+05:30",
@@ -11197,12 +11203,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-27T19:20:59+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-27T14:21:05+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-27T19:20:59+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -11465,6 +11477,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
+   "removed": true,
+   "removed_at": "2026-12-27T19:20:59+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-27T19:00:00+05:30",
    "subs": "",
@@ -12074,6 +12088,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-27T19:11:03+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-27T19:20:59+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2026-12-28T00:08:00+05:30",
@@ -12093,6 +12114,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "11:58 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2026-12-27T19:20:59+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-27T19:20:59+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245433/20261227"
   },
@@ -14627,6 +14658,68 @@
    "time": "11:57 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245450/20261228"
+  },
+  "245451": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS 3D": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-27T19:20:59+05:30",
+     "price": 246.4,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-28T12:10:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-27T19:20:59+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "SCREEN 12",
+   "start": "2026-12-28T12:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "12:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/MAYJ/245451/20261228"
+  },
+  "245452": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS 3D": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-27T19:20:59+05:30",
+     "price": 246.4,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-28T15:30:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-27T19:20:59+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "SCREEN 12",
+   "start": "2026-12-28T15:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "03:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/MAYJ/245452/20261228"
   }
  },
  "20261229": {
@@ -16567,6 +16660,68 @@
    "time": "08:45 PM",
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/MAYJ/245426/20261229"
+  },
+  "245453": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS 3D": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-27T19:20:59+05:30",
+     "price": 246.4,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-29T12:10:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-27T19:20:59+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "SCREEN 12",
+   "start": "2026-12-29T12:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "12:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/MAYJ/245453/20261229"
+  },
+  "245454": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS 3D": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-27T19:20:59+05:30",
+     "price": 246.4,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-29T15:30:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-27T19:20:59+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "SCREEN 12",
+   "start": "2026-12-29T15:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "03:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/MAYJ/245454/20261229"
   }
  },
  "20261230": {
@@ -18507,6 +18662,68 @@
    "time": "08:45 PM",
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/MAYJ/245430/20261230"
+  },
+  "245455": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS 3D": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-27T19:20:59+05:30",
+     "price": 246.4,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-30T12:10:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-27T19:20:59+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "SCREEN 12",
+   "start": "2026-12-30T12:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "12:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/MAYJ/245455/20261230"
+  },
+  "245456": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS 3D": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-27T19:20:59+05:30",
+     "price": 246.4,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-30T15:30:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2026-12-27T19:20:59+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "SCREEN 12",
+   "start": "2026-12-30T15:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "03:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/MAYJ/245456/20261230"
   }
  },
  "20261231": {
@@ -20005,5 +20222,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-27T19:11:03+05:30"
+ "_updated": "2026-12-27T19:20:59+05:30"
 }

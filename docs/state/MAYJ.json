@@ -5976,6 +5976,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
+   "removed": true,
+   "removed_at": "2026-12-27T14:21:05+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-27T14:00:00+05:30",
    "subs": "ENG subs",
@@ -8124,6 +8126,8 @@
    "language": "Telugu",
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
+   "removed": true,
+   "removed_at": "2026-12-27T14:21:05+05:30",
    "screen": "SCREEN 16",
    "start": "2026-12-27T14:00:00+05:30",
    "subs": "",
@@ -10524,9 +10528,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-27T13:31:36+05:30",
+     "history": [
+      [
+       "2026-12-27T14:21:05+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2026-12-27T14:21:05+05:30"
     }
    },
    "cutoff": "2026-12-27T23:00:00+05:30",
@@ -10653,9 +10666,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T12:50:59+05:30",
+     "history": [
+      [
+       "2026-12-27T14:21:05+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-27T14:21:05+05:30"
     }
    },
    "cutoff": "2026-12-27T23:40:00+05:30",
@@ -18386,5 +18408,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-27T14:11:05+05:30"
+ "_updated": "2026-12-27T14:21:05+05:30"
 }

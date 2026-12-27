@@ -3094,14 +3094,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-27T17:31:38+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.0,
-     "reopened_at": "2026-12-27T15:31:35+05:30",
+     "reopened_at": "2026-12-27T17:31:38+05:30",
      "sold_out_at": "2026-12-27T15:51:04+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-27T15:51:04+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-27T17:31:38+05:30"
     }
    },
    "cutoff": "2026-12-27T20:45:00+05:30",
@@ -4044,13 +4050,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-27T17:31:38+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.0,
+     "reopened_at": "2026-12-27T17:31:38+05:30",
      "sold_out_at": "2026-12-27T17:11:00+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-27T17:11:00+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-27T17:31:38+05:30"
     }
    },
    "cutoff": "2026-12-27T22:15:00+05:30",
@@ -4756,6 +4769,37 @@
    "time": "11:55 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/TVHP/27813/20261228"
+  },
+  "27816": {
+   "censor": "UA13+",
+   "classes": {
+    "ELITE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-27T17:31:38+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-28T21:15:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-27T17:31:38+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 4",
+   "start": "2026-12-28T20:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "08:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/TVHP/27816/20261228"
   }
  },
  "20261229": {
@@ -5150,7 +5194,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2026-12-29T19:20:00+05:30",
+   "cutoff": "2026-12-29T14:20:00+05:30",
    "dimension": "2D",
    "duration": 197,
    "end": "2027-01-04T00:30:00+05:30",
@@ -5161,12 +5205,19 @@
    "movie": "King",
    "poster": "king-et00455480-1797933186",
    "screen": "SCREEN 4",
-   "start": "2026-12-29T18:35:00+05:30",
+   "start": "2026-12-29T13:35:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY ATMOS"
    ],
-   "time": "06:35 PM",
+   "time": "01:35 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-27T17:31:38+05:30",
+     "new": "01:35 PM",
+     "old": "06:35 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/TVHP/27766/20261229"
   },
@@ -5770,5 +5821,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/TVHP/27809/20261230"
   }
  },
- "_updated": "2026-12-27T17:11:00+05:30"
+ "_updated": "2026-12-27T17:31:38+05:30"
 }

@@ -8560,7 +8560,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-27T14:01:23+05:30"
     },
@@ -8858,13 +8858,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-27T16:31:35+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.8,
+     "reopened_at": "2026-12-27T16:31:35+05:30",
      "sold_out_at": "2026-12-27T16:01:23+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-27T16:01:23+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-27T16:31:35+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -8951,12 +8958,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-27T16:31:35+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-27T16:11:04+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-27T16:31:35+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -9007,7 +9020,7 @@
      "status_changed_at": "2026-12-27T12:01:18+05:30"
     }
    },
-   "cutoff": "2026-12-28T10:35:00+05:30",
+   "cutoff": "2026-12-28T10:30:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2027-01-04T00:30:00+05:30",
@@ -9018,15 +9031,20 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "AUDI01",
-   "start": "2026-12-28T10:20:00+05:30",
+   "start": "2026-12-28T10:15:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:20 AM",
+   "time": "10:15 AM",
    "time_changes": [
     {
      "at": "2026-12-26T07:21:01+05:30",
      "new": "10:20 AM",
      "old": "10:30 AM"
+    },
+    {
+     "at": "2026-12-27T16:31:35+05:30",
+     "new": "10:15 AM",
+     "old": "10:20 AM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
@@ -9124,9 +9142,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-25T14:51:02+05:30",
+     "history": [
+      [
+       "2026-12-27T16:31:35+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
+     "reopened_at": "2026-12-27T16:31:35+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2026-12-27T16:31:35+05:30"
     }
    },
    "cutoff": "2026-12-28T19:15:00+05:30",
@@ -9443,7 +9471,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-28T13:00:00+05:30",
+   "cutoff": "2026-12-28T13:05:00+05:30",
    "dimension": "3D",
    "duration": 151,
    "end": "2027-01-04T00:30:00+05:30",
@@ -9454,15 +9482,20 @@
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
    "screen": "AUDI04",
-   "start": "2026-12-28T12:45:00+05:30",
+   "start": "2026-12-28T12:50:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "12:45 PM",
+   "time": "12:50 PM",
    "time_changes": [
     {
      "at": "2026-12-26T17:11:04+05:30",
      "new": "12:45 PM",
      "old": "12:50 PM"
+    },
+    {
+     "at": "2026-12-27T16:31:35+05:30",
+     "new": "12:50 PM",
+     "old": "12:45 PM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
@@ -10408,19 +10441,36 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-27T16:31:35+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-27T16:31:35+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-26T22:11:00+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-27T16:31:35+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-25T14:51:02+05:30",
+     "history": [
+      [
+       "2026-12-27T16:31:35+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
+     "reopened_at": "2026-12-27T16:31:35+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2026-12-27T16:31:35+05:30"
     }
    },
    "cutoff": "2026-12-28T16:45:00+05:30",
@@ -10725,7 +10775,7 @@
      "status_changed_at": "2026-12-27T12:11:09+05:30"
     }
    },
-   "cutoff": "2026-12-28T11:00:00+05:30",
+   "cutoff": "2026-12-28T10:55:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2027-01-04T00:30:00+05:30",
@@ -10736,10 +10786,17 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "AUDI05",
-   "start": "2026-12-28T10:45:00+05:30",
+   "start": "2026-12-28T10:40:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:45 AM",
+   "time": "10:40 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-27T16:31:35+05:30",
+     "new": "10:40 AM",
+     "old": "10:45 AM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18571/20261228"
   },
@@ -10847,7 +10904,7 @@
      "status_changed_at": "2026-12-27T12:01:18+05:30"
     }
    },
-   "cutoff": "2026-12-28T10:40:00+05:30",
+   "cutoff": "2026-12-28T10:35:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2027-01-04T00:30:00+05:30",
@@ -10858,10 +10915,17 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "AUDI08",
-   "start": "2026-12-28T10:25:00+05:30",
+   "start": "2026-12-28T10:20:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:25 AM",
+   "time": "10:20 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-27T16:31:35+05:30",
+     "new": "10:20 AM",
+     "old": "10:25 AM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18586/20261228"
   },
@@ -10923,14 +10987,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-27T16:31:35+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
-     "reopened_at": "2026-12-27T16:01:23+05:30",
+     "reopened_at": "2026-12-27T16:31:35+05:30",
      "sold_out_at": "2026-12-27T16:11:04+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-27T16:11:04+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-27T16:31:35+05:30"
     }
    },
    "cutoff": "2026-12-28T09:45:00+05:30",
@@ -10964,12 +11034,22 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-27T15:31:35+05:30",
+     "history": [
+      [
+       "2026-12-27T16:31:35+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
+     "reopened_at": "2026-12-27T16:31:35+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2026-12-27T16:31:35+05:30"
     }
    },
-   "cutoff": "2026-12-28T09:30:00+05:30",
+   "cutoff": "2026-12-28T09:25:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2027-01-04T00:30:00+05:30",
@@ -10980,10 +11060,17 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "AUDI03",
-   "start": "2026-12-28T09:15:00+05:30",
+   "start": "2026-12-28T09:10:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "09:15 AM",
+   "time": "09:10 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-27T16:31:35+05:30",
+     "new": "09:10 AM",
+     "old": "09:15 AM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18592/20261228"
   }
@@ -11007,7 +11094,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-29T10:35:00+05:30",
+   "cutoff": "2026-12-29T10:30:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2027-01-04T00:30:00+05:30",
@@ -11018,15 +11105,20 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "AUDI01",
-   "start": "2026-12-29T10:20:00+05:30",
+   "start": "2026-12-29T10:15:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:20 AM",
+   "time": "10:15 AM",
    "time_changes": [
     {
      "at": "2026-12-26T07:21:01+05:30",
      "new": "10:20 AM",
      "old": "10:30 AM"
+    },
+    {
+     "at": "2026-12-27T16:31:35+05:30",
+     "new": "10:15 AM",
+     "old": "10:20 AM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
@@ -12524,7 +12616,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-29T11:00:00+05:30",
+   "cutoff": "2026-12-29T10:55:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2027-01-04T00:30:00+05:30",
@@ -12535,10 +12627,17 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "AUDI05",
-   "start": "2026-12-29T10:45:00+05:30",
+   "start": "2026-12-29T10:40:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:45 AM",
+   "time": "10:40 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-27T16:31:35+05:30",
+     "new": "10:40 AM",
+     "old": "10:45 AM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18567/20261229"
   },
@@ -12677,7 +12776,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-29T10:40:00+05:30",
+   "cutoff": "2026-12-29T10:35:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2027-01-04T00:30:00+05:30",
@@ -12688,10 +12787,17 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "AUDI08",
-   "start": "2026-12-29T10:25:00+05:30",
+   "start": "2026-12-29T10:20:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:25 AM",
+   "time": "10:20 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-27T16:31:35+05:30",
+     "new": "10:20 AM",
+     "old": "10:25 AM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18587/20261229"
   }
@@ -12715,7 +12821,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-30T10:35:00+05:30",
+   "cutoff": "2026-12-30T10:30:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2027-01-04T00:30:00+05:30",
@@ -12726,15 +12832,20 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "AUDI01",
-   "start": "2026-12-30T10:20:00+05:30",
+   "start": "2026-12-30T10:15:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:20 AM",
+   "time": "10:15 AM",
    "time_changes": [
     {
      "at": "2026-12-26T07:21:01+05:30",
      "new": "10:20 AM",
      "old": "10:30 AM"
+    },
+    {
+     "at": "2026-12-27T16:31:35+05:30",
+     "new": "10:15 AM",
+     "old": "10:20 AM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
@@ -14161,7 +14272,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-30T11:00:00+05:30",
+   "cutoff": "2026-12-30T10:55:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2027-01-04T00:30:00+05:30",
@@ -14172,10 +14283,17 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "AUDI05",
-   "start": "2026-12-30T10:45:00+05:30",
+   "start": "2026-12-30T10:40:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:45 AM",
+   "time": "10:40 AM",
+   "time_changes": [
+    {
+     "at": "2026-12-27T16:31:35+05:30",
+     "new": "10:40 AM",
+     "old": "10:45 AM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18569/20261230"
   },
@@ -14315,6 +14433,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-27T16:31:35+05:30",
    "screen": "AUDI08",
    "start": "2026-12-30T10:25:00+05:30",
    "subs": "",
@@ -14324,5 +14444,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18588/20261230"
   }
  },
- "_updated": "2026-12-27T16:21:04+05:30"
+ "_updated": "2026-12-27T16:31:35+05:30"
 }

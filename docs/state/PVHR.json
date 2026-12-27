@@ -9528,12 +9528,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-27T19:01:21+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-27T18:31:38+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-27T19:01:21+05:30"
     }
    },
    "cutoff": "2026-12-27T23:20:00+05:30",
@@ -10931,14 +10937,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-27T19:01:21+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.8,
-     "reopened_at": "2026-12-27T15:31:35+05:30",
+     "reopened_at": "2026-12-27T19:01:21+05:30",
      "sold_out_at": "2026-12-27T16:11:04+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-27T16:11:04+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-27T19:01:21+05:30"
     }
    },
    "cutoff": "2026-12-27T19:55:00+05:30",
@@ -12805,13 +12817,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-27T19:01:21+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.8,
+     "reopened_at": "2026-12-27T19:01:21+05:30",
      "sold_out_at": "2026-12-27T17:11:00+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-27T17:11:00+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-27T19:01:21+05:30"
     }
    },
    "cutoff": "2026-12-27T22:45:00+05:30",
@@ -17603,6 +17622,8 @@
    "language": "Telugu",
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
+   "removed": true,
+   "removed_at": "2026-12-27T19:01:21+05:30",
    "screen": "AUDI 05",
    "start": "2026-12-30T15:10:00+05:30",
    "subs": "ENG subs",
@@ -17675,6 +17696,8 @@
    "language": "Telugu",
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
+   "removed": true,
+   "removed_at": "2026-12-27T19:01:21+05:30",
    "screen": "AUDI 05",
    "start": "2026-12-30T22:00:00+05:30",
    "subs": "ENG subs",
@@ -18116,5 +18139,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/PVHR/48453/20261230"
   }
  },
- "_updated": "2026-12-27T18:51:03+05:30"
+ "_updated": "2026-12-27T19:01:21+05:30"
 }

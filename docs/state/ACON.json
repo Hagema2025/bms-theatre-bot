@@ -2611,14 +2611,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-27T21:11:00+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.0,
-     "reopened_at": "2026-12-27T16:21:04+05:30",
+     "reopened_at": "2026-12-27T21:11:00+05:30",
      "sold_out_at": "2026-12-27T16:51:04+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-27T16:51:04+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-27T21:11:00+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -2635,14 +2641,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-27T21:11:00+05:30",
+       "s",
+       "0",
+       "3"
       ]
      ],
      "price": 54.0,
-     "reopened_at": "2026-12-27T16:11:04+05:30",
+     "reopened_at": "2026-12-27T21:11:00+05:30",
      "sold_out_at": "2026-12-27T16:21:04+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-27T16:21:04+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-27T21:11:00+05:30"
     }
    },
    "cutoff": "2026-12-27T23:30:00+05:30",
@@ -3343,6 +3355,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-27T21:11:00+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-27T20:45:00+05:30",
    "subs": "",
@@ -3350,16 +3364,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "08:45 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "PEARL": "2026-12-26T10:21:01+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-26T10:21:01+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49640/20261227"
   },
@@ -3387,20 +3391,37 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-27T21:11:00+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.0,
+     "reopened_at": "2026-12-27T21:11:00+05:30",
      "sold_out_at": "2026-12-27T17:51:02+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-27T17:51:02+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-27T21:11:00+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-26T10:31:44+05:30",
+     "history": [
+      [
+       "2026-12-27T21:11:00+05:30",
+       "s",
+       "0",
+       "1"
+      ]
+     ],
      "price": 54.0,
+     "reopened_at": "2026-12-27T21:11:00+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "1",
+     "status_changed_at": "2026-12-27T21:11:00+05:30"
     }
    },
    "cutoff": "2026-12-27T23:45:00+05:30",
@@ -7007,5 +7028,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/ACON/49637/20261231"
   }
  },
- "_updated": "2026-12-27T21:01:23+05:30"
+ "_updated": "2026-12-27T21:11:00+05:30"
 }

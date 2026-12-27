@@ -5567,6 +5567,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-27T19:41:23+05:30",
    "screen": "AUDI01",
    "start": "2026-12-27T19:20:00+05:30",
    "subs": "",
@@ -5577,16 +5579,6 @@
      "at": "2026-12-23T17:31:43+05:30",
      "new": "07:20 PM",
      "old": "07:25 PM"
-    }
-   ],
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
@@ -6438,12 +6430,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-27T19:41:23+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 202.49,
+     "sold_out_at": "2026-12-27T19:41:23+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-27T12:41:00+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-27T19:41:23+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -6937,6 +6936,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
+   "removed": true,
+   "removed_at": "2026-12-27T19:41:23+05:30",
    "screen": "AUDI06",
    "start": "2026-12-27T19:20:00+05:30",
    "subs": "",
@@ -6951,9 +6952,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T17:11:08+05:30",
+     "history": [
+      [
+       "2026-12-27T19:41:23+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-27T19:41:23+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -7319,12 +7329,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-27T19:41:23+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-27T19:41:23+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-27T12:11:09+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-27T19:41:23+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -8711,12 +8728,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-27T19:41:23+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-27T18:20:59+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-27T19:41:23+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -11229,9 +11252,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-27T17:01:25+05:30",
+     "history": [
+      [
+       "2026-12-27T19:41:23+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-27T19:41:23+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -14671,5 +14703,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18588/20261230"
   }
  },
- "_updated": "2026-12-27T19:20:59+05:30"
+ "_updated": "2026-12-27T19:41:23+05:30"
 }

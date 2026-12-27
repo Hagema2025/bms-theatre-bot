@@ -6289,12 +6289,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-27T16:11:04+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 260.98,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T22:21:03+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-27T16:11:04+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -6688,12 +6694,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-27T16:11:04+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-27T16:11:04+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-26T23:10:59+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-27T16:11:04+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -7595,21 +7608,13 @@
    "language": "Tamil",
    "movie": "Makkal Kaavalan",
    "poster": "makkal-kaavalan-et00519986-1796282982",
+   "removed": true,
+   "removed_at": "2026-12-27T16:11:04+05:30",
    "screen": "AUDI08",
    "start": "2026-12-27T15:50:00+05:30",
    "subs": "",
    "tags": [],
    "time": "03:50 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-23T17:11:08+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-23T17:11:08+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=dd8HECibD_E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519986/CBMC/18412/20261227"
   },
@@ -8924,12 +8929,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-27T16:11:04+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-26T21:31:44+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-27T16:11:04+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -10890,14 +10901,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-27T16:11:04+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-27T16:01:23+05:30",
-     "sold_out_at": "2026-12-27T15:51:04+05:30",
+     "sold_out_at": "2026-12-27T16:11:04+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-27T16:01:23+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-27T16:11:04+05:30"
     }
    },
    "cutoff": "2026-12-28T09:45:00+05:30",
@@ -14282,5 +14299,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18588/20261230"
   }
  },
- "_updated": "2026-12-27T16:01:23+05:30"
+ "_updated": "2026-12-27T16:11:04+05:30"
 }

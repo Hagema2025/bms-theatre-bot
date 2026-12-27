@@ -1720,14 +1720,20 @@
        "s",
        "3",
        "0"
+      ],
+      [
+       "2026-12-27T23:10:59+05:30",
+       "s",
+       "0",
+       "3"
       ]
      ],
      "price": 94.35,
-     "reopened_at": "2026-12-23T01:01:22+05:30",
+     "reopened_at": "2026-12-27T23:10:59+05:30",
      "sold_out_at": "2026-12-23T01:11:01+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-23T01:11:01+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-27T23:10:59+05:30"
     }
    },
    "cutoff": "2026-12-27T23:45:00+05:30",
@@ -2828,13 +2834,20 @@
        "s",
        "3",
        "0"
+      ],
+      [
+       "2026-12-27T23:10:59+05:30",
+       "s",
+       "0",
+       "3"
       ]
      ],
      "price": 59.43,
+     "reopened_at": "2026-12-27T23:10:59+05:30",
      "sold_out_at": "2026-12-23T01:11:01+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-23T01:11:01+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-27T23:10:59+05:30"
     }
    },
    "cutoff": "2026-12-27T23:30:00+05:30",
@@ -3478,14 +3491,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-27T23:10:59+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-27T20:11:01+05:30",
-     "sold_out_at": "2026-12-27T20:01:24+05:30",
+     "sold_out_at": "2026-12-27T23:10:59+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-27T20:11:01+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-27T23:10:59+05:30"
     }
    },
    "cutoff": "2026-12-28T20:00:00+05:30",
@@ -3698,12 +3717,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-27T23:10:59+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-27T21:31:34+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-27T23:10:59+05:30"
     },
     "SPECIAL": {
      "first_seen_status": "0",
@@ -3720,13 +3745,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-27T23:10:59+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-27T22:51:03+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-27T23:01:39+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-27T23:10:59+05:30"
     }
    },
    "cutoff": "2026-12-28T10:45:00+05:30",
@@ -3746,6 +3777,42 @@
    "time": "10:00 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MCSK/17979/20261228"
+  },
+  "17982": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-27T23:10:59+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "SPECIAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-27T23:10:59+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-28T10:35:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-27T23:10:59+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 2",
+   "start": "2026-12-28T09:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:50 AM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MCSK/17982/20261228"
   }
  },
  "20261229": {
@@ -4044,9 +4111,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-23T01:41:03+05:30",
+     "history": [
+      [
+       "2026-12-27T23:10:59+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-27T23:10:59+05:30"
     },
     "SPECIAL": {
      "first_seen_status": "0",
@@ -5062,5 +5138,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MCSK/17981/20261230"
   }
  },
- "_updated": "2026-12-27T23:01:39+05:30"
+ "_updated": "2026-12-27T23:10:59+05:30"
 }

@@ -571,13 +571,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-28T14:01:22+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 61.74,
      "reopened_at": "2026-12-28T13:51:07+05:30",
+     "sold_out_at": "2026-12-28T14:01:22+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-28T13:51:07+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-28T14:01:22+05:30"
     }
    },
    "cutoff": "2026-12-28T16:00:00+05:30",
@@ -994,7 +1001,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-25T14:51:02+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -1204,14 +1211,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-28T14:01:22+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 61.74,
      "reopened_at": "2026-12-28T12:41:02+05:30",
-     "sold_out_at": "2026-12-28T12:31:46+05:30",
+     "sold_out_at": "2026-12-28T14:01:22+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-28T12:41:02+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-28T14:01:22+05:30"
     }
    },
    "cutoff": "2026-12-28T16:20:00+05:30",
@@ -1269,6 +1282,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-28T14:01:22+05:30",
    "screen": "AUDI08",
    "start": "2026-12-28T13:40:00+05:30",
    "subs": "",
@@ -1793,6 +1808,8 @@
    "language": "Tamil",
    "movie": "Moonwalk",
    "poster": "moonwalk-2026-et00482656-1768929181",
+   "removed": true,
+   "removed_at": "2026-12-28T14:01:22+05:30",
    "screen": "AUDI01",
    "start": "2026-12-28T13:35:00+05:30",
    "subs": "",
@@ -6566,5 +6583,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18595/20261230"
   }
  },
- "_updated": "2026-12-28T13:51:07+05:30"
+ "_updated": "2026-12-28T14:01:22+05:30"
 }

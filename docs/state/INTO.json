@@ -257,7 +257,7 @@
    },
    "cutoff": "2026-12-28T15:15:00+05:30",
    "dimension": "2D",
-   "duration": 197,
+   "duration": 188,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00455480",
    "first_seen": "2026-12-26T11:21:03+05:30",
@@ -293,7 +293,7 @@
    },
    "cutoff": "2026-12-28T19:25:00+05:30",
    "dimension": "2D",
-   "duration": 197,
+   "duration": 188,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00455480",
    "first_seen": "2026-12-26T11:21:03+05:30",
@@ -329,7 +329,7 @@
    },
    "cutoff": "2026-12-28T23:35:00+05:30",
    "dimension": "2D",
-   "duration": 197,
+   "duration": 188,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00455480",
    "first_seen": "2026-12-26T11:21:03+05:30",
@@ -897,7 +897,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T12:01:20+05:30",
      "price": 223.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -1208,13 +1208,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-28T13:41:21+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.8,
+     "reopened_at": "2026-12-28T13:41:21+05:30",
      "sold_out_at": "2026-12-28T12:31:46+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-28T12:31:46+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-28T13:41:21+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -2657,7 +2664,7 @@
    },
    "cutoff": "2026-12-29T11:05:00+05:30",
    "dimension": "2D",
-   "duration": 197,
+   "duration": 188,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00455480",
    "first_seen": "2026-12-26T11:21:03+05:30",
@@ -2693,7 +2700,7 @@
    },
    "cutoff": "2026-12-29T15:15:00+05:30",
    "dimension": "2D",
-   "duration": 197,
+   "duration": 188,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00455480",
    "first_seen": "2026-12-26T11:21:03+05:30",
@@ -2729,7 +2736,7 @@
    },
    "cutoff": "2026-12-29T19:25:00+05:30",
    "dimension": "2D",
-   "duration": 197,
+   "duration": 188,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00455480",
    "first_seen": "2026-12-26T11:21:03+05:30",
@@ -2765,7 +2772,7 @@
    },
    "cutoff": "2026-12-29T23:35:00+05:30",
    "dimension": "2D",
-   "duration": 197,
+   "duration": 188,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00455480",
    "first_seen": "2026-12-26T11:21:03+05:30",
@@ -3322,12 +3329,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-28T13:41:21+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-28T13:11:03+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-28T13:41:21+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -5663,7 +5676,7 @@
    },
    "cutoff": "2026-12-30T11:05:00+05:30",
    "dimension": "2D",
-   "duration": 197,
+   "duration": 188,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00455480",
    "first_seen": "2026-12-26T17:11:04+05:30",
@@ -5699,7 +5712,7 @@
    },
    "cutoff": "2026-12-30T15:15:00+05:30",
    "dimension": "2D",
-   "duration": 197,
+   "duration": 188,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00455480",
    "first_seen": "2026-12-26T17:11:04+05:30",
@@ -5735,7 +5748,7 @@
    },
    "cutoff": "2026-12-30T19:25:00+05:30",
    "dimension": "2D",
-   "duration": 197,
+   "duration": 188,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00455480",
    "first_seen": "2026-12-26T17:11:04+05:30",
@@ -5771,7 +5784,7 @@
    },
    "cutoff": "2026-12-30T23:35:00+05:30",
    "dimension": "2D",
-   "duration": 197,
+   "duration": 188,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00455480",
    "first_seen": "2026-12-26T17:11:04+05:30",
@@ -5902,5 +5915,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/INTO/94948/20261230"
   }
  },
- "_updated": "2026-12-28T13:31:38+05:30"
+ "_updated": "2026-12-28T13:41:21+05:30"
 }

@@ -1190,20 +1190,36 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-28T23:51:03+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.8,
+     "reopened_at": "2026-12-28T23:51:03+05:30",
      "sold_out_at": "2026-12-28T23:41:02+05:30",
      "soon_alerted": true,
-     "status": "0",
-     "status_changed_at": "2026-12-28T23:41:02+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-28T23:51:03+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-28T23:31:38+05:30",
+     "history": [
+      [
+       "2026-12-28T23:51:03+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-28T23:51:03+05:30"
     }
    },
    "cutoff": "2026-12-29T00:09:00+05:30",
@@ -2336,9 +2352,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-28T23:31:38+05:30",
+     "history": [
+      [
+       "2026-12-28T23:51:03+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-28T23:51:03+05:30"
     }
    },
    "cutoff": "2026-12-29T00:09:00+05:30",
@@ -3802,9 +3827,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-28T23:31:38+05:30",
+     "history": [
+      [
+       "2026-12-28T23:51:03+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-28T23:51:03+05:30"
     }
    },
    "cutoff": "2026-12-29T00:00:00+05:30",
@@ -11999,12 +12033,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-28T23:51:03+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 202.5,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-28T23:11:01+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-28T23:51:03+05:30"
     }
    },
    "cutoff": "2026-12-31T12:10:00+05:30",
@@ -13991,5 +14031,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-28T23:41:02+05:30"
+ "_updated": "2026-12-28T23:51:03+05:30"
 }

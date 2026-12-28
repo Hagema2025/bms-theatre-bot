@@ -1456,12 +1456,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-28T22:31:40+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.0,
+     "sold_out_at": "2026-12-28T22:31:40+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-28T19:51:11+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-28T22:31:40+05:30"
     }
    },
    "cutoff": "2026-12-29T00:25:00+05:30",
@@ -2314,6 +2321,37 @@
    "time": "12:30 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/TVHP/27831/20261229"
+  },
+  "27848": {
+   "censor": "UA13+",
+   "classes": {
+    "ELITE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-28T22:31:40+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-29T16:40:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-28T22:31:40+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 3",
+   "start": "2026-12-29T15:55:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "03:55 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/TVHP/27848/20261229"
   }
  },
  "20261230": {
@@ -3232,5 +3270,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/TVHP/27846/20261231"
   }
  },
- "_updated": "2026-12-28T22:21:06+05:30"
+ "_updated": "2026-12-28T22:31:40+05:30"
 }

@@ -585,14 +585,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-28T14:51:03+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 61.74,
      "reopened_at": "2026-12-28T14:21:08+05:30",
-     "sold_out_at": "2026-12-28T14:01:22+05:30",
+     "sold_out_at": "2026-12-28T14:51:03+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-28T14:21:08+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-28T14:51:03+05:30"
     }
    },
    "cutoff": "2026-12-28T16:00:00+05:30",
@@ -1070,14 +1076,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-28T14:51:03+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-28T14:41:03+05:30",
-     "sold_out_at": "2026-12-28T14:31:40+05:30",
+     "sold_out_at": "2026-12-28T14:51:03+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-28T14:41:03+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-28T14:51:03+05:30"
     }
    },
    "cutoff": "2026-12-28T16:10:00+05:30",
@@ -1850,14 +1862,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-28T14:51:03+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-28T14:41:03+05:30",
-     "sold_out_at": "2026-12-28T14:31:40+05:30",
+     "sold_out_at": "2026-12-28T14:51:03+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-28T14:41:03+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-28T14:51:03+05:30"
     }
    },
    "cutoff": "2026-12-28T17:25:00+05:30",
@@ -3422,7 +3440,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-29T15:35:00+05:30",
+   "cutoff": "2026-12-29T15:50:00+05:30",
    "dimension": "2D",
    "duration": 142,
    "end": "2027-01-04T00:30:00+05:30",
@@ -3433,15 +3451,20 @@
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
    "screen": "AUDI02",
-   "start": "2026-12-29T15:20:00+05:30",
+   "start": "2026-12-29T15:35:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "03:20 PM",
+   "time": "03:35 PM",
    "time_changes": [
     {
      "at": "2026-12-26T20:51:02+05:30",
      "new": "03:20 PM",
      "old": "03:15 PM"
+    },
+    {
+     "at": "2026-12-28T14:51:03+05:30",
+     "new": "03:35 PM",
+     "old": "03:20 PM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
@@ -4887,7 +4910,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-29T18:35:00+05:30",
+   "cutoff": "2026-12-29T18:50:00+05:30",
    "dimension": "2D",
    "duration": 142,
    "end": "2027-01-04T00:30:00+05:30",
@@ -4898,10 +4921,17 @@
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
    "screen": "AUDI02",
-   "start": "2026-12-29T18:20:00+05:30",
+   "start": "2026-12-29T18:35:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "06:20 PM",
+   "time": "06:35 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-28T14:51:03+05:30",
+     "new": "06:35 PM",
+     "old": "06:20 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18583/20261229"
   },
@@ -5001,6 +5031,42 @@
    "time": "09:30 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18594/20261229"
+  },
+  "18597": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-28T14:51:03+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-28T14:51:03+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-29T12:30:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-28T14:51:03+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI02",
+   "start": "2026-12-29T12:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18597/20261229"
   }
  },
  "20261230": {
@@ -6787,5 +6853,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18595/20261230"
   }
  },
- "_updated": "2026-12-28T14:41:03+05:30"
+ "_updated": "2026-12-28T14:51:03+05:30"
 }

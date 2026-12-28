@@ -306,7 +306,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-28T00:41:04+05:30"
     }
@@ -1685,14 +1685,14 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-27T00:41:01+05:30",
      "price": 101.74,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-27T00:41:01+05:30",
      "price": 250.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -2057,13 +2057,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-28T13:31:38+05:30",
+       "s",
+       "0",
+       "2"
       ]
      ],
      "price": 54.35,
+     "reopened_at": "2026-12-28T13:31:38+05:30",
      "sold_out_at": "2026-12-28T12:31:46+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-28T12:31:46+05:30"
+     "soon_alerted": true,
+     "status": "2",
+     "status_changed_at": "2026-12-28T13:31:38+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -4895,6 +4902,78 @@
    "time": "06:50 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/PVHR/48477/20261229"
+  },
+  "48478": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-28T13:31:38+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-28T13:31:38+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-29T09:35:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-28T13:31:38+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI 02",
+   "start": "2026-12-29T08:50:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "08:50 AM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/PVHR/48478/20261229"
+  },
+  "48480": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-28T13:31:38+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-28T13:31:38+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-29T09:35:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-28T13:31:38+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI 06",
+   "start": "2026-12-29T08:50:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "08:50 AM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/PVHR/48480/20261229"
   }
  },
  "20261230": {
@@ -6706,5 +6785,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/PVHR/48474/20261230"
   }
  },
- "_updated": "2026-12-28T13:21:19+05:30"
+ "_updated": "2026-12-28T13:31:38+05:30"
 }

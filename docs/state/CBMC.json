@@ -337,8 +337,9 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-27T20:31:37+05:30",
+   "restored_at": "2026-12-28T11:01:27+05:30",
    "screen": "AUDI06",
    "start": "2026-12-28T19:00:00+05:30",
    "subs": "",
@@ -2021,13 +2022,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2026-12-28T11:01:27+05:30",
+       "s",
+       "3",
+       "1"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-28T10:31:47+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-28T10:31:47+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-28T11:01:27+05:30"
     }
    },
    "cutoff": "2026-12-28T11:35:00+05:30",
@@ -2688,12 +2695,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-28T11:01:27+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-28T10:51:04+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-28T11:01:27+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -4445,9 +4458,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-27T11:51:01+05:30",
+     "history": [
+      [
+       "2026-12-28T11:01:27+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-28T11:01:27+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -6206,5 +6228,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18588/20261230"
   }
  },
- "_updated": "2026-12-28T10:51:04+05:30"
+ "_updated": "2026-12-28T11:01:27+05:30"
 }

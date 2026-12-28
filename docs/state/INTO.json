@@ -364,6 +364,8 @@
    "language": "Telugu",
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
+   "removed": true,
+   "removed_at": "2026-12-28T10:01:23+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-28T12:30:00+05:30",
    "subs": "ENG subs",
@@ -500,7 +502,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T11:31:30+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -739,12 +741,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-28T10:01:23+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-27T21:01:23+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-28T10:01:23+05:30"
     }
    },
    "cutoff": "2026-12-28T22:25:00+05:30",
@@ -5354,5 +5362,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/INTO/94940/20261230"
   }
  },
- "_updated": "2026-12-28T09:51:05+05:30"
+ "_updated": "2026-12-28T10:01:23+05:30"
 }

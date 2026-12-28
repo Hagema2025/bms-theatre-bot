@@ -2279,12 +2279,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-28T18:01:26+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-28T13:21:19+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-28T18:01:26+05:30"
     }
    },
    "cutoff": "2026-12-28T22:40:00+05:30",
@@ -2371,12 +2377,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-28T18:01:26+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-28T18:01:26+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-28T16:11:06+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-28T18:01:26+05:30"
     }
    },
    "cutoff": "2026-12-28T18:40:00+05:30",
@@ -2463,12 +2476,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-28T18:01:26+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-28T18:01:26+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-28T15:21:23+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-28T18:01:26+05:30"
     }
    },
    "cutoff": "2026-12-28T19:10:00+05:30",
@@ -2697,6 +2717,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-28T18:01:26+05:30",
    "screen": "SCREEN 16",
    "start": "2026-12-28T17:40:00+05:30",
    "subs": "",
@@ -3123,8 +3145,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
-   "removed": false,
-   "removed_at": "2026-12-28T10:31:47+05:30",
+   "removed": true,
+   "removed_at": "2026-12-28T18:01:26+05:30",
    "restored_at": "2026-12-28T10:41:06+05:30",
    "screen": "SCREEN 12",
    "start": "2026-12-28T17:35:00+05:30",
@@ -3336,12 +3358,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-28T18:01:26+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-28T18:01:26+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-28T16:41:06+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-28T18:01:26+05:30"
     }
    },
    "cutoff": "2026-12-28T18:20:00+05:30",
@@ -3522,7 +3551,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-28T17:11:01+05:30"
     }
@@ -4000,12 +4029,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-28T18:01:26+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-28T18:01:26+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-28T16:31:45+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-28T18:01:26+05:30"
     }
    },
    "cutoff": "2026-12-28T18:20:00+05:30",
@@ -12512,5 +12548,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-28T17:51:03+05:30"
+ "_updated": "2026-12-28T18:01:26+05:30"
 }

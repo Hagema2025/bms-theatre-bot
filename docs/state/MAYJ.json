@@ -2317,12 +2317,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-28T17:31:42+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-28T13:41:21+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-28T17:31:42+05:30"
     }
    },
    "cutoff": "2026-12-28T21:40:00+05:30",
@@ -3014,7 +3020,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-28T15:51:04+05:30"
     }
@@ -3819,6 +3825,13 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-28T17:31:42+05:30",
+   "rescheduled_to": {
+    "date": "20261230",
+    "session": "245574",
+    "time": "11:00 PM"
+   },
    "screen": "SCREEN 9",
    "start": "2026-12-28T17:10:00+05:30",
    "subs": "",
@@ -8121,6 +8134,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00439706-1796383342",
+   "removed": true,
+   "removed_at": "2026-12-28T17:31:42+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-30T22:30:00+05:30",
    "subs": "",
@@ -10651,6 +10666,42 @@
    "time": "11:35 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245573/20261230"
+  },
+  "245574": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-28T17:31:42+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-30T23:10:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-28T17:31:42+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "rescheduled_from": {
+    "date": "20261228",
+    "session": "245478",
+    "time": "05:10 PM"
+   },
+   "screen": "SCREEN 6",
+   "start": "2026-12-30T23:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "11:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245574/20261230"
   }
  },
  "20261231": {
@@ -12459,5 +12510,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-28T17:21:03+05:30"
+ "_updated": "2026-12-28T17:31:42+05:30"
 }

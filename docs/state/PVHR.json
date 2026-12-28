@@ -1177,14 +1177,14 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T16:01:23+05:30",
      "price": 94.35,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T16:01:23+05:30",
      "price": 223.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -2039,7 +2039,7 @@
       ]
      ],
      "price": 59.43,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-28T16:01:27+05:30"
     },
@@ -2047,7 +2047,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-27T00:41:01+05:30",
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -2282,9 +2282,18 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-27T00:41:01+05:30",
+     "history": [
+      [
+       "2026-12-28T16:41:06+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-28T16:41:06+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -5540,12 +5549,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-28T16:41:06+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-28T15:51:04+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-28T16:41:06+05:30"
     }
    },
    "cutoff": "2026-12-30T12:55:00+05:30",
@@ -7285,5 +7300,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/PVHR/48485/20261230"
   }
  },
- "_updated": "2026-12-28T16:31:45+05:30"
+ "_updated": "2026-12-28T16:41:06+05:30"
 }

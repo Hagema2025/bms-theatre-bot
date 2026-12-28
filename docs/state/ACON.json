@@ -900,6 +900,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526306-1796383638",
+   "removed": true,
+   "removed_at": "2026-12-28T18:11:06+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-28T23:05:00+05:30",
    "subs": "",
@@ -1155,14 +1157,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-28T18:11:06+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.0,
-     "reopened_at": "2026-12-28T16:31:45+05:30",
+     "reopened_at": "2026-12-28T18:11:06+05:30",
      "sold_out_at": "2026-12-28T17:01:24+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-28T17:01:24+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-28T18:11:06+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -1368,6 +1376,44 @@
    "time": "07:00 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49662/20261228"
+  },
+  "49665": {
+   "censor": "UA13+",
+   "classes": {
+    "DIAMOND": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-28T18:11:06+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PEARL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-28T18:11:06+05:30",
+     "price": 54.0,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-28T23:30:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-28T18:11:06+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 3",
+   "start": "2026-12-28T23:15:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "11:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49665/20261228"
   }
  },
  "20261229": {
@@ -1478,12 +1524,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-28T18:11:06+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-28T00:31:42+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-28T18:11:06+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -4045,5 +4097,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/ACON/49637/20261231"
   }
  },
- "_updated": "2026-12-28T18:01:26+05:30"
+ "_updated": "2026-12-28T18:11:06+05:30"
 }

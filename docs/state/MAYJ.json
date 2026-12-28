@@ -21,6 +21,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
+   "removed": true,
+   "removed_at": "2026-12-28T12:11:05+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-28T12:00:00+05:30",
    "subs": "ENG subs",
@@ -1678,6 +1680,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00508620-1796383944",
+   "removed": true,
+   "removed_at": "2026-12-28T12:11:05+05:30",
    "screen": "SCREEN 14",
    "start": "2026-12-28T11:50:00+05:30",
    "subs": "",
@@ -1808,8 +1812,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
-   "removed": false,
-   "removed_at": "2026-12-27T12:31:38+05:30",
+   "removed": true,
+   "removed_at": "2026-12-28T12:11:05+05:30",
    "restored_at": "2026-12-27T18:01:23+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-28T11:45:00+05:30",
@@ -2294,9 +2298,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-27T18:31:38+05:30",
+     "history": [
+      [
+       "2026-12-28T12:11:05+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-28T12:11:05+05:30"
     }
    },
    "cutoff": "2026-12-28T16:10:00+05:30",
@@ -2420,6 +2433,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-28T12:11:05+05:30",
    "screen": "SCREEN 10",
    "start": "2026-12-28T12:00:00+05:30",
    "subs": "",
@@ -3136,9 +3151,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-28T08:01:27+05:30",
+     "history": [
+      [
+       "2026-12-28T12:11:05+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-28T12:11:05+05:30"
     }
    },
    "cutoff": "2026-12-28T15:10:00+05:30",
@@ -3204,12 +3228,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-28T12:11:05+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-28T11:51:02+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-28T12:11:05+05:30"
     }
    },
    "cutoff": "2026-12-28T12:25:00+05:30",
@@ -3309,9 +3339,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-28T10:31:47+05:30",
+     "history": [
+      [
+       "2026-12-28T12:11:05+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-28T12:11:05+05:30"
     }
    },
    "cutoff": "2026-12-28T14:25:00+05:30",
@@ -8935,5 +8974,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/MAYJ/245152/20270103"
   }
  },
- "_updated": "2026-12-28T12:01:24+05:30"
+ "_updated": "2026-12-28T12:11:05+05:30"
 }

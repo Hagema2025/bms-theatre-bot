@@ -1221,14 +1221,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-28T14:31:40+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
      "reopened_at": "2026-12-28T13:41:21+05:30",
-     "sold_out_at": "2026-12-28T12:31:46+05:30",
+     "sold_out_at": "2026-12-28T14:31:40+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-28T13:41:21+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-28T14:31:40+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -2679,6 +2685,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
+   "removed": true,
+   "removed_at": "2026-12-28T14:31:40+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-29T10:20:00+05:30",
    "subs": "ENG subs",
@@ -3860,6 +3868,8 @@
    "language": "Tamil",
    "movie": "Moonwalk",
    "poster": "moonwalk-2026-et00482656-1768929181",
+   "removed": true,
+   "removed_at": "2026-12-28T14:31:40+05:30",
    "screen": "SCREEN 8",
    "start": "2026-12-29T09:15:00+05:30",
    "subs": "ENG subs",
@@ -4997,12 +5007,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-28T14:31:40+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 59.43,
+     "sold_out_at": "2026-12-28T14:31:40+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-28T13:11:03+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-28T14:31:40+05:30"
     }
    },
    "cutoff": "2026-12-30T13:25:00+05:30",
@@ -5526,6 +5543,8 @@
    "language": "Tamil",
    "movie": "Moonwalk",
    "poster": "moonwalk-2026-et00482656-1768929181",
+   "removed": true,
+   "removed_at": "2026-12-28T14:31:40+05:30",
    "screen": "SCREEN 8",
    "start": "2026-12-30T09:15:00+05:30",
    "subs": "ENG subs",
@@ -5960,5 +5979,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/INTO/94948/20261230"
   }
  },
- "_updated": "2026-12-28T14:21:08+05:30"
+ "_updated": "2026-12-28T14:31:40+05:30"
 }

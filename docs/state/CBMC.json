@@ -4527,9 +4527,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-25T14:51:02+05:30",
+     "history": [
+      [
+       "2026-12-29T18:11:06+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 61.74,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-29T18:11:06+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-29T18:11:06+05:30"
     }
    },
    "cutoff": "2026-12-29T19:15:00+05:30",
@@ -4912,6 +4922,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
+   "removed": true,
+   "removed_at": "2026-12-29T18:11:06+05:30",
    "screen": "AUDI05",
    "start": "2026-12-29T17:50:00+05:30",
    "subs": "",
@@ -5705,13 +5717,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-29T18:11:06+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-29T17:21:02+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-29T18:01:24+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-29T18:11:06+05:30"
     }
    },
    "cutoff": "2026-12-29T20:00:00+05:30",
@@ -6083,7 +6101,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T17:11:04+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -10209,5 +10227,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18648/20261231"
   }
  },
- "_updated": "2026-12-29T18:01:24+05:30"
+ "_updated": "2026-12-29T18:11:06+05:30"
 }

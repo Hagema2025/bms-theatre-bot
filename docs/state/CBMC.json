@@ -5401,13 +5401,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-29T17:11:04+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-29T16:21:11+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-29T17:01:24+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-29T17:11:04+05:30"
     }
    },
    "cutoff": "2026-12-29T17:30:00+05:30",
@@ -8889,6 +8895,13 @@
    "language": "Telugu",
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
+   "removed": true,
+   "removed_at": "2026-12-29T17:11:04+05:30",
+   "rescheduled_to": {
+    "date": "20261230",
+    "session": "18647",
+    "time": "10:45 PM"
+   },
    "screen": "AUDI08",
    "start": "2026-12-30T22:45:00+05:30",
    "subs": "",
@@ -9513,6 +9526,47 @@
    "time": "09:15 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18605/20261230"
+  },
+  "18647": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T17:11:04+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-29T17:11:04+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-30T23:00:00+05:30",
+   "dimension": "2D",
+   "duration": 160,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00519984",
+   "first_seen": "2026-12-29T17:11:04+05:30",
+   "genre": "Action,Drama",
+   "language": "Telugu",
+   "movie": "Dada",
+   "poster": "dada-et00519984-1790747776",
+   "rescheduled_from": {
+    "date": "20261230",
+    "session": "18580",
+    "time": "10:45 PM"
+   },
+   "screen": "AUDI08",
+   "start": "2026-12-30T22:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=xxscwO4JyFQ",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519984/CBMC/18647/20261230"
   }
  },
  "20261231": {
@@ -9753,5 +9807,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526622/CBMC/18611/20261231"
   }
  },
- "_updated": "2026-12-29T17:01:24+05:30"
+ "_updated": "2026-12-29T17:11:04+05:30"
 }

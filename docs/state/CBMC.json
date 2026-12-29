@@ -5699,13 +5699,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-29T18:01:24+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-29T17:21:02+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-29T17:51:03+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-29T18:01:24+05:30"
     }
    },
    "cutoff": "2026-12-29T20:00:00+05:30",
@@ -5911,14 +5917,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-29T18:01:24+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
      "reopened_at": "2026-12-29T17:41:02+05:30",
-     "sold_out_at": "2026-12-29T12:41:08+05:30",
+     "sold_out_at": "2026-12-29T18:01:24+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-29T17:41:02+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-29T18:01:24+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -6407,13 +6419,20 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-29T18:01:24+05:30",
+       "s",
+       "2",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-29T17:41:02+05:30",
+     "sold_out_at": "2026-12-29T18:01:24+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-29T17:51:03+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-29T18:01:24+05:30"
     }
    },
    "cutoff": "2026-12-29T18:50:00+05:30",
@@ -7087,9 +7106,18 @@
     "EXECUTIVE": {
      "first_seen_status": "2",
      "first_seen_time": "2026-12-29T17:31:36+05:30",
+     "history": [
+      [
+       "2026-12-29T18:01:24+05:30",
+       "s",
+       "2",
+       "1"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2"
+     "status": "1",
+     "status_changed_at": "2026-12-29T18:01:24+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -8896,13 +8924,19 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-29T18:01:24+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-29T13:41:02+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-29T17:51:03+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-29T18:01:24+05:30"
     }
    },
    "cutoff": "2026-12-30T10:55:00+05:30",
@@ -9414,13 +9448,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-29T18:01:24+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-29T13:41:02+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-29T17:21:02+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-29T18:01:24+05:30"
     }
    },
    "cutoff": "2026-12-30T09:25:00+05:30",
@@ -9992,9 +10032,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-29T17:31:36+05:30",
+     "history": [
+      [
+       "2026-12-29T18:01:24+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-29T18:01:24+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -10084,9 +10133,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-29T17:31:36+05:30",
+     "history": [
+      [
+       "2026-12-29T18:01:24+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-29T18:01:24+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -10151,5 +10209,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18648/20261231"
   }
  },
- "_updated": "2026-12-29T17:51:03+05:30"
+ "_updated": "2026-12-29T18:01:24+05:30"
 }

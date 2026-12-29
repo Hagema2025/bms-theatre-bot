@@ -2104,13 +2104,20 @@
        "s",
        "3",
        "1"
+      ],
+      [
+       "2026-12-29T20:21:04+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.0,
      "reopened_at": "2026-12-29T19:21:07+05:30",
+     "sold_out_at": "2026-12-29T20:21:04+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-29T19:41:10+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-29T20:21:04+05:30"
     }
    },
    "cutoff": "2026-12-29T23:00:00+05:30",
@@ -2521,6 +2528,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526306-1796383638",
+   "removed": true,
+   "removed_at": "2026-12-29T20:21:04+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-29T19:55:00+05:30",
    "subs": "",
@@ -3184,6 +3193,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-29T20:21:04+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-29T20:00:00+05:30",
    "subs": "",
@@ -5243,5 +5254,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/ACON/49637/20261231"
   }
  },
- "_updated": "2026-12-29T20:11:04+05:30"
+ "_updated": "2026-12-29T20:21:04+05:30"
 }

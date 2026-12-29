@@ -3232,7 +3232,7 @@
       ]
      ],
      "price": 183.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-29T10:51:15+05:30"
     },
@@ -3426,9 +3426,19 @@
     "PEARL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-29T18:41:06+05:30",
+     "history": [
+      [
+       "2026-12-29T21:21:05+05:30",
+       "s",
+       "0",
+       "2"
+      ]
+     ],
      "price": 54.0,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-29T21:21:05+05:30",
+     "soon_alerted": true,
+     "status": "2",
+     "status_changed_at": "2026-12-29T21:21:05+05:30"
     }
    },
    "cutoff": "2026-12-29T23:20:00+05:30",
@@ -4835,6 +4845,8 @@
    "language": "Malayalam",
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
+   "removed": true,
+   "removed_at": "2026-12-29T21:21:05+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-31T15:25:00+05:30",
    "subs": "",
@@ -4873,6 +4885,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
+   "removed": true,
+   "removed_at": "2026-12-29T21:21:05+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-31T19:00:00+05:30",
    "subs": "",
@@ -4880,16 +4894,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "07:00 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "PEARL": "2026-12-26T11:51:00+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-26T11:51:00+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/ACON/49627/20261231"
   },
@@ -5500,7 +5504,217 @@
    "time": "10:00 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49677/20261231"
+  },
+  "49678": {
+   "censor": "UA13+",
+   "classes": {
+    "DIAMOND": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T21:21:05+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PEARL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-29T21:21:05+05:30",
+     "price": 54.0,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-31T10:45:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-29T21:21:05+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 3",
+   "start": "2026-12-31T10:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:30 AM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49678/20261231"
+  },
+  "49679": {
+   "censor": "UA16+",
+   "classes": {
+    "DIAMOND": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T21:21:05+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PEARL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-29T21:21:05+05:30",
+     "price": 54.0,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-31T14:00:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-29T21:21:05+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 3",
+   "start": "2026-12-31T13:45:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "01:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/ACON/49679/20261231"
+  },
+  "49680": {
+   "censor": "UA16+",
+   "classes": {
+    "DIAMOND": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T21:21:05+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PEARL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-29T21:21:05+05:30",
+     "price": 54.0,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-31T16:55:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-29T21:21:05+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 3",
+   "start": "2026-12-31T16:40:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "04:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/ACON/49680/20261231"
+  },
+  "49681": {
+   "censor": "UA16+",
+   "classes": {
+    "DIAMOND": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T21:21:05+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PEARL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-29T21:21:05+05:30",
+     "price": 54.0,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-31T19:50:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-29T21:21:05+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 3",
+   "start": "2026-12-31T19:35:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "07:35 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "PEARL": "2026-12-29T21:21:05+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-29T21:21:05+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/ACON/49681/20261231"
+  },
+  "49682": {
+   "censor": "UA16+",
+   "classes": {
+    "DIAMOND": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T21:21:05+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PEARL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-29T21:21:05+05:30",
+     "price": 54.0,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-31T22:45:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-29T21:21:05+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 3",
+   "start": "2026-12-31T22:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "PEARL": "2026-12-29T21:21:05+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-29T21:21:05+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/ACON/49682/20261231"
   }
  },
- "_updated": "2026-12-29T21:11:02+05:30"
+ "_updated": "2026-12-29T21:21:05+05:30"
 }

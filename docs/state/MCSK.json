@@ -2843,7 +2843,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-30T13:45:00+05:30",
+   "cutoff": "2026-12-30T13:50:00+05:30",
    "dimension": "2D",
    "duration": 143,
    "end": "2027-01-04T00:30:00+05:30",
@@ -2854,10 +2854,17 @@
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
    "screen": "SCREEN 2",
-   "start": "2026-12-30T13:00:00+05:30",
+   "start": "2026-12-30T13:05:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "01:00 PM",
+   "time": "01:05 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-29T10:21:04+05:30",
+     "new": "01:05 PM",
+     "old": "01:00 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MCSK/17967/20261230"
   },
@@ -3610,7 +3617,43 @@
    "time": "10:45 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MCSK/17988/20261230"
+  },
+  "17994": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T10:21:04+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "SPECIAL": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T10:21:04+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-30T10:35:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-29T10:21:04+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 2",
+   "start": "2026-12-30T09:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:50 AM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MCSK/17994/20261230"
   }
  },
- "_updated": "2026-12-29T10:10:59+05:30"
+ "_updated": "2026-12-29T10:21:04+05:30"
 }

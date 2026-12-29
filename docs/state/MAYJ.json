@@ -4630,6 +4630,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
+   "removed": true,
+   "removed_at": "2026-12-29T15:31:41+05:30",
    "screen": "SCREEN 1",
    "start": "2026-12-29T20:00:00+05:30",
    "subs": "ENG subs",
@@ -5551,7 +5553,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-29T15:21:05+05:30"
     }
@@ -7349,9 +7351,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-28T16:41:06+05:30",
+     "history": [
+      [
+       "2026-12-29T15:31:41+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-29T15:31:41+05:30"
     }
    },
    "cutoff": "2026-12-29T23:10:00+05:30",
@@ -7724,12 +7735,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-29T15:31:41+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-29T11:51:03+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-29T15:31:41+05:30"
     }
    },
    "cutoff": "2026-12-29T18:50:00+05:30",
@@ -7828,6 +7845,13 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-29T15:31:41+05:30",
+   "rescheduled_to": {
+    "date": "20261229",
+    "session": "245638",
+    "time": "08:00 PM"
+   },
    "screen": "SCREEN 14",
    "start": "2026-12-29T15:10:00+05:30",
    "subs": "",
@@ -8579,6 +8603,40 @@
    "time": "02:15 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245629/20261229"
+  },
+  "245638": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T15:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-29T20:10:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-29T15:31:41+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "rescheduled_from": {
+    "date": "20261229",
+    "session": "245535",
+    "time": "03:10 PM"
+   },
+   "screen": "SCREEN 1",
+   "start": "2026-12-29T20:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "08:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245638/20261229"
   }
  },
  "20261230": {
@@ -9735,6 +9793,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-29T15:31:41+05:30",
    "screen": "SCREEN 9",
    "start": "2026-12-30T23:50:00+05:30",
    "subs": "",
@@ -15726,5 +15786,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245627/20270103"
   }
  },
- "_updated": "2026-12-29T15:21:05+05:30"
+ "_updated": "2026-12-29T15:31:41+05:30"
 }

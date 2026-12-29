@@ -7831,14 +7831,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-29T22:31:41+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 57.98,
      "reopened_at": "2026-12-29T22:21:07+05:30",
-     "sold_out_at": "2026-12-29T22:11:07+05:30",
+     "sold_out_at": "2026-12-29T22:31:41+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-29T22:21:07+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-29T22:31:41+05:30"
     }
    },
    "cutoff": "2026-12-29T23:10:00+05:30",
@@ -8749,6 +8755,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-29T22:31:41+05:30",
    "screen": "SCREEN 14",
    "start": "2026-12-29T22:15:00+05:30",
    "subs": "",
@@ -8771,12 +8779,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-29T22:31:41+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-29T20:51:23+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-29T22:31:41+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -8805,12 +8819,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-29T22:31:41+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 57.98,
+     "sold_out_at": "2026-12-29T22:31:41+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-29T22:21:07+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-29T22:31:41+05:30"
     }
    },
    "cutoff": "2026-12-30T00:09:00+05:30",
@@ -14693,12 +14714,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-29T22:31:41+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 202.5,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-29T22:11:07+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-29T22:31:41+05:30"
     }
    },
    "cutoff": "2026-12-31T12:10:00+05:30",
@@ -15707,6 +15734,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00439706-1796383342",
+   "removed": true,
+   "removed_at": "2026-12-29T22:31:41+05:30",
    "screen": "SCREEN 6",
    "start": "2026-12-31T12:00:00+05:30",
    "subs": "",
@@ -15875,6 +15904,37 @@
    "time": "10:30 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245637/20261231"
+  },
+  "245774": {
+   "censor": "U",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 114.54,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-31T11:10:00+05:30",
+   "dimension": "2D",
+   "duration": 152,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00039091",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Action,Crime,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Kabali",
+   "poster": "kabali-et00039091-1798544472",
+   "screen": "SCREEN 6",
+   "start": "2026-12-31T11:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "11:00 AM",
+   "trailer": "https://www.youtube.com/watch?v=9mdJV5-eias&feature=youtu.be",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00039091/MAYJ/245774/20261231"
   }
  },
  "20270101": {
@@ -16910,6 +16970,99 @@
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/MAYJ/245696/20270101"
   },
+  "245699": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T10:40:00+05:30",
+   "dimension": "2D",
+   "duration": 190,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00514534",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Action,Adventure,Fantasy",
+   "language": "Tamil",
+   "movie": "Avengers Endgame: Encore",
+   "poster": "avengers-endgame-encore-et00514534-1787913128",
+   "screen": "SCREEN 2",
+   "start": "2027-01-01T10:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:30 AM",
+   "trailer": "https://www.youtube.com/watch?v=L2NAh3CIdig",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00514534/MAYJ/245699/20270101"
+  },
+  "245700": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T17:30:00+05:30",
+   "dimension": "2D",
+   "duration": 190,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00514534",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Action,Adventure,Fantasy",
+   "language": "Tamil",
+   "movie": "Avengers Endgame: Encore",
+   "poster": "avengers-endgame-encore-et00514534-1787913128",
+   "screen": "SCREEN 2",
+   "start": "2027-01-01T17:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "05:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=L2NAh3CIdig",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00514534/MAYJ/245700/20270101"
+  },
+  "245701": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T20:50:00+05:30",
+   "dimension": "2D",
+   "duration": 190,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00514534",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Action,Adventure,Fantasy",
+   "language": "Tamil",
+   "movie": "Avengers Endgame: Encore",
+   "poster": "avengers-endgame-encore-et00514534-1787913128",
+   "screen": "SCREEN 2",
+   "start": "2027-01-01T20:40:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "08:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=L2NAh3CIdig",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00514534/MAYJ/245701/20270101"
+  },
   "245708": {
    "censor": "UA13+",
    "classes": {
@@ -17158,6 +17311,47 @@
    "trailer": "https://www.youtube.com/watch?v=mWKeMeVmddg",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00515083/MAYJ/245727/20270101"
   },
+  "245732": {
+   "censor": "U",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 114.54,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T14:00:00+05:30",
+   "dimension": "2D",
+   "duration": 169,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00046078",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Action,Romantic",
+   "language": "Tamil",
+   "movie": "Bairavaa",
+   "poster": "bairavaa-et00046078-11-11-2020-05-26-32",
+   "screen": "SCREEN 6",
+   "start": "2027-01-01T13:50:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "01:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "FIRST CLASS": "2026-12-29T22:31:41+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-29T22:31:41+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=bhTN4PDm6fc",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00046078/MAYJ/245732/20270101"
+  },
   "245735": {
    "censor": "U",
    "classes": {
@@ -17198,6 +17392,47 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=9mdJV5-eias&feature=youtu.be",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00039091/MAYJ/245735/20270101"
+  },
+  "245738": {
+   "censor": "",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 114.54,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T17:30:00+05:30",
+   "dimension": "2D",
+   "duration": 0,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526770",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Drama",
+   "language": "Tamil",
+   "movie": "Citizen",
+   "poster": "citizen-et00526770-1798546409",
+   "screen": "SCREEN 6",
+   "start": "2027-01-01T17:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "05:20 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "FIRST CLASS": "2026-12-29T22:31:41+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-29T22:31:41+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526770/MAYJ/245738/20270101"
   },
   "245741": {
    "censor": "UA16+",
@@ -17292,6 +17527,68 @@
    "trailer": "https://www.youtube.com/watch?v=c1YVm3jHwGI",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/MAYJ/245747/20270101"
   },
+  "245750": {
+   "censor": "",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T11:00:00+05:30",
+   "dimension": "2D",
+   "duration": 0,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00507074",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Drama",
+   "language": "Tamil",
+   "movie": "Arjunan Per Paththu",
+   "poster": "arjunan-per-paththu-et00507074-1798445222",
+   "screen": "SCREEN 11",
+   "start": "2027-01-01T10:50:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:50 AM",
+   "trailer": "https://youtu.be/eeMlnZ0P8oY?si=JzuooolgoqoYJUe7",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00507074/MAYJ/245750/20270101"
+  },
+  "245751": {
+   "censor": "",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T17:30:00+05:30",
+   "dimension": "2D",
+   "duration": 0,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00507074",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Drama",
+   "language": "Tamil",
+   "movie": "Arjunan Per Paththu",
+   "poster": "arjunan-per-paththu-et00507074-1798445222",
+   "screen": "SCREEN 11",
+   "start": "2027-01-01T17:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "05:20 PM",
+   "trailer": "https://youtu.be/eeMlnZ0P8oY?si=JzuooolgoqoYJUe7",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00507074/MAYJ/245751/20270101"
+  },
   "245756": {
    "censor": "UA16+",
    "classes": {
@@ -17384,6 +17681,99 @@
    "time": "10:30 AM",
    "trailer": "https://www.youtube.com/watch?v=BLrV7Pa0ZU8",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526749/MAYJ/245762/20270101"
+  },
+  "245765": {
+   "censor": "",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 202.5,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T14:00:00+05:30",
+   "dimension": "2D",
+   "duration": 0,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526745",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Action,Devotional,Drama",
+   "language": "Telugu",
+   "movie": "Veera Manikanta",
+   "poster": "veera-manikanta-et00526745-1798113565",
+   "screen": "SCREEN 15",
+   "start": "2027-01-01T13:50:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "01:50 PM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526745/MAYJ/245765/20270101"
+  },
+  "245768": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T11:05:00+05:30",
+   "dimension": "2D",
+   "duration": 116,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00522343",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Crime,Supernatural,Thriller",
+   "language": "Tamil",
+   "movie": "Vidiyum Kaathiru",
+   "poster": "vidiyum-kaathiru-et00522343-1791958134",
+   "screen": "SCREEN 16",
+   "start": "2027-01-01T10:55:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:55 AM",
+   "trailer": "https://www.youtube.com/watch?v=xQAV0x4WNEY",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522343/MAYJ/245768/20270101"
+  },
+  "245771": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T14:25:00+05:30",
+   "dimension": "2D",
+   "duration": 117,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526772",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Drama",
+   "language": "Tamil",
+   "movie": "Marriage Story",
+   "poster": "marriage-story-et00526772-1798533588",
+   "screen": "SCREEN 16",
+   "start": "2027-01-01T14:15:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "02:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=CKTC-YRqlFc",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526772/MAYJ/245771/20270101"
   }
  },
  "20270102": {
@@ -18417,6 +18807,99 @@
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/MAYJ/245697/20270102"
   },
+  "245702": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T10:40:00+05:30",
+   "dimension": "2D",
+   "duration": 190,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00514534",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Action,Adventure,Fantasy",
+   "language": "Tamil",
+   "movie": "Avengers Endgame: Encore",
+   "poster": "avengers-endgame-encore-et00514534-1787913128",
+   "screen": "SCREEN 2",
+   "start": "2027-01-02T10:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:30 AM",
+   "trailer": "https://www.youtube.com/watch?v=L2NAh3CIdig",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00514534/MAYJ/245702/20270102"
+  },
+  "245703": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T17:30:00+05:30",
+   "dimension": "2D",
+   "duration": 190,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00514534",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Action,Adventure,Fantasy",
+   "language": "Tamil",
+   "movie": "Avengers Endgame: Encore",
+   "poster": "avengers-endgame-encore-et00514534-1787913128",
+   "screen": "SCREEN 2",
+   "start": "2027-01-02T17:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "05:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=L2NAh3CIdig",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00514534/MAYJ/245703/20270102"
+  },
+  "245704": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T20:50:00+05:30",
+   "dimension": "2D",
+   "duration": 190,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00514534",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Action,Adventure,Fantasy",
+   "language": "Tamil",
+   "movie": "Avengers Endgame: Encore",
+   "poster": "avengers-endgame-encore-et00514534-1787913128",
+   "screen": "SCREEN 2",
+   "start": "2027-01-02T20:40:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "08:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=L2NAh3CIdig",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00514534/MAYJ/245704/20270102"
+  },
   "245709": {
    "censor": "UA13+",
    "classes": {
@@ -18665,6 +19148,47 @@
    "trailer": "https://www.youtube.com/watch?v=mWKeMeVmddg",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00515083/MAYJ/245729/20270102"
   },
+  "245733": {
+   "censor": "U",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 114.54,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T14:00:00+05:30",
+   "dimension": "2D",
+   "duration": 169,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00046078",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Action,Romantic",
+   "language": "Tamil",
+   "movie": "Bairavaa",
+   "poster": "bairavaa-et00046078-11-11-2020-05-26-32",
+   "screen": "SCREEN 6",
+   "start": "2027-01-02T13:50:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "01:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "FIRST CLASS": "2026-12-29T22:31:41+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-29T22:31:41+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=bhTN4PDm6fc",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00046078/MAYJ/245733/20270102"
+  },
   "245736": {
    "censor": "U",
    "classes": {
@@ -18705,6 +19229,47 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=9mdJV5-eias&feature=youtu.be",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00039091/MAYJ/245736/20270102"
+  },
+  "245739": {
+   "censor": "",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 114.54,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T17:30:00+05:30",
+   "dimension": "2D",
+   "duration": 0,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526770",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Drama",
+   "language": "Tamil",
+   "movie": "Citizen",
+   "poster": "citizen-et00526770-1798546409",
+   "screen": "SCREEN 6",
+   "start": "2027-01-02T17:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "05:20 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "FIRST CLASS": "2026-12-29T22:31:41+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-29T22:31:41+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526770/MAYJ/245739/20270102"
   },
   "245742": {
    "censor": "UA16+",
@@ -18799,6 +19364,68 @@
    "trailer": "https://www.youtube.com/watch?v=c1YVm3jHwGI",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/MAYJ/245748/20270102"
   },
+  "245752": {
+   "censor": "",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T11:00:00+05:30",
+   "dimension": "2D",
+   "duration": 0,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00507074",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Drama",
+   "language": "Tamil",
+   "movie": "Arjunan Per Paththu",
+   "poster": "arjunan-per-paththu-et00507074-1798445222",
+   "screen": "SCREEN 11",
+   "start": "2027-01-02T10:50:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:50 AM",
+   "trailer": "https://youtu.be/eeMlnZ0P8oY?si=JzuooolgoqoYJUe7",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00507074/MAYJ/245752/20270102"
+  },
+  "245753": {
+   "censor": "",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T17:30:00+05:30",
+   "dimension": "2D",
+   "duration": 0,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00507074",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Drama",
+   "language": "Tamil",
+   "movie": "Arjunan Per Paththu",
+   "poster": "arjunan-per-paththu-et00507074-1798445222",
+   "screen": "SCREEN 11",
+   "start": "2027-01-02T17:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "05:20 PM",
+   "trailer": "https://youtu.be/eeMlnZ0P8oY?si=JzuooolgoqoYJUe7",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00507074/MAYJ/245753/20270102"
+  },
   "245757": {
    "censor": "UA16+",
    "classes": {
@@ -18891,6 +19518,99 @@
    "time": "10:30 AM",
    "trailer": "https://www.youtube.com/watch?v=BLrV7Pa0ZU8",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526749/MAYJ/245763/20270102"
+  },
+  "245766": {
+   "censor": "",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 202.5,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T14:00:00+05:30",
+   "dimension": "2D",
+   "duration": 0,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526745",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Action,Devotional,Drama",
+   "language": "Telugu",
+   "movie": "Veera Manikanta",
+   "poster": "veera-manikanta-et00526745-1798113565",
+   "screen": "SCREEN 15",
+   "start": "2027-01-02T13:50:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "01:50 PM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526745/MAYJ/245766/20270102"
+  },
+  "245769": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T11:05:00+05:30",
+   "dimension": "2D",
+   "duration": 116,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00522343",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Crime,Supernatural,Thriller",
+   "language": "Tamil",
+   "movie": "Vidiyum Kaathiru",
+   "poster": "vidiyum-kaathiru-et00522343-1791958134",
+   "screen": "SCREEN 16",
+   "start": "2027-01-02T10:55:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:55 AM",
+   "trailer": "https://www.youtube.com/watch?v=xQAV0x4WNEY",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522343/MAYJ/245769/20270102"
+  },
+  "245772": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T14:25:00+05:30",
+   "dimension": "2D",
+   "duration": 117,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526772",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Drama",
+   "language": "Tamil",
+   "movie": "Marriage Story",
+   "poster": "marriage-story-et00526772-1798533588",
+   "screen": "SCREEN 16",
+   "start": "2027-01-02T14:15:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "02:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=CKTC-YRqlFc",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526772/MAYJ/245772/20270102"
   }
  },
  "20270103": {
@@ -19917,6 +20637,99 @@
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00439706/MAYJ/245698/20270103"
   },
+  "245705": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T10:40:00+05:30",
+   "dimension": "2D",
+   "duration": 190,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00514534",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Action,Adventure,Fantasy",
+   "language": "Tamil",
+   "movie": "Avengers Endgame: Encore",
+   "poster": "avengers-endgame-encore-et00514534-1787913128",
+   "screen": "SCREEN 2",
+   "start": "2027-01-03T10:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:30 AM",
+   "trailer": "https://www.youtube.com/watch?v=L2NAh3CIdig",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00514534/MAYJ/245705/20270103"
+  },
+  "245706": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T17:30:00+05:30",
+   "dimension": "2D",
+   "duration": 190,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00514534",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Action,Adventure,Fantasy",
+   "language": "Tamil",
+   "movie": "Avengers Endgame: Encore",
+   "poster": "avengers-endgame-encore-et00514534-1787913128",
+   "screen": "SCREEN 2",
+   "start": "2027-01-03T17:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "05:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=L2NAh3CIdig",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00514534/MAYJ/245706/20270103"
+  },
+  "245707": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T20:50:00+05:30",
+   "dimension": "2D",
+   "duration": 190,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00514534",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Action,Adventure,Fantasy",
+   "language": "Tamil",
+   "movie": "Avengers Endgame: Encore",
+   "poster": "avengers-endgame-encore-et00514534-1787913128",
+   "screen": "SCREEN 2",
+   "start": "2027-01-03T20:40:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "08:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=L2NAh3CIdig",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00514534/MAYJ/245707/20270103"
+  },
   "245710": {
    "censor": "UA13+",
    "classes": {
@@ -20165,6 +20978,47 @@
    "trailer": "https://www.youtube.com/watch?v=mWKeMeVmddg",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00515083/MAYJ/245731/20270103"
   },
+  "245734": {
+   "censor": "U",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 114.54,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T14:00:00+05:30",
+   "dimension": "2D",
+   "duration": 169,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00046078",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Action,Romantic",
+   "language": "Tamil",
+   "movie": "Bairavaa",
+   "poster": "bairavaa-et00046078-11-11-2020-05-26-32",
+   "screen": "SCREEN 6",
+   "start": "2027-01-03T13:50:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "01:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "FIRST CLASS": "2026-12-29T22:31:41+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-29T22:31:41+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=bhTN4PDm6fc",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00046078/MAYJ/245734/20270103"
+  },
   "245737": {
    "censor": "U",
    "classes": {
@@ -20205,6 +21059,47 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=9mdJV5-eias&feature=youtu.be",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00039091/MAYJ/245737/20270103"
+  },
+  "245740": {
+   "censor": "",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 114.54,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T17:30:00+05:30",
+   "dimension": "2D",
+   "duration": 0,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526770",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Drama",
+   "language": "Tamil",
+   "movie": "Citizen",
+   "poster": "citizen-et00526770-1798546409",
+   "screen": "SCREEN 6",
+   "start": "2027-01-03T17:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "05:20 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "FIRST CLASS": "2026-12-29T22:31:41+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-29T22:31:41+05:30"
+    }
+   ],
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526770/MAYJ/245740/20270103"
   },
   "245743": {
    "censor": "UA16+",
@@ -20299,6 +21194,68 @@
    "trailer": "https://www.youtube.com/watch?v=c1YVm3jHwGI",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/MAYJ/245749/20270103"
   },
+  "245754": {
+   "censor": "",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T11:00:00+05:30",
+   "dimension": "2D",
+   "duration": 0,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00507074",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Drama",
+   "language": "Tamil",
+   "movie": "Arjunan Per Paththu",
+   "poster": "arjunan-per-paththu-et00507074-1798445222",
+   "screen": "SCREEN 11",
+   "start": "2027-01-03T10:50:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:50 AM",
+   "trailer": "https://youtu.be/eeMlnZ0P8oY?si=JzuooolgoqoYJUe7",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00507074/MAYJ/245754/20270103"
+  },
+  "245755": {
+   "censor": "",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T17:30:00+05:30",
+   "dimension": "2D",
+   "duration": 0,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00507074",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Drama",
+   "language": "Tamil",
+   "movie": "Arjunan Per Paththu",
+   "poster": "arjunan-per-paththu-et00507074-1798445222",
+   "screen": "SCREEN 11",
+   "start": "2027-01-03T17:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "05:20 PM",
+   "trailer": "https://youtu.be/eeMlnZ0P8oY?si=JzuooolgoqoYJUe7",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00507074/MAYJ/245755/20270103"
+  },
   "245758": {
    "censor": "UA16+",
    "classes": {
@@ -20391,7 +21348,100 @@
    "time": "10:30 AM",
    "trailer": "https://www.youtube.com/watch?v=BLrV7Pa0ZU8",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526749/MAYJ/245764/20270103"
+  },
+  "245767": {
+   "censor": "",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 202.5,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T14:00:00+05:30",
+   "dimension": "2D",
+   "duration": 0,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526745",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Action,Devotional,Drama",
+   "language": "Telugu",
+   "movie": "Veera Manikanta",
+   "poster": "veera-manikanta-et00526745-1798113565",
+   "screen": "SCREEN 15",
+   "start": "2027-01-03T13:50:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "01:50 PM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526745/MAYJ/245767/20270103"
+  },
+  "245770": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T11:05:00+05:30",
+   "dimension": "2D",
+   "duration": 116,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00522343",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Crime,Supernatural,Thriller",
+   "language": "Tamil",
+   "movie": "Vidiyum Kaathiru",
+   "poster": "vidiyum-kaathiru-et00522343-1791958134",
+   "screen": "SCREEN 16",
+   "start": "2027-01-03T10:55:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:55 AM",
+   "trailer": "https://www.youtube.com/watch?v=xQAV0x4WNEY",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522343/MAYJ/245770/20270103"
+  },
+  "245773": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T22:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T14:25:00+05:30",
+   "dimension": "2D",
+   "duration": 117,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526772",
+   "first_seen": "2026-12-29T22:31:41+05:30",
+   "genre": "Drama",
+   "language": "Tamil",
+   "movie": "Marriage Story",
+   "poster": "marriage-story-et00526772-1798533588",
+   "screen": "SCREEN 16",
+   "start": "2027-01-03T14:15:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "02:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=CKTC-YRqlFc",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526772/MAYJ/245773/20270103"
   }
  },
- "_updated": "2026-12-29T22:21:07+05:30"
+ "_updated": "2026-12-29T22:31:41+05:30"
 }

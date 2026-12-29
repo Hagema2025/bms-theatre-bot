@@ -5114,7 +5114,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-29T11:31:33+05:30"
     }
@@ -6922,6 +6922,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-29T14:41:05+05:30",
    "screen": "SCREEN 7",
    "start": "2026-12-29T14:20:00+05:30",
    "subs": "",
@@ -7429,9 +7431,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-28T16:41:06+05:30",
+     "history": [
+      [
+       "2026-12-29T14:41:05+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-29T14:41:05+05:30"
     }
    },
    "cutoff": "2026-12-29T22:10:00+05:30",
@@ -7625,12 +7636,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-29T14:41:05+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-29T12:31:59+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-29T14:41:05+05:30"
     }
    },
    "cutoff": "2026-12-29T15:30:00+05:30",
@@ -8416,12 +8433,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-29T14:41:05+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-29T13:31:40+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-29T14:41:05+05:30"
     }
    },
    "cutoff": "2026-12-29T16:10:00+05:30",
@@ -8480,6 +8503,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-29T14:41:05+05:30",
    "screen": "SCREEN 11",
    "start": "2026-12-29T14:15:00+05:30",
    "subs": "",
@@ -15506,5 +15531,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245627/20270103"
   }
  },
- "_updated": "2026-12-29T14:31:38+05:30"
+ "_updated": "2026-12-29T14:41:05+05:30"
 }

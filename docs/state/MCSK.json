@@ -2189,6 +2189,8 @@
    "language": "Tamil",
    "movie": "Thagappan",
    "poster": "thagappan-et00523871-1797940008",
+   "removed": true,
+   "removed_at": "2026-12-29T15:01:24+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-29T22:30:00+05:30",
    "subs": "",
@@ -2875,6 +2877,42 @@
    "time": "09:50 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MCSK/17993/20261229"
+  },
+  "17995": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T15:01:24+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "SPECIAL": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T15:01:24+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-29T23:15:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-29T15:01:24+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 3",
+   "start": "2026-12-29T22:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MCSK/17995/20261229"
   }
  },
  "20261230": {
@@ -3858,9 +3896,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-29T10:21:04+05:30",
+     "history": [
+      [
+       "2026-12-29T15:01:24+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-29T15:01:24+05:30"
     },
     "SPECIAL": {
      "first_seen_status": "3",
@@ -3924,5 +3971,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MCSK/17994/20261230"
   }
  },
- "_updated": "2026-12-29T14:51:04+05:30"
+ "_updated": "2026-12-29T15:01:24+05:30"
 }

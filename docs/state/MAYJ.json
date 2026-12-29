@@ -5362,7 +5362,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T14:11:02+05:30",
      "price": 211.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -5761,9 +5761,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T14:21:01+05:30",
+     "history": [
+      [
+       "2026-12-29T20:31:43+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-29T20:31:43+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -8108,12 +8117,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-29T20:31:43+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 57.98,
+     "sold_out_at": "2026-12-29T20:31:43+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-29T17:01:24+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-29T20:31:43+05:30"
     }
    },
    "cutoff": "2026-12-29T23:25:00+05:30",
@@ -9552,9 +9568,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-29T19:51:28+05:30",
+     "history": [
+      [
+       "2026-12-29T20:31:43+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-29T20:31:43+05:30"
     }
    },
    "cutoff": "2026-12-30T00:09:00+05:30",
@@ -16366,6 +16391,161 @@
    "time": "11:50 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245670/20270101"
+  },
+  "245681": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T20:31:43+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T10:50:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-29T20:31:43+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 12",
+   "start": "2027-01-01T10:40:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:40 AM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/245681/20270101"
+  },
+  "245682": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T20:31:43+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T14:10:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-29T20:31:43+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 12",
+   "start": "2027-01-01T14:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "02:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/245682/20270101"
+  },
+  "245683": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T20:31:43+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T17:30:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-29T20:31:43+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 12",
+   "start": "2027-01-01T17:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "05:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/245683/20270101"
+  },
+  "245684": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T20:31:43+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T20:50:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-29T20:31:43+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 12",
+   "start": "2027-01-01T20:40:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "08:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/245684/20270101"
+  },
+  "245685": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T20:31:43+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T00:05:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-29T20:31:43+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 12",
+   "start": "2027-01-01T23:55:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "11:55 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/245685/20270101"
   }
  },
  "20270102": {
@@ -17205,6 +17385,161 @@
    "time": "11:50 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245675/20270102"
+  },
+  "245686": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T20:31:43+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T10:50:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-29T20:31:43+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 12",
+   "start": "2027-01-02T10:40:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:40 AM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/245686/20270102"
+  },
+  "245687": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T20:31:43+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T14:10:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-29T20:31:43+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 12",
+   "start": "2027-01-02T14:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "02:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/245687/20270102"
+  },
+  "245688": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T20:31:43+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T17:30:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-29T20:31:43+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 12",
+   "start": "2027-01-02T17:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "05:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/245688/20270102"
+  },
+  "245689": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T20:31:43+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T20:50:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-29T20:31:43+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 12",
+   "start": "2027-01-02T20:40:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "08:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/245689/20270102"
+  },
+  "245690": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T20:31:43+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T00:05:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-29T20:31:43+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 12",
+   "start": "2027-01-02T23:55:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "11:55 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/245690/20270102"
   }
  },
  "20270103": {
@@ -18044,7 +18379,162 @@
    "time": "11:50 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245680/20270103"
+  },
+  "245691": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T20:31:43+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T10:50:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-29T20:31:43+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 12",
+   "start": "2027-01-03T10:40:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:40 AM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/245691/20270103"
+  },
+  "245692": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T20:31:43+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T14:10:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-29T20:31:43+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 12",
+   "start": "2027-01-03T14:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "02:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/245692/20270103"
+  },
+  "245693": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T20:31:43+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T17:30:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-29T20:31:43+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 12",
+   "start": "2027-01-03T17:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "05:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/245693/20270103"
+  },
+  "245694": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T20:31:43+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T20:50:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-29T20:31:43+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 12",
+   "start": "2027-01-03T20:40:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "08:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/245694/20270103"
+  },
+  "245695": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-29T20:31:43+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T00:05:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2026-12-29T20:31:43+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 12",
+   "start": "2027-01-03T23:55:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "11:55 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/MAYJ/245695/20270103"
   }
  },
- "_updated": "2026-12-29T20:21:04+05:30"
+ "_updated": "2026-12-29T20:31:43+05:30"
 }

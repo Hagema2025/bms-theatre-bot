@@ -4930,13 +4930,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-30T16:31:44+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.0,
+     "reopened_at": "2026-12-30T16:31:44+05:30",
      "sold_out_at": "2026-12-30T15:51:03+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-30T15:51:03+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-30T16:31:44+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -7546,6 +7553,54 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/ACON/49716/20270101"
+  },
+  "49771": {
+   "censor": "UA16+",
+   "classes": {
+    "DIAMOND 3D": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T16:31:44+05:30",
+     "price": 213.0,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PEARL 3D": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-30T16:31:44+05:30",
+     "price": 84.0,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-01T11:15:00+05:30",
+   "dimension": "3D",
+   "duration": 121,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526708",
+   "first_seen": "2026-12-30T16:31:44+05:30",
+   "genre": "Action,Adventure,Comedy,Fantasy",
+   "language": "Tamil",
+   "movie": "Jumanji: Open World",
+   "poster": "jumanji-open-world-et00526708-1797671873",
+   "screen": "SCREEN 2",
+   "start": "2027-01-01T11:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "11:00 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "PEARL 3D": "2026-12-30T16:31:44+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-30T16:31:44+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/ACON/49771/20270101"
   }
  },
  "20270102": {
@@ -9780,5 +9835,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49767/20270107"
   }
  },
- "_updated": "2026-12-30T16:21:00+05:30"
+ "_updated": "2026-12-30T16:31:44+05:30"
 }

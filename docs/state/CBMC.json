@@ -9238,7 +9238,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-25T14:51:02+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -10992,12 +10992,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-30T14:41:05+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 260.98,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-30T08:11:14+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-30T14:41:05+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -11119,12 +11125,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-30T14:41:05+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 260.98,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-30T14:21:03+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-30T14:41:05+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -13211,6 +13223,42 @@
    "time": "09:20 AM",
    "trailer": "https://www.youtube.com/watch?v=9mdJV5-eias&feature=youtu.be",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00039091/CBMC/18767/20261231"
+  },
+  "18780": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T14:41:05+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-30T14:41:05+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-31T08:20:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-30T14:41:05+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI02",
+   "start": "2026-12-31T08:05:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "08:05 AM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18780/20261231"
   }
  },
  "20270101": {
@@ -15768,9 +15816,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T12:41:26+05:30",
+     "history": [
+      [
+       "2026-12-30T14:41:05+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-30T14:41:05+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -17776,5 +17833,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526749/CBMC/18776/20270103"
   }
  },
- "_updated": "2026-12-30T14:31:38+05:30"
+ "_updated": "2026-12-30T14:41:05+05:30"
 }

@@ -11072,6 +11072,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-30T17:51:16+05:30",
    "screen": "SCREEN 8",
    "start": "2026-12-30T17:30:00+05:30",
    "subs": "",
@@ -13676,7 +13678,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-30T17:41:02+05:30"
     },
@@ -13684,7 +13686,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T17:11:10+05:30",
      "price": 57.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -13714,9 +13716,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-28T17:11:01+05:30",
+     "history": [
+      [
+       "2026-12-30T17:51:16+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-30T17:51:16+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -18368,6 +18379,47 @@
    "time": "11:30 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245866/20261231"
+  },
+  "245867": {
+   "censor": "U",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T17:51:16+05:30",
+     "price": 114.54,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-31T22:40:00+05:30",
+   "dimension": "2D",
+   "duration": 152,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00039091",
+   "first_seen": "2026-12-30T17:51:16+05:30",
+   "genre": "Action,Crime,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Kabali",
+   "poster": "kabali-et00039091-1798544472",
+   "screen": "SCREEN 6",
+   "start": "2026-12-31T22:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "FIRST CLASS": "2026-12-30T17:51:16+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-30T17:51:16+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=9mdJV5-eias&feature=youtu.be",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00039091/MAYJ/245867/20261231"
   }
  },
  "20270101": {
@@ -20828,6 +20880,37 @@
    "time": "09:45 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245864/20270101"
+  },
+  "245868": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T17:51:16+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T17:50:00+05:30",
+   "dimension": "2D",
+   "duration": 148,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526688",
+   "first_seen": "2026-12-30T17:51:16+05:30",
+   "genre": "Action,Comedy,Fantasy",
+   "language": "Tamil",
+   "movie": "Navoria",
+   "poster": "navoria-et00526688-1797433421",
+   "screen": "SCREEN 16",
+   "start": "2027-01-01T17:40:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "05:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=IMMVeOImVk0",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526688/MAYJ/245868/20270101"
   }
  },
  "20270102": {
@@ -23256,6 +23339,37 @@
    "time": "09:45 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245865/20270102"
+  },
+  "245869": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T17:51:16+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T17:50:00+05:30",
+   "dimension": "2D",
+   "duration": 148,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526688",
+   "first_seen": "2026-12-30T17:51:16+05:30",
+   "genre": "Action,Comedy,Fantasy",
+   "language": "Tamil",
+   "movie": "Navoria",
+   "poster": "navoria-et00526688-1797433421",
+   "screen": "SCREEN 16",
+   "start": "2027-01-02T17:40:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "05:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=IMMVeOImVk0",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526688/MAYJ/245869/20270102"
   }
  },
  "20270103": {
@@ -25646,7 +25760,38 @@
    "time": "11:40 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245860/20270103"
+  },
+  "245870": {
+   "censor": "UA16+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T17:51:16+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T17:50:00+05:30",
+   "dimension": "2D",
+   "duration": 148,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526688",
+   "first_seen": "2026-12-30T17:51:16+05:30",
+   "genre": "Action,Comedy,Fantasy",
+   "language": "Tamil",
+   "movie": "Navoria",
+   "poster": "navoria-et00526688-1797433421",
+   "screen": "SCREEN 16",
+   "start": "2027-01-03T17:40:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "05:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=IMMVeOImVk0",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526688/MAYJ/245870/20270103"
   }
  },
- "_updated": "2026-12-30T17:41:02+05:30"
+ "_updated": "2026-12-30T17:51:16+05:30"
 }

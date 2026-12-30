@@ -7163,13 +7163,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-30T18:31:38+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
+     "reopened_at": "2026-12-30T18:31:38+05:30",
      "sold_out_at": "2026-12-28T13:11:03+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-28T13:11:03+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-30T18:31:38+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -13119,12 +13126,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-30T18:31:38+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-30T18:21:05+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-30T18:31:38+05:30"
     }
    },
    "cutoff": "2027-01-01T13:35:00+05:30",
@@ -13400,21 +13413,13 @@
    "language": "English",
    "movie": "Jumanji: Open World",
    "poster": "jumanji-open-world-et00493813-1796886347",
+   "removed": true,
+   "removed_at": "2026-12-30T18:31:38+05:30",
    "screen": "AUDI 04",
    "start": "2027-01-01T15:45:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "03:45 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "CLASSIC": "2026-12-30T18:21:05+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-30T18:21:05+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00493813/PVHR/48568/20270101"
   },
@@ -13446,21 +13451,13 @@
    "language": "English",
    "movie": "Jumanji: Open World",
    "poster": "jumanji-open-world-et00493813-1796886347",
+   "removed": true,
+   "removed_at": "2026-12-30T18:31:38+05:30",
    "screen": "AUDI 04",
    "start": "2027-01-01T21:55:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "09:55 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "CLASSIC": "2026-12-30T18:21:05+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-30T18:21:05+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00493813/PVHR/48569/20270101"
   },
@@ -14577,6 +14574,144 @@
    "time": "10:40 PM",
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/PVHR/48603/20270102"
+  },
+  "48608": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T18:31:38+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T18:31:38+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T10:30:00+05:30",
+   "dimension": "3D",
+   "duration": 121,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526708",
+   "first_seen": "2026-12-30T18:31:38+05:30",
+   "genre": "Action,Adventure,Comedy,Fantasy",
+   "language": "Tamil",
+   "movie": "Jumanji: Open World",
+   "poster": "jumanji-open-world-et00526708-1797671873",
+   "screen": "AUDI 04",
+   "start": "2027-01-02T09:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:45 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-30T18:31:38+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-30T18:31:38+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/PVHR/48608/20270102"
+  },
+  "48609": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T18:31:38+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T18:31:38+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T13:15:00+05:30",
+   "dimension": "3D",
+   "duration": 121,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526708",
+   "first_seen": "2026-12-30T18:31:38+05:30",
+   "genre": "Action,Adventure,Comedy,Fantasy",
+   "language": "Tamil",
+   "movie": "Jumanji: Open World",
+   "poster": "jumanji-open-world-et00526708-1797671873",
+   "screen": "AUDI 04",
+   "start": "2027-01-02T12:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-30T18:31:38+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-30T18:31:38+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/PVHR/48609/20270102"
+  },
+  "48611": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T18:31:38+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T18:31:38+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T19:55:00+05:30",
+   "dimension": "3D",
+   "duration": 121,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526708",
+   "first_seen": "2026-12-30T18:31:38+05:30",
+   "genre": "Action,Adventure,Comedy,Fantasy",
+   "language": "Tamil",
+   "movie": "Jumanji: Open World",
+   "poster": "jumanji-open-world-et00526708-1797671873",
+   "screen": "AUDI 04",
+   "start": "2027-01-02T19:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:10 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-30T18:31:38+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-30T18:31:38+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/PVHR/48611/20270102"
   },
   "48618": {
    "censor": "UA16+",
@@ -15886,6 +16021,144 @@
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/PVHR/48607/20270103"
   },
+  "48613": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T18:31:38+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T18:31:38+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T10:30:00+05:30",
+   "dimension": "3D",
+   "duration": 121,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526708",
+   "first_seen": "2026-12-30T18:31:38+05:30",
+   "genre": "Action,Adventure,Comedy,Fantasy",
+   "language": "Tamil",
+   "movie": "Jumanji: Open World",
+   "poster": "jumanji-open-world-et00526708-1797671873",
+   "screen": "AUDI 04",
+   "start": "2027-01-03T09:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:45 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-30T18:31:38+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-30T18:31:38+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/PVHR/48613/20270103"
+  },
+  "48614": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T18:31:38+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T18:31:38+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T13:15:00+05:30",
+   "dimension": "3D",
+   "duration": 121,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526708",
+   "first_seen": "2026-12-30T18:31:38+05:30",
+   "genre": "Action,Adventure,Comedy,Fantasy",
+   "language": "Tamil",
+   "movie": "Jumanji: Open World",
+   "poster": "jumanji-open-world-et00526708-1797671873",
+   "screen": "AUDI 04",
+   "start": "2027-01-03T12:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-30T18:31:38+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-30T18:31:38+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/PVHR/48614/20270103"
+  },
+  "48616": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T18:31:38+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T18:31:38+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T19:55:00+05:30",
+   "dimension": "3D",
+   "duration": 121,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526708",
+   "first_seen": "2026-12-30T18:31:38+05:30",
+   "genre": "Action,Adventure,Comedy,Fantasy",
+   "language": "Tamil",
+   "movie": "Jumanji: Open World",
+   "poster": "jumanji-open-world-et00526708-1797671873",
+   "screen": "AUDI 04",
+   "start": "2027-01-03T19:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:10 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-30T18:31:38+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-30T18:31:38+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/PVHR/48616/20270103"
+  },
   "48620": {
    "censor": "UA16+",
    "classes": {
@@ -16503,5 +16776,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522343/PVHR/48649/20270103"
   }
  },
- "_updated": "2026-12-30T18:21:05+05:30"
+ "_updated": "2026-12-30T18:31:38+05:30"
 }

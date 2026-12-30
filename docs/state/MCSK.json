@@ -4490,12 +4490,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-30T11:01:24+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-30T11:01:24+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-29T22:01:46+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-30T11:01:24+05:30"
     },
     "SPECIAL": {
      "first_seen_status": "3",
@@ -4571,12 +4578,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-30T11:01:24+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-30T10:51:03+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-30T11:01:24+05:30"
     },
     "SPECIAL": {
      "first_seen_status": "0",
@@ -5009,9 +5022,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-29T17:01:24+05:30",
+     "history": [
+      [
+       "2026-12-30T11:01:24+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-30T11:01:24+05:30"
     },
     "SPECIAL": {
      "first_seen_status": "0",
@@ -5498,5 +5520,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00039091/MCSK/18014/20261231"
   }
  },
- "_updated": "2026-12-30T10:51:03+05:30"
+ "_updated": "2026-12-30T11:01:24+05:30"
 }

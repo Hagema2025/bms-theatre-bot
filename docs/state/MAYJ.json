@@ -13891,7 +13891,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-30T10:01:36+05:30"
     }
@@ -14335,6 +14335,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-30T14:01:27+05:30",
    "screen": "SCREEN 9",
    "start": "2026-12-30T13:35:00+05:30",
    "subs": "",
@@ -15753,12 +15755,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-30T14:01:27+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 202.5,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-30T13:51:04+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-30T14:01:27+05:30"
     }
    },
    "cutoff": "2026-12-31T12:10:00+05:30",
@@ -24911,5 +24919,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245860/20270103"
   }
  },
- "_updated": "2026-12-30T13:51:04+05:30"
+ "_updated": "2026-12-30T14:01:27+05:30"
 }

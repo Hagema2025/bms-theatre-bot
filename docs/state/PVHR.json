@@ -8654,12 +8654,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-30T14:01:27+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.35,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-30T13:51:04+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-30T14:01:27+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -9189,7 +9195,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-29T18:31:41+05:30"
     }
@@ -11482,9 +11488,18 @@
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-29T23:51:03+05:30",
+     "history": [
+      [
+       "2026-12-30T14:01:27+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-30T14:01:27+05:30"
     }
    },
    "cutoff": "2026-12-31T22:45:00+05:30",
@@ -12405,9 +12420,18 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T04:41:03+05:30",
+     "history": [
+      [
+       "2026-12-30T14:01:27+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-30T14:01:27+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -13250,21 +13274,13 @@
    "language": "Tamil",
    "movie": "Marriage Story",
    "poster": "marriage-story-et00526772-1798533588",
+   "removed": true,
+   "removed_at": "2026-12-30T14:01:27+05:30",
    "screen": "AUDI 07",
    "start": "2027-01-01T19:35:00+05:30",
    "subs": "",
    "tags": [],
    "time": "07:35 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "CLASSIC": "2026-12-30T04:41:03+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-30T04:41:03+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=CKTC-YRqlFc",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526772/PVHR/48579/20270101"
   }
@@ -14123,21 +14139,13 @@
    "language": "Tamil",
    "movie": "Marriage Story",
    "poster": "marriage-story-et00526772-1798533588",
+   "removed": true,
+   "removed_at": "2026-12-30T14:01:27+05:30",
    "screen": "AUDI 07",
    "start": "2027-01-02T19:35:00+05:30",
    "subs": "",
    "tags": [],
    "time": "07:35 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "CLASSIC": "2026-12-30T05:11:05+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-30T05:11:05+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=CKTC-YRqlFc",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526772/PVHR/48624/20270102"
   },
@@ -15409,21 +15417,13 @@
    "language": "Tamil",
    "movie": "Marriage Story",
    "poster": "marriage-story-et00526772-1798533588",
+   "removed": true,
+   "removed_at": "2026-12-30T14:01:27+05:30",
    "screen": "AUDI 07",
    "start": "2027-01-03T19:35:00+05:30",
    "subs": "",
    "tags": [],
    "time": "07:35 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "CLASSIC": "2026-12-30T05:11:05+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-30T05:11:05+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=CKTC-YRqlFc",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526772/PVHR/48628/20270103"
   },
@@ -15832,5 +15832,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00522343/PVHR/48649/20270103"
   }
  },
- "_updated": "2026-12-30T13:51:04+05:30"
+ "_updated": "2026-12-30T14:01:27+05:30"
 }

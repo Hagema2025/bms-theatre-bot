@@ -7690,6 +7690,8 @@
    "language": "Tamil",
    "movie": "Moonwalk",
    "poster": "moonwalk-2026-et00482656-1768929181",
+   "removed": true,
+   "removed_at": "2026-12-30T14:01:27+05:30",
    "screen": "AUDI01",
    "start": "2026-12-30T13:35:00+05:30",
    "subs": "",
@@ -8797,7 +8799,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-25T14:51:02+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -9219,6 +9221,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-30T14:01:27+05:30",
    "screen": "AUDI08",
    "start": "2026-12-30T13:40:00+05:30",
    "subs": "",
@@ -12302,14 +12306,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-30T14:01:27+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-30T12:21:06+05:30",
-     "sold_out_at": "2026-12-30T12:11:18+05:30",
+     "sold_out_at": "2026-12-30T14:01:27+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-30T12:21:06+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-30T14:01:27+05:30"
     }
    },
    "cutoff": "2026-12-31T10:00:00+05:30",
@@ -14589,6 +14599,98 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=9mdJV5-eias&feature=youtu.be",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00039091/CBMC/18702/20270101"
+  },
+  "18769": {
+   "censor": "",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T14:01:27+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-30T14:01:27+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-01T13:05:00+05:30",
+   "dimension": "2D",
+   "duration": 0,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00507074",
+   "first_seen": "2026-12-30T14:01:27+05:30",
+   "genre": "Drama",
+   "language": "Tamil",
+   "movie": "Arjunan Per Paththu",
+   "poster": "arjunan-per-paththu-et00507074-1798445222",
+   "screen": "AUDI02",
+   "start": "2027-01-01T12:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-30T14:01:27+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-30T14:01:27+05:30"
+    }
+   ],
+   "trailer": "https://youtu.be/eeMlnZ0P8oY?si=JzuooolgoqoYJUe7",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00507074/CBMC/18769/20270101"
+  },
+  "18770": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T14:01:27+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-30T14:01:27+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-01T15:55:00+05:30",
+   "dimension": "2D",
+   "duration": 112,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526749",
+   "first_seen": "2026-12-30T14:01:27+05:30",
+   "genre": "Action,Devotional,Drama",
+   "language": "Tamil",
+   "movie": "Manikanda",
+   "poster": "manikanda-et00526749-1798121986",
+   "screen": "AUDI02",
+   "start": "2027-01-01T15:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:40 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-30T14:01:27+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-30T14:01:27+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=BLrV7Pa0ZU8",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526749/CBMC/18770/20270101"
   }
  },
  "20270102": {
@@ -16004,6 +16106,98 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18734/20270102"
+  },
+  "18773": {
+   "censor": "",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T14:01:27+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-30T14:01:27+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-02T13:05:00+05:30",
+   "dimension": "2D",
+   "duration": 0,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00507074",
+   "first_seen": "2026-12-30T14:01:27+05:30",
+   "genre": "Drama",
+   "language": "Tamil",
+   "movie": "Arjunan Per Paththu",
+   "poster": "arjunan-per-paththu-et00507074-1798445222",
+   "screen": "AUDI02",
+   "start": "2027-01-02T12:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-30T14:01:27+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-30T14:01:27+05:30"
+    }
+   ],
+   "trailer": "https://youtu.be/eeMlnZ0P8oY?si=JzuooolgoqoYJUe7",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00507074/CBMC/18773/20270102"
+  },
+  "18774": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T14:01:27+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-30T14:01:27+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-02T15:55:00+05:30",
+   "dimension": "2D",
+   "duration": 112,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526749",
+   "first_seen": "2026-12-30T14:01:27+05:30",
+   "genre": "Action,Devotional,Drama",
+   "language": "Tamil",
+   "movie": "Manikanda",
+   "poster": "manikanda-et00526749-1798121986",
+   "screen": "AUDI02",
+   "start": "2027-01-02T15:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:40 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-30T14:01:27+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-30T14:01:27+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=BLrV7Pa0ZU8",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526749/CBMC/18774/20270102"
   }
  },
  "20270103": {
@@ -17419,7 +17613,99 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18766/20270103"
+  },
+  "18775": {
+   "censor": "",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T14:01:27+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-30T14:01:27+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-03T13:05:00+05:30",
+   "dimension": "2D",
+   "duration": 0,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00507074",
+   "first_seen": "2026-12-30T14:01:27+05:30",
+   "genre": "Drama",
+   "language": "Tamil",
+   "movie": "Arjunan Per Paththu",
+   "poster": "arjunan-per-paththu-et00507074-1798445222",
+   "screen": "AUDI02",
+   "start": "2027-01-03T12:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-30T14:01:27+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-30T14:01:27+05:30"
+    }
+   ],
+   "trailer": "https://youtu.be/eeMlnZ0P8oY?si=JzuooolgoqoYJUe7",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00507074/CBMC/18775/20270103"
+  },
+  "18776": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T14:01:27+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-30T14:01:27+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-03T15:55:00+05:30",
+   "dimension": "2D",
+   "duration": 112,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526749",
+   "first_seen": "2026-12-30T14:01:27+05:30",
+   "genre": "Action,Devotional,Drama",
+   "language": "Tamil",
+   "movie": "Manikanda",
+   "poster": "manikanda-et00526749-1798121986",
+   "screen": "AUDI02",
+   "start": "2027-01-03T15:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:40 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-30T14:01:27+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-30T14:01:27+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=BLrV7Pa0ZU8",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526749/CBMC/18776/20270103"
   }
  },
- "_updated": "2026-12-30T13:51:04+05:30"
+ "_updated": "2026-12-30T14:01:27+05:30"
 }

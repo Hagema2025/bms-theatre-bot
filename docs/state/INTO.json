@@ -11356,6 +11356,42 @@
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/INTO/94992/20261231"
   },
+  "94993": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-31T02:11:05+05:30",
+     "price": 223.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-31T02:11:05+05:30",
+     "price": 94.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-31T10:20:00+05:30",
+   "dimension": "3D",
+   "duration": 121,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00526708",
+   "first_seen": "2026-12-31T02:11:05+05:30",
+   "genre": "Action,Adventure,Comedy,Fantasy",
+   "language": "Tamil",
+   "movie": "Jumanji: Open World",
+   "poster": "jumanji-open-world-et00526708-1797671873",
+   "screen": "SCREEN 3",
+   "start": "2026-12-31T09:35:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:35 AM",
+   "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/INTO/94993/20261231"
+  },
   "94994": {
    "censor": "UA16+",
    "classes": {
@@ -11384,8 +11420,9 @@
    "language": "Tamil",
    "movie": "Jumanji: Open World",
    "poster": "jumanji-open-world-et00526708-1797671873",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-29T23:11:05+05:30",
+   "restored_at": "2026-12-31T02:11:05+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-31T15:20:00+05:30",
    "subs": "",
@@ -11422,8 +11459,9 @@
    "language": "English",
    "movie": "Jumanji: Open World",
    "poster": "jumanji-open-world-et00526622-1796908980",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-29T23:11:05+05:30",
+   "restored_at": "2026-12-31T02:11:05+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-31T12:20:00+05:30",
    "subs": "ENG subs",
@@ -11460,13 +11498,24 @@
    "language": "English",
    "movie": "Jumanji: Open World",
    "poster": "jumanji-open-world-et00526622-1796908980",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-29T23:11:05+05:30",
+   "restored_at": "2026-12-31T02:11:05+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-31T18:40:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "06:40 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-31T02:11:05+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-31T02:11:05+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526622/INTO/94996/20261231"
   },
@@ -11498,13 +11547,30 @@
    "language": "English",
    "movie": "Jumanji: Open World",
    "poster": "jumanji-open-world-et00526622-1796908980",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-29T23:11:05+05:30",
+   "restored_at": "2026-12-31T02:11:05+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-31T21:30:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "09:30 PM",
+   "tracked_by_rules": [
+    {
+     "autolock_ntfy": {
+      "EXECUTIVE": {
+       "seat_count": 2,
+       "sent_at": "2026-12-31T02:11:05+05:30"
+      }
+     },
+     "cats": {
+      "EXECUTIVE": "2026-12-31T02:11:05+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-31T02:11:05+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526622/INTO/94997/20261231"
   },
@@ -17256,5 +17322,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/95113/20270103"
   }
  },
- "_updated": "2026-12-31T01:11:05+05:30"
+ "_updated": "2026-12-31T02:11:05+05:30"
 }

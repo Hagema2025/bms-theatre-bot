@@ -10332,6 +10332,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
+   "removed": true,
+   "removed_at": "2026-12-30T08:21:02+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-30T18:10:00+05:30",
    "subs": "",
@@ -13538,9 +13540,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-29T16:41:07+05:30",
+     "history": [
+      [
+       "2026-12-30T08:21:02+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-30T08:21:02+05:30"
     }
    },
    "cutoff": "2026-12-30T19:10:00+05:30",
@@ -13677,6 +13688,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-30T08:21:02+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-30T10:35:00+05:30",
    "subs": "",
@@ -13846,6 +13859,37 @@
    "time": "12:05 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245649/20261230"
+  },
+  "245775": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T08:21:02+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-30T10:45:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-30T08:21:02+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 15",
+   "start": "2026-12-30T10:35:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:35 AM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245775/20261230"
   }
  },
  "20261231": {
@@ -16601,9 +16645,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-29T12:31:59+05:30",
+     "history": [
+      [
+       "2026-12-30T08:21:02+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-30T08:21:02+05:30"
     }
    },
    "cutoff": "2027-01-01T12:30:00+05:30",
@@ -21697,5 +21750,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526772/MAYJ/245773/20270103"
   }
  },
- "_updated": "2026-12-30T08:01:25+05:30"
+ "_updated": "2026-12-30T08:21:02+05:30"
 }

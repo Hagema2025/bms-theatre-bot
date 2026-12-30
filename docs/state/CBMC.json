@@ -9759,14 +9759,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-30T13:31:38+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
      "reopened_at": "2026-12-30T13:01:27+05:30",
-     "sold_out_at": "2026-12-29T19:11:08+05:30",
+     "sold_out_at": "2026-12-30T13:31:38+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-30T13:01:27+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-30T13:31:38+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -10755,6 +10761,8 @@
    "language": "Telugu",
    "movie": "Dada",
    "poster": "dada-et00519984-1790747776",
+   "removed": true,
+   "removed_at": "2026-12-30T13:31:38+05:30",
    "rescheduled_from": {
     "date": "20261230",
     "session": "18580",
@@ -12868,13 +12876,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-30T13:31:38+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-30T10:11:05+05:30",
+     "sold_out_at": "2026-12-30T13:31:38+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-30T13:21:03+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-30T13:31:38+05:30"
     }
    },
    "cutoff": "2026-12-31T15:55:00+05:30",
@@ -13899,9 +13914,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T12:32:07+05:30",
+     "history": [
+      [
+       "2026-12-30T13:31:38+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-30T13:31:38+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -14000,9 +14024,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T12:32:07+05:30",
+     "history": [
+      [
+       "2026-12-30T13:31:38+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-30T13:31:38+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -17312,5 +17345,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18766/20270103"
   }
  },
- "_updated": "2026-12-30T13:21:03+05:30"
+ "_updated": "2026-12-30T13:31:38+05:30"
 }

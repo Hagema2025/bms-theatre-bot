@@ -8043,7 +8043,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-25T14:51:02+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -8595,13 +8595,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-30T13:41:06+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-30T13:11:04+05:30",
+     "sold_out_at": "2026-12-30T13:41:06+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-30T13:11:04+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-30T13:41:06+05:30"
     }
    },
    "cutoff": "2026-12-30T14:15:00+05:30",
@@ -8930,7 +8937,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2026-12-30T23:15:00+05:30",
+   "cutoff": "2026-12-30T23:20:00+05:30",
    "dimension": "2D",
    "duration": 143,
    "end": "2027-01-04T00:30:00+05:30",
@@ -8941,15 +8948,20 @@
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
    "screen": "AUDI07",
-   "start": "2026-12-30T23:00:00+05:30",
+   "start": "2026-12-30T23:05:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "11:00 PM",
+   "time": "11:05 PM",
    "time_changes": [
     {
      "at": "2026-12-25T17:51:03+05:30",
      "new": "11:00 PM",
      "old": "10:20 PM"
+    },
+    {
+     "at": "2026-12-30T13:41:06+05:30",
+     "new": "11:05 PM",
+     "old": "11:00 PM"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
@@ -9273,9 +9285,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-25T14:51:02+05:30",
+     "history": [
+      [
+       "2026-12-30T13:41:06+05:30",
+       "s",
+       "0",
+       "2"
+      ]
+     ],
      "price": 54.35,
+     "reopened_at": "2026-12-30T13:41:06+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "2",
+     "status_changed_at": "2026-12-30T13:41:06+05:30"
     }
    },
    "cutoff": "2026-12-30T20:00:00+05:30",
@@ -10775,6 +10797,42 @@
    "time": "10:45 PM",
    "trailer": "https://www.youtube.com/watch?v=xxscwO4JyFQ",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00519984/CBMC/18647/20261230"
+  },
+  "18768": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T13:41:06+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-30T13:41:06+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2026-12-30T23:00:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-30T13:41:06+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI08",
+   "start": "2026-12-30T22:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18768/20261230"
   }
  },
  "20261231": {
@@ -14171,9 +14229,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T12:32:07+05:30",
+     "history": [
+      [
+       "2026-12-30T13:41:06+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-30T13:41:06+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -17345,5 +17412,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18766/20270103"
   }
  },
- "_updated": "2026-12-30T13:31:38+05:30"
+ "_updated": "2026-12-30T13:41:06+05:30"
 }

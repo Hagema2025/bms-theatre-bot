@@ -3937,13 +3937,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-30T13:41:06+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 54.0,
      "reopened_at": "2026-12-30T11:21:15+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-30T13:21:03+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-30T13:41:06+05:30"
     }
    },
    "cutoff": "2026-12-30T23:00:00+05:30",
@@ -4272,6 +4278,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526306-1796383638",
+   "removed": true,
+   "removed_at": "2026-12-30T13:41:06+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-30T19:55:00+05:30",
    "subs": "",
@@ -4310,6 +4318,8 @@
    "language": "English",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526306-1796383638",
+   "removed": true,
+   "removed_at": "2026-12-30T13:41:06+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-30T23:05:00+05:30",
    "subs": "",
@@ -4695,6 +4705,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-30T13:41:06+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-30T13:15:00+05:30",
    "subs": "",
@@ -4810,13 +4822,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-30T13:41:06+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.0,
      "reopened_at": "2026-12-30T11:21:15+05:30",
+     "sold_out_at": "2026-12-30T13:41:06+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-30T12:01:24+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-30T13:41:06+05:30"
     }
    },
    "cutoff": "2026-12-30T16:40:00+05:30",
@@ -9466,5 +9485,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49767/20270107"
   }
  },
- "_updated": "2026-12-30T13:21:03+05:30"
+ "_updated": "2026-12-30T13:41:06+05:30"
 }

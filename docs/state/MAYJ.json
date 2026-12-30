@@ -12961,12 +12961,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-30T22:11:05+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 57.98,
+     "sold_out_at": "2026-12-30T22:11:05+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-30T20:41:01+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-30T22:11:05+05:30"
     }
    },
    "cutoff": "2026-12-30T22:25:00+05:30",
@@ -14236,12 +14243,19 @@
        "s",
        "3",
        "1"
+      ],
+      [
+       "2026-12-30T22:11:05+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 57.98,
+     "sold_out_at": "2026-12-30T22:11:05+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-30T20:51:10+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-30T22:11:05+05:30"
     }
    },
    "cutoff": "2026-12-30T23:25:00+05:30",
@@ -19302,6 +19316,37 @@
    "time": "03:35 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245872/20261231"
+  },
+  "245876": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T22:11:05+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-31T10:10:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-30T22:11:05+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 10",
+   "start": "2026-12-31T10:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:00 AM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245876/20261231"
   }
  },
  "20270101": {
@@ -21240,9 +21285,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T12:11:18+05:30",
+     "history": [
+      [
+       "2026-12-30T22:11:05+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-30T22:11:05+05:30"
     }
    },
    "cutoff": "2027-01-01T13:00:00+05:30",
@@ -26828,5 +26882,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245875/20270103"
   }
  },
- "_updated": "2026-12-30T22:01:49+05:30"
+ "_updated": "2026-12-30T22:11:05+05:30"
 }

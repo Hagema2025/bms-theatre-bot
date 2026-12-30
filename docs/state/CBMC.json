@@ -8708,13 +8708,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-30T17:31:50+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2026-12-30T16:51:04+05:30",
+     "sold_out_at": "2026-12-30T17:31:50+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-30T16:51:04+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-30T17:31:50+05:30"
     }
    },
    "cutoff": "2026-12-30T18:05:00+05:30",
@@ -10087,12 +10094,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-30T17:31:50+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-30T17:21:06+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-30T17:31:50+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -11006,12 +11019,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-30T17:31:50+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-30T17:31:50+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-30T14:21:03+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-30T17:31:50+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -15996,12 +16016,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-30T17:31:50+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-30T14:41:05+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-30T17:31:50+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -17955,5 +17981,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526749/CBMC/18776/20270103"
   }
  },
- "_updated": "2026-12-30T17:21:06+05:30"
+ "_updated": "2026-12-30T17:31:50+05:30"
 }

@@ -7664,13 +7664,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-30T13:01:27+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-30T12:41:26+05:30",
+     "sold_out_at": "2026-12-30T13:01:27+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-30T12:41:26+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-30T13:01:27+05:30"
     }
    },
    "cutoff": "2026-12-30T13:50:00+05:30",
@@ -8354,14 +8361,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-30T13:01:27+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 104.35,
-     "reopened_at": "2026-12-30T11:51:09+05:30",
+     "reopened_at": "2026-12-30T13:01:27+05:30",
      "sold_out_at": "2026-12-30T12:41:26+05:30",
      "soon_alerted": true,
-     "status": "0",
-     "status_changed_at": "2026-12-30T12:41:26+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-30T13:01:27+05:30"
     }
    },
    "cutoff": "2026-12-30T13:05:00+05:30",
@@ -8747,8 +8760,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
-   "removed": false,
-   "removed_at": "2026-12-30T07:01:24+05:30",
+   "removed": true,
+   "removed_at": "2026-12-30T13:01:27+05:30",
    "restored_at": "2026-12-30T08:41:03+05:30",
    "screen": "AUDI06",
    "start": "2026-12-30T12:35:00+05:30",
@@ -9128,12 +9141,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-30T13:01:27+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-30T12:11:18+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-30T13:01:27+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -9716,13 +9735,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-30T13:01:27+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.8,
+     "reopened_at": "2026-12-30T13:01:27+05:30",
      "sold_out_at": "2026-12-29T19:11:08+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-29T19:11:08+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-30T13:01:27+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -11664,14 +11690,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-30T13:01:27+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-30T12:41:26+05:30",
-     "sold_out_at": "2026-12-30T12:32:07+05:30",
+     "sold_out_at": "2026-12-30T13:01:27+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-30T12:41:26+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-30T13:01:27+05:30"
     }
    },
    "cutoff": "2026-12-31T23:00:00+05:30",
@@ -17238,5 +17270,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18766/20270103"
   }
  },
- "_updated": "2026-12-30T12:51:04+05:30"
+ "_updated": "2026-12-30T13:01:27+05:30"
 }

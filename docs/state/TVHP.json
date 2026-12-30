@@ -3260,12 +3260,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-30T18:21:05+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.0,
+     "sold_out_at": "2026-12-30T18:21:05+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-30T13:21:03+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-30T18:21:05+05:30"
     }
    },
    "cutoff": "2026-12-30T19:45:00+05:30",
@@ -3985,12 +3992,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-30T18:21:05+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.0,
+     "sold_out_at": "2026-12-30T18:21:05+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-30T14:01:27+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-30T18:21:05+05:30"
     }
    },
    "cutoff": "2026-12-30T21:05:00+05:30",
@@ -4335,6 +4349,13 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-30T18:21:05+05:30",
+   "rescheduled_to": {
+    "date": "20270101",
+    "session": "27931",
+    "time": "01:00 PM"
+   },
    "screen": "SCREEN 5",
    "start": "2026-12-30T17:55:00+05:30",
    "subs": "",
@@ -4696,12 +4717,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-30T18:21:05+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-30T15:11:00+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-30T18:21:05+05:30"
     }
    },
    "cutoff": "2026-12-31T00:10:00+05:30",
@@ -5942,12 +5969,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-30T18:21:05+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-29T21:01:28+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-30T18:21:05+05:30"
     }
    },
    "cutoff": "2027-01-01T17:45:00+05:30",
@@ -6083,6 +6116,42 @@
    "time": "09:40 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/TVHP/27930/20270101"
+  },
+  "27931": {
+   "censor": "UA13+",
+   "classes": {
+    "ELITE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-30T18:21:05+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T13:45:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-30T18:21:05+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "rescheduled_from": {
+    "date": "20261230",
+    "session": "27906",
+    "time": "05:55 PM"
+   },
+   "screen": "SCREEN 3",
+   "start": "2027-01-01T13:00:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "01:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/TVHP/27931/20270101"
   }
  },
  "20270102": {
@@ -7023,5 +7092,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/TVHP/27873/20270105"
   }
  },
- "_updated": "2026-12-30T18:11:17+05:30"
+ "_updated": "2026-12-30T18:21:05+05:30"
 }

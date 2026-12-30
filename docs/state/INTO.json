@@ -7839,14 +7839,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-30T18:21:05+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.8,
-     "reopened_at": "2026-12-30T16:21:00+05:30",
+     "reopened_at": "2026-12-30T18:21:05+05:30",
      "sold_out_at": "2026-12-30T16:51:04+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-30T16:51:04+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-30T18:21:05+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -10477,12 +10483,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-30T18:21:05+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-30T16:41:00+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-30T18:21:05+05:30"
     }
    },
    "cutoff": "2026-12-31T09:55:00+05:30",
@@ -10879,9 +10891,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-29T23:51:03+05:30",
+     "history": [
+      [
+       "2026-12-30T18:21:05+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-30T18:21:05+05:30"
     }
    },
    "cutoff": "2026-12-31T09:50:00+05:30",
@@ -16066,12 +16087,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-30T18:21:05+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 59.43,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-30T12:41:26+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-30T18:21:05+05:30"
     }
    },
    "cutoff": "2027-01-03T16:35:00+05:30",
@@ -16451,5 +16478,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/95113/20270103"
   }
  },
- "_updated": "2026-12-30T18:11:17+05:30"
+ "_updated": "2026-12-30T18:21:05+05:30"
 }

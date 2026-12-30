@@ -10138,6 +10138,8 @@
    "language": "Tamil",
    "movie": "King",
    "poster": "king-et00526666-1797933225",
+   "removed": true,
+   "removed_at": "2026-12-30T11:21:15+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-30T11:00:00+05:30",
    "subs": "",
@@ -10545,7 +10547,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-30T10:01:36+05:30"
     }
@@ -12274,6 +12276,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-30T11:21:15+05:30",
    "screen": "SCREEN 7",
    "start": "2026-12-30T11:00:00+05:30",
    "subs": "",
@@ -12330,9 +12334,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-28T13:31:38+05:30",
+     "history": [
+      [
+       "2026-12-30T11:21:15+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-30T11:21:15+05:30"
     }
    },
    "cutoff": "2026-12-30T17:50:00+05:30",
@@ -14090,9 +14103,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T08:51:09+05:30",
+     "history": [
+      [
+       "2026-12-30T11:21:15+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-30T11:21:15+05:30"
     }
    },
    "cutoff": "2026-12-30T13:45:00+05:30",
@@ -22813,5 +22835,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526772/MAYJ/245773/20270103"
   }
  },
- "_updated": "2026-12-30T11:11:10+05:30"
+ "_updated": "2026-12-30T11:21:15+05:30"
 }

@@ -6773,7 +6773,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T17:11:04+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -10482,12 +10482,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-30T19:41:07+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-30T19:31:40+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-30T19:41:07+05:30"
     }
    },
    "cutoff": "2026-12-31T09:45:00+05:30",
@@ -11252,12 +11258,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-30T19:41:07+05:30",
+       "s",
+       "2",
+       "0"
       ]
      ],
      "price": 54.35,
+     "sold_out_at": "2026-12-30T19:41:07+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-30T15:21:04+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-30T19:41:07+05:30"
     }
    },
    "cutoff": "2026-12-31T20:05:00+05:30",
@@ -13176,7 +13189,7 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00039091/INTO/95036/20270101"
   },
   "95037": {
-   "censor": "",
+   "censor": "UA 7+",
    "classes": {
     "CLUB": {
      "first_seen_status": "3",
@@ -13195,7 +13208,7 @@
    },
    "cutoff": "2027-01-01T12:50:00+05:30",
    "dimension": "2D",
-   "duration": 0,
+   "duration": 135,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00507074",
    "first_seen": "2026-12-30T05:01:26+05:30",
@@ -14665,7 +14678,7 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/INTO/95092/20270102"
   },
   "95098": {
-   "censor": "",
+   "censor": "UA 7+",
    "classes": {
     "CLUB": {
      "first_seen_status": "3",
@@ -14684,7 +14697,7 @@
    },
    "cutoff": "2027-01-02T12:50:00+05:30",
    "dimension": "2D",
-   "duration": 0,
+   "duration": 135,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00507074",
    "first_seen": "2026-12-30T05:01:26+05:30",
@@ -15059,9 +15072,18 @@
     "CLUB": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T03:21:03+05:30",
+     "history": [
+      [
+       "2026-12-30T19:41:07+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-30T19:41:07+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -16338,7 +16360,7 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/INTO/95097/20270103"
   },
   "95102": {
-   "censor": "",
+   "censor": "UA 7+",
    "classes": {
     "CLUB": {
      "first_seen_status": "3",
@@ -16357,7 +16379,7 @@
    },
    "cutoff": "2027-01-03T12:50:00+05:30",
    "dimension": "2D",
-   "duration": 0,
+   "duration": 135,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00507074",
    "first_seen": "2026-12-30T04:41:03+05:30",
@@ -16659,5 +16681,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/95113/20270103"
   }
  },
- "_updated": "2026-12-30T19:31:40+05:30"
+ "_updated": "2026-12-30T19:41:07+05:30"
 }

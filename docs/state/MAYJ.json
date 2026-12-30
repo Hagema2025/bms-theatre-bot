@@ -10670,9 +10670,19 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T17:11:10+05:30",
+     "history": [
+      [
+       "2026-12-30T19:41:07+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 57.98,
+     "sold_out_at": "2026-12-30T19:41:07+05:30",
      "soon_alerted": true,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-30T19:41:07+05:30"
     }
    },
    "cutoff": "2026-12-30T20:30:00+05:30",
@@ -10701,9 +10711,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-26T14:11:02+05:30",
+     "history": [
+      [
+       "2026-12-30T19:41:07+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-30T19:41:07+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -12615,12 +12634,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-30T19:41:07+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 57.98,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-30T19:21:22+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-30T19:41:07+05:30"
     }
    },
    "cutoff": "2026-12-30T21:10:00+05:30",
@@ -13144,9 +13169,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T17:11:10+05:30",
+     "history": [
+      [
+       "2026-12-30T19:41:07+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-30T19:41:07+05:30"
     }
    },
    "cutoff": "2026-12-31T00:00:00+05:30",
@@ -13572,12 +13606,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-30T19:41:07+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-30T16:41:00+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-30T19:41:07+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -13698,12 +13738,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-30T19:41:07+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-30T14:41:05+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-30T19:41:07+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -20289,7 +20335,7 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/MAYJ/245747/20270101"
   },
   "245750": {
-   "censor": "",
+   "censor": "UA 7+",
    "classes": {
     "FIRST CLASS": {
      "first_seen_status": "3",
@@ -20301,7 +20347,7 @@
    },
    "cutoff": "2027-01-01T11:00:00+05:30",
    "dimension": "2D",
-   "duration": 0,
+   "duration": 135,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00507074",
    "first_seen": "2026-12-29T22:31:41+05:30",
@@ -20320,7 +20366,7 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00507074/MAYJ/245750/20270101"
   },
   "245751": {
-   "censor": "",
+   "censor": "UA 7+",
    "classes": {
     "FIRST CLASS": {
      "first_seen_status": "3",
@@ -20332,7 +20378,7 @@
    },
    "cutoff": "2027-01-01T17:30:00+05:30",
    "dimension": "2D",
-   "duration": 0,
+   "duration": 135,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00507074",
    "first_seen": "2026-12-29T22:31:41+05:30",
@@ -22748,7 +22794,7 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/MAYJ/245748/20270102"
   },
   "245752": {
-   "censor": "",
+   "censor": "UA 7+",
    "classes": {
     "FIRST CLASS": {
      "first_seen_status": "3",
@@ -22760,7 +22806,7 @@
    },
    "cutoff": "2027-01-02T11:00:00+05:30",
    "dimension": "2D",
-   "duration": 0,
+   "duration": 135,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00507074",
    "first_seen": "2026-12-29T22:31:41+05:30",
@@ -22779,7 +22825,7 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00507074/MAYJ/245752/20270102"
   },
   "245753": {
-   "censor": "",
+   "censor": "UA 7+",
    "classes": {
     "FIRST CLASS": {
      "first_seen_status": "3",
@@ -22791,7 +22837,7 @@
    },
    "cutoff": "2027-01-02T17:30:00+05:30",
    "dimension": "2D",
-   "duration": 0,
+   "duration": 135,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00507074",
    "first_seen": "2026-12-29T22:31:41+05:30",
@@ -25200,7 +25246,7 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/MAYJ/245749/20270103"
   },
   "245754": {
-   "censor": "",
+   "censor": "UA 7+",
    "classes": {
     "FIRST CLASS": {
      "first_seen_status": "3",
@@ -25212,7 +25258,7 @@
    },
    "cutoff": "2027-01-03T11:00:00+05:30",
    "dimension": "2D",
-   "duration": 0,
+   "duration": 135,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00507074",
    "first_seen": "2026-12-29T22:31:41+05:30",
@@ -25231,7 +25277,7 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00507074/MAYJ/245754/20270103"
   },
   "245755": {
-   "censor": "",
+   "censor": "UA 7+",
    "classes": {
     "FIRST CLASS": {
      "first_seen_status": "3",
@@ -25243,7 +25289,7 @@
    },
    "cutoff": "2027-01-03T17:30:00+05:30",
    "dimension": "2D",
-   "duration": 0,
+   "duration": 135,
    "end": "2027-01-04T00:30:00+05:30",
    "event_code": "ET00507074",
    "first_seen": "2026-12-29T22:31:41+05:30",
@@ -26039,5 +26085,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526688/MAYJ/245870/20270103"
   }
  },
- "_updated": "2026-12-30T19:31:40+05:30"
+ "_updated": "2026-12-30T19:41:07+05:30"
 }

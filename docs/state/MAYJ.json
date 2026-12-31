@@ -16550,18 +16550,24 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T17:01:30+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-31T10:01:32+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-31T17:01:30+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-31T15:01:30+05:30",
      "price": 57.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -16776,6 +16782,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-31T17:01:30+05:30",
    "screen": "SCREEN 10",
    "start": "2026-12-31T16:40:00+05:30",
    "subs": "",
@@ -17509,12 +17517,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T17:01:30+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-31T10:31:39+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-31T17:01:30+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -17734,7 +17748,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-31T15:51:04+05:30"
     },
@@ -17742,7 +17756,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-31T15:01:30+05:30",
      "price": 57.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -18920,12 +18934,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T17:01:30+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-31T11:31:42+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-31T17:01:30+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -19766,6 +19786,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-31T17:01:30+05:30",
    "screen": "SCREEN 15",
    "start": "2026-12-31T16:40:00+05:30",
    "subs": "",
@@ -20031,12 +20053,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T17:01:30+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-30T20:31:41+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-31T17:01:30+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -20372,6 +20400,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-31T17:01:30+05:30",
    "screen": "SCREEN 13",
    "start": "2026-12-31T16:40:00+05:30",
    "subs": "",
@@ -20600,9 +20630,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-31T12:41:03+05:30",
+     "history": [
+      [
+       "2026-12-31T17:01:30+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-31T17:01:30+05:30"
     }
    },
    "cutoff": "2026-12-31T23:40:00+05:30",
@@ -22480,12 +22519,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T17:01:30+05:30",
+       "s",
+       "2",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2026-12-31T17:01:30+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-31T16:51:08+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-31T17:01:30+05:30"
     }
    },
    "cutoff": "2027-01-01T17:30:00+05:30",
@@ -29218,5 +29264,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245904/20270103"
   }
  },
- "_updated": "2026-12-31T16:51:08+05:30"
+ "_updated": "2026-12-31T17:01:30+05:30"
 }

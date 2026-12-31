@@ -13207,9 +13207,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-30T10:01:36+05:30",
+     "history": [
+      [
+       "2026-12-31T21:21:05+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
-     "soon_alerted": false,
-     "status": "0"
+     "reopened_at": "2026-12-31T21:21:05+05:30",
+     "soon_alerted": true,
+     "status": "3",
+     "status_changed_at": "2026-12-31T21:21:05+05:30"
     }
    },
    "cutoff": "2026-12-31T22:25:00+05:30",
@@ -13274,7 +13284,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-31T20:01:32+05:30"
     },
@@ -14738,13 +14748,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-31T21:21:05+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.8,
+     "reopened_at": "2026-12-31T21:21:05+05:30",
      "sold_out_at": "2026-12-31T09:51:21+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-31T09:51:21+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2026-12-31T21:21:05+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -15468,13 +15485,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-31T21:21:05+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.8,
+     "reopened_at": "2026-12-31T21:21:05+05:30",
      "sold_out_at": "2026-12-31T21:10:55+05:30",
      "soon_alerted": true,
-     "status": "0",
-     "status_changed_at": "2026-12-31T21:10:55+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-31T21:21:05+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -15576,9 +15600,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T12:32:07+05:30",
+     "history": [
+      [
+       "2026-12-31T21:21:05+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 233.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-31T21:21:05+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -16716,13 +16749,24 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-31T21:10:55+05:30",
+   "restored_at": "2026-12-31T21:21:05+05:30",
    "screen": "AUDI06",
    "start": "2027-01-01T13:05:00+05:30",
    "subs": "",
    "tags": [],
    "time": "01:05 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-31T21:21:05+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-31T21:21:05+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18689/20270101"
   },
@@ -20462,12 +20506,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T21:21:05+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-31T16:21:01+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-31T21:21:05+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -23621,5 +23671,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18846/20270106"
   }
  },
- "_updated": "2026-12-31T21:10:55+05:30"
+ "_updated": "2026-12-31T21:21:05+05:30"
 }

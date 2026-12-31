@@ -9563,7 +9563,7 @@
       ]
      ],
      "price": 250.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-30T20:41:01+05:30"
     },
@@ -9571,7 +9571,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-29T23:11:05+05:30",
      "price": 101.74,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -9987,7 +9987,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-29T23:51:03+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -11003,7 +11003,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-30T15:31:39+05:30"
     },
@@ -11385,14 +11385,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2026-12-31T10:21:03+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-31T09:11:06+05:30",
-     "sold_out_at": "2026-12-31T08:51:23+05:30",
+     "sold_out_at": "2026-12-31T10:21:03+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-31T09:11:06+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-31T10:21:03+05:30"
     }
    },
    "cutoff": "2026-12-31T23:15:00+05:30",
@@ -11575,14 +11581,14 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-29T23:01:27+05:30",
      "price": 250.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-29T23:01:27+05:30",
      "price": 101.74,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -17577,5 +17583,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/95113/20270103"
   }
  },
- "_updated": "2026-12-31T10:11:00+05:30"
+ "_updated": "2026-12-31T10:21:03+05:30"
 }

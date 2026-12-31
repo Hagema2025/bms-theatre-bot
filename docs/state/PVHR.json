@@ -10991,13 +10991,20 @@
        "s",
        "2",
        "0"
+      ],
+      [
+       "2026-12-31T14:01:26+05:30",
+       "s",
+       "0",
+       "2"
       ]
      ],
      "price": 54.35,
+     "reopened_at": "2026-12-31T14:01:26+05:30",
      "sold_out_at": "2026-12-31T13:41:25+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-31T13:41:25+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-31T14:01:26+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -11963,14 +11970,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-31T14:01:26+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
-     "reopened_at": "2026-12-31T12:51:05+05:30",
+     "reopened_at": "2026-12-31T14:01:26+05:30",
      "sold_out_at": "2026-12-31T13:51:19+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2026-12-31T13:51:19+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-31T14:01:26+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -15827,9 +15840,18 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-31T12:51:05+05:30",
+     "history": [
+      [
+       "2026-12-31T14:01:26+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2026-12-31T14:01:26+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -16396,12 +16418,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T14:01:26+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-30T11:31:43+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-31T14:01:26+05:30"
     }
    },
    "cutoff": "2027-01-02T20:05:00+05:30",
@@ -20243,7 +20271,53 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526622/PVHR/48667/20270103"
+  },
+  "48688": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-31T14:01:26+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-31T14:01:26+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-03T10:00:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-31T14:01:26+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI 03",
+   "start": "2027-01-03T09:15:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "09:15 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "CLASSIC": "2026-12-31T14:01:26+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-31T14:01:26+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/PVHR/48688/20270103"
   }
  },
- "_updated": "2026-12-31T13:51:19+05:30"
+ "_updated": "2026-12-31T14:01:26+05:30"
 }

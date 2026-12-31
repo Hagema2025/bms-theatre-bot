@@ -16668,7 +16668,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-31T18:31:37+05:30"
     },
@@ -18182,7 +18182,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-31T19:20:57+05:30"
     },
@@ -18204,7 +18204,7 @@
       ]
      ],
      "price": 57.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-31T20:01:32+05:30"
     }
@@ -19409,12 +19409,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T20:31:41+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-31T16:41:02+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-31T20:31:41+05:30"
     }
    },
    "cutoff": "2026-12-31T23:00:00+05:30",
@@ -20209,12 +20215,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T20:31:41+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-31T17:50:59+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-31T20:31:41+05:30"
     }
    },
    "cutoff": "2026-12-31T23:30:00+05:30",
@@ -20892,7 +20904,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-31T19:20:57+05:30"
     },
@@ -23074,6 +23086,8 @@
    "language": "Tamil",
    "movie": "Manikanda",
    "poster": "manikanda-et00526749-1798121986",
+   "removed": true,
+   "removed_at": "2026-12-31T20:31:41+05:30",
    "screen": "SCREEN 15",
    "start": "2027-01-01T10:30:00+05:30",
    "subs": "",
@@ -24565,6 +24579,37 @@
    "time": "10:45 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245910/20270101"
+  },
+  "245911": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-31T20:31:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T10:40:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-31T20:31:41+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 15",
+   "start": "2027-01-01T10:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:30 AM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245911/20270101"
   }
  },
  "20270102": {
@@ -30027,5 +30072,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245904/20270103"
   }
  },
- "_updated": "2026-12-31T20:21:09+05:30"
+ "_updated": "2026-12-31T20:31:41+05:30"
 }

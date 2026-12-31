@@ -11623,7 +11623,7 @@
       ]
      ],
      "price": 260.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-31T15:40:59+05:30"
     },
@@ -11642,13 +11642,20 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T20:41:06+05:30",
+       "s",
+       "2",
+       "0"
       ]
      ],
      "price": 111.74,
      "reopened_at": "2026-12-30T23:01:26+05:30",
+     "sold_out_at": "2026-12-31T20:41:06+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-31T20:21:09+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-31T20:41:06+05:30"
     }
    },
    "cutoff": "2026-12-31T22:50:00+05:30",
@@ -13580,21 +13587,13 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2026-12-31T20:41:06+05:30",
    "screen": "AUDI08",
    "start": "2026-12-31T20:20:00+05:30",
    "subs": "",
    "tags": [],
    "time": "08:20 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-30T09:31:41+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-30T09:31:41+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18644/20261231"
   },
@@ -14658,7 +14657,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T10:01:36+05:30",
      "price": 260.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -19404,13 +19403,19 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-31T20:41:06+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-31T16:21:01+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-31T20:31:41+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-31T20:41:06+05:30"
     }
    },
    "cutoff": "2027-01-02T13:20:00+05:30",
@@ -23582,5 +23587,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18846/20270106"
   }
  },
- "_updated": "2026-12-31T20:31:41+05:30"
+ "_updated": "2026-12-31T20:41:06+05:30"
 }

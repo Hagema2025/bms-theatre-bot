@@ -16655,12 +16655,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-31T18:31:37+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-31T18:21:02+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-31T18:31:37+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -16882,12 +16888,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T18:31:37+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 57.98,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-31T18:21:02+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-31T18:31:37+05:30"
     }
    },
    "cutoff": "2026-12-31T20:10:00+05:30",
@@ -17833,9 +17845,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-31T15:01:30+05:30",
+     "history": [
+      [
+       "2026-12-31T18:31:37+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-31T18:31:37+05:30"
     }
    },
    "cutoff": "2026-12-31T19:10:00+05:30",
@@ -18044,6 +18065,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-31T18:31:37+05:30",
    "screen": "SCREEN 3",
    "start": "2026-12-31T18:10:00+05:30",
    "subs": "",
@@ -18051,16 +18074,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "06:10 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "SECOND CLASS": "2026-12-31T15:01:30+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-31T15:01:30+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245585/20261231"
   },
@@ -18565,9 +18578,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-31T15:01:30+05:30",
+     "history": [
+      [
+       "2026-12-31T18:31:37+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-31T18:31:37+05:30"
     }
    },
    "cutoff": "2026-12-31T20:50:00+05:30",
@@ -20241,7 +20263,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-31T17:01:30+05:30"
     },
@@ -29498,5 +29520,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245904/20270103"
   }
  },
- "_updated": "2026-12-31T18:21:02+05:30"
+ "_updated": "2026-12-31T18:31:37+05:30"
 }

@@ -5447,12 +5447,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2026-12-31T14:51:02+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-31T13:01:20+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-31T14:51:02+05:30"
     }
    },
    "cutoff": "2026-12-31T18:00:00+05:30",
@@ -5805,6 +5811,8 @@
    "language": "English",
    "movie": "Jumanji: Open World",
    "poster": "jumanji-open-world-et00526622-1796908980",
+   "removed": true,
+   "removed_at": "2026-12-31T14:51:02+05:30",
    "screen": "SCREEN 2",
    "start": "2026-12-31T22:10:00+05:30",
    "subs": "",
@@ -6217,7 +6225,7 @@
      "status_changed_at": "2026-12-31T14:21:19+05:30"
     }
    },
-   "cutoff": "2026-12-31T21:40:00+05:30",
+   "cutoff": "2026-12-31T21:45:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2027-01-04T00:30:00+05:30",
@@ -6228,14 +6236,52 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "SCREEN 1",
-   "start": "2026-12-31T20:55:00+05:30",
+   "start": "2026-12-31T21:00:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY ATMOS"
    ],
-   "time": "08:55 PM",
+   "time": "09:00 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-31T14:51:02+05:30",
+     "new": "09:00 PM",
+     "old": "08:55 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/TVHP/27953/20261231"
+  },
+  "27972": {
+   "censor": "UA13+",
+   "classes": {
+    "ELITE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-31T14:51:02+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-31T22:55:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-31T14:51:02+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 2",
+   "start": "2026-12-31T22:10:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "10:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/TVHP/27972/20261231"
   }
  },
  "20270101": {
@@ -6251,12 +6297,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T14:51:02+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-30T11:21:15+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-31T14:51:02+05:30"
     }
    },
    "cutoff": "2027-01-01T10:45:00+05:30",
@@ -6724,12 +6776,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T14:51:02+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-31T12:11:05+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-31T14:51:02+05:30"
     }
    },
    "cutoff": "2027-01-01T10:25:00+05:30",
@@ -8468,5 +8526,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/TVHP/27878/20270106"
   }
  },
- "_updated": "2026-12-31T14:41:05+05:30"
+ "_updated": "2026-12-31T14:51:02+05:30"
 }

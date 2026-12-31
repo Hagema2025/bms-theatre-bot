@@ -5561,7 +5561,7 @@
       ]
      ],
      "price": 183.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-30T20:01:26+05:30"
     },
@@ -6406,6 +6406,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-31T14:21:19+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-31T13:55:00+05:30",
    "subs": "",
@@ -6434,12 +6436,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-31T14:21:19+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.0,
+     "sold_out_at": "2026-12-31T14:21:19+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-30T19:31:40+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-31T14:21:19+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -7409,12 +7418,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2026-12-31T14:21:19+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-31T14:01:26+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-31T14:21:19+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -10953,5 +10968,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49767/20270107"
   }
  },
- "_updated": "2026-12-31T14:11:14+05:30"
+ "_updated": "2026-12-31T14:21:19+05:30"
 }

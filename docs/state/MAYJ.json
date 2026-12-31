@@ -16448,6 +16448,13 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-31T12:41:03+05:30",
+   "rescheduled_to": {
+    "date": "20261231",
+    "session": "245892",
+    "time": "11:30 PM"
+   },
    "screen": "SCREEN 8",
    "start": "2026-12-31T12:20:00+05:30",
    "subs": "",
@@ -17768,6 +17775,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2026-12-31T12:41:03+05:30",
    "screen": "SCREEN 4",
    "start": "2026-12-31T12:15:00+05:30",
    "subs": "",
@@ -18938,12 +18947,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T12:41:03+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-31T10:31:39+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-31T12:41:03+05:30"
     }
    },
    "cutoff": "2026-12-31T13:00:00+05:30",
@@ -19885,6 +19900,42 @@
    "time": "08:00 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245891/20261231"
+  },
+  "245892": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-31T12:41:03+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2026-12-31T23:40:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-31T12:41:03+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "rescheduled_from": {
+    "date": "20261231",
+    "session": "245481",
+    "time": "12:20 PM"
+   },
+   "screen": "SCREEN 13",
+   "start": "2026-12-31T23:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "11:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245892/20261231"
   }
  },
  "20270101": {
@@ -27960,5 +28011,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245886/20270103"
   }
  },
- "_updated": "2026-12-31T12:31:41+05:30"
+ "_updated": "2026-12-31T12:41:03+05:30"
 }

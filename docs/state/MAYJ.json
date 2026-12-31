@@ -16913,12 +16913,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T20:11:01+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 57.98,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-31T18:51:04+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-31T20:11:01+05:30"
     }
    },
    "cutoff": "2026-12-31T20:10:00+05:30",
@@ -19845,9 +19851,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-31T15:01:30+05:30",
+     "history": [
+      [
+       "2026-12-31T20:11:01+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-31T20:11:01+05:30"
     }
    },
    "cutoff": "2026-12-31T20:10:00+05:30",
@@ -19899,12 +19914,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T20:11:01+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-31T18:01:24+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-31T20:11:01+05:30"
     }
    },
    "cutoff": "2026-12-31T23:40:00+05:30",
@@ -20143,12 +20164,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-31T20:11:01+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 57.98,
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2026-12-31T19:41:15+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-31T20:11:01+05:30"
     }
    },
    "cutoff": "2026-12-31T20:10:00+05:30",
@@ -22167,9 +22194,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-29T20:31:43+05:30",
+     "history": [
+      [
+       "2026-12-31T20:11:01+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-31T20:11:01+05:30"
     }
    },
    "cutoff": "2027-01-01T14:10:00+05:30",
@@ -24383,6 +24419,68 @@
    "time": "11:00 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245905/20270101"
+  },
+  "245906": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-31T20:11:01+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T10:50:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-31T20:11:01+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 2",
+   "start": "2027-01-01T10:40:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:40 AM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245906/20270101"
+  },
+  "245907": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-31T20:11:01+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T10:30:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-31T20:11:01+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 6",
+   "start": "2027-01-01T10:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:20 AM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245907/20270101"
   }
  },
  "20270102": {
@@ -29845,5 +29943,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245904/20270103"
   }
  },
- "_updated": "2026-12-31T20:01:32+05:30"
+ "_updated": "2026-12-31T20:11:01+05:30"
 }

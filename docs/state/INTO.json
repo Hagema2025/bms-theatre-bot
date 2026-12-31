@@ -15889,6 +15889,42 @@
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/INTO/95052/20270102"
   },
+  "95058": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-31T20:11:01+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-31T20:11:01+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T09:50:00+05:30",
+   "dimension": "2D",
+   "duration": 148,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00515083",
+   "first_seen": "2026-12-31T20:11:01+05:30",
+   "genre": "Action,Thriller",
+   "language": "Telugu",
+   "movie": "Mysaa",
+   "poster": "mysaa-et00515083-1788329148",
+   "screen": "SCREEN 3",
+   "start": "2027-01-02T09:05:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:05 AM",
+   "trailer": "https://www.youtube.com/watch?v=mWKeMeVmddg",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00515083/INTO/95058/20270102"
+  },
   "95059": {
    "censor": "UA16+",
    "classes": {
@@ -17346,9 +17382,18 @@
     "CLUB": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-31T14:51:02+05:30",
+     "history": [
+      [
+       "2026-12-31T20:11:01+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-31T20:11:01+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -17619,12 +17664,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-31T20:11:01+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-30T23:11:03+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-31T20:11:01+05:30"
     }
    },
    "cutoff": "2027-01-03T13:15:00+05:30",
@@ -19516,5 +19567,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/INTO/95128/20270103"
   }
  },
- "_updated": "2026-12-31T20:01:32+05:30"
+ "_updated": "2026-12-31T20:11:01+05:30"
 }

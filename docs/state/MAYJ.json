@@ -18847,7 +18847,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-31T20:01:32+05:30"
     },
@@ -18863,7 +18863,7 @@
       ]
      ],
      "price": 57.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-31T21:50:59+05:30"
     }
@@ -20660,9 +20660,19 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-31T21:41:06+05:30",
+     "history": [
+      [
+       "2026-12-31T22:01:20+05:30",
+       "s",
+       "3",
+       "0"
+      ]
+     ],
      "price": 57.98,
+     "sold_out_at": "2026-12-31T22:01:20+05:30",
      "soon_alerted": true,
-     "status": "3"
+     "status": "0",
+     "status_changed_at": "2026-12-31T22:01:20+05:30"
     }
    },
    "cutoff": "2027-01-01T00:00:00+05:30",
@@ -21282,9 +21292,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-31T21:41:06+05:30",
+     "history": [
+      [
+       "2026-12-31T22:01:20+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": true,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-31T22:01:20+05:30"
     }
    },
    "cutoff": "2026-12-31T23:40:00+05:30",
@@ -24848,9 +24867,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-31T20:31:41+05:30",
+     "history": [
+      [
+       "2026-12-31T22:01:20+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-31T22:01:20+05:30"
     }
    },
    "cutoff": "2027-01-01T10:40:00+05:30",
@@ -30334,5 +30362,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245904/20270103"
   }
  },
- "_updated": "2026-12-31T21:50:59+05:30"
+ "_updated": "2026-12-31T22:01:20+05:30"
 }

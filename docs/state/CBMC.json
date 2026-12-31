@@ -11524,13 +11524,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T11:31:42+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 104.35,
      "reopened_at": "2026-12-30T23:01:26+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-31T10:11:00+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-31T11:31:42+05:30"
     }
    },
    "cutoff": "2026-12-31T17:30:00+05:30",
@@ -13543,13 +13549,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2026-12-31T11:31:42+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.8,
+     "reopened_at": "2026-12-31T11:31:42+05:30",
      "sold_out_at": "2026-12-31T11:01:21+05:30",
      "soon_alerted": true,
-     "status": "0",
-     "status_changed_at": "2026-12-31T11:01:21+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-31T11:31:42+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -15505,7 +15518,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2027-01-01T22:35:00+05:30",
+   "cutoff": "2027-01-01T22:40:00+05:30",
    "dimension": "2D",
    "duration": 179,
    "end": "2027-01-04T00:30:00+05:30",
@@ -15516,10 +15529,17 @@
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
    "screen": "AUDI05",
-   "start": "2027-01-01T22:20:00+05:30",
+   "start": "2027-01-01T22:25:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:20 PM",
+   "time": "10:25 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-31T11:31:42+05:30",
+     "new": "10:25 PM",
+     "old": "10:20 PM"
+    }
+   ],
    "tracked_by_rules": [
     {
      "cats": {
@@ -15551,7 +15571,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2027-01-01T18:50:00+05:30",
+   "cutoff": "2027-01-01T18:55:00+05:30",
    "dimension": "2D",
    "duration": 188,
    "end": "2027-01-04T00:30:00+05:30",
@@ -15562,10 +15582,17 @@
    "movie": "King",
    "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
-   "start": "2027-01-01T18:35:00+05:30",
+   "start": "2027-01-01T18:40:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "06:35 PM",
+   "time": "06:40 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-31T11:31:42+05:30",
+     "new": "06:40 PM",
+     "old": "06:35 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18687/20270101"
   },
@@ -16217,8 +16244,9 @@
    "language": "Telugu",
    "movie": "Mysaa",
    "poster": "mysaa-et00515083-1788329148",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-30T17:21:06+05:30",
+   "restored_at": "2026-12-31T11:31:42+05:30",
    "screen": "AUDI03",
    "start": "2027-01-01T20:10:00+05:30",
    "subs": "",
@@ -16255,8 +16283,9 @@
    "language": "Telugu",
    "movie": "Mysaa",
    "poster": "mysaa-et00515083-1788329148",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-30T17:21:06+05:30",
+   "restored_at": "2026-12-31T11:31:42+05:30",
    "screen": "AUDI03",
    "start": "2027-01-01T17:05:00+05:30",
    "subs": "",
@@ -16283,7 +16312,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2027-01-01T14:00:00+05:30",
+   "cutoff": "2027-01-01T13:50:00+05:30",
    "dimension": "2D",
    "duration": 152,
    "end": "2027-01-04T00:30:00+05:30",
@@ -16293,13 +16322,32 @@
    "language": "Tamil",
    "movie": "Kabali",
    "poster": "kabali-et00039091-1798544472",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-30T17:21:06+05:30",
+   "restored_at": "2026-12-31T11:31:42+05:30",
    "screen": "AUDI03",
-   "start": "2027-01-01T13:45:00+05:30",
+   "start": "2027-01-01T13:35:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "01:45 PM",
+   "time": "01:35 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-31T11:31:42+05:30",
+     "new": "01:35 PM",
+     "old": "01:45 PM"
+    }
+   ],
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-31T11:31:42+05:30",
+      "NORMAL": "2026-12-31T11:31:42+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-31T11:31:42+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=9mdJV5-eias&feature=youtu.be",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00039091/CBMC/18702/20270101"
   },
@@ -16446,6 +16494,98 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=bhTN4PDm6fc",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00046078/CBMC/18788/20270101"
+  },
+  "18794": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-31T11:31:42+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-31T11:31:42+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-01T10:35:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-31T11:31:42+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI03",
+   "start": "2027-01-01T10:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:20 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-31T11:31:42+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-31T11:31:42+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18794/20270101"
+  },
+  "18795": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-31T11:31:42+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-31T11:31:42+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-01T09:25:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-31T11:31:42+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI02",
+   "start": "2027-01-01T09:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:10 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-31T11:31:42+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-31T11:31:42+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18795/20270101"
   }
  },
  "20270102": {
@@ -16831,7 +16971,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2027-01-02T14:00:00+05:30",
+   "cutoff": "2027-01-02T13:50:00+05:30",
    "dimension": "2D",
    "duration": 152,
    "end": "2027-01-04T00:30:00+05:30",
@@ -16841,13 +16981,32 @@
    "language": "Tamil",
    "movie": "Kabali",
    "poster": "kabali-et00039091-1798544472",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-30T17:21:06+05:30",
+   "restored_at": "2026-12-31T11:31:42+05:30",
    "screen": "AUDI03",
-   "start": "2027-01-02T13:45:00+05:30",
+   "start": "2027-01-02T13:35:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "01:45 PM",
+   "time": "01:35 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-31T11:31:42+05:30",
+     "new": "01:35 PM",
+     "old": "01:45 PM"
+    }
+   ],
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-31T11:31:42+05:30",
+      "NORMAL": "2026-12-31T11:31:42+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-31T11:31:42+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=9mdJV5-eias&feature=youtu.be",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00039091/CBMC/18711/20270102"
   },
@@ -16879,8 +17038,9 @@
    "language": "Telugu",
    "movie": "Mysaa",
    "poster": "mysaa-et00515083-1788329148",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-30T17:21:06+05:30",
+   "restored_at": "2026-12-31T11:31:42+05:30",
    "screen": "AUDI03",
    "start": "2027-01-02T17:05:00+05:30",
    "subs": "",
@@ -16917,8 +17077,9 @@
    "language": "Telugu",
    "movie": "Mysaa",
    "poster": "mysaa-et00515083-1788329148",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-30T17:21:06+05:30",
+   "restored_at": "2026-12-31T11:31:42+05:30",
    "screen": "AUDI03",
    "start": "2027-01-02T20:10:00+05:30",
    "subs": "",
@@ -17317,7 +17478,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2027-01-02T18:50:00+05:30",
+   "cutoff": "2027-01-02T18:55:00+05:30",
    "dimension": "2D",
    "duration": 188,
    "end": "2027-01-04T00:30:00+05:30",
@@ -17328,10 +17489,17 @@
    "movie": "King",
    "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
-   "start": "2027-01-02T18:35:00+05:30",
+   "start": "2027-01-02T18:40:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "06:35 PM",
+   "time": "06:40 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-31T11:31:42+05:30",
+     "new": "06:40 PM",
+     "old": "06:35 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18722/20270102"
   },
@@ -17353,7 +17521,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2027-01-02T22:35:00+05:30",
+   "cutoff": "2027-01-02T22:40:00+05:30",
    "dimension": "2D",
    "duration": 179,
    "end": "2027-01-04T00:30:00+05:30",
@@ -17364,10 +17532,17 @@
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
    "screen": "AUDI05",
-   "start": "2027-01-02T22:20:00+05:30",
+   "start": "2027-01-02T22:25:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:20 PM",
+   "time": "10:25 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-31T11:31:42+05:30",
+     "new": "10:25 PM",
+     "old": "10:20 PM"
+    }
+   ],
    "tracked_by_rules": [
     {
      "cats": {
@@ -18156,6 +18331,52 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=bhTN4PDm6fc",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00046078/CBMC/18791/20270102"
+  },
+  "18797": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-31T11:31:42+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-31T11:31:42+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-02T10:35:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-31T11:31:42+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI03",
+   "start": "2027-01-02T10:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:20 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-31T11:31:42+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-31T11:31:42+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18797/20270102"
   }
  },
  "20270103": {
@@ -18541,7 +18762,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2027-01-03T14:00:00+05:30",
+   "cutoff": "2027-01-03T13:50:00+05:30",
    "dimension": "2D",
    "duration": 152,
    "end": "2027-01-04T00:30:00+05:30",
@@ -18551,13 +18772,32 @@
    "language": "Tamil",
    "movie": "Kabali",
    "poster": "kabali-et00039091-1798544472",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-30T17:21:06+05:30",
+   "restored_at": "2026-12-31T11:31:42+05:30",
    "screen": "AUDI03",
-   "start": "2027-01-03T13:45:00+05:30",
+   "start": "2027-01-03T13:35:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "01:45 PM",
+   "time": "01:35 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-31T11:31:42+05:30",
+     "new": "01:35 PM",
+     "old": "01:45 PM"
+    }
+   ],
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "EXECUTIVE": "2026-12-31T11:31:42+05:30",
+      "NORMAL": "2026-12-31T11:31:42+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-31T11:31:42+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=9mdJV5-eias&feature=youtu.be",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00039091/CBMC/18743/20270103"
   },
@@ -18589,8 +18829,9 @@
    "language": "Telugu",
    "movie": "Mysaa",
    "poster": "mysaa-et00515083-1788329148",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-30T17:21:06+05:30",
+   "restored_at": "2026-12-31T11:31:42+05:30",
    "screen": "AUDI03",
    "start": "2027-01-03T17:05:00+05:30",
    "subs": "",
@@ -18627,8 +18868,9 @@
    "language": "Telugu",
    "movie": "Mysaa",
    "poster": "mysaa-et00515083-1788329148",
-   "removed": true,
+   "removed": false,
    "removed_at": "2026-12-30T17:21:06+05:30",
+   "restored_at": "2026-12-31T11:31:42+05:30",
    "screen": "AUDI03",
    "start": "2027-01-03T20:10:00+05:30",
    "subs": "",
@@ -19018,7 +19260,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2027-01-03T18:50:00+05:30",
+   "cutoff": "2027-01-03T18:55:00+05:30",
    "dimension": "2D",
    "duration": 188,
    "end": "2027-01-04T00:30:00+05:30",
@@ -19029,10 +19271,17 @@
    "movie": "King",
    "poster": "king-et00455480-1797933186",
    "screen": "AUDI05",
-   "start": "2027-01-03T18:35:00+05:30",
+   "start": "2027-01-03T18:40:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "06:35 PM",
+   "time": "06:40 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-31T11:31:42+05:30",
+     "new": "06:40 PM",
+     "old": "06:35 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18754/20270103"
   },
@@ -19054,7 +19303,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2027-01-03T22:35:00+05:30",
+   "cutoff": "2027-01-03T22:40:00+05:30",
    "dimension": "2D",
    "duration": 179,
    "end": "2027-01-04T00:30:00+05:30",
@@ -19065,10 +19314,17 @@
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
    "screen": "AUDI05",
-   "start": "2027-01-03T22:20:00+05:30",
+   "start": "2027-01-03T22:25:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "10:20 PM",
+   "time": "10:25 PM",
+   "time_changes": [
+    {
+     "at": "2026-12-31T11:31:42+05:30",
+     "new": "10:25 PM",
+     "old": "10:20 PM"
+    }
+   ],
    "tracked_by_rules": [
     {
      "cats": {
@@ -19149,12 +19405,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T11:31:42+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-30T19:51:07+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-31T11:31:42+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -19848,7 +20110,53 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=bhTN4PDm6fc",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00046078/CBMC/18793/20270103"
+  },
+  "18804": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2026-12-31T11:31:42+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2026-12-31T11:31:42+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-03T10:35:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2026-12-31T11:31:42+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI03",
+   "start": "2027-01-03T10:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:20 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2026-12-31T11:31:42+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2026-12-31T11:31:42+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18804/20270103"
   }
  },
- "_updated": "2026-12-31T11:11:22+05:30"
+ "_updated": "2026-12-31T11:31:42+05:30"
 }

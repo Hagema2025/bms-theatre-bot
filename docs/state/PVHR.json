@@ -11006,14 +11006,20 @@
        "s",
        "0",
        "2"
+      ],
+      [
+       "2026-12-31T15:01:30+05:30",
+       "s",
+       "2",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2026-12-31T14:01:26+05:30",
-     "sold_out_at": "2026-12-31T13:41:25+05:30",
+     "sold_out_at": "2026-12-31T15:01:30+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-31T14:01:26+05:30"
+     "status": "0",
+     "status_changed_at": "2026-12-31T15:01:30+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -15898,12 +15904,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T15:01:30+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-31T13:31:37+05:30"
+     "status": "1",
+     "status_changed_at": "2026-12-31T15:01:30+05:30"
     }
    },
    "cutoff": "2027-01-01T16:30:00+05:30",
@@ -16339,9 +16351,18 @@
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-31T14:11:14+05:30",
+     "history": [
+      [
+       "2026-12-31T15:01:30+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-31T15:01:30+05:30"
     }
    },
    "cutoff": "2027-01-01T19:55:00+05:30",
@@ -16378,9 +16399,18 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-31T14:11:14+05:30",
+     "history": [
+      [
+       "2026-12-31T15:01:30+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2026-12-31T15:01:30+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -16397,12 +16427,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2026-12-31T15:01:30+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-31T14:51:02+05:30"
+     "status": "2",
+     "status_changed_at": "2026-12-31T15:01:30+05:30"
     }
    },
    "cutoff": "2027-01-01T13:15:00+05:30",
@@ -18056,12 +18092,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2026-12-31T15:01:30+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-31T14:51:02+05:30"
+     "status": "3",
+     "status_changed_at": "2026-12-31T15:01:30+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -20700,5 +20742,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/PVHR/48688/20270103"
   }
  },
- "_updated": "2026-12-31T14:51:02+05:30"
+ "_updated": "2026-12-31T15:01:30+05:30"
 }

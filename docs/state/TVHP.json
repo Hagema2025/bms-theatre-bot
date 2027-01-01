@@ -7243,7 +7243,7 @@
       ]
      ],
      "price": 183.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-31T21:41:06+05:30"
     }
@@ -7891,12 +7891,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-01T17:50:57+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.0,
+     "sold_out_at": "2027-01-01T17:50:57+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-01T10:31:36+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T17:50:57+05:30"
     }
    },
    "cutoff": "2027-01-01T21:15:00+05:30",
@@ -7947,8 +7954,9 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
-   "removed": true,
+   "removed": false,
    "removed_at": "2027-01-01T10:51:01+05:30",
+   "restored_at": "2027-01-01T17:50:57+05:30",
    "screen": "SCREEN 1",
    "start": "2027-01-01T23:45:00+05:30",
    "subs": "",
@@ -7980,6 +7988,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2027-01-01T17:50:57+05:30",
    "screen": "SCREEN 1",
    "start": "2027-01-01T23:45:00+05:30",
    "subs": "",
@@ -8004,12 +8014,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2027-01-01T17:50:57+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2027-01-01T15:40:54+05:30"
+     "status": "3",
+     "status_changed_at": "2027-01-01T17:50:57+05:30"
     }
    },
    "cutoff": "2027-01-02T10:30:00+05:30",
@@ -8216,12 +8232,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2027-01-01T17:50:57+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2027-01-01T03:20:58+05:30"
+     "status": "3",
+     "status_changed_at": "2027-01-01T17:50:57+05:30"
     }
    },
    "cutoff": "2027-01-02T10:45:00+05:30",
@@ -10777,5 +10799,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518314/TVHP/28013/20270106"
   }
  },
- "_updated": "2027-01-01T17:20:59+05:30"
+ "_updated": "2027-01-01T17:50:57+05:30"
 }

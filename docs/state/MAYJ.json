@@ -25514,7 +25514,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2027-01-01T18:40:55+05:30"
     },
@@ -25544,7 +25544,7 @@
      "price": 57.98,
      "reopened_at": "2027-01-01T20:01:16+05:30",
      "sold_out_at": "2027-01-01T19:41:17+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2027-01-01T20:01:16+05:30"
     }
@@ -25614,7 +25614,7 @@
      "price": 183.8,
      "reopened_at": "2027-01-01T20:10:57+05:30",
      "sold_out_at": "2027-01-01T20:01:16+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2027-01-01T20:10:57+05:30"
     },
@@ -25873,12 +25873,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-01T22:01:15+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2027-01-01T22:01:15+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2027-01-01T12:20:56+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T22:01:15+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -26573,7 +26580,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2027-01-01T17:41:14+05:30"
     },
@@ -28272,7 +28279,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2027-01-01T17:41:14+05:30"
     },
@@ -28291,12 +28298,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-01T22:01:15+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 57.98,
+     "sold_out_at": "2027-01-01T22:01:15+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-01T19:01:18+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T22:01:15+05:30"
     }
    },
    "cutoff": "2027-01-02T00:05:00+05:30",
@@ -28762,12 +28776,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2027-01-01T22:01:15+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2027-01-01T21:50:53+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-01T22:01:15+05:30"
     }
    },
    "cutoff": "2027-01-02T12:30:00+05:30",
@@ -30342,9 +30362,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T12:11:18+05:30",
+     "history": [
+      [
+       "2027-01-01T22:01:15+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2027-01-01T22:01:15+05:30"
     }
    },
    "cutoff": "2027-01-02T09:40:00+05:30",
@@ -31247,12 +31276,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2027-01-01T22:01:15+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2027-01-01T07:41:03+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-01T22:01:15+05:30"
     }
    },
    "cutoff": "2027-01-02T14:15:00+05:30",
@@ -35407,12 +35442,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2027-01-01T22:01:15+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2027-01-01T21:31:31+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-01T22:01:15+05:30"
     }
    },
    "cutoff": "2027-01-03T14:10:00+05:30",
@@ -35467,5 +35508,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245952/20270103"
   }
  },
- "_updated": "2027-01-01T21:50:53+05:30"
+ "_updated": "2027-01-01T22:01:15+05:30"
 }

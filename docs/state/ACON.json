@@ -7627,14 +7627,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-01T15:01:19+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.0,
      "reopened_at": "2027-01-01T14:31:33+05:30",
-     "sold_out_at": "2027-01-01T12:31:52+05:30",
+     "sold_out_at": "2027-01-01T15:01:19+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2027-01-01T14:40:57+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T15:01:19+05:30"
     }
    },
    "cutoff": "2027-01-01T16:55:00+05:30",
@@ -7697,14 +7703,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2027-01-01T15:01:19+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.0,
      "reopened_at": "2027-01-01T14:31:33+05:30",
-     "sold_out_at": "2027-01-01T11:31:41+05:30",
+     "sold_out_at": "2027-01-01T15:01:19+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-01T14:31:33+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T15:01:19+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -8134,7 +8146,7 @@
       ]
      ],
      "price": 183.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2027-01-01T14:01:18+05:30"
     },
@@ -8151,7 +8163,7 @@
      ],
      "price": 54.0,
      "reopened_at": "2027-01-01T14:40:57+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3",
      "status_changed_at": "2027-01-01T14:40:57+05:30"
     }
@@ -8944,13 +8956,20 @@
        "s",
        "3",
        "1"
+      ],
+      [
+       "2027-01-01T15:01:19+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.0,
      "reopened_at": "2027-01-01T14:31:33+05:30",
+     "sold_out_at": "2027-01-01T15:01:19+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-01T14:40:57+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T15:01:19+05:30"
     }
    },
    "cutoff": "2027-01-01T17:40:00+05:30",
@@ -12358,5 +12377,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49767/20270107"
   }
  },
- "_updated": "2027-01-01T14:40:57+05:30"
+ "_updated": "2027-01-01T15:01:19+05:30"
 }

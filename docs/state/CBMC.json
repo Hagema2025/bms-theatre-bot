@@ -16181,7 +16181,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2027-01-01T12:20:56+05:30"
     },
@@ -16590,12 +16590,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2027-01-01T17:10:56+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 260.98,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2027-01-01T11:50:57+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-01T17:10:56+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -17361,13 +17367,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2027-01-01T17:10:56+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.8,
+     "reopened_at": "2027-01-01T17:10:56+05:30",
      "sold_out_at": "2027-01-01T10:01:41+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2027-01-01T10:01:41+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-01T17:10:56+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -17422,14 +17435,24 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
-   "removed": true,
+   "removed": false,
    "removed_at": "2027-01-01T16:10:57+05:30",
-   "restored_at": "2026-12-30T21:11:05+05:30",
+   "restored_at": "2027-01-01T17:10:56+05:30",
    "screen": "AUDI06",
    "start": "2027-01-01T19:35:00+05:30",
    "subs": "",
    "tags": [],
    "time": "07:35 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2027-01-01T17:10:56+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T17:10:56+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18691/20270101"
   },
@@ -18029,16 +18052,35 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T12:32:07+05:30",
+     "history": [
+      [
+       "2027-01-01T17:10:56+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2027-01-01T17:10:56+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-30T12:32:07+05:30",
+     "history": [
+      [
+       "2027-01-01T17:10:56+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
+     "reopened_at": "2027-01-01T17:10:56+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2027-01-01T17:10:56+05:30"
     }
    },
    "cutoff": "2027-01-01T23:30:00+05:30",
@@ -18126,12 +18168,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2027-01-01T17:10:56+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 202.49,
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2027-01-01T16:10:57+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-01T17:10:56+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -18148,13 +18196,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2027-01-01T17:10:56+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2027-01-01T16:10:57+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2027-01-01T16:20:56+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-01T17:10:56+05:30"
     }
    },
    "cutoff": "2027-01-01T17:20:00+05:30",
@@ -18634,14 +18688,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2027-01-01T17:10:56+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
      "reopened_at": "2027-01-01T16:50:59+05:30",
-     "sold_out_at": "2027-01-01T01:11:02+05:30",
+     "sold_out_at": "2027-01-01T17:10:56+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-01T16:50:59+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T17:10:56+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -20580,13 +20640,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2027-01-01T17:10:56+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2027-01-01T16:01:18+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2027-01-01T16:01:18+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-01T17:10:56+05:30"
     }
    },
    "cutoff": "2027-01-02T16:35:00+05:30",
@@ -20663,13 +20729,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2027-01-01T17:10:56+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2027-01-01T16:01:18+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2027-01-01T16:01:18+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-01T17:10:56+05:30"
     }
    },
    "cutoff": "2027-01-02T19:50:00+05:30",
@@ -20823,13 +20895,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2027-01-01T17:10:56+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2027-01-01T16:01:18+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2027-01-01T16:01:18+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-01T17:10:56+05:30"
     }
    },
    "cutoff": "2027-01-02T08:15:00+05:30",
@@ -21272,21 +21350,13 @@
    "language": "Tamil",
    "movie": "Bairavaa",
    "poster": "bairavaa-et00046078-11-11-2020-05-26-32",
+   "removed": true,
+   "removed_at": "2027-01-01T17:10:56+05:30",
    "screen": "AUDI04",
    "start": "2027-01-02T09:40:00+05:30",
    "subs": "",
    "tags": [],
    "time": "09:40 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-30T20:11:05+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-30T20:11:05+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=bhTN4PDm6fc",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00046078/CBMC/18791/20270102"
   },
@@ -21692,13 +21762,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2027-01-01T17:10:56+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2027-01-01T16:01:18+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2027-01-01T16:01:18+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-01T17:10:56+05:30"
     }
    },
    "cutoff": "2027-01-02T16:15:00+05:30",
@@ -21776,13 +21852,19 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2027-01-01T17:10:56+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2027-01-01T16:10:57+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2027-01-01T16:31:34+05:30"
+     "status": "3",
+     "status_changed_at": "2027-01-01T17:10:56+05:30"
     }
    },
    "cutoff": "2027-01-02T19:30:00+05:30",
@@ -21847,13 +21929,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2027-01-01T17:10:56+05:30",
+       "s",
+       "3",
+       "1"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2027-01-01T16:01:18+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2027-01-01T16:01:18+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-01T17:10:56+05:30"
     }
    },
    "cutoff": "2027-01-02T22:45:00+05:30",
@@ -26073,7 +26161,907 @@
    "time": "09:45 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18846/20270106"
+  },
+  "18904": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 233.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 104.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T12:05:00+05:30",
+   "dimension": "3D",
+   "duration": 121,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526708",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Action,Adventure,Comedy,Fantasy",
+   "language": "Tamil",
+   "movie": "Jumanji: Open World",
+   "poster": "jumanji-open-world-et00526708-1797671873",
+   "screen": "AUDI01",
+   "start": "2027-01-06T11:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "11:50 AM",
+   "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/CBMC/18904/20270106"
+  },
+  "18905": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 260.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 111.74,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T14:45:00+05:30",
+   "dimension": "3D",
+   "duration": 121,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526622",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Action,Adventure,Comedy,Fantasy",
+   "language": "English",
+   "movie": "Jumanji: Open World",
+   "poster": "jumanji-open-world-et00526622-1796908980",
+   "screen": "AUDI01",
+   "start": "2027-01-06T14:30:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "02:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526622/CBMC/18905/20270106"
+  },
+  "18906": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 233.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 104.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T17:25:00+05:30",
+   "dimension": "3D",
+   "duration": 121,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526708",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Action,Adventure,Comedy,Fantasy",
+   "language": "Tamil",
+   "movie": "Jumanji: Open World",
+   "poster": "jumanji-open-world-et00526708-1797671873",
+   "screen": "AUDI01",
+   "start": "2027-01-06T17:10:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "05:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/CBMC/18906/20270106"
+  },
+  "18907": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 260.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 111.74,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T20:05:00+05:30",
+   "dimension": "3D",
+   "duration": 121,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526622",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Action,Adventure,Comedy,Fantasy",
+   "language": "English",
+   "movie": "Jumanji: Open World",
+   "poster": "jumanji-open-world-et00526622-1796908980",
+   "screen": "AUDI01",
+   "start": "2027-01-06T19:50:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "07:50 PM",
+   "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526622/CBMC/18907/20270106"
+  },
+  "18908": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 260.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 111.74,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T22:45:00+05:30",
+   "dimension": "3D",
+   "duration": 121,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526622",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Action,Adventure,Comedy,Fantasy",
+   "language": "English",
+   "movie": "Jumanji: Open World",
+   "poster": "jumanji-open-world-et00526622-1796908980",
+   "screen": "AUDI01",
+   "start": "2027-01-06T22:30:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "10:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526622/CBMC/18908/20270106"
+  },
+  "18909": {
+   "censor": "UA 7+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T12:30:00+05:30",
+   "dimension": "2D",
+   "duration": 135,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00507074",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Drama",
+   "language": "Tamil",
+   "movie": "Arjunan Per Paththu",
+   "poster": "arjunan-per-paththu-et00507074-1798445222",
+   "screen": "AUDI02",
+   "start": "2027-01-06T12:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:15 PM",
+   "trailer": "https://youtu.be/eeMlnZ0P8oY?si=JzuooolgoqoYJUe7",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00507074/CBMC/18909/20270106"
+  },
+  "18910": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T16:05:00+05:30",
+   "dimension": "2D",
+   "duration": 112,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526749",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Action,Devotional,Drama",
+   "language": "Tamil",
+   "movie": "Manikanda",
+   "poster": "manikanda-et00526749-1798121986",
+   "screen": "AUDI02",
+   "start": "2027-01-06T15:50:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:50 PM",
+   "trailer": "https://www.youtube.com/watch?v=BLrV7Pa0ZU8",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526749/CBMC/18910/20270106"
+  },
+  "18911": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T18:35:00+05:30",
+   "dimension": "2D",
+   "duration": 142,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00523871",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Drama,Family",
+   "language": "Tamil",
+   "movie": "Thagappan",
+   "poster": "thagappan-et00523871-1797940008",
+   "screen": "AUDI02",
+   "start": "2027-01-06T18:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/CBMC/18911/20270106"
+  },
+  "18912": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T21:50:00+05:30",
+   "dimension": "2D",
+   "duration": 188,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "AUDI02",
+   "start": "2027-01-06T21:35:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:35 PM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18912/20270106"
+  },
+  "18913": {
+   "censor": "U",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 108.45,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 54.12,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T12:55:00+05:30",
+   "dimension": "2D",
+   "duration": 152,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00039091",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Action,Crime,Drama,Thriller",
+   "language": "Tamil",
+   "movie": "Kabali",
+   "poster": "kabali-et00039091-1798544472",
+   "screen": "AUDI03",
+   "start": "2027-01-06T12:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=9mdJV5-eias&feature=youtu.be",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00039091/CBMC/18913/20270106"
+  },
+  "18914": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T16:15:00+05:30",
+   "dimension": "2D",
+   "duration": 148,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00515083",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Action,Thriller",
+   "language": "Telugu",
+   "movie": "Mysaa",
+   "poster": "mysaa-et00515083-1788329148",
+   "screen": "AUDI03",
+   "start": "2027-01-06T16:00:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "04:00 PM",
+   "trailer": "https://www.youtube.com/watch?v=mWKeMeVmddg",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00515083/CBMC/18914/20270106"
+  },
+  "18915": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T19:20:00+05:30",
+   "dimension": "2D",
+   "duration": 148,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00515083",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Action,Thriller",
+   "language": "Telugu",
+   "movie": "Mysaa",
+   "poster": "mysaa-et00515083-1788329148",
+   "screen": "AUDI03",
+   "start": "2027-01-06T19:05:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:05 PM",
+   "trailer": "https://www.youtube.com/watch?v=mWKeMeVmddg",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00515083/CBMC/18915/20270106"
+  },
+  "18916": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 61.74,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T22:45:00+05:30",
+   "dimension": "MS INFVSN 2D",
+   "duration": 151,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526287",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526287-1796383609",
+   "screen": "AUDI03",
+   "start": "2027-01-06T22:30:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "10:30 PM",
+   "trailer": "https://m.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526287/CBMC/18916/20270106"
+  },
+  "18917": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 233.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 104.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T13:30:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526291",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "Tamil",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526291-1796383629",
+   "screen": "AUDI04",
+   "start": "2027-01-06T13:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "01:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/CBMC/18917/20270106"
+  },
+  "18918": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 210.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 61.74,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T16:40:00+05:30",
+   "dimension": "2D",
+   "duration": 150,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00491771",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Action,Adventure,Drama,Sci-Fi",
+   "language": "English",
+   "movie": "Dune: Part Three",
+   "poster": "dune-part-three-et00491771-1796981405",
+   "screen": "AUDI04",
+   "start": "2027-01-06T16:25:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "04:25 PM",
+   "trailer": "",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/CBMC/18918/20270106"
+  },
+  "18919": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 260.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 111.74,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T19:50:00+05:30",
+   "dimension": "3D",
+   "duration": 151,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526289",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Action,Adventure,Fantasy,Sci-Fi",
+   "language": "English",
+   "movie": "Avengers: Doomsday",
+   "poster": "avengers-doomsday-et00526289-1796383622",
+   "screen": "AUDI04",
+   "start": "2027-01-06T19:35:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:35 PM",
+   "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526289/CBMC/18919/20270106"
+  },
+  "18920": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T23:00:00+05:30",
+   "dimension": "2D",
+   "duration": 164,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526620",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Comedy,Family,Romantic",
+   "language": "Telugu",
+   "movie": "Reality",
+   "poster": "reality-et00526620-1797247990",
+   "screen": "AUDI04",
+   "start": "2027-01-06T22:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=X5hr2cT26ZA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526620/CBMC/18920/20270106"
+  },
+  "18921": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T12:10:00+05:30",
+   "dimension": "2D",
+   "duration": 133,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00482656",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Comedy,Family,Musical",
+   "language": "Tamil",
+   "movie": "Moonwalk",
+   "poster": "moonwalk-2026-et00482656-1768929181",
+   "screen": "AUDI05",
+   "start": "2027-01-06T11:55:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "11:55 AM",
+   "trailer": "https://www.youtube.com/watch?v=c1YVm3jHwGI",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00482656/CBMC/18921/20270106"
+  },
+  "18922": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T15:00:00+05:30",
+   "dimension": "2D",
+   "duration": 188,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "AUDI05",
+   "start": "2027-01-06T14:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "02:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18922/20270106"
+  },
+  "18923": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T18:45:00+05:30",
+   "dimension": "2D",
+   "duration": 188,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "AUDI05",
+   "start": "2027-01-06T18:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/CBMC/18923/20270106"
+  },
+  "18924": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T22:30:00+05:30",
+   "dimension": "2D",
+   "duration": 179,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00524933",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Crime,Drama,Family,Thriller",
+   "language": "Malayalam",
+   "movie": "Athimanoharam",
+   "poster": "athimanoharam-et00524933-1793598992",
+   "screen": "AUDI05",
+   "start": "2027-01-06T22:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=OE0tIlx6smE",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00524933/CBMC/18924/20270106"
+  },
+  "18925": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T13:00:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "AUDI08",
+   "start": "2027-01-06T12:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18925/20270106"
+  },
+  "18926": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T16:00:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "AUDI08",
+   "start": "2027-01-06T15:45:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18926/20270106"
+  },
+  "18927": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T19:30:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "AUDI08",
+   "start": "2027-01-06T19:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18927/20270106"
+  },
+  "18928": {
+   "censor": "UA16+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:10:56+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-06T22:30:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2027-01-01T17:10:56+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "AUDI08",
+   "start": "2027-01-06T22:15:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18928/20270106"
   }
  },
- "_updated": "2027-01-01T17:01:16+05:30"
+ "_updated": "2027-01-01T17:10:56+05:30"
 }

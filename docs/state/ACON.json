@@ -7591,14 +7591,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2027-01-01T15:40:54+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.0,
-     "reopened_at": "2027-01-01T11:10:59+05:30",
+     "reopened_at": "2027-01-01T15:40:54+05:30",
      "sold_out_at": "2027-01-01T11:31:41+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2027-01-01T11:31:41+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2027-01-01T15:40:54+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -8165,14 +8171,20 @@
        "s",
        "3",
        "0"
+      ],
+      [
+       "2027-01-01T15:40:54+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.0,
-     "reopened_at": "2027-01-01T14:40:57+05:30",
+     "reopened_at": "2027-01-01T15:40:54+05:30",
      "sold_out_at": "2027-01-01T15:31:33+05:30",
      "soon_alerted": true,
-     "status": "0",
-     "status_changed_at": "2027-01-01T15:31:33+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-01T15:40:54+05:30"
     }
    },
    "cutoff": "2027-01-01T17:15:00+05:30",
@@ -8455,12 +8467,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2027-01-01T15:40:54+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 240.0,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2027-01-01T15:31:33+05:30"
+     "status": "3",
+     "status_changed_at": "2027-01-01T15:40:54+05:30"
     },
     "PEARL 3D": {
      "first_seen_status": "0",
@@ -12402,5 +12420,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49767/20270107"
   }
  },
- "_updated": "2027-01-01T15:31:33+05:30"
+ "_updated": "2027-01-01T15:40:54+05:30"
 }

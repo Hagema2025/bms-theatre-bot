@@ -6484,12 +6484,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2027-01-01T10:01:41+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.0,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-31T15:01:30+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-01T10:01:41+05:30"
     }
    },
    "cutoff": "2027-01-01T10:45:00+05:30",
@@ -7709,9 +7715,18 @@
     "ELITE": {
      "first_seen_status": "3",
      "first_seen_time": "2027-01-01T09:41:21+05:30",
+     "history": [
+      [
+       "2027-01-01T10:01:41+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2027-01-01T10:01:41+05:30"
     }
    },
    "cutoff": "2027-01-01T18:00:00+05:30",
@@ -7745,7 +7760,7 @@
      "status": "3"
     }
    },
-   "cutoff": "2027-01-01T21:25:00+05:30",
+   "cutoff": "2027-01-01T21:15:00+05:30",
    "dimension": "2D",
    "duration": 158,
    "end": "2027-01-04T00:30:00+05:30",
@@ -7756,12 +7771,19 @@
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
    "screen": "SCREEN 1",
-   "start": "2027-01-01T20:40:00+05:30",
+   "start": "2027-01-01T20:30:00+05:30",
    "subs": "",
    "tags": [
     "4K DOLBY ATMOS"
    ],
-   "time": "08:40 PM",
+   "time": "08:30 PM",
+   "time_changes": [
+    {
+     "at": "2027-01-01T10:01:41+05:30",
+     "new": "08:30 PM",
+     "old": "08:40 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/TVHP/27981/20270101"
   }
@@ -9380,5 +9402,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/TVHP/27878/20270106"
   }
  },
- "_updated": "2027-01-01T09:41:21+05:30"
+ "_updated": "2027-01-01T10:01:41+05:30"
 }

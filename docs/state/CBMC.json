@@ -15747,12 +15747,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2027-01-01T10:01:41+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 260.98,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2027-01-01T09:31:38+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-01T10:01:41+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -16190,14 +16196,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-01T10:01:41+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 104.35,
      "reopened_at": "2027-01-01T02:31:33+05:30",
      "sold_out_at": "2027-01-01T02:21:23+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-01T09:41:21+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-01T10:01:41+05:30"
     }
    },
    "cutoff": "2027-01-01T16:30:00+05:30",
@@ -16509,7 +16521,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T12:32:07+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -17022,12 +17034,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-01T10:01:41+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2027-01-01T10:01:41+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-30T15:11:00+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T10:01:41+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -17730,8 +17749,8 @@
    "language": "Tamil",
    "movie": "Kabali",
    "poster": "kabali-et00039091-1798544472",
-   "removed": false,
-   "removed_at": "2026-12-30T17:21:06+05:30",
+   "removed": true,
+   "removed_at": "2027-01-01T10:01:41+05:30",
    "restored_at": "2026-12-31T11:31:42+05:30",
    "screen": "AUDI03",
    "start": "2027-01-01T13:35:00+05:30",
@@ -17743,17 +17762,6 @@
      "at": "2026-12-31T11:31:42+05:30",
      "new": "01:35 PM",
      "old": "01:45 PM"
-    }
-   ],
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-12-31T11:31:42+05:30",
-      "NORMAL": "2026-12-31T11:31:42+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-31T11:31:42+05:30"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=9mdJV5-eias&feature=youtu.be",
@@ -18573,6 +18581,52 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18812/20270101"
+  },
+  "18848": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "2",
+     "first_seen_time": "2027-01-01T10:01:41+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "2"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T10:01:41+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-01T13:55:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-01T10:01:41+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI03",
+   "start": "2027-01-01T13:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "01:40 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2027-01-01T10:01:41+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T10:01:41+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18848/20270101"
   }
  },
  "20270102": {
@@ -24044,5 +24098,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18846/20270106"
   }
  },
- "_updated": "2027-01-01T09:41:21+05:30"
+ "_updated": "2027-01-01T10:01:41+05:30"
 }

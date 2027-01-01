@@ -22406,12 +22406,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-01T20:31:34+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2027-01-01T20:31:34+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-01T14:31:33+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T20:31:34+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -29551,6 +29558,8 @@
    "language": "Tamil",
    "movie": "Avengers Endgame: Encore",
    "poster": "avengers-endgame-encore-et00514534-1787913128",
+   "removed": true,
+   "removed_at": "2027-01-01T20:31:34+05:30",
    "screen": "SCREEN 2",
    "start": "2027-01-02T20:40:00+05:30",
    "subs": "",
@@ -29811,6 +29820,8 @@
    "language": "Telugu",
    "movie": "Mysaa",
    "poster": "mysaa-et00515083-1788329148",
+   "removed": true,
+   "removed_at": "2027-01-01T20:31:34+05:30",
    "screen": "SCREEN 4",
    "start": "2027-01-02T20:45:00+05:30",
    "subs": "",
@@ -31944,9 +31955,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2027-01-01T20:10:57+05:30",
+     "history": [
+      [
+       "2027-01-01T20:31:34+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2027-01-01T20:31:34+05:30"
     }
    },
    "cutoff": "2027-01-02T14:00:00+05:30",
@@ -35349,5 +35369,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245952/20270103"
   }
  },
- "_updated": "2027-01-01T20:20:58+05:30"
+ "_updated": "2027-01-01T20:31:34+05:30"
 }

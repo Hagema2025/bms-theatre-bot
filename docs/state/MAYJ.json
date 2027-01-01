@@ -21814,12 +21814,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-01T13:10:57+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 219.2,
+     "sold_out_at": "2027-01-01T13:10:57+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2027-01-01T09:10:55+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T13:10:57+05:30"
     }
    },
    "cutoff": "2027-01-01T14:30:00+05:30",
@@ -22409,12 +22416,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-01T13:10:57+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2027-01-01T13:10:57+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-31T12:51:05+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T13:10:57+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -24275,6 +24289,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2027-01-01T13:10:57+05:30",
    "screen": "SCREEN 5",
    "start": "2027-01-01T12:50:00+05:30",
    "subs": "",
@@ -24282,16 +24298,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "12:50 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2027-01-01T08:31:40+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245807/20270101"
   },
@@ -24728,14 +24734,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2027-01-01T13:10:57+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 57.98,
      "reopened_at": "2027-01-01T12:50:56+05:30",
-     "sold_out_at": "2027-01-01T12:40:59+05:30",
+     "sold_out_at": "2027-01-01T13:10:57+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-01T12:50:56+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T13:10:57+05:30"
     }
    },
    "cutoff": "2027-01-01T16:50:00+05:30",
@@ -24808,12 +24820,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2027-01-01T13:10:57+05:30",
+       "s",
+       "3",
+       "1"
       ]
      ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2027-01-01T12:40:59+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-01T13:10:57+05:30"
     }
    },
    "cutoff": "2027-01-01T20:10:00+05:30",
@@ -25202,9 +25220,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "history": [
+      [
+       "2027-01-01T13:10:57+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2027-01-01T13:10:57+05:30"
     }
    },
    "cutoff": "2027-01-01T20:40:00+05:30",
@@ -26086,12 +26113,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-01T13:10:57+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2027-01-01T13:10:57+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-31T15:40:59+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T13:10:57+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -27191,6 +27225,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2027-01-01T13:01:20+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T13:10:57+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T22:30:00+05:30",
@@ -27210,6 +27251,16 @@
     "4K DOLBY ATMOS"
    ],
    "time": "10:20 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T13:10:57+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T13:10:57+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245920/20270101"
   },
@@ -32894,5 +32945,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245904/20270103"
   }
  },
- "_updated": "2027-01-01T13:01:20+05:30"
+ "_updated": "2027-01-01T13:10:57+05:30"
 }

@@ -19019,21 +19019,13 @@
    "language": "Tamil",
    "movie": "Jumanji: Open World",
    "poster": "jumanji-open-world-et00526708-1797671873",
+   "removed": true,
+   "removed_at": "2027-01-01T13:10:57+05:30",
    "screen": "AUDI01",
    "start": "2027-01-02T09:00:00+05:30",
    "subs": "",
    "tags": [],
    "time": "09:00 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-30T12:41:26+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-30T12:41:26+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526708/CBMC/18703/20270102"
   },
@@ -22755,9 +22747,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T12:41:26+05:30",
+     "history": [
+      [
+       "2027-01-01T13:10:57+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2027-01-01T13:10:57+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -23328,21 +23329,13 @@
    "language": "English",
    "movie": "Jumanji: Open World",
    "poster": "jumanji-open-world-et00526622-1796908980",
+   "removed": true,
+   "removed_at": "2027-01-01T13:10:57+05:30",
    "screen": "AUDI01",
    "start": "2027-01-03T09:00:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "09:00 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-31T13:31:37+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-31T13:31:37+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526622/CBMC/18810/20270103"
   },
@@ -23559,12 +23552,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2027-01-01T13:10:57+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2027-01-01T13:01:20+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-01T13:10:57+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -24519,5 +24518,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18846/20270106"
   }
  },
- "_updated": "2027-01-01T13:01:20+05:30"
+ "_updated": "2027-01-01T13:10:57+05:30"
 }

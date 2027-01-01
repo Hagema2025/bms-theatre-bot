@@ -16333,14 +16333,20 @@
        "s",
        "2",
        "0"
+      ],
+      [
+       "2027-01-01T22:50:59+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 61.74,
-     "reopened_at": "2027-01-01T22:01:15+05:30",
+     "reopened_at": "2027-01-01T22:50:59+05:30",
      "sold_out_at": "2027-01-01T22:31:32+05:30",
      "soon_alerted": true,
-     "status": "0",
-     "status_changed_at": "2027-01-01T22:31:32+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-01T22:50:59+05:30"
     }
    },
    "cutoff": "2027-01-01T23:30:00+05:30",
@@ -16622,14 +16628,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2027-01-01T22:50:59+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 202.49,
      "reopened_at": "2027-01-01T21:50:53+05:30",
-     "sold_out_at": "2027-01-01T21:01:17+05:30",
+     "sold_out_at": "2027-01-01T22:50:59+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2027-01-01T21:50:53+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T22:50:59+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -17072,6 +17084,8 @@
    "language": "Malayalam",
    "movie": "Athimanoharam",
    "poster": "athimanoharam-et00524933-1793598992",
+   "removed": true,
+   "removed_at": "2027-01-01T22:50:59+05:30",
    "screen": "AUDI05",
    "start": "2027-01-01T22:25:00+05:30",
    "subs": "",
@@ -17082,16 +17096,6 @@
      "at": "2026-12-31T11:31:42+05:30",
      "new": "10:25 PM",
      "old": "10:20 PM"
-    }
-   ],
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-30T12:32:07+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-30T12:32:07+05:30"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=OE0tIlx6smE",
@@ -19126,21 +19130,13 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2027-01-01T22:50:59+05:30",
    "screen": "AUDI07",
    "start": "2027-01-01T22:30:00+05:30",
    "subs": "",
    "tags": [],
    "time": "10:30 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-31T15:11:04+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-31T15:11:04+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18785/20270101"
   },
@@ -21537,12 +21533,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2027-01-01T22:50:59+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2027-01-01T22:41:16+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-01T22:50:59+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -24089,12 +24091,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2027-01-01T22:50:59+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2027-01-01T22:31:32+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-01T22:50:59+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -25330,14 +25338,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2027-01-01T22:50:59+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 54.35,
-     "reopened_at": "2027-01-01T21:40:57+05:30",
+     "reopened_at": "2027-01-01T22:50:59+05:30",
      "sold_out_at": "2027-01-01T22:41:16+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2027-01-01T22:41:16+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-01T22:50:59+05:30"
     }
    },
    "cutoff": "2027-01-03T08:40:00+05:30",
@@ -28967,5 +28981,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18928/20270106"
   }
  },
- "_updated": "2027-01-01T22:41:16+05:30"
+ "_updated": "2027-01-01T22:50:59+05:30"
 }

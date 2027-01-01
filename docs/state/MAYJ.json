@@ -22515,12 +22515,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-01T13:31:31+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2027-01-01T13:31:31+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-31T18:10:59+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T13:31:31+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -23024,9 +23031,18 @@
     "FIRST CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-29T20:21:04+05:30",
+     "history": [
+      [
+       "2027-01-01T13:31:31+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2027-01-01T13:31:31+05:30"
     }
    },
    "cutoff": "2027-01-02T00:00:00+05:30",
@@ -23100,12 +23116,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-01T13:31:31+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2027-01-01T13:31:31+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2027-01-01T10:51:01+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T13:31:31+05:30"
     }
    },
    "cutoff": "2027-01-01T14:10:00+05:30",
@@ -24826,12 +24849,18 @@
        "s",
        "3",
        "1"
+      ],
+      [
+       "2027-01-01T13:31:31+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-01T13:10:57+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-01T13:31:31+05:30"
     }
    },
    "cutoff": "2027-01-01T20:10:00+05:30",
@@ -25226,12 +25255,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2027-01-01T13:31:31+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2027-01-01T13:10:57+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-01T13:31:31+05:30"
     }
    },
    "cutoff": "2027-01-01T20:40:00+05:30",
@@ -26759,12 +26794,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2027-01-01T13:31:31+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2027-01-01T12:31:52+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-01T13:31:31+05:30"
     }
    },
    "cutoff": "2027-01-01T20:40:00+05:30",
@@ -28455,6 +28496,8 @@
    "language": "Tamil",
    "movie": "Avengers Endgame: Encore",
    "poster": "avengers-endgame-encore-et00514534-1787913128",
+   "removed": true,
+   "removed_at": "2027-01-01T13:31:31+05:30",
    "screen": "SCREEN 2",
    "start": "2027-01-02T17:20:00+05:30",
    "subs": "",
@@ -28612,6 +28655,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
+   "removed": true,
+   "removed_at": "2027-01-01T13:31:31+05:30",
    "screen": "SCREEN 3",
    "start": "2027-01-02T20:30:00+05:30",
    "subs": "",
@@ -28643,6 +28688,8 @@
    "language": "Tamil",
    "movie": "Mysaa",
    "poster": "mysaa-et00518314-1789977523",
+   "removed": true,
+   "removed_at": "2027-01-01T13:31:31+05:30",
    "screen": "SCREEN 4",
    "start": "2027-01-02T10:45:00+05:30",
    "subs": "",
@@ -28810,6 +28857,8 @@
    "language": "Tamil",
    "movie": "Kabali",
    "poster": "kabali-et00039091-1798544472",
+   "removed": true,
+   "removed_at": "2027-01-01T13:31:31+05:30",
    "screen": "SCREEN 6",
    "start": "2027-01-02T10:30:00+05:30",
    "subs": "",
@@ -28817,16 +28866,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "10:30 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "FIRST CLASS": "2026-12-29T22:11:07+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-29T22:11:07+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=9mdJV5-eias&feature=youtu.be",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00039091/MAYJ/245736/20270102"
   },
@@ -28892,6 +28931,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
+   "removed": true,
+   "removed_at": "2027-01-01T13:31:31+05:30",
    "screen": "SCREEN 10",
    "start": "2027-01-02T14:30:00+05:30",
    "subs": "ENG subs",
@@ -29113,6 +29154,8 @@
    "language": "Tamil",
    "movie": "Manikanda",
    "poster": "manikanda-et00526749-1798121986",
+   "removed": true,
+   "removed_at": "2027-01-01T13:31:31+05:30",
    "screen": "SCREEN 15",
    "start": "2027-01-02T10:30:00+05:30",
    "subs": "",
@@ -29144,6 +29187,8 @@
    "language": "Telugu",
    "movie": "Veera Manikanta",
    "poster": "veera-manikanta-et00526745-1798113565",
+   "removed": true,
+   "removed_at": "2027-01-01T13:31:31+05:30",
    "screen": "SCREEN 15",
    "start": "2027-01-02T13:50:00+05:30",
    "subs": "",
@@ -30185,6 +30230,285 @@
    "time": "11:59 PM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245899/20270102"
+  },
+  "245922": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T13:31:31+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T08:40:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-01T13:31:31+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 7",
+   "start": "2027-01-02T08:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY ATMOS"
+   ],
+   "time": "08:30 AM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245922/20270102"
+  },
+  "245923": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T13:31:31+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T10:40:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-01T13:31:31+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 15",
+   "start": "2027-01-02T10:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:30 AM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245923/20270102"
+  },
+  "245924": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T13:31:31+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T14:00:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-01T13:31:31+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 15",
+   "start": "2027-01-02T13:50:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "01:50 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245924/20270102"
+  },
+  "245925": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T13:31:31+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T10:55:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-01T13:31:31+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 4",
+   "start": "2027-01-02T10:45:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:45 AM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245925/20270102"
+  },
+  "245926": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T13:31:31+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T10:25:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-01T13:31:31+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 3",
+   "start": "2027-01-02T10:15:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:15 AM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245926/20270102"
+  },
+  "245927": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T13:31:31+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T10:35:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-01T13:31:31+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 6",
+   "start": "2027-01-02T10:25:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "10:25 AM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245927/20270102"
+  },
+  "245928": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T13:31:31+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T14:40:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-01T13:31:31+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 10",
+   "start": "2027-01-02T14:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "02:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245928/20270102"
+  },
+  "245929": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T13:31:31+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T17:30:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-01T13:31:31+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 2",
+   "start": "2027-01-02T17:20:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "05:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245929/20270102"
+  },
+  "245930": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T13:31:31+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-02T20:40:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-01T13:31:31+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 3",
+   "start": "2027-01-02T20:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "08:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245930/20270102"
   }
  },
  "20270103": {
@@ -31257,6 +31581,8 @@
    "language": "Tamil",
    "movie": "Avengers Endgame: Encore",
    "poster": "avengers-endgame-encore-et00514534-1787913128",
+   "removed": true,
+   "removed_at": "2027-01-01T13:31:31+05:30",
    "screen": "SCREEN 2",
    "start": "2027-01-03T10:30:00+05:30",
    "subs": "",
@@ -31319,6 +31645,8 @@
    "language": "Tamil",
    "movie": "Avengers Endgame: Encore",
    "poster": "avengers-endgame-encore-et00514534-1787913128",
+   "removed": true,
+   "removed_at": "2027-01-01T13:31:31+05:30",
    "screen": "SCREEN 2",
    "start": "2027-01-03T20:40:00+05:30",
    "subs": "",
@@ -31445,6 +31773,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
+   "removed": true,
+   "removed_at": "2027-01-01T13:31:31+05:30",
    "screen": "SCREEN 3",
    "start": "2027-01-03T20:30:00+05:30",
    "subs": "",
@@ -31476,6 +31806,8 @@
    "language": "Tamil",
    "movie": "Mysaa",
    "poster": "mysaa-et00518314-1789977523",
+   "removed": true,
+   "removed_at": "2027-01-01T13:31:31+05:30",
    "screen": "SCREEN 4",
    "start": "2027-01-03T10:45:00+05:30",
    "subs": "",
@@ -31643,6 +31975,8 @@
    "language": "Tamil",
    "movie": "Kabali",
    "poster": "kabali-et00039091-1798544472",
+   "removed": true,
+   "removed_at": "2027-01-01T13:31:31+05:30",
    "screen": "SCREEN 6",
    "start": "2027-01-03T10:30:00+05:30",
    "subs": "",
@@ -31650,16 +31984,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "10:30 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "FIRST CLASS": "2026-12-29T22:11:07+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-29T22:11:07+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=9mdJV5-eias&feature=youtu.be",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00039091/MAYJ/245737/20270103"
   },
@@ -31725,6 +32049,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
+   "removed": true,
+   "removed_at": "2027-01-01T13:31:31+05:30",
    "screen": "SCREEN 10",
    "start": "2027-01-03T14:30:00+05:30",
    "subs": "ENG subs",
@@ -31946,6 +32272,8 @@
    "language": "Tamil",
    "movie": "Manikanda",
    "poster": "manikanda-et00526749-1798121986",
+   "removed": true,
+   "removed_at": "2027-01-01T13:31:31+05:30",
    "screen": "SCREEN 15",
    "start": "2027-01-03T10:30:00+05:30",
    "subs": "",
@@ -31977,6 +32305,8 @@
    "language": "Telugu",
    "movie": "Veera Manikanta",
    "poster": "veera-manikanta-et00526745-1798113565",
+   "removed": true,
+   "removed_at": "2027-01-01T13:31:31+05:30",
    "screen": "SCREEN 15",
    "start": "2027-01-03T13:50:00+05:30",
    "subs": "",
@@ -32008,6 +32338,8 @@
    "language": "Tamil",
    "movie": "Vidiyum Kaathiru",
    "poster": "vidiyum-kaathiru-et00522343-1791958134",
+   "removed": true,
+   "removed_at": "2027-01-01T13:31:31+05:30",
    "screen": "SCREEN 16",
    "start": "2027-01-03T10:45:00+05:30",
    "subs": "",
@@ -32945,5 +33277,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245904/20270103"
   }
  },
- "_updated": "2027-01-01T13:10:57+05:30"
+ "_updated": "2027-01-01T13:31:31+05:30"
 }

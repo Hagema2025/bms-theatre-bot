@@ -18279,13 +18279,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2027-01-01T23:21:18+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.8,
+     "reopened_at": "2027-01-01T23:21:18+05:30",
      "sold_out_at": "2027-01-01T22:31:32+05:30",
      "soon_alerted": true,
-     "status": "0",
-     "status_changed_at": "2027-01-01T22:31:32+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-01T23:21:18+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -20327,9 +20334,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-30T12:41:26+05:30",
+     "history": [
+      [
+       "2027-01-01T23:21:18+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 111.74,
+     "reopened_at": "2027-01-01T23:21:18+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2027-01-01T23:21:18+05:30"
     }
    },
    "cutoff": "2027-01-02T19:55:00+05:30",
@@ -21061,21 +21078,13 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2027-01-01T23:21:18+05:30",
    "screen": "AUDI06",
    "start": "2027-01-02T16:20:00+05:30",
    "subs": "",
    "tags": [],
    "time": "04:20 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-30T12:41:26+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-30T12:41:26+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18726/20270102"
   },
@@ -22725,13 +22734,19 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2027-01-01T23:21:18+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2027-01-01T23:01:17+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-01T23:01:17+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-01T23:21:18+05:30"
     }
    },
    "cutoff": "2027-01-02T10:05:00+05:30",
@@ -24978,12 +24993,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2027-01-01T23:21:18+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2027-01-01T21:31:31+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-01T23:21:18+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -25404,14 +25425,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2027-01-01T23:21:18+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2027-01-01T22:50:59+05:30",
-     "sold_out_at": "2027-01-01T22:41:16+05:30",
+     "sold_out_at": "2027-01-01T23:21:18+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-01T22:50:59+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T23:21:18+05:30"
     }
    },
    "cutoff": "2027-01-03T08:40:00+05:30",
@@ -29041,5 +29068,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18928/20270106"
   }
  },
- "_updated": "2027-01-01T23:01:17+05:30"
+ "_updated": "2027-01-01T23:21:18+05:30"
 }

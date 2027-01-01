@@ -15668,12 +15668,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2027-01-01T10:41:18+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 233.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2026-12-31T21:21:05+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-01T10:41:18+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -15769,13 +15775,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2027-01-01T10:41:18+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 111.74,
      "reopened_at": "2026-12-31T16:21:01+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2026-12-31T16:21:01+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-01T10:41:18+05:30"
     }
    },
    "cutoff": "2027-01-01T14:35:00+05:30",
@@ -15908,12 +15920,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-01T10:41:18+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 260.98,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-01T10:31:36+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-01T10:41:18+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -18372,21 +18390,13 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2027-01-01T10:41:18+05:30",
    "screen": "AUDI03",
    "start": "2027-01-01T10:20:00+05:30",
    "subs": "",
    "tags": [],
    "time": "10:20 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-31T11:31:42+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-31T11:31:42+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18794/20270101"
   },
@@ -24121,5 +24131,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18846/20270106"
   }
  },
- "_updated": "2027-01-01T10:31:36+05:30"
+ "_updated": "2027-01-01T10:41:18+05:30"
 }

@@ -7428,6 +7428,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2027-01-01T10:41:18+05:30",
    "screen": "SCREEN 4",
    "start": "2027-01-01T10:15:00+05:30",
    "subs": "",
@@ -7435,16 +7437,6 @@
     "4K DOLBY ATMOS"
    ],
    "time": "10:15 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "PEARL": "2026-12-29T21:51:05+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-29T21:51:05+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49688/20270101"
   },
@@ -8744,9 +8736,18 @@
     "DIAMOND": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T16:41:00+05:30",
+     "history": [
+      [
+       "2027-01-01T10:41:18+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 183.0,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2027-01-01T10:41:18+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -12119,5 +12120,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49767/20270107"
   }
  },
- "_updated": "2027-01-01T10:31:36+05:30"
+ "_updated": "2027-01-01T10:41:18+05:30"
 }

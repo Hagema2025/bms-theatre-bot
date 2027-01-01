@@ -7597,14 +7597,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2027-01-01T17:01:16+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.0,
      "reopened_at": "2027-01-01T15:40:54+05:30",
-     "sold_out_at": "2027-01-01T11:31:41+05:30",
+     "sold_out_at": "2027-01-01T17:01:16+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2027-01-01T15:40:54+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T17:01:16+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -9268,6 +9274,54 @@
    "time": "08:50 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49778/20270101"
+  },
+  "49783": {
+   "censor": "UA13+",
+   "classes": {
+    "DIAMOND": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T17:01:16+05:30",
+     "price": 183.0,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PEARL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-01T17:01:16+05:30",
+     "price": 54.0,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-01T23:30:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-01T17:01:16+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 1",
+   "start": "2027-01-01T23:15:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "11:15 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "PEARL": "2027-01-01T17:01:16+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T17:01:16+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49783/20270101"
   }
  },
  "20270102": {
@@ -12550,5 +12604,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49767/20270107"
   }
  },
- "_updated": "2027-01-01T16:50:59+05:30"
+ "_updated": "2027-01-01T17:01:16+05:30"
 }

@@ -16131,21 +16131,13 @@
    "language": "English",
    "movie": "Jumanji: Open World",
    "poster": "jumanji-open-world-et00526622-1796908980",
+   "removed": true,
+   "removed_at": "2027-01-01T22:41:16+05:30",
    "screen": "AUDI01",
    "start": "2027-01-01T22:20:00+05:30",
    "subs": "ENG subs",
    "tags": [],
    "time": "10:20 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-30T12:32:07+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-30T12:32:07+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526622/CBMC/18669/20270101"
   },
@@ -21539,12 +21531,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2027-01-01T22:41:16+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2027-01-01T22:31:32+05:30"
+     "status": "3",
+     "status_changed_at": "2027-01-01T22:41:16+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -25326,14 +25324,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-01T22:41:16+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2027-01-01T21:40:57+05:30",
-     "sold_out_at": "2027-01-01T21:31:31+05:30",
+     "sold_out_at": "2027-01-01T22:41:16+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-01T22:10:58+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T22:41:16+05:30"
     }
    },
    "cutoff": "2027-01-03T08:40:00+05:30",
@@ -28963,5 +28967,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18928/20270106"
   }
  },
- "_updated": "2027-01-01T22:31:32+05:30"
+ "_updated": "2027-01-01T22:41:16+05:30"
 }

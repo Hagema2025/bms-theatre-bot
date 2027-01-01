@@ -21821,9 +21821,18 @@
     "FIRST CLASS 3D": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-24T14:31:36+05:30",
+     "history": [
+      [
+       "2027-01-01T08:31:40+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 219.2,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2027-01-01T08:31:40+05:30"
     }
    },
    "cutoff": "2027-01-01T17:10:00+05:30",
@@ -21926,6 +21935,13 @@
      "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-31T23:41:02+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": true,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T09:10:00+05:30",
@@ -21945,6 +21961,16 @@
     "4K DOLBY ATMOS"
    ],
    "time": "09:00 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245613/20270101"
   },
@@ -21972,6 +21998,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-31T21:41:06+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T12:30:00+05:30",
@@ -21991,6 +22024,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "12:20 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245614/20270101"
   },
@@ -22018,6 +22061,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-31T14:31:40+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T15:50:00+05:30",
@@ -22037,6 +22087,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "03:40 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245615/20270101"
   },
@@ -22064,6 +22124,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-31T17:41:21+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T19:10:00+05:30",
@@ -22083,6 +22150,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "07:00 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245616/20270101"
   },
@@ -22104,6 +22181,13 @@
      "soon_alerted": false,
      "status": "2",
      "status_changed_at": "2026-12-31T22:10:58+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T22:40:00+05:30",
@@ -22123,6 +22207,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "10:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245617/20270101"
   },
@@ -22156,6 +22250,13 @@
      "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-31T13:11:06+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": true,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T10:10:00+05:30",
@@ -22175,6 +22276,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "10:00 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245651/20270101"
   },
@@ -22202,6 +22313,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-31T12:51:05+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T13:30:00+05:30",
@@ -22221,6 +22339,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "01:20 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245652/20270101"
   },
@@ -22248,6 +22376,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-31T18:10:59+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T16:50:00+05:30",
@@ -22267,6 +22402,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "04:40 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245653/20270101"
   },
@@ -22288,6 +22433,13 @@
      "soon_alerted": false,
      "status": "2",
      "status_changed_at": "2026-12-31T14:01:26+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T20:10:00+05:30",
@@ -22307,6 +22459,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "08:00 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245654/20270101"
   },
@@ -22356,9 +22518,16 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-31T01:11:05+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": true,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T10:40:00+05:30",
@@ -22378,6 +22547,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "10:30 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245666/20270101"
   },
@@ -22429,6 +22608,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-31T16:21:01+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T14:00:00+05:30",
@@ -22448,6 +22634,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "01:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245667/20270101"
   },
@@ -22475,6 +22671,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-31T19:20:57+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T17:20:00+05:30",
@@ -22494,6 +22697,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "05:10 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245668/20270101"
   },
@@ -22515,6 +22728,13 @@
      "soon_alerted": false,
      "status": "2",
      "status_changed_at": "2026-12-31T19:11:04+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T20:40:00+05:30",
@@ -22534,6 +22754,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "08:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245669/20270101"
   },
@@ -22691,6 +22921,8 @@
    "language": "Tamil",
    "movie": "Love Bite",
    "poster": "love-bite-et00526464-1797849271",
+   "removed": true,
+   "removed_at": "2027-01-01T08:31:40+05:30",
    "screen": "SCREEN 12",
    "start": "2027-01-01T20:40:00+05:30",
    "subs": "",
@@ -22978,6 +23210,8 @@
    "language": "Tamil",
    "movie": "Avengers: Doomsday",
    "poster": "avengers-doomsday-et00526291-1796383629",
+   "removed": true,
+   "removed_at": "2027-01-01T08:31:40+05:30",
    "screen": "SCREEN 3",
    "start": "2027-01-01T20:30:00+05:30",
    "subs": "",
@@ -23634,6 +23868,13 @@
      "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-31T19:01:49+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": true,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T09:40:00+05:30",
@@ -23653,6 +23894,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "09:30 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245806/20270101"
   },
@@ -23680,6 +23931,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-31T18:21:02+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T13:00:00+05:30",
@@ -23699,6 +23957,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "12:50 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245807/20270101"
   },
@@ -23726,6 +23994,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-31T16:01:23+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T16:20:00+05:30",
@@ -23745,6 +24020,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "04:10 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245808/20270101"
   },
@@ -23772,6 +24057,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2027-01-01T00:01:18+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T19:55:00+05:30",
@@ -23791,6 +24083,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "07:45 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245809/20270101"
   },
@@ -23812,6 +24114,13 @@
      "soon_alerted": false,
      "status": "2",
      "status_changed_at": "2027-01-01T01:11:02+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T23:15:00+05:30",
@@ -23831,6 +24140,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "11:05 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245810/20270101"
   },
@@ -23852,6 +24171,13 @@
      "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-31T12:11:05+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": true,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T10:10:00+05:30",
@@ -23871,6 +24197,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "10:00 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245821/20270101"
   },
@@ -23898,6 +24234,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-31T19:01:49+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T13:30:00+05:30",
@@ -23917,6 +24260,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "01:20 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245822/20270101"
   },
@@ -23944,6 +24297,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-31T19:41:15+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T16:50:00+05:30",
@@ -23963,6 +24323,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "04:40 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245823/20270101"
   },
@@ -23984,6 +24354,13 @@
      "soon_alerted": false,
      "status": "2",
      "status_changed_at": "2026-12-31T15:01:30+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T20:10:00+05:30",
@@ -24003,6 +24380,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "08:00 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245824/20270101"
   },
@@ -24036,6 +24423,13 @@
      "soon_alerted": false,
      "status": "2",
      "status_changed_at": "2027-01-01T07:20:57+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T23:30:00+05:30",
@@ -24055,6 +24449,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "11:20 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245825/20270101"
   },
@@ -24169,6 +24573,13 @@
      "soon_alerted": false,
      "status": "2",
      "status_changed_at": "2026-12-31T20:41:06+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T20:55:00+05:30",
@@ -24188,6 +24599,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "08:45 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245845/20270101"
   },
@@ -24240,6 +24661,13 @@
      "soon_alerted": false,
      "status": "2",
      "status_changed_at": "2026-12-31T21:10:55+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T22:25:00+05:30",
@@ -24259,6 +24687,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "10:15 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245851/20270101"
   },
@@ -24280,6 +24718,13 @@
      "soon_alerted": false,
      "status": "2",
      "status_changed_at": "2026-12-31T18:41:05+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T20:40:00+05:30",
@@ -24299,6 +24744,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "08:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245855/20270101"
   },
@@ -24351,6 +24806,13 @@
      "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-31T16:51:08+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": true,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T09:55:00+05:30",
@@ -24370,6 +24832,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "09:45 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245864/20270101"
   },
@@ -24430,6 +24902,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-31T21:10:55+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T17:30:00+05:30",
@@ -24449,6 +24928,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "05:20 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245873/20270101"
   },
@@ -24476,6 +24965,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-31T19:11:04+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T17:35:00+05:30",
@@ -24495,6 +24991,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "05:25 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245877/20270101"
   },
@@ -24522,6 +25028,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-31T16:51:08+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T10:55:00+05:30",
@@ -24546,6 +25059,16 @@
      "at": "2026-12-31T10:41:01+05:30",
      "new": "10:45 AM",
      "old": "10:55 AM"
+    }
+   ],
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
@@ -24581,6 +25104,13 @@
      "soon_alerted": false,
      "status": "2",
      "status_changed_at": "2026-12-31T19:31:33+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T20:50:00+05:30",
@@ -24600,6 +25130,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "08:40 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245881/20270101"
   },
@@ -24658,6 +25198,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-31T20:01:32+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T17:35:00+05:30",
@@ -24677,6 +25224,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "05:25 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245887/20270101"
   },
@@ -24698,6 +25255,13 @@
      "soon_alerted": false,
      "status": "2",
      "status_changed_at": "2026-12-31T20:51:03+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T20:55:00+05:30",
@@ -24717,6 +25281,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "08:45 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245888/20270101"
   },
@@ -24775,6 +25349,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-31T22:50:57+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T17:30:00+05:30",
@@ -24794,6 +25375,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "05:20 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245893/20270101"
   },
@@ -24821,6 +25412,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2027-01-01T08:01:21+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T20:50:00+05:30",
@@ -24840,6 +25438,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "08:40 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245894/20270101"
   },
@@ -24867,6 +25475,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-31T15:40:59+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T14:15:00+05:30",
@@ -24886,6 +25501,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "02:05 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245895/20270101"
   },
@@ -24913,6 +25538,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2027-01-01T02:01:18+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T11:10:00+05:30",
@@ -24932,6 +25564,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "11:00 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245905/20270101"
   },
@@ -24953,6 +25595,13 @@
      "soon_alerted": false,
      "status": "2",
      "status_changed_at": "2026-12-31T21:41:06+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T10:50:00+05:30",
@@ -24972,6 +25621,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "10:40 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245906/20270101"
   },
@@ -25070,6 +25729,13 @@
      "soon_alerted": false,
      "status": "1",
      "status_changed_at": "2026-12-31T22:10:58+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T14:40:00+05:30",
@@ -25089,6 +25755,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "02:30 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245909/20270101"
   },
@@ -25110,6 +25786,13 @@
      "soon_alerted": false,
      "status": "2",
      "status_changed_at": "2026-12-31T21:31:33+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": false,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T10:55:00+05:30",
@@ -25129,6 +25812,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "10:45 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245910/20270101"
   },
@@ -25147,9 +25840,16 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-31T22:01:20+05:30"
+    },
+    "SECOND CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 57.98,
+     "soon_alerted": true,
+     "status": "3"
     }
    },
    "cutoff": "2027-01-01T10:40:00+05:30",
@@ -25169,6 +25869,16 @@
     "4K DOLBY 7.1"
    ],
    "time": "10:30 AM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-01T08:31:40+05:30"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245911/20270101"
   },
@@ -25187,7 +25897,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2026-12-31T23:21:02+05:30"
     }
@@ -25244,6 +25954,68 @@
    "time": "09:00 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245913/20270101"
+  },
+  "245914": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T20:40:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-01T08:31:40+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 3",
+   "start": "2027-01-01T20:30:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "08:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245914/20270101"
+  },
+  "245915": {
+   "censor": "UA13+",
+   "classes": {
+    "FIRST CLASS": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-01T08:31:40+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-01T20:50:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-01T08:31:40+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 12",
+   "start": "2027-01-01T20:40:00+05:30",
+   "subs": "",
+   "tags": [
+    "4K DOLBY 7.1"
+   ],
+   "time": "08:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245915/20270101"
   }
  },
  "20270102": {
@@ -30775,5 +31547,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245904/20270103"
   }
  },
- "_updated": "2027-01-01T08:20:58+05:30"
+ "_updated": "2027-01-01T08:31:40+05:30"
 }

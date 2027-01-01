@@ -21998,12 +21998,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-01T11:10:59+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2027-01-01T11:10:59+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2026-12-31T21:41:06+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T11:10:59+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -24557,12 +24564,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2027-01-01T11:10:59+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-31T15:01:30+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-01T11:10:59+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -24921,12 +24934,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2027-01-01T11:10:59+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2026-12-31T18:41:05+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-01T11:10:59+05:30"
     },
     "SECOND CLASS": {
      "first_seen_status": "3",
@@ -25266,6 +25285,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2027-01-01T11:10:59+05:30",
    "screen": "SCREEN 16",
    "start": "2027-01-01T10:45:00+05:30",
    "subs": "",
@@ -25278,16 +25299,6 @@
      "at": "2026-12-31T10:41:01+05:30",
      "new": "10:45 AM",
      "old": "10:55 AM"
-    }
-   ],
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2027-01-01T08:31:40+05:30"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
@@ -25737,12 +25748,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-01T11:10:59+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 57.98,
+     "sold_out_at": "2027-01-01T11:10:59+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-01T10:01:41+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-01T11:10:59+05:30"
     }
    },
    "cutoff": "2027-01-01T14:15:00+05:30",
@@ -26146,6 +26164,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2027-01-01T11:10:59+05:30",
    "screen": "SCREEN 4",
    "start": "2027-01-01T10:45:00+05:30",
    "subs": "",
@@ -26153,16 +26173,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "10:45 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "SECOND CLASS": "2027-01-01T08:31:40+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2027-01-01T08:31:40+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245910/20270101"
   },
@@ -26579,9 +26589,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2027-01-01T11:01:17+05:30",
+     "history": [
+      [
+       "2027-01-01T11:10:59+05:30",
+       "s",
+       "3",
+       "1"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "1",
+     "status_changed_at": "2027-01-01T11:10:59+05:30"
     }
    },
    "cutoff": "2027-01-01T14:00:00+05:30",
@@ -32243,5 +32262,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245904/20270103"
   }
  },
- "_updated": "2027-01-01T11:01:17+05:30"
+ "_updated": "2027-01-01T11:10:59+05:30"
 }

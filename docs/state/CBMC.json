@@ -22753,21 +22753,13 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2027-01-02T08:50:59+05:30",
    "screen": "AUDI01",
    "start": "2027-01-02T08:25:00+05:30",
    "subs": "",
    "tags": [],
    "time": "08:25 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2027-01-01T13:31:31+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2027-01-01T13:31:31+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18849/20270102"
   },
@@ -22783,12 +22775,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-02T08:50:59+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2027-01-02T08:50:59+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2027-01-01T19:31:37+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-02T08:50:59+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -24311,13 +24310,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2027-01-02T08:50:59+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2027-01-01T23:01:17+05:30",
+     "sold_out_at": "2027-01-02T08:50:59+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-01T23:01:17+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-02T08:50:59+05:30"
     }
    },
    "cutoff": "2027-01-03T23:05:00+05:30",
@@ -29245,5 +29251,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18928/20270106"
   }
  },
- "_updated": "2027-01-02T08:40:58+05:30"
+ "_updated": "2027-01-02T08:50:59+05:30"
 }

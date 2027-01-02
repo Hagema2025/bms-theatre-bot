@@ -19716,13 +19716,19 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2027-01-02T13:11:00+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 111.74,
      "reopened_at": "2027-01-01T16:01:18+05:30",
      "soon_alerted": true,
-     "status": "3",
-     "status_changed_at": "2027-01-02T11:50:54+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-02T13:11:00+05:30"
     }
    },
    "cutoff": "2027-01-02T14:35:00+05:30",
@@ -20635,14 +20641,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2027-01-02T13:11:00+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 59.43,
-     "reopened_at": "2027-01-02T12:21:15+05:30",
+     "reopened_at": "2027-01-02T13:11:00+05:30",
      "sold_out_at": "2027-01-02T12:50:59+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2027-01-02T12:50:59+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-02T13:11:00+05:30"
     }
    },
    "cutoff": "2027-01-02T23:05:00+05:30",
@@ -21500,12 +21512,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-02T13:11:00+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2027-01-02T13:11:00+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-31T15:01:30+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-02T13:11:00+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -21958,14 +21977,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2027-01-02T13:11:00+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2027-01-02T12:31:31+05:30",
-     "sold_out_at": "2027-01-02T12:21:15+05:30",
+     "sold_out_at": "2027-01-02T13:11:00+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-02T12:31:31+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-02T13:11:00+05:30"
     }
    },
    "cutoff": "2027-01-02T17:40:00+05:30",
@@ -22116,24 +22141,14 @@
    "language": "Tamil",
    "movie": "Arjunan Per Paththu",
    "poster": "arjunan-per-paththu-et00507074-1798445222",
-   "removed": false,
-   "removed_at": "2026-12-30T17:21:06+05:30",
+   "removed": true,
+   "removed_at": "2027-01-02T13:11:00+05:30",
    "restored_at": "2026-12-30T20:11:05+05:30",
    "screen": "AUDI02",
    "start": "2027-01-02T12:50:00+05:30",
    "subs": "",
    "tags": [],
    "time": "12:50 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-30T20:11:05+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-30T20:11:05+05:30"
-    }
-   ],
    "trailer": "https://youtu.be/eeMlnZ0P8oY?si=JzuooolgoqoYJUe7",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00507074/CBMC/18773/20270102"
   },
@@ -22696,21 +22711,13 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2027-01-02T13:11:00+05:30",
    "screen": "AUDI07",
    "start": "2027-01-02T12:45:00+05:30",
    "subs": "",
    "tags": [],
    "time": "12:45 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-31T15:11:04+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-31T15:11:04+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18814/20270102"
   },
@@ -22829,13 +22836,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2027-01-02T13:11:00+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.8,
+     "reopened_at": "2027-01-02T13:11:00+05:30",
      "sold_out_at": "2027-01-01T15:21:03+05:30",
      "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2027-01-01T15:21:03+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-02T13:11:00+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -23188,14 +23202,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2027-01-02T13:11:00+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
      "reopened_at": "2027-01-02T12:40:54+05:30",
-     "sold_out_at": "2027-01-02T11:50:54+05:30",
+     "sold_out_at": "2027-01-02T13:11:00+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2027-01-02T12:40:54+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-02T13:11:00+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -29765,5 +29785,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18928/20270106"
   }
  },
- "_updated": "2027-01-02T13:01:37+05:30"
+ "_updated": "2027-01-02T13:11:00+05:30"
 }

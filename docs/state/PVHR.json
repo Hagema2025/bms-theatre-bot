@@ -20240,9 +20240,18 @@
     "CLASSIC": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T18:31:38+05:30",
+     "history": [
+      [
+       "2027-01-02T07:41:18+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 94.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2027-01-02T07:41:18+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -20877,7 +20886,7 @@
       ]
      ],
      "price": 54.35,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2027-01-01T23:31:49+05:30"
     },
@@ -20905,7 +20914,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2027-01-01T10:01:41+05:30"
     }
@@ -22613,12 +22622,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2027-01-02T07:41:18+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2027-01-01T22:31:32+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-02T07:41:18+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -25900,5 +25915,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526749/PVHR/48718/20270103"
   }
  },
- "_updated": "2027-01-02T07:31:35+05:30"
+ "_updated": "2027-01-02T07:41:18+05:30"
 }

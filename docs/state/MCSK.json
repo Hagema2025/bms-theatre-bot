@@ -10255,12 +10255,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-02T15:31:33+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2027-01-02T15:31:33+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-02T12:50:59+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-02T15:31:33+05:30"
     },
     "SPECIAL": {
      "first_seen_status": "0",
@@ -11777,9 +11784,18 @@
     "SPECIAL": {
      "first_seen_status": "3",
      "first_seen_time": "2027-01-02T13:11:00+05:30",
+     "history": [
+      [
+       "2027-01-02T15:31:33+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2027-01-02T15:31:33+05:30"
     }
    },
    "cutoff": "2027-01-03T13:05:00+05:30",
@@ -13997,5 +14013,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MCSK/18130/20270106"
   }
  },
- "_updated": "2027-01-02T15:21:00+05:30"
+ "_updated": "2027-01-02T15:31:33+05:30"
 }

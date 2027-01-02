@@ -9648,13 +9648,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-02T10:01:16+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.0,
      "reopened_at": "2027-01-01T19:10:57+05:30",
+     "sold_out_at": "2027-01-02T10:01:16+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2027-01-02T07:41:18+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-02T10:01:16+05:30"
     }
    },
    "cutoff": "2027-01-02T10:30:00+05:30",
@@ -9825,13 +9832,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-02T10:01:16+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.0,
      "reopened_at": "2027-01-01T22:41:16+05:30",
+     "sold_out_at": "2027-01-02T10:01:16+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-02T07:50:58+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-02T10:01:16+05:30"
     }
    },
    "cutoff": "2027-01-02T16:55:00+05:30",
@@ -10652,14 +10666,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2027-01-02T10:01:16+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.0,
      "reopened_at": "2027-01-02T09:50:58+05:30",
-     "sold_out_at": "2027-01-02T09:40:57+05:30",
+     "sold_out_at": "2027-01-02T10:01:16+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-02T09:50:58+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-02T10:01:16+05:30"
     },
     "PEARL": {
      "first_seen_status": "0",
@@ -10957,7 +10977,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T16:41:00+05:30",
      "price": 213.0,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "PEARL 3D": {
@@ -13161,5 +13181,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49767/20270107"
   }
  },
- "_updated": "2027-01-02T09:50:58+05:30"
+ "_updated": "2027-01-02T10:01:16+05:30"
 }

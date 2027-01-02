@@ -17800,7 +17800,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T04:01:22+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "EXECUTIVE": {
@@ -18834,9 +18834,18 @@
     "EXECUTIVE": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T05:01:26+05:30",
+     "history": [
+      [
+       "2027-01-02T10:01:16+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2027-01-02T10:01:16+05:30"
     }
    },
    "cutoff": "2027-01-02T12:50:00+05:30",
@@ -20113,14 +20122,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2027-01-02T10:01:16+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2027-01-02T00:51:18+05:30",
-     "sold_out_at": "2027-01-02T00:40:56+05:30",
+     "sold_out_at": "2027-01-02T10:01:16+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-02T00:51:18+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-02T10:01:16+05:30"
     }
    },
    "cutoff": "2027-01-03T20:05:00+05:30",
@@ -21480,12 +21495,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2027-01-02T10:01:16+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 202.49,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2027-01-01T16:10:57+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-02T10:01:16+05:30"
     },
     "EXECUTIVE": {
      "first_seen_status": "3",
@@ -22302,5 +22323,1043 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/INTO/95128/20270103"
   }
  },
- "_updated": "2027-01-02T09:50:58+05:30"
+ "20270104": {
+  "95130": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T13:15:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 1",
+   "start": "2027-01-04T12:30:00+05:30",
+   "subs": "ENG subs",
+   "tags": [
+    "BIGPIX"
+   ],
+   "time": "12:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/INTO/95130/20270104"
+  },
+  "95131": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T16:40:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 1",
+   "start": "2027-01-04T15:55:00+05:30",
+   "subs": "ENG subs",
+   "tags": [
+    "BIGPIX"
+   ],
+   "time": "03:55 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/INTO/95131/20270104"
+  },
+  "95132": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T20:05:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 1",
+   "start": "2027-01-04T19:20:00+05:30",
+   "subs": "ENG subs",
+   "tags": [
+    "BIGPIX"
+   ],
+   "time": "07:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/INTO/95132/20270104"
+  },
+  "95133": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T23:30:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 1",
+   "start": "2027-01-04T22:45:00+05:30",
+   "subs": "ENG subs",
+   "tags": [
+    "BIGPIX"
+   ],
+   "time": "10:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/INTO/95133/20270104"
+  },
+  "95145": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 250.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 101.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T13:05:00+05:30",
+   "dimension": "3D",
+   "duration": 121,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526622",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Action,Adventure,Comedy,Fantasy",
+   "language": "English",
+   "movie": "Jumanji: Open World",
+   "poster": "jumanji-open-world-et00526622-1796908980",
+   "screen": "SCREEN 2",
+   "start": "2027-01-04T12:20:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "12:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526622/INTO/95145/20270104"
+  },
+  "95146": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T15:55:00+05:30",
+   "dimension": "2D",
+   "duration": 188,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "SCREEN 2",
+   "start": "2027-01-04T15:10:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "03:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/INTO/95146/20270104"
+  },
+  "95147": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 250.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 101.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T20:00:00+05:30",
+   "dimension": "3D",
+   "duration": 121,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526622",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Action,Adventure,Comedy,Fantasy",
+   "language": "English",
+   "movie": "Jumanji: Open World",
+   "poster": "jumanji-open-world-et00526622-1796908980",
+   "screen": "SCREEN 2",
+   "start": "2027-01-04T19:15:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "07:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526622/INTO/95147/20270104"
+  },
+  "95148": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T22:55:00+05:30",
+   "dimension": "2D",
+   "duration": 188,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "SCREEN 2",
+   "start": "2027-01-04T22:10:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "10:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/INTO/95148/20270104"
+  },
+  "95160": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T13:05:00+05:30",
+   "dimension": "2D",
+   "duration": 148,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00515083",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Action,Thriller",
+   "language": "Telugu",
+   "movie": "Mysaa",
+   "poster": "mysaa-et00515083-1788329148",
+   "screen": "SCREEN 3",
+   "start": "2027-01-04T12:20:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "12:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=mWKeMeVmddg",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00515083/INTO/95160/20270104"
+  },
+  "95161": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T16:25:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 3",
+   "start": "2027-01-04T15:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/95161/20270104"
+  },
+  "95162": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T19:25:00+05:30",
+   "dimension": "2D",
+   "duration": 148,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00515083",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Action,Thriller",
+   "language": "Telugu",
+   "movie": "Mysaa",
+   "poster": "mysaa-et00515083-1788329148",
+   "screen": "SCREEN 3",
+   "start": "2027-01-04T18:40:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "06:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=mWKeMeVmddg",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00515083/INTO/95162/20270104"
+  },
+  "95163": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T22:40:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "SCREEN 3",
+   "start": "2027-01-04T21:55:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "09:55 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/INTO/95163/20270104"
+  }
+ },
+ "20270105": {
+  "95135": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-05T13:15:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 1",
+   "start": "2027-01-05T12:30:00+05:30",
+   "subs": "ENG subs",
+   "tags": [
+    "BIGPIX"
+   ],
+   "time": "12:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/INTO/95135/20270105"
+  },
+  "95136": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-05T16:40:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 1",
+   "start": "2027-01-05T15:55:00+05:30",
+   "subs": "ENG subs",
+   "tags": [
+    "BIGPIX"
+   ],
+   "time": "03:55 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/INTO/95136/20270105"
+  },
+  "95137": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-05T20:05:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 1",
+   "start": "2027-01-05T19:20:00+05:30",
+   "subs": "ENG subs",
+   "tags": [
+    "BIGPIX"
+   ],
+   "time": "07:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/INTO/95137/20270105"
+  },
+  "95138": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-05T23:30:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 1",
+   "start": "2027-01-05T22:45:00+05:30",
+   "subs": "ENG subs",
+   "tags": [
+    "BIGPIX"
+   ],
+   "time": "10:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/INTO/95138/20270105"
+  },
+  "95150": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 250.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 101.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-05T13:05:00+05:30",
+   "dimension": "3D",
+   "duration": 121,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526622",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Action,Adventure,Comedy,Fantasy",
+   "language": "English",
+   "movie": "Jumanji: Open World",
+   "poster": "jumanji-open-world-et00526622-1796908980",
+   "screen": "SCREEN 2",
+   "start": "2027-01-05T12:20:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "12:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526622/INTO/95150/20270105"
+  },
+  "95151": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-05T15:55:00+05:30",
+   "dimension": "2D",
+   "duration": 188,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "SCREEN 2",
+   "start": "2027-01-05T15:10:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "03:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/INTO/95151/20270105"
+  },
+  "95152": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 250.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 101.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-05T20:00:00+05:30",
+   "dimension": "3D",
+   "duration": 121,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526622",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Action,Adventure,Comedy,Fantasy",
+   "language": "English",
+   "movie": "Jumanji: Open World",
+   "poster": "jumanji-open-world-et00526622-1796908980",
+   "screen": "SCREEN 2",
+   "start": "2027-01-05T19:15:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "07:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526622/INTO/95152/20270105"
+  },
+  "95153": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-05T22:55:00+05:30",
+   "dimension": "2D",
+   "duration": 188,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "SCREEN 2",
+   "start": "2027-01-05T22:10:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "10:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/INTO/95153/20270105"
+  }
+ },
+ "20270106": {
+  "95140": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-06T13:15:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 1",
+   "start": "2027-01-06T12:30:00+05:30",
+   "subs": "ENG subs",
+   "tags": [
+    "BIGPIX"
+   ],
+   "time": "12:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/INTO/95140/20270106"
+  },
+  "95141": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-06T16:40:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 1",
+   "start": "2027-01-06T15:55:00+05:30",
+   "subs": "ENG subs",
+   "tags": [
+    "BIGPIX"
+   ],
+   "time": "03:55 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/INTO/95141/20270106"
+  },
+  "95142": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-06T20:05:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 1",
+   "start": "2027-01-06T19:20:00+05:30",
+   "subs": "ENG subs",
+   "tags": [
+    "BIGPIX"
+   ],
+   "time": "07:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/INTO/95142/20270106"
+  },
+  "95143": {
+   "censor": "UA13+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-06T23:30:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "SCREEN 1",
+   "start": "2027-01-06T22:45:00+05:30",
+   "subs": "ENG subs",
+   "tags": [
+    "BIGPIX"
+   ],
+   "time": "10:45 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/INTO/95143/20270106"
+  },
+  "95155": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 250.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 101.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-06T13:05:00+05:30",
+   "dimension": "3D",
+   "duration": 121,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526622",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Action,Adventure,Comedy,Fantasy",
+   "language": "English",
+   "movie": "Jumanji: Open World",
+   "poster": "jumanji-open-world-et00526622-1796908980",
+   "screen": "SCREEN 2",
+   "start": "2027-01-06T12:20:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "12:20 PM",
+   "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526622/INTO/95155/20270106"
+  },
+  "95156": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-06T15:55:00+05:30",
+   "dimension": "2D",
+   "duration": 188,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "SCREEN 2",
+   "start": "2027-01-06T15:10:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "03:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/INTO/95156/20270106"
+  },
+  "95157": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 250.98,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 101.74,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-06T20:00:00+05:30",
+   "dimension": "3D",
+   "duration": 121,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526622",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Action,Adventure,Comedy,Fantasy",
+   "language": "English",
+   "movie": "Jumanji: Open World",
+   "poster": "jumanji-open-world-et00526622-1796908980",
+   "screen": "SCREEN 2",
+   "start": "2027-01-06T19:15:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "07:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=zhApeaHMvfs",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526622/INTO/95157/20270106"
+  },
+  "95158": {
+   "censor": "UA16+",
+   "classes": {
+    "CLUB": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:01:16+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-06T22:55:00+05:30",
+   "dimension": "2D",
+   "duration": 188,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2027-01-02T10:01:16+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "SCREEN 2",
+   "start": "2027-01-06T22:10:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "10:10 PM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/INTO/95158/20270106"
+  }
+ },
+ "_updated": "2027-01-02T10:01:16+05:30"
 }

@@ -19979,12 +19979,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2027-01-02T15:11:08+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 260.98,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2027-01-02T14:40:56+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-02T15:11:08+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -20225,7 +20231,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T12:41:26+05:30",
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -20940,6 +20946,8 @@
    "language": "Hindi",
    "movie": "King",
    "poster": "king-et00455480-1797933186",
+   "removed": true,
+   "removed_at": "2027-01-02T15:11:08+05:30",
    "screen": "AUDI05",
    "start": "2027-01-02T14:50:00+05:30",
    "subs": "",
@@ -22243,13 +22251,19 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2027-01-02T15:11:08+05:30",
+       "s",
+       "2",
+       "3"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2027-01-02T14:51:11+05:30",
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2027-01-02T15:01:16+05:30"
+     "status": "3",
+     "status_changed_at": "2027-01-02T15:11:08+05:30"
     }
    },
    "cutoff": "2027-01-02T15:55:00+05:30",
@@ -22818,14 +22832,20 @@
        "s",
        "1",
        "0"
+      ],
+      [
+       "2027-01-02T15:11:08+05:30",
+       "s",
+       "0",
+       "1"
       ]
      ],
      "price": 183.8,
-     "reopened_at": "2027-01-02T13:21:14+05:30",
+     "reopened_at": "2027-01-02T15:11:08+05:30",
      "sold_out_at": "2027-01-02T13:41:17+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2027-01-02T13:41:17+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2027-01-02T15:11:08+05:30"
     },
     "NORMAL": {
      "first_seen_status": "0",
@@ -29887,5 +29907,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18928/20270106"
   }
  },
- "_updated": "2027-01-02T15:01:16+05:30"
+ "_updated": "2027-01-02T15:11:08+05:30"
 }

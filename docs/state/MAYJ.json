@@ -29424,7 +29424,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2027-01-01T11:01:17+05:30"
     },
@@ -29432,7 +29432,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2027-01-02T08:10:56+05:30",
      "price": 57.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -29569,9 +29569,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2027-01-02T08:10:56+05:30",
+     "history": [
+      [
+       "2027-01-02T08:40:58+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2027-01-02T08:40:58+05:30"
     }
    },
    "cutoff": "2027-01-02T17:20:00+05:30",
@@ -29743,7 +29752,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-29T20:31:43+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -32457,7 +32466,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2027-01-01T19:10:57+05:30"
     },
@@ -32465,7 +32474,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2027-01-02T08:10:56+05:30",
      "price": 57.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -32709,7 +32718,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2027-01-01T19:20:58+05:30"
     },
@@ -32717,7 +32726,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2027-01-02T08:10:56+05:30",
      "price": 57.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -33170,7 +33179,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2027-01-01T18:40:55+05:30"
     },
@@ -33178,7 +33187,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2027-01-02T08:10:56+05:30",
      "price": 57.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -33233,6 +33242,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2027-01-02T08:40:58+05:30",
    "screen": "SCREEN 9",
    "start": "2027-01-02T08:20:00+05:30",
    "subs": "",
@@ -36947,5 +36958,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245952/20270103"
   }
  },
- "_updated": "2027-01-02T08:21:06+05:30"
+ "_updated": "2027-01-02T08:40:58+05:30"
 }

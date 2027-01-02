@@ -10557,13 +10557,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-02T09:11:05+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.0,
      "reopened_at": "2027-01-01T19:10:57+05:30",
+     "sold_out_at": "2027-01-02T09:11:05+05:30",
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2027-01-01T22:31:32+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-02T09:11:05+05:30"
     }
    },
    "cutoff": "2027-01-02T10:45:00+05:30",
@@ -11117,6 +11124,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2027-01-02T09:11:05+05:30",
    "screen": "SCREEN 2",
    "start": "2027-01-02T08:50:00+05:30",
    "subs": "",
@@ -11124,16 +11133,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "08:50 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "PEARL": "2026-12-31T18:01:24+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-31T18:01:24+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49780/20270102"
   }
@@ -13129,5 +13128,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49767/20270107"
   }
  },
- "_updated": "2027-01-02T08:50:59+05:30"
+ "_updated": "2027-01-02T09:11:05+05:30"
 }

@@ -19267,14 +19267,20 @@
        "s",
        "0",
        "1"
+      ],
+      [
+       "2027-01-02T17:10:58+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
      "reopened_at": "2027-01-02T16:20:56+05:30",
-     "sold_out_at": "2027-01-02T12:31:31+05:30",
+     "sold_out_at": "2027-01-02T17:10:58+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-02T16:20:56+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-02T17:10:58+05:30"
     }
    },
    "cutoff": "2027-01-02T20:05:00+05:30",
@@ -20532,7 +20538,7 @@
      "price": 94.35,
      "reopened_at": "2027-01-02T14:01:21+05:30",
      "sold_out_at": "2027-01-02T13:41:17+05:30",
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2027-01-02T16:31:34+05:30"
     },
@@ -20569,12 +20575,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2027-01-02T17:10:58+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 223.8,
-     "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2027-01-01T18:31:28+05:30"
+     "soon_alerted": true,
+     "status": "1",
+     "status_changed_at": "2027-01-02T17:10:58+05:30"
     }
    },
    "cutoff": "2027-01-02T19:55:00+05:30",
@@ -21165,14 +21177,14 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T05:11:05+05:30",
      "price": 59.43,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "PRIME": {
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T05:11:05+05:30",
      "price": 202.49,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -21577,7 +21589,7 @@
       ]
      ],
      "price": 54.12,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2027-01-02T12:31:31+05:30"
     },
@@ -21585,7 +21597,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T05:11:05+05:30",
      "price": 121.88,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     }
    },
@@ -23219,7 +23231,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2027-01-01T13:01:20+05:30"
     }
@@ -24296,12 +24308,18 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2027-01-02T17:10:58+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2027-01-02T14:31:43+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-02T17:10:58+05:30"
     }
    },
    "cutoff": "2027-01-03T20:15:00+05:30",
@@ -26127,12 +26145,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-02T17:10:58+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 54.35,
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-02T16:31:34+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-02T17:10:58+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -28235,7 +28259,223 @@
    "time": "10:30 PM",
    "trailer": "https://www.youtube.com/watch?v=UiMg566PREA",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526291/PVHR/48752/20270104"
+  },
+  "48753": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T17:10:58+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T17:10:58+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T13:00:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-02T17:10:58+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI 09",
+   "start": "2027-01-04T12:15:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "12:15 PM",
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/PVHR/48753/20270104"
+  },
+  "48754": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T17:10:58+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T17:10:58+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T16:20:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2027-01-02T17:10:58+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "AUDI 09",
+   "start": "2027-01-04T15:35:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "03:35 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/PVHR/48754/20270104"
+  },
+  "48755": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T17:10:58+05:30",
+     "price": 59.43,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T17:10:58+05:30",
+     "price": 202.49,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T19:25:00+05:30",
+   "dimension": "2D",
+   "duration": 188,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00455480",
+   "first_seen": "2027-01-02T17:10:58+05:30",
+   "genre": "Action,Thriller",
+   "language": "Hindi",
+   "movie": "King",
+   "poster": "king-et00455480-1797933186",
+   "screen": "AUDI 09",
+   "start": "2027-01-04T18:40:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "06:40 PM",
+   "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/PVHR/48755/20270104"
+  },
+  "48756": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T17:10:58+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T17:10:58+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T23:20:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2027-01-02T17:10:58+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "AUDI 09",
+   "start": "2027-01-04T22:35:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "10:35 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/PVHR/48756/20270104"
+  },
+  "48757": {
+   "censor": "UA 7+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T17:10:58+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T17:10:58+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T01:50:00+05:30",
+   "dimension": "2D",
+   "duration": 135,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00507074",
+   "first_seen": "2027-01-02T17:10:58+05:30",
+   "genre": "Drama",
+   "language": "Tamil",
+   "movie": "Arjunan Per Paththu",
+   "poster": "arjunan-per-paththu-et00507074-1798445222",
+   "screen": "AUDI 10",
+   "start": "2027-01-04T01:05:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "01:05 AM",
+   "trailer": "https://youtu.be/eeMlnZ0P8oY?si=JzuooolgoqoYJUe7",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00507074/PVHR/48757/20270104"
+  },
+  "48758": {
+   "censor": "UA13+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T17:10:58+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T17:10:58+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T04:45:00+05:30",
+   "dimension": "2D",
+   "duration": 142,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00523871",
+   "first_seen": "2027-01-02T17:10:58+05:30",
+   "genre": "Drama,Family",
+   "language": "Tamil",
+   "movie": "Thagappan",
+   "poster": "thagappan-et00523871-1797940008",
+   "screen": "AUDI 10",
+   "start": "2027-01-04T04:00:00+05:30",
+   "subs": "ENG subs",
+   "tags": [],
+   "time": "04:00 AM",
+   "trailer": "https://www.youtube.com/watch?v=KueirYhyjBU",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00523871/PVHR/48758/20270104"
   }
  },
- "_updated": "2027-01-02T16:31:34+05:30"
+ "_updated": "2027-01-02T17:10:58+05:30"
 }

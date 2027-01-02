@@ -19734,7 +19734,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2026-12-31T11:11:22+05:30"
     }
@@ -20425,14 +20425,20 @@
        "s",
        "0",
        "2"
+      ],
+      [
+       "2027-01-02T14:10:56+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 94.35,
      "reopened_at": "2027-01-02T14:01:21+05:30",
      "sold_out_at": "2027-01-02T13:41:17+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2027-01-02T14:01:21+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-02T14:10:56+05:30"
     },
     "PRIME": {
      "first_seen_status": "3",
@@ -21368,12 +21374,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2027-01-02T14:10:56+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 183.8,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2027-01-02T09:50:58+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-02T14:10:56+05:30"
     }
    },
    "cutoff": "2027-01-02T16:35:00+05:30",
@@ -21639,7 +21651,7 @@
       ]
      ],
      "price": 101.74,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "2",
      "status_changed_at": "2027-01-02T09:50:58+05:30"
     },
@@ -21685,7 +21697,7 @@
       ]
      ],
      "price": 250.98,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2027-01-02T13:11:00+05:30"
     }
@@ -21752,12 +21764,18 @@
        "s",
        "2",
        "3"
+      ],
+      [
+       "2027-01-02T14:10:56+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 223.8,
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2027-01-02T14:01:21+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-02T14:10:56+05:30"
     }
    },
    "cutoff": "2027-01-02T20:15:00+05:30",
@@ -21904,12 +21922,18 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-02T14:10:56+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 250.98,
      "soon_alerted": true,
-     "status": "1",
-     "status_changed_at": "2027-01-02T14:01:21+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-02T14:10:56+05:30"
     }
    },
    "cutoff": "2027-01-02T16:30:00+05:30",
@@ -26927,6 +26951,42 @@
    "trailer": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/PVHR/48728/20270104"
   },
+  "48729": {
+   "censor": "UA16+",
+   "classes": {
+    "CLASSIC": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T14:10:56+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "PRIME": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T14:10:56+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    }
+   },
+   "cutoff": "2027-01-04T20:15:00+05:30",
+   "dimension": "2D",
+   "duration": 143,
+   "end": "2027-01-11T00:30:00+05:30",
+   "event_code": "ET00526464",
+   "first_seen": "2027-01-02T14:10:56+05:30",
+   "genre": "Comedy,Fantasy,Horror",
+   "language": "Tamil",
+   "movie": "Love Bite",
+   "poster": "love-bite-et00526464-1797849271",
+   "screen": "AUDI 03",
+   "start": "2027-01-04T19:30:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "07:30 PM",
+   "trailer": "https://www.youtube.com/watch?v=k1tnE89PaxA",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/PVHR/48729/20270104"
+  },
   "48730": {
    "censor": "UA16+",
    "classes": {
@@ -26964,5 +27024,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00455480/PVHR/48730/20270104"
   }
  },
- "_updated": "2027-01-02T14:01:21+05:30"
+ "_updated": "2027-01-02T14:10:56+05:30"
 }

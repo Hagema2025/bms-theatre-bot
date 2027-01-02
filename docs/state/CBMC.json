@@ -19955,9 +19955,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-30T12:41:26+05:30",
+     "history": [
+      [
+       "2027-01-02T10:50:56+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 54.35,
+     "reopened_at": "2027-01-02T10:50:56+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2027-01-02T10:50:56+05:30"
     }
    },
    "cutoff": "2027-01-02T19:10:00+05:30",
@@ -20058,8 +20068,8 @@
    "language": "Tamil",
    "movie": "Kabali",
    "poster": "kabali-et00039091-1798544472",
-   "removed": false,
-   "removed_at": "2026-12-30T17:21:06+05:30",
+   "removed": true,
+   "removed_at": "2027-01-02T10:50:56+05:30",
    "restored_at": "2026-12-31T11:31:42+05:30",
    "screen": "AUDI03",
    "start": "2027-01-02T13:35:00+05:30",
@@ -20071,17 +20081,6 @@
      "at": "2026-12-31T11:31:42+05:30",
      "new": "01:35 PM",
      "old": "01:45 PM"
-    }
-   ],
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "EXECUTIVE": "2026-12-31T11:31:42+05:30",
-      "NORMAL": "2026-12-31T11:31:42+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-31T11:31:42+05:30"
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=9mdJV5-eias&feature=youtu.be",
@@ -20437,9 +20436,19 @@
     "NORMAL": {
      "first_seen_status": "0",
      "first_seen_time": "2026-12-30T12:41:26+05:30",
+     "history": [
+      [
+       "2027-01-02T10:50:56+05:30",
+       "s",
+       "0",
+       "3"
+      ]
+     ],
      "price": 59.43,
+     "reopened_at": "2027-01-02T10:50:56+05:30",
      "soon_alerted": false,
-     "status": "0"
+     "status": "3",
+     "status_changed_at": "2027-01-02T10:50:56+05:30"
     }
    },
    "cutoff": "2027-01-02T23:05:00+05:30",
@@ -21864,7 +21873,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T14:01:27+05:30",
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "NORMAL": {
@@ -22898,6 +22907,52 @@
    "time": "09:50 AM",
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18878/20270102"
+  },
+  "18929": {
+   "censor": "UA13+",
+   "classes": {
+    "EXECUTIVE": {
+     "first_seen_status": "3",
+     "first_seen_time": "2027-01-02T10:50:56+05:30",
+     "price": 183.8,
+     "soon_alerted": false,
+     "status": "3"
+    },
+    "NORMAL": {
+     "first_seen_status": "0",
+     "first_seen_time": "2027-01-02T10:50:56+05:30",
+     "price": 54.35,
+     "soon_alerted": false,
+     "status": "0"
+    }
+   },
+   "cutoff": "2027-01-02T13:50:00+05:30",
+   "dimension": "2D",
+   "duration": 158,
+   "end": "2027-01-04T00:30:00+05:30",
+   "event_code": "ET00518849",
+   "first_seen": "2027-01-02T10:50:56+05:30",
+   "genre": "Drama,Romantic",
+   "language": "Tamil",
+   "movie": "Irandu Vaanam",
+   "poster": "irandu-vaanan-et00518849-1790241926",
+   "screen": "AUDI03",
+   "start": "2027-01-02T13:35:00+05:30",
+   "subs": "",
+   "tags": [],
+   "time": "01:35 PM",
+   "tracked_by_rules": [
+    {
+     "cats": {
+      "NORMAL": "2027-01-02T10:50:56+05:30"
+     },
+     "rule": "Weekend vibes",
+     "rule_id": "rmw9hsgbj5m8",
+     "tracked_at": "2027-01-02T10:50:56+05:30"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
+   "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18929/20270102"
   }
  },
  "20270103": {
@@ -23401,7 +23456,7 @@
      "status": "0"
     }
    },
-   "cutoff": "2027-01-03T17:20:00+05:30",
+   "cutoff": "2027-01-03T17:05:00+05:30",
    "dimension": "2D",
    "duration": 148,
    "end": "2027-01-04T00:30:00+05:30",
@@ -23415,10 +23470,17 @@
    "removed_at": "2026-12-30T17:21:06+05:30",
    "restored_at": "2026-12-31T11:31:42+05:30",
    "screen": "AUDI03",
-   "start": "2027-01-03T17:05:00+05:30",
+   "start": "2027-01-03T16:50:00+05:30",
    "subs": "",
    "tags": [],
-   "time": "05:05 PM",
+   "time": "04:50 PM",
+   "time_changes": [
+    {
+     "at": "2027-01-02T10:50:56+05:30",
+     "new": "04:50 PM",
+     "old": "05:05 PM"
+    }
+   ],
    "trailer": "https://www.youtube.com/watch?v=mWKeMeVmddg",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00515083/CBMC/18744/20270103"
   },
@@ -29339,5 +29401,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18928/20270106"
   }
  },
- "_updated": "2027-01-02T10:41:21+05:30"
+ "_updated": "2027-01-02T10:50:56+05:30"
 }

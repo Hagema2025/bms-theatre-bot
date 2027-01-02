@@ -8578,12 +8578,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-02T10:50:56+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 183.8,
+     "sold_out_at": "2027-01-02T10:50:56+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2026-12-31T17:31:39+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-02T10:50:56+05:30"
     },
     "SPECIAL": {
      "first_seen_status": "0",
@@ -9311,7 +9318,7 @@
      "first_seen_status": "3",
      "first_seen_time": "2026-12-30T16:31:44+05:30",
      "price": 223.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "3"
     },
     "3D SPECIAL": {
@@ -9738,21 +9745,13 @@
    "language": "Tamil",
    "movie": "Kabali",
    "poster": "kabali-et00039091-1798544472",
+   "removed": true,
+   "removed_at": "2027-01-02T10:50:56+05:30",
    "screen": "SCREEN 4",
    "start": "2027-01-02T12:20:00+05:30",
    "subs": "",
    "tags": [],
    "time": "12:20 PM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "SPECIAL": "2026-12-30T16:31:44+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-30T16:31:44+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=9mdJV5-eias&feature=youtu.be",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00039091/MCSK/18053/20270102"
   },
@@ -13547,5 +13546,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MCSK/18130/20270106"
   }
  },
- "_updated": "2027-01-02T10:21:16+05:30"
+ "_updated": "2027-01-02T10:50:56+05:30"
 }

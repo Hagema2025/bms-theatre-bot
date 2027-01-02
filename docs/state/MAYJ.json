@@ -28887,12 +28887,18 @@
        "s",
        "3",
        "2"
+      ],
+      [
+       "2027-01-02T10:50:56+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 57.98,
      "soon_alerted": true,
-     "status": "2",
-     "status_changed_at": "2027-01-02T09:50:58+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-02T10:50:56+05:30"
     }
    },
    "cutoff": "2027-01-02T12:30:00+05:30",
@@ -29341,9 +29347,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2027-01-02T08:10:56+05:30",
+     "history": [
+      [
+       "2027-01-02T10:50:56+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2027-01-02T10:50:56+05:30"
     }
    },
    "cutoff": "2027-01-02T16:50:00+05:30",
@@ -29545,6 +29560,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2027-01-02T10:50:56+05:30",
    "screen": "SCREEN 14",
    "start": "2027-01-02T10:30:00+05:30",
    "subs": "",
@@ -29552,16 +29569,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "10:30 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "SECOND CLASS": "2027-01-02T08:10:56+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2027-01-02T08:10:56+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245671/20270102"
   },
@@ -30963,7 +30970,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2027-01-01T21:21:18+05:30"
     },
@@ -30982,13 +30989,20 @@
        "s",
        "2",
        "0"
+      ],
+      [
+       "2027-01-02T10:50:56+05:30",
+       "s",
+       "0",
+       "2"
       ]
      ],
      "price": 57.98,
+     "reopened_at": "2027-01-02T10:50:56+05:30",
      "sold_out_at": "2027-01-02T10:41:21+05:30",
-     "soon_alerted": false,
-     "status": "0",
-     "status_changed_at": "2027-01-02T10:41:21+05:30"
+     "soon_alerted": true,
+     "status": "2",
+     "status_changed_at": "2027-01-02T10:50:56+05:30"
     }
    },
    "cutoff": "2027-01-02T13:00:00+05:30",
@@ -32701,6 +32715,8 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2027-01-02T10:50:56+05:30",
    "screen": "SCREEN 15",
    "start": "2027-01-02T10:30:00+05:30",
    "subs": "",
@@ -32708,16 +32724,6 @@
     "4K DOLBY 7.1"
    ],
    "time": "10:30 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "SECOND CLASS": "2027-01-02T08:10:56+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2027-01-02T08:10:56+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245923/20270102"
   },
@@ -33542,9 +33548,18 @@
     "SECOND CLASS": {
      "first_seen_status": "3",
      "first_seen_time": "2027-01-02T08:10:56+05:30",
+     "history": [
+      [
+       "2027-01-02T10:50:56+05:30",
+       "s",
+       "3",
+       "2"
+      ]
+     ],
      "price": 57.98,
      "soon_alerted": false,
-     "status": "3"
+     "status": "2",
+     "status_changed_at": "2027-01-02T10:50:56+05:30"
     }
    },
    "cutoff": "2027-01-02T14:00:00+05:30",
@@ -37371,5 +37386,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/MAYJ/245952/20270103"
   }
  },
- "_updated": "2027-01-02T10:41:21+05:30"
+ "_updated": "2027-01-02T10:50:56+05:30"
 }

@@ -19704,13 +19704,19 @@
        "s",
        "0",
        "3"
+      ],
+      [
+       "2027-01-02T11:40:55+05:30",
+       "s",
+       "3",
+       "2"
       ]
      ],
      "price": 111.74,
      "reopened_at": "2027-01-01T16:01:18+05:30",
      "soon_alerted": false,
-     "status": "3",
-     "status_changed_at": "2027-01-01T16:01:18+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-02T11:40:55+05:30"
     }
    },
    "cutoff": "2027-01-02T14:35:00+05:30",
@@ -19988,13 +19994,20 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-02T11:40:55+05:30",
+       "s",
+       "1",
+       "0"
       ]
      ],
      "price": 54.35,
      "reopened_at": "2027-01-02T10:50:56+05:30",
+     "sold_out_at": "2027-01-02T11:40:55+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-02T11:20:57+05:30"
+     "status": "0",
+     "status_changed_at": "2027-01-02T11:40:55+05:30"
     }
    },
    "cutoff": "2027-01-02T19:10:00+05:30",
@@ -20348,13 +20361,19 @@
        "s",
        "2",
        "1"
+      ],
+      [
+       "2027-01-02T11:40:55+05:30",
+       "s",
+       "1",
+       "2"
       ]
      ],
      "price": 104.35,
      "reopened_at": "2027-01-01T23:01:17+05:30",
      "soon_alerted": false,
-     "status": "1",
-     "status_changed_at": "2027-01-02T11:31:32+05:30"
+     "status": "2",
+     "status_changed_at": "2027-01-02T11:40:55+05:30"
     }
    },
    "cutoff": "2027-01-02T16:30:00+05:30",
@@ -20514,13 +20533,19 @@
        "s",
        "1",
        "2"
+      ],
+      [
+       "2027-01-02T11:40:55+05:30",
+       "s",
+       "2",
+       "1"
       ]
      ],
      "price": 59.43,
      "reopened_at": "2027-01-02T10:50:56+05:30",
      "soon_alerted": false,
-     "status": "2",
-     "status_changed_at": "2027-01-02T11:31:32+05:30"
+     "status": "1",
+     "status_changed_at": "2027-01-02T11:40:55+05:30"
     }
    },
    "cutoff": "2027-01-02T23:05:00+05:30",
@@ -21677,21 +21702,13 @@
    "language": "Tamil",
    "movie": "Irandu Vaanam",
    "poster": "irandu-vaanan-et00518849-1790241926",
+   "removed": true,
+   "removed_at": "2027-01-02T11:40:55+05:30",
    "screen": "AUDI08",
    "start": "2027-01-02T11:15:00+05:30",
    "subs": "",
    "tags": [],
    "time": "11:15 AM",
-   "tracked_by_rules": [
-    {
-     "cats": {
-      "NORMAL": "2026-12-30T12:41:26+05:30"
-     },
-     "rule": "Weekend vibes",
-     "rule_id": "rmw9hsgbj5m8",
-     "tracked_at": "2026-12-30T12:41:26+05:30"
-    }
-   ],
    "trailer": "https://www.youtube.com/watch?v=elf-RA_WuOM",
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/CBMC/18730/20270102"
   },
@@ -23005,7 +23022,7 @@
       ]
      ],
      "price": 183.8,
-     "soon_alerted": false,
+     "soon_alerted": true,
      "status": "1",
      "status_changed_at": "2027-01-02T11:01:15+05:30"
     },
@@ -29537,5 +29554,5 @@
    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526464/CBMC/18928/20270106"
   }
  },
- "_updated": "2027-01-02T11:31:32+05:30"
+ "_updated": "2027-01-02T11:40:55+05:30"
 }
